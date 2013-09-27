@@ -46,7 +46,7 @@ _Note: If using the Windows installer, this step is done at install time._
 
 The next step is to decide where to put saved games and other configuration files. The default location is the logged in user's "AppData" folder for windows and XDG_CONFIG_HOME or equivalent for Linux and OS X. Continue to step 5 if that sounds good to you. If you want the game to put these files somwehere else, then create a file in the CorsixTH root directory called "config.path.txt" and let it contain one row specifying where to put the files instead. _~/.config/CorsixTH_ (where ~ is your home directory)
 
-In-depth information about the Configuration File can be found [ConfigurationFile here].
+In-depth information about the Configuration File can be found [here](http://code.google.com/p/corsix-th/wiki/ConfigurationFile)
 
 ##5. Go Play! 
 
