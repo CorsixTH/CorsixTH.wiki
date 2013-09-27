@@ -30,17 +30,17 @@ At the moment, game assets (graphics, sounds, levels, translations, etc.) are lo
 
 If you are unable to acquire the full game data files, then [the demo](http://th.corsix.org/Demo.zip) can be downloaded easily] and used instead (though the demo only has one level, and lacks most management screens).
 
-== 3. Downloading and Compiling ==
+##3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
-  # A *ready-to-use executable* (compiled binary) or *installer* for the latest stable release can be downloaded from the [http://code.google.com/p/corsix-th/downloads/list download page].
-  # The *source code* of the latest stable release can be downloaded as a tarball from the [http://code.google.com/p/corsix-th/downloads/list download page].
+  # A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [http://code.google.com/p/corsix-th/downloads/list download page].
+  # The **source code** of the latest stable release can be downloaded as a tarball from the [http://code.google.com/p/corsix-th/downloads/list download page].
   # Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link).
-  # The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from *Subversion*</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
+  # The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from **Subversion**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
 
 If you've gone with option 2 or 4, then you will now need to compile CorsixTH. See HowToCompile for a guide on doing so.
 
-== 4. Runtime Configuration ==
+##4. Runtime Configuration 
 
 _Note: If using the Windows installer, this step is done at install time._
 
@@ -48,7 +48,7 @@ The next step is to decide where to put saved games and other configuration file
 
 In-depth information about the Configuration File can be found [ConfigurationFile here].
 
-== 5. Go Play! ==
+##5. Go Play! 
 
 At this point, you should be ready to try CorsixTH. Windows users should be able to double-click `CorsixTH.exe`, and users on other platforms should just as easily be able to launch the game executable.
 
@@ -56,11 +56,12 @@ Unless you used the Windows installer you'll be prompted for the original Theme 
 
 If things don't go quite so smoothly, then consult the [FrequentlyAskedQuestions FAQ] wiki page and the [http://code.google.com/p/corsix-th/wiki/HowToCompile#Common_errors list of common errors], or ask on the [http://groups.google.com/group/corsix-th-dev mailing list] or on [IRC IRC].
 
-= What next? =
 
-After trying CorsixTH, you may be interested in sticking around. If you just want to wait for the next release, then you can [http://groups.google.com/group/corsix-th-announce join the announcements list]. If you'd like to get slightly more involved, then there are a number of ways to do so:
-  # *Bug reports* - If you've noticed something which is wrong, then please report it at the [http://code.google.com/p/corsix-th/issues/list issue tracker].
-  # *Testing the latest code* - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [http://code.google.com/p/corsix-th/source/checkout Subversion] and report things as they break.
-  # *Contributing documentation* - If you're good at writing, and think that these wiki pages could do with some improvements, then please get in touch on the [http://groups.google.com/group/corsix-th-dev development list].
-  # *Translations* - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation, 
-  # *Contributing patches* - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [http://groups.google.com/group/corsix-th-dev development list] for ideas on things to work on, and to get assistance with coding. To contribute code, please [http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user submit it as a patch] to the issue tracker (Subversion access can be obtained after several good patches).
+##What next?
+
+After trying CorsixTH, you may be interested in sticking around. If you'd like to get slightly more involved, then there are a number of ways to do so:
+  * **Bug reports** - If you've noticed something which is wrong, then please report it at the [http://code.google.com/p/corsix-th/issues/list issue tracker].
+  * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [http://code.google.com/p/corsix-th/source/checkout Subversion] and report things as they break.
+  * **Contributing documentation** - If you're good at writing, and think that these wiki pages could do with some improvements, then please get in touch on the [http://groups.google.com/group/corsix-th-dev development list].
+  * **Translations** - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation, 
+  * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [http://groups.google.com/group/corsix-th-dev development list] for ideas on things to work on, and to get assistance with coding. To contribute code, please [http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user submit it as a patch] to the issue tracker (Subversion access can be obtained after several good patches).
