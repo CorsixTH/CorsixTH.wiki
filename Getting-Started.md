@@ -54,14 +54,13 @@ At this point, you should be ready to try CorsixTH. Windows users should be able
 
 Unless you used the Windows installer you'll be prompted for the original Theme Hospital install location on first startup. Settings such as resolution can be changed in-game or edited in the config.txt file located as specified in step 4.
 
-If things don't go quite so smoothly, then consult the [FrequentlyAskedQuestions FAQ] wiki page and the [http://code.google.com/p/corsix-th/wiki/HowToCompile#Common_errors list of common errors], or ask on the [http://groups.google.com/group/corsix-th-dev mailing list] or on [IRC IRC].
-
+If things don't go quite so smoothly, then consult the [FAQ](https://github.com/CorsixTH/CorsixTH/wiki/Frequently-Asked-Questions) wiki page and the [list of common errors]([http://code.google.com/p/corsix-th/wiki/HowToCompile#Common_errors ), or ask on the [mailing list](http://groups.google.com/group/corsix-th-dev) or on [IRC](http://code.google.com/p/corsix-th/wiki/IRC).
 
 ##What next?
 
 After trying CorsixTH, you may be interested in sticking around. If you'd like to get slightly more involved, then there are a number of ways to do so:
-  * **Bug reports** - If you've noticed something which is wrong, then please report it at the [http://code.google.com/p/corsix-th/issues/list issue tracker].
-  * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [http://code.google.com/p/corsix-th/source/checkout Subversion] and report things as they break.
-  * **Contributing documentation** - If you're good at writing, and think that these wiki pages could do with some improvements, then please get in touch on the [http://groups.google.com/group/corsix-th-dev development list].
+  * **Bug reports** - If you've noticed something which is wrong, then please report it at the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?state=open).
+  * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [Subversion](http://code.google.com/p/corsix-th/source/checkout) and report things as they break.
+  * **Contributing documentation** - If you're good at writing, and think that these wiki pages could do with some improvements, then please improve one of the wikipages.
   * **Translations** - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation. Look [here](http://forums.corsixth.com/index.php/board,11.0.html?PHPSESSID=06642361b55e26e3d83e1fba117b7b70) for more info. 
   * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [development list](http://groups.google.com/group/corsix-th-dev) for ideas on things to work on, and to get assistance with coding. To contribute code, please [http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user submit it as a patch] to the issue tracker (Subversion access can be obtained after several good patches).
