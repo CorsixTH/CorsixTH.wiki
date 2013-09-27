@@ -33,8 +33,8 @@ If you are unable to acquire the full game data files, then [the demo](http://th
 ##3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
-  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [http://code.google.com/p/corsix-th/downloads/list download page].
-  * The **source code** of the latest stable release can be downloaded as a tarball from the [http://code.google.com/p/corsix-th/downloads/list download page].
+  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [download page](http://code.google.com/p/corsix-th/downloads/list). 
+  * The **source code** of the latest stable release can be downloaded as a tarball from the [download page](http://code.google.com/p/corsix-th/downloads/list). 
   * Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link).
   * The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from **Subversion**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
 
