@@ -33,10 +33,10 @@ If you are unable to acquire the full game data files, then [the demo](http://th
 ##3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
-  # A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [http://code.google.com/p/corsix-th/downloads/list download page].
-  # The **source code** of the latest stable release can be downloaded as a tarball from the [http://code.google.com/p/corsix-th/downloads/list download page].
-  # Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link).
-  # The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from **Subversion**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
+  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [http://code.google.com/p/corsix-th/downloads/list download page].
+  * The **source code** of the latest stable release can be downloaded as a tarball from the [http://code.google.com/p/corsix-th/downloads/list download page].
+  * Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link).
+  * The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from **Subversion**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
 
 If you've gone with option 2 or 4, then you will now need to compile CorsixTH. See HowToCompile for a guide on doing so.
 
@@ -63,5 +63,5 @@ After trying CorsixTH, you may be interested in sticking around. If you'd like t
   * **Bug reports** - If you've noticed something which is wrong, then please report it at the [http://code.google.com/p/corsix-th/issues/list issue tracker].
   * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [http://code.google.com/p/corsix-th/source/checkout Subversion] and report things as they break.
   * **Contributing documentation** - If you're good at writing, and think that these wiki pages could do with some improvements, then please get in touch on the [http://groups.google.com/group/corsix-th-dev development list].
-  * **Translations** - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation, 
-  * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [http://groups.google.com/group/corsix-th-dev development list] for ideas on things to work on, and to get assistance with coding. To contribute code, please [http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user submit it as a patch] to the issue tracker (Subversion access can be obtained after several good patches).
+  * **Translations** - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation. Look (here)[http://forums.corsixth.com/index.php/board,11.0.html?PHPSESSID=06642361b55e26e3d83e1fba117b7b70] for more info. 
+  * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the (development list)[http://groups.google.com/group/corsix-th-dev] for ideas on things to work on, and to get assistance with coding. To contribute code, please [http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user submit it as a patch] to the issue tracker (Subversion access can be obtained after several good patches).
