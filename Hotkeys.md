@@ -8,6 +8,7 @@ The following hotkeys are currently available in CorsixTH. Note that this page r
 
 ###General Hotkeys 
 These hotkeys can always be used.
+
 **Key** | **Effect** 
 ---|---
 Arrow keys | Scroll screen 
@@ -56,6 +57,7 @@ Shift + F10 | Restart game (reloads .lua files)
 
 ###Debugging 
 These additional hotkeys are available only if the game is run in debug mode.
+
 **Key** | **Effect** 
 ---|---
 X | Toggle transparent walls (r619)
@@ -66,18 +68,21 @@ F12 | Show lua console (r1044, previously: Show watch)
 ##Window Specific Hotkeys 
 These hotkeys can be used if a specific window is currently opened.
 
-###Furnish Corridor 
+###Furnish Corridor
+ 
 **Key** | **Effect** 
 ---|---
 Shift + Click | Increase/decrease item quantity by 5 
 Ctrl + Click | Increase/decrease item quantity by 10
 
 ###Patient Window 
+
 **Key** | **Effect** 
 ---|---
 H | Send patient home 
 
 ###Edit Room / Place Objects Window 
+
 **Key** | **Effect**
 ---|--- 
 Esc | Cancel (go back one step) 
@@ -85,17 +90,20 @@ Enter | Confirm (advance one step, if possible)
 Spacebar | Rotate object 
 
 ###Bank Manager 
+
 **Key** | **Effect** 
 ---|---
 Ctrl + Click | Increase/decrease loan by maximum amount (r726)
 
 ###Queue Window 
+
 **Key** | **Effect** 
 ---|---
 Shift + Click | Increase/decrease maximum queue size by 5 (r701)
 Ctrl + Click | Increase/decrease maximum queue size by 10 (r701)
 
 ###Drug Casebook 
+
 **Key** | **Effect** 
 ---|---
 Left / Right arrows | Decrease/increase cost of the selected disease 
