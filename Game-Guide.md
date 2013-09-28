@@ -534,11 +534,11 @@ The incidence of a small tremor will prepare you for the larger quakes which wil
 
 The appearance of rats in your Hospital is a by-product of litter and other filth. Rats get in through holes in the skirting boards. If you see a rat, point your cursor over it and shoot! Splat one rat! Just make sure a Handyman cleans it up.
 
-##Emergencies
+###Emergencies
 
 Emergencies are special circumstances in which a number of Patients have a certain disease or condition. You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency. If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and go to the Receptionist. You can identify them by the flashing blue lights above their heads. The Receptionist sends them to the correct treatment room. Some cures take longer than others so make sure you haven’t overestimated your Hospital’s facilities.
 
-##Win or Lose
+###Win or Lose
 
 Whether you win or lose a level is determined by how well you achieved the objectives contained in the Briefing you received at the beginning of the level. 
 
