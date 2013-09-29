@@ -1,5 +1,3 @@
-#GAME GUIDE
-
 If you have never played this game before, then you may wonder what all the rooms are for and what do the other objects do etc. 
 
 ##The Staff
@@ -22,7 +20,7 @@ In bigger hospitals they can be run off their feet, so make sure you employ enou
 
 ###Receptionist
 
-She works tirlessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
+She works tirelessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
 
 ##The Rooms
 
@@ -46,7 +44,7 @@ _The General Diagnosis Room requires any Doctor_
 
 The Psychiatry Room cures mad patients and helps in the diagnosis of other patients, but needs a Doctor with Psychiatry skills.
 
-Patients diagnosed with psychiatric illnesses must visit the Psychiatry Dept to receive counselling.Psychiatrists can also make diagnoses, finding out what type of illnesses the patients have and, if mental in origin, treating them using the trusty couch. 
+Patients diagnosed with psychiatric illnesses must visit the Psychiatry Dept. to receive counselling. Psychiatrists can also make diagnoses, finding out what type of illnesses the patients have and, if mental in origin, treating them using the trusty couch. 
 
 _The Psychiatry Dept. requires a Psychiatrically-trained Doctor_
 
@@ -119,7 +117,7 @@ It also requires maintenance_
 
 A Doctor uses the Inflator Room to cure Patients with Bloaty Heads.
 
-Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and instantly reinflated to the correct pressure. 
+Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and instantly re-inflated to the correct pressure. 
 
 _The Inflation Clinic requires any Doctor.  
 It also requires on-going maintenance by a Handyman_ 
@@ -194,7 +192,7 @@ Doctors, handymen and Nurses relax in the staff room and become less tired.
 
 Your staff get tired as they carry out their jobs. They require this room to relax and refresh themselves.  Tired staff slow down, demand more money and will eventually quit. They also make more mistakes. Building a staff room with plenty for them to do is very worthwhile. Make sure there is room for several staff members at one time. 
 
-###Research Dept
+###Research Dept.
 
 Doctors with Research skills can discover new drugs and machines in the Research Room.
 
@@ -373,7 +371,7 @@ You can see the warmth zone of each radiator indicated as a red dot and a glow s
 By adjusting the plus and minus buttons next to the Heating Level bar on the left, you can increase or decrease the amount of heat produced by your radiators. Note that increasing the heat level will increase your monthly heating bill. You might wish to place more radiators and increase your heat coverage that way.
 You can view your heating bill below the Heating Level bar on the left. This is the monthly amount you have to pay to keep your radiators functioning at their current level. Buying more radiators increases the bill, as does increasing the heat produced by each one, as described above.
 
-You can change the warmth colors, which are shown on the Town Map. To do this you must click on ''Options'' and then on ''Warmth colors.'' Now you can choose one of the colors.
+You can change the warmth colours, which are shown on the Town Map. To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
 
 In the bottom left of the screen, you are able to see your current bank balance, as well. Left-clicking on this takes you to the Bank Manager screen.
 
@@ -435,7 +433,7 @@ This screen displays your statistics in chart form:
 * Number of Deaths
 * Reputation
 
-You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Rightclicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
+You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
 ###Policy
 
@@ -472,7 +470,7 @@ Left-click the Thumbs Down icon to find out just how badly you did.
 
 At the end of the year you can receive awards (money or a boost to your reputation) for doing good work during that year.  You can also receive a penalty for poor performance, which will either be a deduction from your reputation or your bank balance.
 
-At the moment there are only a few available, we will add some more at various times over the next few months as time allows. It is not possible to add many at the moment though as various other elements will need to be in the game first i.e. rats, computer players etc. The amount you receive/lose and the target/preset amount will vary per level and is dependent on the values set in the level file. 
+At the moment there are only a few available, we will add some more at various times over the next few months as time allows. It is not possible to add many at the moment though as various other elements will need to be in the game first i.e. rats, computer players etc. The amount you receive/lose and the target/pre set amount will vary per level and is dependent on the values set in the level file. 
 
 **No Deaths**
 
@@ -488,7 +486,7 @@ If you have killed only a few patients you will receive a small award and if you
 
 **Cure v Deaths**
 
-There is also an award for where your ratio of cured patients is high when compated to those you have killed.  There is also a penalty for when the ratio is poor.
+There is also an award for where your ratio of cured patients is high when compared to those you have killed.  There is also a penalty for when the ratio is poor.
 
 **Super VIP visits**
 
@@ -496,17 +494,17 @@ If you please all of the VIP’s that visit your hospital during the past year y
 
 **High vending sales**
 
-If your vending sales (cans of coke) are high (above the preset amount) you will receive a monetary award.  
+If your vending sales (cans of coke) are high (above the pre set amount) you will receive a monetary award.  
 
 **High Reputation** 
 
 If you have had a high reputation throughout the last year you will receive a monetary award if it was always above a certain threshold.
 
-There are also smaller awards for having a reputation above a preset level and a penalty if you fall below another preset level.
+There are also smaller awards for having a reputation above a pre set level and a penalty if you fall below another pre set level.
 
 **Hospital Value**
 
-If your hospital value is above a preset amount you receive an award and if it is less than another preset value you receive a penalty. 
+If your hospital value is above a pre set amount you receive an award and if it is less than another pre set value you receive a penalty. 
 
 **Other Prizes**
 
