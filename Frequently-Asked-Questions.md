@@ -15,7 +15,7 @@ There are other issues caused by using these pirated versions i.e. odd looking f
 
 ###Why is the project called _CorsixTH_? 
 
-The obvious name of OpenTH was already taken by an existing project. All of the initial code ([r2](http://code.google.com/p/corsix-th/source/detail?r=2) in SVN) was written by someone going by the alias [http://www.corsix.org](Corsix), and so by shortening _Corsix's Theme Hospital_, the name _CorsixTH_ was obtained.
+The obvious name of OpenTH was already taken by an existing project. All of the initial code ([r2](http://code.google.com/p/corsix-th/source/detail?r=2) in SVN) was written by someone going by the alias [Corsix](http://www.corsix.org), and so by shortening _Corsix's Theme Hospital_, the name _CorsixTH_ was obtained.
 
 ###What operating systems are supported?
 
