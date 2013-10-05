@@ -26,7 +26,7 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
 
 ###Why is a copy of the original game required? 
 
-Like [http://en.wikipedia.org/wiki/OpenTTD](OpenTTD) (up until 2010), we have taken the approach of loading the original game's data files. At some point in the future, there may be an effort to recreate all of the game's artwork and sounds from scratch, at which point the original will no longer be required. People are a lot more likely to put in the effort required to recreate all the assets after there is a mature codebase which needs them. However in order to create a mature codebase, some assets are required, and hence the original game assets are used.
+Like [OpenTTD](http://en.wikipedia.org/wiki/OpenTTD) (up until 2010), we have taken the approach of loading the original game's data files. At some point in the future, there may be an effort to recreate all of the game's artwork and sounds from scratch, at which point the original will no longer be required. People are a lot more likely to put in the effort required to recreate all the assets after there is a mature codebase which needs them. However in order to create a mature codebase, some assets are required, and hence the original game assets are used.
 
 ###How do I play the game in my own language?
 
@@ -39,14 +39,14 @@ The original game does work in DOSBox, but it retains all of the problems which 
   * Sound is always temperamental
   * Lack of useful features like staff zoning
   * Limited set of levels
-  * The beta 5 crash in the [http://fr.wikipedia.org/wiki/Theme_Hospital#Bug_de_la_version_fran.C3.A7aise](French version.)
+  * The beta 5 crash in the [French Version] (http://fr.wikipedia.org/wiki/Theme_Hospital#Bug_de_la_version_fran.C3.A7aise)
   * Miscellaneous bugs and glitches
 
 By creating an open source clone, we can fix the problems of the original, add new features, and natively support a wider range of hardware and operating systems.
 
 ###Why are you sticking to 2D - surely it would be better to recreate Theme Hospital in 3D? 
 
-Firstly, moving from 2D to 3D could cause some of the charm of the original game to be lost. The commercial [http://en.wikipedia.org/wiki/Hospital_Tycoon](Hospital tycoon) went down the 3D route, and was not well received (although obviously being in 3D was not the sole reason for it flopping).
+Firstly, moving from 2D to 3D could cause some of the charm of the original game to be lost. The commercial [Hospital Tycoon] (http://en.wikipedia.org/wiki/Hospital_Tycoon) went down the 3D route, and was not well received (although obviously being in 3D was not the sole reason for it flopping).
 
 Secondly, doing everything in 3D would require 3D artwork. Until there is a recreation of the original artwork, we only have the original game artwork to use, which is all in 2D.
 
@@ -54,7 +54,7 @@ Secondly, doing everything in 3D would require 3D artwork. Until there is a recr
 
 As there was a multiplayer mode in the original game, eventually CorsixTH will have a multiplayer mode, but there are **lots** of other things which need to be implemented first.
 
-###When will feature X be implemented? ==
+###When will feature X be implemented?
 
 The short answer is that it will be implemented when somebody decides to code it. If you are a programmer, then you could assist in implementing feature X by contributing code. If you're not, then you could send an email to the development list to show that there is a desire for feature X, which _might_ encourage existing developers to consider it.
 
@@ -63,7 +63,7 @@ The short answer is that it will be implemented when somebody decides to code it
 
 ###Where do I find the folder with my saved games? 
 
-The save game folder is by default located in the same directory as the configuration file. Information about that file can be found [https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File](here).
+The save game folder is by default located in the same directory as the configuration file. Information about that file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ###Where do I find the configuration or the gamelog file?
 
