@@ -1,7 +1,7 @@
 After some initial testing that just allowing contagious patients to infect other patient who
 have the same disease does not produce enough infected people to make a decent epidemic. 
 The idea now is to let contagious patients **change** the disease of another patient as long
-as that patient is not fully diagnosed yet and, to begin with, a non-visual disease (of which most 
+as that patient is not fully diagnosed yet and, to begin with, has a non-visual disease (of which most 
 contagious diseases are to make it simple to spread without changing the player model).  
 
 I was thinking about how to implement it and came up with a basic outline.
