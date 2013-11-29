@@ -10,7 +10,7 @@ Well, the executable call to CorsixTH/SrcUnshared/main.cpp
 
 int main(int argc, char** argv){...}
 
-The first thing which we see, it is a struct to check if the computer have the correct Lua version.
+The first thing which we see, it is a struct made to check if the computer have the correct Lua version.
 
 ```
 struct compile_time_lua_check
@@ -39,7 +39,7 @@ After this, we can see different functions to initialize Lua.
                 "Cannot open Lua state.\n");
             return 0;
         }
-        lua_atpanic(L, CorsixTH_lua_panic); it says to Lua, which function have to call if there is an error
+        lua_atpanic(L, CorsixTH_lua_panic); // it says to Lua, which function have to call if there is an error
         luaL_openlibs(L); // open different Lua librarys.
         lua_settop(L, 0); // initialize the stack.
         lua_pushcfunction(L, CorsixTH_lua_stacktrace);
