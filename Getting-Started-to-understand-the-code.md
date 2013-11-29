@@ -12,8 +12,7 @@ int main(int argc, char** argv){...}
 
 The first thing which we see, it is a struct to check if the computer have the correct Lua version.
 
-
-   struct compile_time_lua_check
+`    struct compile_time_lua_check
     {
         // Lua 5.1, not 5.0, is required
         int lua_5_point_1_required[LUA_VERSION_NUM >= 501 ? 1 : -1];
@@ -21,7 +20,8 @@ The first thing which we see, it is a struct to check if the computer have the c
         // Lua numbers must be doubles so that the mantissa has at least
         // 32 bits (floats only have 24 bits)
         int number_is_double[types_equal<lua_Number, double>::result];
-    };
+    };`
+
 
 After this, we can see different functions to initialize Lua.
 
