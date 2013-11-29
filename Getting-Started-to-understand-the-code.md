@@ -12,20 +12,20 @@ int main(int argc, char** argv){...}
 
 The first thing which we see, it is a struct to check if the computer have the correct Lua version.
 
-`    struct compile_time_lua_check
+```
+struct compile_time_lua_check
     {
-        // Lua 5.1, not 5.0, is required
+       // Lua 5.1, not 5.0, is required
         int lua_5_point_1_required[LUA_VERSION_NUM >= 501 ? 1 : -1];
-
-        // Lua numbers must be doubles so that the mantissa has at least
-        // 32 bits (floats only have 24 bits)
+       // Lua numbers must be doubles so that the mantissa has at least
+       // 32 bits (floats only have 24 bits)
         int number_is_double[types_equal<lua_Number, double>::result];
-    };`
-
+    };
+```
 
 After this, we can see different functions to initialize Lua.
 
-
+```
     bool bRun = true;
 
     while(bRun)
@@ -40,7 +40,7 @@ After this, we can see different functions to initialize Lua.
             return 0;
         }
         lua_atpanic(L, CorsixTH_lua_panic); it says to Lua, which function have to call if there is an error
-        luaL_openlibs(L); // open differents Lua librarys.
+        luaL_openlibs(L); // open different Lua librarys.
         lua_settop(L, 0); // initialize the stack.
         lua_pushcfunction(L, CorsixTH_lua_stacktrace);
         lua_pushcfunction(L, CorsixTH_lua_main); // it pushes both function to the stack.
@@ -71,3 +71,4 @@ After this, we can see different functions to initialize Lua.
                 fprintf(stderr, "%s\n", lua_tostring(L, -1));
             }
         }
+```
