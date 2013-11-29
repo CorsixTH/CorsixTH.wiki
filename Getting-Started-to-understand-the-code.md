@@ -52,6 +52,9 @@ After this, we can see different functions to initialize Lua.
             lua_pushstring(L, argv[i]);
         }
 
+
+        // Stack representation [1] = CorsixTH_lua_stacktrace; [2] = CorsixTH_lua_main; [3] = ./CorsixTH
+        //call CorsixTH_lua_main with every parameter.
         if(lua_pcall(L, argc, 0, 1) != 0)
         {
             const char* err = lua_tostring(L, -1);
