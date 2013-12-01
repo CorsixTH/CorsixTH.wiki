@@ -76,3 +76,17 @@ After this, we can see different functions to initialize Lua.
             }
         }
 ```
+
+```
+int CorsixTH_lua_main(lua_State *L)
+{
+    lua_call(L, CorsixTH_lua_main_no_eval(L) - 1, LUA_MULTRET);//call the function with all arguments passed to main, -1 because is counting the fuction which we are going to call
+    return lua_gettop(L);
+}
+```
+CorsixTH_lua_main_no_eval(L) checks the lua version, clean the registry, loads LuaJIT if it is in the system, loads more functions. And at the end if you passed "--interpreter="filename.lua" as an argument by command line, load that file, else 
+
+
+
+
+
