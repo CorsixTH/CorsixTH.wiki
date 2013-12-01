@@ -77,6 +77,8 @@ After this, we can see different functions to initialize Lua.
         }
 ```
 
+CorsixTH_lua_main_no_eval(L) checks the lua version, clean the registry, loads LuaJIT if it is in the system, loads more functions. And at the end if you passed "--interpreter="filename.lua" as an argument by command line, prepares that file to be called, else prepares CorsixTH.lua and finally return the stack size.
+
 ```
 int CorsixTH_lua_main(lua_State *L)
 {
@@ -84,7 +86,8 @@ int CorsixTH_lua_main(lua_State *L)
     return lua_gettop(L);
 }
 ```
-CorsixTH_lua_main_no_eval(L) checks the lua version, clean the registry, loads LuaJIT if it is in the system, loads more functions. And at the end if you passed "--interpreter="filename.lua" as an argument by command line, load that file, else 
+Then lua_call execute the prepared file.
+
 
 
 
