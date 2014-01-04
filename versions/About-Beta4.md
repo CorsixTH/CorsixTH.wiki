@@ -21,7 +21,6 @@ _(Click on this image to watch a video on Youtube)_
 
 ## Contact 
 * [Mailing list](http://groups.google.com/group/corsix-th-dev) 
-* [IRC](IRC (Chat)) 
 * [Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075) 
 * [Twitter](http://twitter.com/CorsixTH)
 
@@ -59,4 +58,4 @@ _(Click on this image to watch a video on Youtube)_
 
 ### Other
 
-- A [[Map Edit|map editor]] is now available, which allows you to create your own maps.
+- A [[map editor|Map Editor]] is now available, which allows you to create your own maps.

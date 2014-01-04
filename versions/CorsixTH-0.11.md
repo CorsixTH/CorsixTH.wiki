@@ -1,6 +1,6 @@
 _released 2012-11-17_
 
-This version is a bugfix release only, which means that there are no new features. You will hopefully find this release quite stable. If you want to know more about known problems and not yet implemented features you can have a look at the [0.10 changelog](AboutVersionZeroOneZero#Changelog).
+This version is a bugfix release only, which means that there are no new features. You will hopefully find this release quite stable. If you want to know more about known problems and not yet implemented features you can have a look at the [[0.10 changelog|CorsixTH 0.10]].
 
 **Debian packages:** There are two versions of debian packages. If you are running Debian "stable", or Ubuntu 12.04 or earlier, choose the one with "stable" in the name, if you are running Debian "testing" or "unstable" releases, or Ubuntu 12.10 or later, choose the other one. Under some circumstances music does not play. We are investigating this.
 
@@ -10,8 +10,8 @@ This version is a bugfix release only, which means that there are no new feature
 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
-  ** Operating System ** | ** Download Type ** | ** Link **
-  -----------------------|---------------------|-----------
+  Operating System | Download Type | Link 
+  -----------------|---------------|-----
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.11-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.11-Installer.exe)
   Windows | Archive (32-bit) | [CorsixTH-0.11-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.11-Win32.zip)
   Windows | Archive (64-bit) | [CorsixTH-0.11-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.11-Win64.zip)

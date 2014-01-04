@@ -56,16 +56,16 @@ _(Click on this image to watch a video on Youtube)_
 
 ### Known Issues
 
-Go to the [[Frequently Asked Questions|FAQ]] page for solutions to some of the known issues in this release.
+Go to the [[FAQ|Frequently Asked Questions]] page for solutions to some of the known issues in this release.
 ## Custom Levels
 
-If you're eager to try making your very own level, go [[Custom Levels|here]] to check out what can be done at the moment.
+If you're eager to try making your very own level, go [[here|Custom Levels]] to check out what can be done at the moment.
 
 ## Options
 
 A few options such as resolution can now be changed within the game, but more importantly the actual configuration file and saved games can now be stored either at the same location as CorsixTH or in the user's home folder. For example on windows this means the AppData folder. This change is important if the install directory is not writable by default by the user, for example the Program Files folder in Windows 7 with UAC enabled.
-For more information, consult the [[Configuration File|Configuration page]].
+For more information, consult the [[Configuration page|Configuration File]].
 
 ## Heating
 
-More information about the new heating system can be found [[Heating|here]].
+More information about the new heating system can be found [[here|Heating]].

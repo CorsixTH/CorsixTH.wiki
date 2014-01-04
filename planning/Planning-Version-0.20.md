@@ -23,8 +23,8 @@ This page outlines a roadmap towards the 0.20 release that was made March 24 201
   [issue 1535](http://code.google.com/p/corsix-th/issues/detail?id=1535) | Moved objects are not completely removed (important) | Unresolved
   [issue 1480](http://code.google.com/p/corsix-th/issues/detail?id=1480) | Earthquakes have been reported to be too severe | Resolved, testing needed
   [issue 592](http://code.google.com/p/corsix-th/issues/detail?id=592) | Exhausted staff members don't go to staff room (patch exists) | Testing needed
-  [issue 772](http://code.google.com/p/corsix-th/issues/detail?id=772) | Doctor stay in psychiatry (and seemingly other rooms) | [[Planning Version Zero Three Zero|Next Release]]
-  [issue 1383](http://code.google.com/p/corsix-th/issues/detail?id=1383) | Some patients are not treated. | [[Planning Version Zero Three Zero|Next Release]]
+  [issue 772](http://code.google.com/p/corsix-th/issues/detail?id=772) | Doctor stay in psychiatry (and seemingly other rooms) | [[Next Release|Planning Version 0.30]]
+  [issue 1383](http://code.google.com/p/corsix-th/issues/detail?id=1383) | Some patients are not treated. | [[Next Release|Planning Version 0.30]]
   [issue 1385](http://code.google.com/p/corsix-th/issues/detail?id=1385) | An empty action queue error is sometimes thrown. | Unresolved
   [issue 1425](http://code.google.com/p/corsix-th/issues/detail?id=1425), [issue 1352](http://code.google.com/p/corsix-th/issues/detail?id=1352) | The cog symbol never disappear if equipment is destroyed.  Not showing until the call is assigned, this delay may contribute to the first issue! | Unresolved
   [issue 1258](http://code.google.com/p/corsix-th/issues/detail?id=1258), [issue 1341](http://code.google.com/p/corsix-th/issues/detail?id=1341) | Empty action queue after treatment. | Workaround
@@ -43,8 +43,8 @@ These were pending in the issues tracker and whilst it would be nice if they wer
 
   **Issue** | **Summary** | **Status**
   ----------|-------------|-----------
-  [issue 1038](http://code.google.com/p/corsix-th/issues/detail?id=1038) | Winning fax opens automatically and pauses game. | [[Planning Version Zero Three Zero|Next Release]]
-  [issue 1414](http://code.google.com/p/corsix-th/issues/detail?id=1414) | Option to automatically accept wage increase requests. | [[Planning Version Zero Three Zero|Next Release]]
+  [issue 1038](http://code.google.com/p/corsix-th/issues/detail?id=1038) | Winning fax opens automatically and pauses game. | [[Next Release|Planning Version 0.30]]
+  [issue 1414](http://code.google.com/p/corsix-th/issues/detail?id=1414) | Option to automatically accept wage increase requests. | [[Next Release|Planning Version 0.30]]
   [issue 1388](http://code.google.com/p/corsix-th/issues/detail?id=1388) | Patch for research points redistribution. | Added
   [issue 1407](http://code.google.com/p/corsix-th/issues/detail?id=1407) | Off-screen sound effects cannot be heard. | Added
   [issue 1410](http://code.google.com/p/corsix-th/issues/detail?id=1410) | Right clicking on Town Map in places other than the actual plan area should not close the screen and change your view in the game world. | Added
@@ -143,4 +143,4 @@ These deadlines show when things need to be done in order to follow the planned 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ|Frequently Asked Questions]**
+- **[[FAQ|Frequently Asked Questions]]**

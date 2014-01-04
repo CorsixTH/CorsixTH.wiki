@@ -1,8 +1,3 @@
-# Description of the humanoid action system
-
-<wiki:toc max_depth="2"/>
-
-# Introduction
 
 Humanoids are a subclass of entities - specifically, the entities which can walk or otherwise move about. As they are mobile, some system is required to keep track of where they are going, or what they are doing, as well as where or what they will be doing soon. At the moment, an action queue system is employed for this task. This document should assist in understanding how the action system works.
 
@@ -73,9 +68,10 @@ An idle humanoid does not do anything but stand still. By default this action do
 ### =*Valid target:* Patients standing next to a door=
 
 This action makes the patient knock on the door specified. To avoid graphical glitches he/she has to stand next to the door when this action is started.
-|| **Field** || **Status** || **Default** || **Purpose** ||
-|| {{{door}}} || Mandatory || n/a || The door that the patient should knock on.||
-|| 
+  **Field** | **Status** | **Default** | **Purpose** 
+  ----------|------------|-------------|------------
+ {{{door}}} | Mandatory | n/a | The door that the patient should knock on.
+
 
 ## meander
 
@@ -99,6 +95,7 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 
   **Field** | **Status** | **Default** | **Purpose**
+  ----------|------------|-------------|------------
   {{{use_with}}} | Mandatory | n/a | Specifies which other humanoid is involved when using the {{{object}}}.
   {{{object}}} | Mandatory | n/a | The object to use together with the {{{use_width}}} humanoid.
   {{{prolonged_usage}}} | Optional | nil | If true the {{{in_use}}} animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the {{{loop_callback}}} function.
@@ -151,7 +148,7 @@ This action tells the patient to try to find the specified room. If it is not fo
 
 
   **Field** | **Status** | **Default** | **Purpose**
-  -|-|-|-
+  ----------|------------|-------------|------------
   {{{room_type}}} | Mandatory | n/a | The id of the room to try to find.
   {{{diagnosis_room}}} | Optional | nil | The diagnosis room that should be found. Both tells the action what room to remove from the list on success, and that other rooms need to be sought on failure.
 
@@ -177,7 +174,7 @@ This action is (almost) always the first and last action to be issued for patien
 
 
   **Field** | **Status** | **Default** | **Purpose**
-  -|-|-|-
+  ----------|------------|-------------|------------
   {{{mode}}} | Mandatory | n/a | Should be either "spawn" or "despawn"
   {{{point}}} | Mandatory | n/a | The point ({x, y, direction}) and direction at which to spawn/despawn. If despawning the patient will first go to this point.
   {{{offset}}} | Optional | {2, 2} | The offset away from the actual spawn tile the patient should start walking. Only the coordinate in the current walk direction is considered.
@@ -196,13 +193,12 @@ The action issued to receptionists when standing in the reception.
 
 
   **Field** | **Status** | **Default** | **Purpose**
-  -|-|-|-
+  ----------|------------|-------------|------------
   {{{object}}} | Mandatory | n/a | The object to use.
   {{{prolonged_usage}}} | Optional | nil | If true the {{{in_use}}} animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the {{{loop_callback}}} function. Not that if it is not set at all, and both {{{begin_use, in_use}}} and {{{finish_use}}} exist for the object it will still be set to true.
   {{{loop_callback}}} | Optional | **{{{function () end}}}** | If this function is set it will be called each time an {{{in_use}}} animation sequence is about to begin and {{{prolonged_usage}}} is still set to {{{true}}}, i.e. no calls if it is not set.
   {{{after_use}}} | Optional | **{{{function () end}}}** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
-
-|| 
+ 
 
 ## use_screen
 
@@ -212,11 +208,10 @@ When a patient is using the screen in rooms this is the active action.
 
 
   **Field** | **Status** | **Default** | **Purpose**
-  -|-|-|-
+  ----------|------------|-------------|------------
   {{{object}}} | Mandatory | n/a | The screen to use.
   {{{after_use}}} | Optional | **{{{function () end}}}** | When the screen has been used this function is called prior to starting the next action in the patient's action queue.
 
-|| 
 
 ## use_staffroom
 
@@ -232,7 +227,7 @@ A very common action which tells the humanoid to walk to a specified tile. By de
 
 
   **Field** | **Status** | **Default** | **Purpose**
-  -|-|-|-
+  ----------|------------|-------------|------------
   {{{x}}} | Mandatory | n/a | This is the x coordinate of the destination.
   {{{y}}} | Mandatory | n/a | The y coordinate of the destination.
   {{{no_truncate}}} | Optional | false | Set to {{{true}}} to force the whole path to be taken before ending the action.

@@ -1,4 +1,3 @@
-#Answers to common questions
 
 ###Frequent issue 2013 
 

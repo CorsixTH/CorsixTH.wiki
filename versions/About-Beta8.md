@@ -6,8 +6,8 @@ The most noticeable new feature in this release is VIP visits! Happy gaming!
 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
-  ** Operating System ** | ** Download Type ** | ** Link **
-  -----------------------|---------------------|-----------
+   Operating System  |  Download Type  | Link 
+  -------------------|-----------------|-----
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-Beta8-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta8-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta8-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta8-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.8-beta-1_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.8-beta-1_i386.deb&can=2&q=)

@@ -64,7 +64,7 @@ These deadlines show when things need to be done in order to follow the planned 
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC|IRC (Chat)]]**
+- **[[IRC|IRC (Chat)]]**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 

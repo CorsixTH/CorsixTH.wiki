@@ -1,6 +1,6 @@
 _released 2013-05-05_
 
-This is simply a bugfix release for version 0.20. The changelog below contains details for this release, but check out [the 0.20 page too](http://code.google.com/p/corsix-th/wiki/AboutVersionZeroTwoZero) for more information.
+This is simply a bugfix release for version 0.20. The changelog below contains details for this release, but check out [[the 0.20 page too|CorsixTH 0.20]] for more information.
 
 **Known issue:** The enter key does not work as a shortcut and the Start and Cancel buttons are misplaced at the Campaign menu.
 
@@ -12,8 +12,8 @@ This is simply a bugfix release for version 0.20. The changelog below contains d
 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
-  ** Operating System ** | ** Download Type ** | ** Link **
-  -----------------------|---------------------|-----------
+  Operating System | Download Type | Link 
+  -----------------|---------------|-----
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.21-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Installer.exe)
   Windows | Archive (32-bit) | [CorsixTH-0.21-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Win32.zip)
   Windows | Archive (64-bit) | [CorsixTH-0.21-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Win64.zip)

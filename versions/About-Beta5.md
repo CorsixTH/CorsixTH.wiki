@@ -10,8 +10,8 @@ The full changelog is shown below.
 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
-  ** Operating System ** | ** Download Type ** | ** Link **
-  -----------------------|---------------------|-----------
+   Operating System  |  Download Type  |  Link 
+  -------------------|-----------------|------
   Windows | Installer | [CorsixTH-Beta5-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta5-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta-5-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta-5-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.5-beta_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.5-beta_i386.deb&can=2&q=)
