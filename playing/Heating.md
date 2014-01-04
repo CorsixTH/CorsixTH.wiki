@@ -1,5 +1,3 @@
-# Description of heating, and why it is important.
-
 # Summary
 
 - Radiators generate heat.
