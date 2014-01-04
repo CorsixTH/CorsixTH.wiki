@@ -1,5 +1,11 @@
 Welcome to the CorsixTH wiki!
 
-We are moving from Google Code, so most of our wiki pages are over there: [CorsixTH at Google Code](https://code.google.com/p/corsix-th/wiki/GettingStarted?tm=6).
+Just to the right you can find various topics that you might find interesting. Maybe you are looking for
 
-Check out "Pages" to see which ones have been moved here.
+**[[Getting Started]]**
+
+**[[How To compile]]**
+
+**[[Frequently Asked Questions]]**
+
+**[[Hotkeys]]**

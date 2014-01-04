@@ -1,4 +1,3 @@
-
   * User Topics
     * [[Getting Started]]
     * [[Frequently Asked Questions]]
