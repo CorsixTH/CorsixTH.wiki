@@ -1,5 +1,3 @@
-#Contains a list of the keyboard shortcuts in CorsixTH.
-
 ATTENTION!
 
 If you are adding documentation about a new keyboard shortcut please list the revision number in which it was added in brackets after the description, see the existing content below for examples.
