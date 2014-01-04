@@ -1,6 +1,6 @@
 #The short version
 
-1. Download the appropriate installer or package here: http://code.google.com/p/corsix-th/downloads/
+1. Download the appropriate installer or package here: https://github.com/CorsixTH/CorsixTH/releases
 
 2. Run it and follow the instructions.
 
@@ -33,12 +33,12 @@ If you are unable to acquire the full game data files, then [the demo](http://th
 ##3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
-  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [download page](http://code.google.com/p/corsix-th/downloads/list). 
-  * The **source code** of the latest stable release can be downloaded as a tarball from the [download page](http://code.google.com/p/corsix-th/downloads/list). 
+  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [download page](https://github.com/CorsixTH/CorsixTH/releases). 
+  * The **source code** of the latest stable release can be downloaded as a tarball from the [download page](https://github.com/CorsixTH/CorsixTH/releases). 
   * Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link).
-  * The very latest development source code can be <a href="http://code.google.com/p/corsix-th/source/checkout">checked-out from **Subversion**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
+  * The very latest development source code can be checked-out from **GitHub**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
 
-If you've gone with option 2 or 4, then you will now need to compile CorsixTH. See HowToCompile for a guide on doing so.
+If you've gone with option 2 or 4, then you will now need to compile CorsixTH. See [[How To Compile]] for a guide on doing so.
 
 ##4. Runtime Configuration 
 
@@ -46,7 +46,7 @@ _Note: If using the Windows installer, this step is done at install time._
 
 The next step is to decide where to put saved games and other configuration files. The default location is the logged in user's "AppData" folder for windows and XDG_CONFIG_HOME or equivalent for Linux and OS X. Continue to step 5 if that sounds good to you. If you want the game to put these files somwehere else, then create a file in the CorsixTH root directory called "config.path.txt" and let it contain one row specifying where to put the files instead. _~/.config/CorsixTH_ (where ~ is your home directory)
 
-In-depth information about the Configuration File can be found [here](http://code.google.com/p/corsix-th/wiki/ConfigurationFile)
+In-depth information about the Configuration File can be found [[here|Configuration File]]
 
 ##5. Go Play! 
 
@@ -54,13 +54,13 @@ At this point, you should be ready to try CorsixTH. Windows users should be able
 
 Unless you used the Windows installer you'll be prompted for the original Theme Hospital install location on first startup. Settings such as resolution can be changed in-game or edited in the config.txt file located as specified in step 4.
 
-If things don't go quite so smoothly, then consult the [FAQ](https://github.com/CorsixTH/CorsixTH/wiki/Frequently-Asked-Questions) wiki page and the [list of common errors]([http://code.google.com/p/corsix-th/wiki/HowToCompile#Common_errors ), or ask on the [mailing list](http://groups.google.com/group/corsix-th-dev) or on [IRC](http://code.google.com/p/corsix-th/wiki/IRC).
+If things don't go quite so smoothly, then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the [mailing list](http://groups.google.com/group/corsix-th-dev) or on [[IRC|IRC (Chat)]].
 
 ##What next?
 
 After trying CorsixTH, you may be interested in sticking around. If you'd like to get slightly more involved, then there are a number of ways to do so:
   * **Bug reports** - If you've noticed something which is wrong, then please report it at the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?state=open).
-  * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from [Subversion](http://code.google.com/p/corsix-th/source/checkout) and report things as they break.
+  * **Testing the latest code** - From time to time, when developers think that they fixed something, they end up breaking something else. Hence it is useful if people regularly build from GitHub and report things as they break.
   * **Contributing documentation** - If you're good at writing, and think that these wiki pages could do with some improvements, then please improve one of the wikipages.
   * **Translations** - If you'd like to see the game use your preferred language, or if there are mistakes or omissions in the existing translation. Look [here](http://forums.corsixth.com/index.php/board,11.0.html?PHPSESSID=06642361b55e26e3d83e1fba117b7b70) for more info. 
-  * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [development list](http://groups.google.com/group/corsix-th-dev) for ideas on things to work on, and to get assistance with coding. To contribute code, please [submit it as a patch](http://code.google.com/p/corsix-th/issues/entry?template=Patch%20from%20user) to the issue tracker (Subversion access can be obtained after several good patches).
+  * **Contributing patches** - If you'd like to contribute code, then patches are always welcomed with open arms. You may want to join the [development list](http://groups.google.com/group/corsix-th-dev) for ideas on things to work on, and to get assistance with coding. To contribute code, please submit it as a pull request here on GitHub.
