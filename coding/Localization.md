@@ -1,7 +1,4 @@
-# Description of how to implement and use different text for different languages
-
-<wiki:toc max_depth="2"/>
-
+Description of how to implement and use different text for different languages
 
 # Localisation in CorsixTH
 
