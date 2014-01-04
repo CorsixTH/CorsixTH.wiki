@@ -1,4 +1,4 @@
-# Description of how the game world is drawn
+This page describes how the game world is drawn
 
 # Scanlines
 
