@@ -1,4 +1,4 @@
-# Description of all available rooms in Theme Hospital
+Description of all available rooms in Theme Hospital
 
 # Diagnosis
 
