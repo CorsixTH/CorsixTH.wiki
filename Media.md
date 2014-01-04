@@ -1,4 +1,3 @@
-
 ## March 24th, 2013 - 0.20
 
 [![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
@@ -33,7 +32,7 @@
 
 [![Watch a video at youtube](http://img.youtube.com/vi/X8-DJccLRy0/0.jpg)](http://www.youtube.com/watch?v=X8-DJccLRy0)
 
-![Screenshot of CorsixTH in action](![Screenshot of CorsixTH in action](http://th.corsix.org/CorsixTH08.jpg))
+![Screenshot of CorsixTH in action](http://th.corsix.org/CorsixTH08.jpg)
 
 ## December 24th, 2009 - Playable Beta 1
 
@@ -59,10 +58,10 @@
 
 [![Watch a video at youtube](http://img.youtube.com/vi/83ACmPn8F0E/0.jpg)](http://www.youtube.com/watch?v=83ACmPn8F0E)
 
-http://www.corsix.org/TH/CorsixTH01.png
+![Screenshot of CorsixTH in action](http://www.corsix.org/TH/CorsixTH01.png)
 
-http://www.corsix.org/TH/CorsixTH02.png
+![Screenshot of CorsixTH in action](http://www.corsix.org/TH/CorsixTH02.png)
 
-http://www.corsix.org/TH/CorsixTH03.png
+![Screenshot of CorsixTH in action](http://www.corsix.org/TH/CorsixTH03.png)
 
-http://www.corsix.org/TH/CorsixTH04.png
+![Screenshot of CorsixTH in action](http://www.corsix.org/TH/CorsixTH04.png)
