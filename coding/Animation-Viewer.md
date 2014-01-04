@@ -1,6 +1,4 @@
-# Overview of the Theme Hospital animation viewer.
-
-http://www.corsix.org/TH/AnimView01.png
+![Screenshot of CorsixTH in action](http://www.corsix.org/TH/AnimView01.png)
 
 Included in CorsixTH is a tool called AnimView, which can be used to view the animation files of the original Theme Hospital game (or the demo version).
 
@@ -10,7 +8,7 @@ Certainly you've used the export function before and then this situation could o
 
 You can find this file in Hospital\Data or Hosp\Data. If you see this file then delete it and then try to use AnimView and it should resolve this issue. See [issue 1579](http://code.google.com/p/corsix-th/issues/detail?id=1579).
 
-## Compliation
+## Compilation
 
 ### Linux
 
