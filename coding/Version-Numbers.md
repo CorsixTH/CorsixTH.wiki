@@ -1,4 +1,3 @@
-# Summary of the different version numbers being used
 
 # API Version
 
