@@ -31,7 +31,8 @@ The size of the extracted sounds will be 16,2 MB.
 # Sounds
 
 
-  **Filename** | **Size (bytes)** | **Description**
+  Filename | Size (bytes) | Description
+  ---------|--------------|------------
   ADDITEMJ.WAV | 6384 | Add item menu
   ALIEN001.WAV | 48160 | Announcer: "Red alert, alien attack!"
   ALIEN002.WAV | 47072 | Announcer: "Aliens have landed, help!"

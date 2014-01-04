@@ -18,7 +18,8 @@ The ATTRACT files are the same, but the one in 'Intro' has music on it, the othe
 ## Anims
 
 
-  **Filename** | **Description** | **Length** (sec)
+  Filename | Description | Length (sec)
+  ---------|-------------|-------------
   320X2401 | Newspaper: Doctor pulls electrolyser handle | 05
   320X2402 | Newspaper: Doctor is drunk/hung over | 05
   320X2403 | Newspaper: Doctor caught kissing a nurse | 09
@@ -56,5 +57,6 @@ The ATTRACT files are the same, but the one in 'Intro' has music on it, the othe
 ## Intro
 
 
-  **Filename** | **Description** | **Length** (sec)
+  Filename | Description | Length (sec)
+  ---------|-------------|-------------
   ATTRACT | Same as the other ATTRACT, but with music | 49
