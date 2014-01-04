@@ -1,6 +1,3 @@
-# A bugfix release of version 0.20.
-
-# CorsixTH - Version 0.21
 
 This bugfix release mainly - believe it or not - fixes bugs that either were found shortly after the release of version 0.20 or have since been fixed anyway. A few minor features will still also be introduced, see the changelog below.
 

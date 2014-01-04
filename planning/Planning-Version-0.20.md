@@ -1,6 +1,3 @@
-# Planning for version 0.20
-
-# CorsixTH - Version 0.20
 
 This page outlines a roadmap towards the 0.20 release that was made March 24 2013. Below are the new features we added in this new version along with the bugs we wanted to have fixed before releasing it. Additionally there were a few other matters which we needed to take care of, like localization, see below.
 

@@ -7,6 +7,7 @@ New features include awards at the end of the year, a new mode called "Free Buil
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
+  -----------------------|---------------------|-----------
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.01b-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.01b-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-0.01b-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.01b-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.01b_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.01b_i386.deb)

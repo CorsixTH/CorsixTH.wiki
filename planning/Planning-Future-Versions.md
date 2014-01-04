@@ -1,6 +1,3 @@
-# Things being worked on that will most likely end up in the game within a year.
-
-# CorsixTH - Future versions
 
 This page outlines features the community is working on, and that will most likely end up in the game in the not so distant future. Either the next release or the one after that. It all depends on how much time to spare the developer has though.
 
@@ -8,6 +5,7 @@ This page outlines features the community is working on, and that will most like
 
 
   **Issue** | **Summary** | **Status** | **Completeness**
+  ----------|-------------|------------|-----------------
   no number | Epidemics | Under development | ???
   no number | Draw graphs for insurance company payouts. | No development yet | 0%
   no number | Draw graphs for patient illness status. | No development yet | 0%

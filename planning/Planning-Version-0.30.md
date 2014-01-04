@@ -1,6 +1,3 @@
-# Planning for version 0.30
-
-# CorsixTH - Version 0.30
 
 This page outlines a rough roadmap towards the release 0.30. There is currently no planned release date, but a reasonable estimate is autumn 2013. Below are the new features we aim to add in this new version along with the bugs we want to have fixed before releasing it. 
 

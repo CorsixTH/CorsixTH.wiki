@@ -1,7 +1,5 @@
 This page lists all options which have been suggested to us as things you would like to see and may one day in the future get into the game. Being listed here does not guarantee that it will be added though, if you see something listed that you would also like to see; then please add a comment so we can see how popular this would be. 
 
-[[_TOC_]]
-
 # Possible future feature switches
 
 These options might get implemented once the core features of the game are there. To allow players to change the game mechanics to their likings a little more.
