@@ -1,11 +1,8 @@
-# How to play Theme Hospital over the internet.
 
-# Introduction
-
-This is a guide showing how one can play Theme Hospital (to avoid confusion *not* CorsixTH) over the internet on almost any OS. The information is from an excellent blog at [# Required software
+This is a guide showing how one can play Theme Hospital (to avoid confusion *not* CorsixTH) over the internet on almost any OS. The information is from an excellent blog at http://blog.webicity.info/2009/10/13/theme-hospital-on-modern-computers/.
 
 An installation of Theme Hospital is of course required. There are a number of versions out there. The patched, dos compatible one is needed. If you have one file called WinMain.exe and one called Hospital.exe in your installation directory you should be fine.
-You will also need DOSBox, which can be obtained [http://www.dosbox.com/download.php?main=1 here](http://blog.webicity.info/2009/10/13/theme-hospital-on-modern-computers/].).
+You will also need DOSBox, which can be obtained [here](http://www.dosbox.com/download.php?main=1).
 
 # Setup
 
