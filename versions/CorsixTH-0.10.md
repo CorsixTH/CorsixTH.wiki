@@ -6,7 +6,7 @@ Most notable new features this time are the addition of earthquakes and that han
 
 ## Downloads
 
-_ Note: This release was created at Google Code, which is why the links point there._
+_Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
 Operating System | Download Type | Link 
 -----------------|---------------|------
