@@ -1,4 +1,4 @@
-# Description and usage of the ingame Lua console
+Description and usage of the ingame Lua console
 
 # Introduction
 
