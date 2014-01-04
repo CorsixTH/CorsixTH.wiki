@@ -8,6 +8,7 @@ Additionally there are also a few other matters which we need to take care of li
 
 
   **Issue** | **Summary** | **Status** | **Completeness**
+  ----------|-------------|------------|-----------------
   [issue 1547](http://code.google.com/p/corsix-th/issues/detail?id=1547) | CorsixTH automatic updater | Under development | 95%
   Issue 1671 | Make some patients go to hell when they die. | Under development | 80%
   Issue 1657 | Customise menu | In trunk, done | 100%
@@ -21,6 +22,7 @@ Additionally there are also a few other matters which we need to take care of li
 
 
   **Issue** | **Summary** | **Status** | **Priority**
+  ----------|-------------|------------|-------------
   [issue 1706](http://code.google.com/p/corsix-th/issues/detail?id=1706) | Fixes an issue where multiple instances of VIPs visiting at the same time always had the same name. | Resolved | Medium
   [issue 1699](http://code.google.com/p/corsix-th/issues/detail?id=1699) | Fixes a bug where the advisor gives you incorrect advice when you try to hire staff without selecting a person first. | Resolved | Medium
   [issue 1626](http://code.google.com/p/corsix-th/issues/detail?id=1626) | Error when editing a room and the machine is in use/patient is changing clothes | Unresolved | High
@@ -40,6 +42,7 @@ These are pending in the issues tracker and whilst it would be nice if they were
 
 
   **Issue** | **Summary** | **Status**
+  ----------|-------------|-----------
   [issue 1078](http://code.google.com/p/corsix-th/issues/detail?id=1078) | Adds a new property in the disease lua files that specifies the average number of emergency patients for non-scripted emergencies. | Added
   [issue 1257](http://code.google.com/p/corsix-th/issues/detail?id=1257) | Adds a confirmation box when exit is pressed in main menu | Added
   [issue 1523](http://code.google.com/p/corsix-th/issues/detail?id=1523) | Changes the selected language to upper case letters | Added
@@ -61,6 +64,7 @@ These are pending in the issues tracker and whilst it would be nice if they were
 
 
   **Issue** | **Summary** | **Responsible** | **Status**
+  ----------|-------------|-----------------|-----------
   Installer Localization | Some of the languages the game supports are not yet fully supported in the Windows installer. | Localization Team | See Localization table below
   Game Localization | We need to make sure that all new strings have been translated into the different languages we support. | Localization Team | See Localization table below
 
@@ -71,6 +75,7 @@ When we start to close in on the release this section will be updated with the c
 
 
   **Issue** | **Summary** | **Status** | **Completeness**
+  ----------|-------------|------------|----------------
   Issue 1651 | Language: Korean | Under development | 70%
 
 
@@ -78,6 +83,7 @@ As of 0.21 release here are the missing strings (minus credits).
 
 
   **Language** | **Game Lines to Translate**
+  -------------|----------------------------
   Brazilian Portuguese | 1,161
   Czech | **100% Complete**
   Danish | 384
@@ -101,6 +107,7 @@ As of 0.21 release here are the missing strings (minus credits).
 
 
   **Language** | **Installer Lines to Translate**
+  -------------|---------------------------------
   Brazilian Portuguese | **100% Complete**
   Czech | **100% Complete**
   Danish | **100% Complete**
@@ -215,6 +222,7 @@ These deadlines show when things need to be done in order to follow the planned 
 
 
   **Date** | **Summary**
+  ---------|------------
   TBD -37 days | Language freeze, no more new strings so that translators have time to get languages ready for release.
   TBD -30 days | Feature freeze, features not yet ready will not be added after this date, testing starts.
   TBD -19 days | Create branch, all bugs need to have been fixed
@@ -228,12 +236,11 @@ These deadlines show when things need to be done in order to follow the planned 
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 - **[CorsixTH Steam Group](http://steamcommunity.com/groups/Theme_Hospital_CorsixTH)**

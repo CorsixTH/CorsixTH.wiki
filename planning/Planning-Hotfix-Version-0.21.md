@@ -5,6 +5,7 @@ This bugfix release mainly - believe it or not - fixes bugs that either were fou
 
 
   **Issue** | **Summary** | **Status** | **Priority**
+  ----------|-------------|------------|-------------
   [issue 1538](http://code.google.com/p/corsix-th/issues/detail?id=1538) | Attempt to index local 'hosp' (a nil value) in function 'goHome' (patch available.) | Resolved | Critical
   [issue 1541](http://code.google.com/p/corsix-th/issues/detail?id=1541), [issue 1557](http://code.google.com/p/corsix-th/issues/detail?id=1557) | Error: ''attempt to index local 'message_info' (a nil value.)'' (Patch available.) | Resolved | Critical
   [issue 1460](http://code.google.com/p/corsix-th/issues/detail?id=1460) | Handyman error: 'assert' (Patch available.) | Resolved | High
@@ -51,6 +52,7 @@ These deadlines show when things need to be done in order to follow the planned 
 
 
   **Date** | **Summary**
+  ---------|------------
   2013-04-15 | Create branch for this release
   2013-04-20 | Branch ready for packaging, tell packagers
   2013-04-27 | Packages/patches ready for testing, tell testers. Make sure that there are no critical bugs left.
@@ -62,11 +64,11 @@ These deadlines show when things need to be done in order to follow the planned 
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
+- **[IRC|IRC (Chat)]]**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**

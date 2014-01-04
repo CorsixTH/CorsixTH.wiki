@@ -12,11 +12,12 @@ Look below for the changelog.
 - **[Project Homepage](http://th.corsix.org/)**
 - **[Beta 4 Downloads](http://code.google.com/p/corsix-th/downloads/list)**
 - **[Main Mailing List](http://groups.google.com/group/corsix-th-dev)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=QOG4ySb8z9U"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/QOG4ySb8z9U/0.jpg)](http://www.youtube.com/watch?v=QOG4ySb8z9U)
 
 ## Contact 
 * [Mailing list](http://groups.google.com/group/corsix-th-dev) 

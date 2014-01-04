@@ -7,15 +7,14 @@ Three months have passed since Corsix Beta 2, meaning that it is time for anothe
 - **[Project Homepage](http://th.corsix.org/)**
 - **[Beta 3 Downloads](http://code.google.com/p/corsix-th/downloads/list)**
 - **[Main Mailing List](http://groups.google.com/group/corsix-th-dev)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=yPodUV8ZrP0"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/yPodUV8ZrP0/0.jpg)](http://www.youtube.com/watch?v=yPodUV8ZrP0)
 
-http://th.corsix.org/CorsixTH09.jpg
-
-## Contact: [Mailing list](http://groups.google.com/group/corsix-th-dev) or [IRC](IRC)
+![CorsixTH in action](http://th.corsix.org/CorsixTH09.jpg)
 
 ## Changelog
 

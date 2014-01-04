@@ -15,6 +15,7 @@ Since the project went public on July 24th 2009, five months of development have
 
 ## Media
 
+_(Click on this image to watch a video on Youtube)_
 [![Watch a video at youtube](http://img.youtube.com/vi/TdIojoYX59k/0.jpg)](http://www.youtube.com/watch?v=TdIojoYX59k)
 
 ![First glimpse of CorsixTH](http://corsix.org/TH/CorsixTH07.jpg)

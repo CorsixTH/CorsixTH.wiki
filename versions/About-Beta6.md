@@ -10,7 +10,7 @@ For information about how to use the new font support have a look at [[Fonts|thi
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
-  -|-|-
+  -----------------------|---------------------|-----------
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-Beta6-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta6-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta6-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta6-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.6-beta_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.6-beta_i386.deb&can=2&q=)
@@ -20,20 +20,20 @@ _Note: This release was created when we were hosted at Google Code, which is why
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=4OvNZjoe_JE"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/4OvNZjoe_JE/0.jpg)](http://www.youtube.com/watch?v=4OvNZjoe_JE)
 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixth.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Changelog
 

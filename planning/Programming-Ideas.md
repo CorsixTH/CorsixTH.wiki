@@ -7,8 +7,6 @@ If you want to ask for more information of what is required, you can do this at 
 
 *Note:* WIP = Work In Progress, which means that there is currently a programmer working on this feature. 
 
-<wiki:toc />
-
 ## Bug Fixes
 
 See the [issue tracker](http://code.google.com/p/corsix-th/issues/list).
@@ -20,16 +18,16 @@ Estimated Difficulty: 1/5 to 5/5, depending on bug.
 
 ### Drug Casebook price effect
 
-|| **WIP**|| 
-||**Started by** || FerretWithASpork ||**Date verified** || 09/08/2013 ||**Target date** || 0.30 || 
+ 
+Started by:  FerretWithASpork, Date verified:  09/08/2013, Target release:  0.30  
 
 Right now the patients will never complain about the prices set in your drug casebook. 
 Patients should get angry and complain (or even leave without paying) if the prices are set too high, and you should in the opposite case get more (and happier) patients if you have low prices. see Issue 362 for more details
 
 ### Level Configurations
 
-|| **WIP**|| 
-||**Started by** || ? ||**Date verified** || ? ||**Target date** || ? || 
+ 
+Started by:  ? , Date verified:  ? , Target release:  ?  
 
 There are still a lot of information in the level configuration files that is not used. We don't want to use some of it, but many things are also needed.
 
@@ -37,8 +35,8 @@ Estimated Difficulty 2/5
 
 ### Epidemics
 
-|| **WIP**|| 
-||**Started by** ||Sadger||**Date verified** ||July 19th||Target || 0.40 (now under testing) || 
+ 
+Started by: Sadger, Date verified: July 19th, Target release:  0.40 (now under testing)  
 
 Need to decide exactly how these will work, as the original Theme Hospital implementation seems a little odd.
 
@@ -46,8 +44,8 @@ Estimated Difficulty: 2/5 to 4/5, depending on behaviour.
 
 ### Patients dying by going to hell
 
-|| **WIP**|| 
-||**Started by** ||Luís Duarte/Joe  ||**Date verified** ||July 19th||Target || 0.40 (nearly ready for testing)||  
+ 
+Started by: Luís Duarte/Joe  , Date verified: July 19th, Target release:  0.40 (nearly ready for testing)  
 
 At the moment, when patients die, they always go to heaven. Sometimes they should go to hell instead. Requires investigation of the animations used by the Grim Reaper and the Hell object.
 
@@ -106,8 +104,8 @@ There are still some awards which have not been implemented.
 
 ### Animated Main Menu
 
-|| **WIP**|| 
-||**Started by** || ? ||**Date verified** || ? ||**Target date** || ? || 
+ 
+Started by:  ? , Date verified:  ? , Target release:  ?  
 
 The main menu animations are finished (?), but this will need some coding (C/C++) to be implemented into the game.  There will need to be sort of interaction with the mouse and animation to be able to have the trainers pointer to select the right menu items.   i.e. continue last game, start new game., start network game and load saved game.  These were the options in TH  (do we want the same or to do things differently – this has to be decided)
 
@@ -118,8 +116,8 @@ Estimated Difficulty: 4/5
 
 ### Offer Letter
 
-|| **WIP**|| 
-||**Started by** || Joe.w ||**Date verified** || 07/04/2013||**Target date** || T.B.A. || 
+ 
+Started by:  Joe.w , Date verified:  07/04/2013, Target release:  T.B.A.  
 
 [Here](https://dl.dropbox.com/s/xlci1p6t5fsuek2/WINLEVEL.MP4) and also here on the [Forum](http://forums.corsixth.com/index.php/topic,5375.30.html) you can see what Joe has produced so far. 
 
@@ -129,8 +127,8 @@ Estimated Difficulty: 4/5
 
 ### Animated level advancement
 
-|| **WIP**|| 
-||**Started by** || Stephen E. Baker ||**Date verified** || 02/01/2013||**Target date** || version 0.40 || 
+ 
+Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
 
 The coding for this is being tested.
 
@@ -143,8 +141,8 @@ Estimated Difficulty: 4/5
 
 ### Various cut scene videos
 
-|| **WIP**|| 
-||**Started by** || Stephen E. Baker ||**Date verified** || 02/01/2013||**Target date** || version 0.40 || 
+ 
+Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
 
 The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways you can lose, but how they actually matchup is still to be agreed.    
 Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
@@ -325,8 +323,8 @@ Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface
 
 ## Multiplayer Support
 
-|| **WIP**|| 
-||**Started by** ||Darrell Blake ||**Date verified** || November 2012 ||**Target date** || 2013? || 
+ 
+Started by: Darrell Blake , Date verified:  November 2012 , Target release:  2013?  
 
 Work on this has begun, if you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).
 

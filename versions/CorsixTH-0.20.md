@@ -12,7 +12,7 @@ occupy only the edge of a tile (such as the radiator) and the graph window with 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
-  -|-|-
+  -----------------------|---------------------|-----------
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.20-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Installer.exe)
   Windows | Archive (32-bit) | [CorsixTH-0.20-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Win32.zip)
   Windows | Archive (64-bit) | [CorsixTH-0.20-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Win64.zip)
@@ -30,20 +30,20 @@ _Note: This release was created when we were hosted at Google Code, which is why
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=6-oZjCtyeko"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Changelog
 

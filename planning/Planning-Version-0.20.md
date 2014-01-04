@@ -5,6 +5,7 @@ This page outlines a roadmap towards the 0.20 release that was made March 24 201
 
 
   **Issue** | **Summary** | **Status** | **Completeness**
+  ----------|-------------|------------|-----------------
   [issue 164](http://code.google.com/p/corsix-th/issues/detail?id=164) | Make it easier to see when the game is paused, and don't allow user actions when it is. | In trunk, done | 100%
   [issue 659](http://code.google.com/p/corsix-th/issues/detail?id=659) | Draw graphs in the graph dialog. | In trunk, done | 100%
   [issue 1262](http://code.google.com/p/corsix-th/issues/detail?id=1262) | Allow edge-only objects and many such objects on one single tile. | In trunk, done | 100%
@@ -18,6 +19,7 @@ This page outlines a roadmap towards the 0.20 release that was made March 24 201
 
 
   **Issue** | **Summary** | **Status**
+  ----------|-------------|-----------
   [issue 1535](http://code.google.com/p/corsix-th/issues/detail?id=1535) | Moved objects are not completely removed (important) | Unresolved
   [issue 1480](http://code.google.com/p/corsix-th/issues/detail?id=1480) | Earthquakes have been reported to be too severe | Resolved, testing needed
   [issue 592](http://code.google.com/p/corsix-th/issues/detail?id=592) | Exhausted staff members don't go to staff room (patch exists) | Testing needed
@@ -40,6 +42,7 @@ These were pending in the issues tracker and whilst it would be nice if they wer
 
 
   **Issue** | **Summary** | **Status**
+  ----------|-------------|-----------
   [issue 1038](http://code.google.com/p/corsix-th/issues/detail?id=1038) | Winning fax opens automatically and pauses game. | [[Planning Version Zero Three Zero|Next Release]]
   [issue 1414](http://code.google.com/p/corsix-th/issues/detail?id=1414) | Option to automatically accept wage increase requests. | [[Planning Version Zero Three Zero|Next Release]]
   [issue 1388](http://code.google.com/p/corsix-th/issues/detail?id=1388) | Patch for research points redistribution. | Added
@@ -54,6 +57,7 @@ These were pending in the issues tracker and whilst it would be nice if they wer
 
 
   **Issue** | **Summary** | **Responsible** | **Status**
+  ----------|-------------|-----------------|-----------
   Installer Localization | Some of the languages the game supports are not yet fully supported in the Windows installer. | Localization Team | See Localization table below
   Game Localization | We need to make sure that all new strings have been translated into the different languages we support. | Localization Team | See Localization table below
   Windows Compiler | We need to find someone who can make release binaries for the Windows platform. | Edvin | Stephen has accepted
@@ -66,6 +70,7 @@ As of 0.20 release here are the missing strings (minus credits).
 
 
   **Language** | **Game Lines to Translate**
+  -------------|----------------------------
   Brazilian Portuguese | 1,161
   Czech | **100% Complete**
   Danish | 384
@@ -89,6 +94,7 @@ As of 0.20 release here are the missing strings (minus credits).
 
 
   **Language** | **Installer Lines to Translate**
+  -------------|---------------------------------
   Czech | **100% Complete**
   Danish | **100% Complete**
   Dutch | **100% Complete**
@@ -113,6 +119,7 @@ These deadlines show when things need to be done in order to follow the planned 
 
 
   **Date** | **Summary**
+  ---------|------------
   2013-02-15 | Language freeze, no more new strings so that translators have time to get languages ready for release.
   2013-03-01 | Feature freeze, features not yet ready will not be added after this date, testing starts.
   2013-03-05 | Create branch, all bugs need to have been fixed
@@ -128,12 +135,12 @@ These deadlines show when things need to be done in order to follow the planned 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
-- **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
+- **[Community Forum](http://forums.corsixTH.com/)**
+- **[[IRC|IRC (Chat)]]**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[FAQ|Frequently Asked Questions]**

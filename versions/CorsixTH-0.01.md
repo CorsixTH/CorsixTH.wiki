@@ -17,20 +17,20 @@ _Note: This release was created when we were hosted at Google Code, which is why
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=ILu-Wb8YHR0"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/ILu-Wb8YHR0/0.jpg)](http://www.youtube.com/watch?v=ILu-Wb8YHR0)
 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixth.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Changelog
 

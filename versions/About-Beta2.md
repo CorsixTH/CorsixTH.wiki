@@ -15,15 +15,14 @@ Otherwise, just enjoy this release, and spread the word to your friends.
 - **[Project Homepage](http://th.corsix.org/)**
 - **[Beta 2 Downloads](http://code.google.com/p/corsix-th/downloads/list)**
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=X8-DJccLRy0"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/X8-DJccLRy0/0.jpg)](http://www.youtube.com/watch?v=X8-DJccLRy0)
 
-http://th.corsix.org/CorsixTH08.jpg
-
-## Contact: [Mailing list](http://groups.google.com/group/corsix-th-dev) or [IRC](IRC)
+![CorsixTH in action](http://th.corsix.org/CorsixTH08.jpg)
 
 # Changelog
 

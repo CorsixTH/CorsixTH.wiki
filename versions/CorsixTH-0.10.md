@@ -23,14 +23,13 @@ Operating System | Download Type | Link
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## How versions work
 

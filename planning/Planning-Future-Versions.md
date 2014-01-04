@@ -17,6 +17,7 @@ This page outlines features the community is working on, and that will most like
 
 
   **Issue** | **Summary** | **Status**
+  ----------|-------------|-----------
   [issue 1534](http://code.google.com/p/corsix-th/issues/detail?id=1534) | Pause when the window loses focus | Not added
   [issue 1020](http://code.google.com/p/corsix-th/issues/detail?id=1020) | Falling over animations. | Not added
 
@@ -28,6 +29,7 @@ These deadlines show when things need to be done in order to follow the planned 
 
 
   **Date** | **Summary**
+  ---------|------------
   TBD -37 days | Language freeze, no more new strings so that translators have time to get languages ready for release.
   TBD -30 days | Feature freeze, features not yet ready will not be added after this date, testing starts.
   TBD -19 days | Create branch, all bugs need to have been fixed
@@ -41,12 +43,11 @@ These deadlines show when things need to be done in order to follow the planned 
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 - **[CorsixTH Steam Group](http://steamcommunity.com/groups/Theme_Hospital_CorsixTH)**

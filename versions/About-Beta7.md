@@ -7,7 +7,7 @@ Another release, just as scheduled! At the bottom of the page you'll find the ch
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
-  -|-|-
+  -----------------------|---------------------|-----------
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-Beta7-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta7-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta7-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta7-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.7-beta-1_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.7-beta-1_i386.deb&can=2&q=)
@@ -17,20 +17,19 @@ _Note: This release was created when we were hosted at Google Code, which is why
 
 ## Media
 
-http://th.corsix.org/lego3/screenshot-beta7.png
+![First glimpse of CorsixTH Beta 7](http://th.corsix.org/lego3/screenshot-beta7.png)
 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixth.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Changelog
 

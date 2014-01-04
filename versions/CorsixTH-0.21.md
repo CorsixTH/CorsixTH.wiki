@@ -13,7 +13,7 @@ This is simply a bugfix release for version 0.20. The changelog below contains d
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
-  -|-|-
+  -----------------------|---------------------|-----------
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.21-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Installer.exe)
   Windows | Archive (32-bit) | [CorsixTH-0.21-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Win32.zip)
   Windows | Archive (64-bit) | [CorsixTH-0.21-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.21-Win64.zip)
@@ -74,11 +74,10 @@ introduced, see the changelog below.
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixTH.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/CorsixTH)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**

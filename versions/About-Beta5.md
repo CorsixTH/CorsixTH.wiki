@@ -11,7 +11,7 @@ The full changelog is shown below.
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
-  -|-|-
+  -----------------------|---------------------|-----------
   Windows | Installer | [CorsixTH-Beta5-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta5-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta-5-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta-5-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.5-beta_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.5-beta_i386.deb&can=2&q=)
@@ -21,20 +21,20 @@ _Note: This release was created when we were hosted at Google Code, which is why
 
 ## Media
 
-<wiki:video url="http://www.youtube.com/watch?v=NE0E_KzSiBc"/>
+_(Click on this image to watch a video on Youtube)_
+[![Watch a video at youtube](http://img.youtube.com/vi/NE0E_KzSiBc/0.jpg)](http://www.youtube.com/watch?v=NE0E_KzSiBc)
 
 ## Contact Links
 
 - **[Mailing List](http://groups.google.com/group/corsix-th-dev)**
 - **[Community Forum](http://www.corsixth.com/)**
-- **[IRC](IRC)**
 - **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**
 - **[Twitter](http://twitter.com/CorsixTH)**
 
 ## Other Links
 
 - **[Project Homepage](http://th.corsix.org/)**
-- **[FAQ](http://code.google.com/p/corsix-th/wiki/FrequentlyAskedQuestions)**
+- **[[FAQ|Frequently Asked Questions]]**
 
 ## Changelog
 
