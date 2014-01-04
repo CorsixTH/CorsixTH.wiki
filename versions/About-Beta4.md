@@ -18,7 +18,11 @@ Look below for the changelog.
 
 <wiki:video url="http://www.youtube.com/watch?v=QOG4ySb8z9U"/>
 
-## Contact: [Mailing list](http://groups.google.com/group/corsix-th-dev) [IRC](IRC) [Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075) [Twitter](http://twitter.com/CorsixTH)
+## Contact 
+* [Mailing list](http://groups.google.com/group/corsix-th-dev) 
+* [IRC](IRC (Chat)) 
+* [Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075) 
+* [Twitter](http://twitter.com/CorsixTH)
 
 ## Changelog
 

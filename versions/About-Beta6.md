@@ -10,6 +10,7 @@ For information about how to use the new font support have a look at [[Fonts|thi
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
+  -|-|-
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-Beta6-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta6-Installer.exe&can=2&q=)
   OS X | Universal Package | [CorsixTH-Beta6-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-Beta6-OSX.dmg&can=2&q=)
   Linux | 32-bit (x86) Debian Package | [corsix-th_0.6-beta_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.6-beta_i386.deb&can=2&q=)

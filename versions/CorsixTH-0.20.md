@@ -12,6 +12,7 @@ occupy only the edge of a tile (such as the radiator) and the graph window with 
 _Note: This release was created when we were hosted at Google Code, which is why the links point there._
 
   ** Operating System ** | ** Download Type ** | ** Link **
+  -|-|-
   Windows | Installer (both 32-bit and 64-bit) | [CorsixTH-0.20-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Installer.exe)
   Windows | Archive (32-bit) | [CorsixTH-0.20-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Win32.zip)
   Windows | Archive (64-bit) | [CorsixTH-0.20-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.20-Win64.zip)
