@@ -1,4 +1,4 @@
-# Technical description of the Rob Northern Compression system used by Theme Hospital
+Technical description of the Rob Northern Compression system used by Theme Hospital
 
 # Introduction
 
