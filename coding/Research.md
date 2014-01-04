@@ -1,6 +1,3 @@
-# Details of the research that needs to be done on TH
-
-# Researchers needed in the Research Department...
 
 ## Research
 
