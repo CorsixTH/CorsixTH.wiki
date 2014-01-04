@@ -1,6 +1,3 @@
-# Overview of how code is split between Lua and C
-
-<wiki:toc max_depth="3" />
 
 # Introduction
 
