@@ -1,3 +1,9 @@
-[[Home]]
-  [[About Version 0.10]]
-  [About Version 0.10](versions/About Version 0.10)
+* [[Home]]
+
+  * [[Getting Started]]
+  * [[Frequently Asked Questions]]
+  * [[Hotkeys]]
+
+  * [[Game Guide]]
+  
+  * [[CorsixTH 0.10]]

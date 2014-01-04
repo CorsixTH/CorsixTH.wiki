@@ -1,6 +1,4 @@
-# Summary of changes in version 0.10 (released 2012-09-24)
-
-# CorsixTH - Version 0.10
+_released 2012-09-24_
 
 Most notable new features this time are the addition of earthquakes and that handyman priorities are functional. You can find the changelog at the bottom of this page.
 
@@ -8,16 +6,18 @@ Most notable new features this time are the addition of earthquakes and that han
 
 ## Downloads
 
-<table>
-  <tr><td>** Operating System **</td><td>** Download Type **</td><td>** Link **</td></tr>
-  <tr><td>Windows</td><td>Installer (both 32-bit and 64-bit)</td><td>[CorsixTH-0.10-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Installer.exe&can=2&q=)</td></tr>
-  <tr><td>Windows</td><td>Archive (32-bit)</td><td>[CorsixTH-0.10-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Win32.zip)</td></tr>
-  <tr><td>Windows</td><td>Archive (64-bit)</td><td>[CorsixTH-0.10-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Win64.zip)</td></tr>
-  <tr><td>OS X</td><td>Universal Package</td><td>[CorsixTH-0.10-2-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-2-OSX.dmg)</td></tr>
-  <tr><td>Linux</td><td>32-bit (x86) Debian Package</td><td>[corsix-th_0.10_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.10-1_i386.deb)</td></tr>
-  <tr><td>Linux</td><td>64-bit (amd64) Debian Package</td><td>[corsix-th_0.10_amd64.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.10-1_amd64.deb)</td></tr>
-  <tr><td>Any</td><td>Source Code</td><td>[CorsixTH-0.10-Source.tar.gz](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Sourze.tar.gz&can=2&q=)</td></tr>
-</table>
+_ Note: This release was created at Google Code, which is why the links point there._
+
+Operating System | Download Type | Link 
+-----------------|---------------|------
+  Windows |Installer (both 32-bit and 64-bit) | [CorsixTH-0.10-Installer.exe](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Installer.exe)
+  Windows | Archive (32-bit) | [CorsixTH-0.10-Win32.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Win32.zip)
+  Windows | Archive (64-bit) | [CorsixTH-0.10-Win64.zip](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Win64.zip)
+  OS X    | Universal Package | [CorsixTH-0.10-2-OSX.dmg](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-2-OSX.dmg)
+  Linux   | 32-bit (x86) Debian Package | [corsix-th_0.10_i386.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.10-1_i386.deb)
+  Linux   | 64-bit (amd64) Debian Package | [corsix-th_0.10_amd64.deb](http://code.google.com/p/corsix-th/downloads/detail?name=corsix-th_0.10-1_amd64.deb)
+  Any     |Source Code | [CorsixTH-0.10-Source.tar.gz](http://code.google.com/p/corsix-th/downloads/detail?name=CorsixTH-0.10-Sourze.tar.gz&can=2&q=)
+
 
 ## Contact Links
 
