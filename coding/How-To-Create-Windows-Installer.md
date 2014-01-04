@@ -1,10 +1,10 @@
-# A guide how one makes a CorsixTH installer for Windows
 
 # Prerequisites
 
-
   Unicode NSIS | This is the software used to package the game into a neat installer executable. Note that you need the Unicode version, otherwise languages like Chinese won't work. [Download](http://code.google.com/p/unsis/downloads/list)
+
   CorsixTH binaries | Compiled binaries (executables and dlls) for both Windows 32-bit and 64-bit.
+
   Checkout of CorsixTH | E.g. trunk needs to be checked out since this is where the directory WindowsInstaller resides.
 
 
