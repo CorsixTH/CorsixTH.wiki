@@ -1,5 +1,3 @@
-# Description of the roles of rendering engines.
-
 # Introduction
 
 A rendering engine is responsible for all low-level rendering tasks in CorsixTH. Its most important roles are:
