@@ -1,4 +1,4 @@
-# List and description of all available videos in Theme Hospital
+List and description of all available videos in Theme Hospital
 
 # Introduction
 
