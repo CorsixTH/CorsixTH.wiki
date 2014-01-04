@@ -1,6 +1,3 @@
-# Guidelines for reading and writing code in a consistent manner
-
-<wiki:toc/>
 
 # All code
 
