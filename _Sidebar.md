@@ -1,4 +1,4 @@
-  * User Topics
+### User Topics
     * [[Getting Started]]
     * [[Frequently Asked Questions]]
     * [[Game Guide]]
@@ -12,7 +12,7 @@
       * [[Map Editor]]
     * [[IRC (Chat)]]
     * [[Theme Hospital Multiplayer]]
-  * Developer Topics
+### Developer Topics
     * [[How to Compile]]
     * [[Coding Conventions]]
     * [[Coordinate Systems]]
@@ -39,7 +39,7 @@
     * [[Version Numbers]]
     * [[How to Create Windows installer]]
     * [[How to Create Debian Package]]
-  * Releases
+### Releases
     * [[CorsixTH 0.21 - 2013-05-05|CorsixTH 0.21]]
     * [[CorsixTH 0.20 - 2013-03-24|CorsixTH 0.20]]
     * [[CorsixTH 0.11 - 2012-11-17|CorsixTH 0.11]]
@@ -53,9 +53,9 @@
     * [[About Beta 3 - 2010-06-24|About Beta3]]
     * [[About Beta 2 - 2010-03-24|About Beta2]]
     * [[About Beta 1 - 2009-12-24|About Beta1]]
-  * Planned Releases
+### Planned Releases
     * [[Planning Future Versions]]
-  * Planning History
+### Planning History
     * [[Planning Version 0.30]]
     * [[Planning Hotfix Version 0.21]]
     * [[Planning Version 0.20]]
