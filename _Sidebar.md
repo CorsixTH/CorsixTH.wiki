@@ -3,7 +3,7 @@
     * [[Frequently Asked Questions]]
     * [[Game Guide]]
     * [[Hotkeys]]
-    * [[Screenshots]]
+    * [[Media]]
     * [[Configuration File]]
     * [[Fonts]]
     * [[Heating]]

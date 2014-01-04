@@ -1,6 +1,3 @@
-# Screenshots and videos of CorsixTH
-
-<wiki:toc />
 
 ## March 24th, 2013 - 0.20
 
