@@ -1,6 +1,5 @@
 # How custom levels work
 
-<wiki:toc/>
 # Level Configuration
 
 The original game had a system where one file contained the layout of the map ({{{*.lX}}}) another was a base configuration for all levels in one difficulty setting (e.g. {{{easy00.sam}}}) and finally one file for each level ({{{easyXX.sam}}}). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms, and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
@@ -19,7 +18,7 @@ Since we don't want to create things more than once the same syntax is used in t
 
 # Creating Custom Levels
 
-To create a new custom level the easiest way to start is to copy the file {{{[directory](CorsixTH)/Levels/example.level}}} and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
+To create a new custom level the easiest way to start is to copy the file {{{_CorsixTH directory_/Levels/example.level}}} and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
 Each line beginning with a %-sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
@@ -45,12 +44,13 @@ The following variables are used in both the original game and CorsixTH.
 ## awards_trophies
 
 Properties that define when the player wins trophies or awards, and how much one gets/loses. Currently only two trophies are implemented in CorsixTH, but many more will come in the future.
-|| **Fields** || **Effect** ||
-|| CansOfCoke || How many cans of coke that needs to be sold during a year to get that trophy ||
-|| CansOfCokeBonus || How much is gained by doing so ||
-|| Reputation || The reputation barrier that must be exceeded throughout the whole year to get the corresponding trophy ||
-|| TrophyReputationBonus || What is gained from it ||
-|| TrophyDeathBonus || If the player didn't kill any patients during the year he/she will get this amount of money. ||
+ **Fields** | **Effect**
+ -----------|-----------
+ CansOfCoke | How many cans of coke that needs to be sold during a year to get that trophy
+ CansOfCokeBonus | How much is gained by doing so
+ Reputation | The reputation barrier that must be exceeded throughout the whole year to get the corresponding trophy
+ TrophyReputationBonus | What is gained from it
+ TrophyDeathBonus | If the player didn't kill any patients during the year he/she will get this amount of money.
 
 ## computer
 
