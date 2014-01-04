@@ -1,6 +1,3 @@
-# A guide how one makes debian packages for Linux
-
-# Creating Debian/Ubuntu packages
 
 This page outlines the procedure for making debian packages mainly targeted for Ubuntu and Debian.
 
