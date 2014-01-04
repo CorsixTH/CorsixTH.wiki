@@ -273,51 +273,51 @@ It would also be better if they were all in the same place (and maybe they shoul
 
 
   Command References | Theme Hospital | CorsixTH Equivalents
+---------------------|----------------|---------------------
   To move around the hospital | press the arrow keys | Same
   To set a camera key go to where you want to focus | press Alt + a function key. This stores your camera position. | Not Implemented
   To go back to that position | press Ctrl + the function key | Not Implemented
   To increase/decrease the number of Corridor or Extra Room Items you want to buy in multiples of 5 | hold down the shift key while increasing or decreasing the number of items you want to buy | Same
   To increase/decrease the number of items by 10 | hold down Ctrl while increasing or decreasing the number of items you want to buy | Same
-
-||To Quick Save your game||press Alt + S||Same|| 
-||To Quick Restore the last game saved in the Quick Save slot|| press Alt + L||Same||
-||To open the save dialog||Not Available||Shift + S||
-||To open the load dialog||Not Available||Shift + L|| 
-||To turn off sound effects||Not Available||Alt + S||
-||To turn off music||Not Available||Alt + M||
-||To turn off the announcements||Not Available||Alt + A||
-||To speed up scroll (with arrow keys||Not Available||Shift + Arrow key||
-||To speed up scroll (with arrow keys||Not Available||Shift + Arrow key||
-||To Zoom in ||Not Available || + (DirectX only)||
-||To Zoom out||Not Available || - (DirectX only)||
-||To Zoom in or out more||Not Available|| Press Shift +/- (DirectX only)||
-||To Zoom in or out||Not Available|| Mouse wheel (Not SDL)||
-||To Pause/Unpause the game|| press P||Same||
-||To Quit the game and return to your operating system||Not available||Alt + F4||
-||To Quit the game and return to first menu||Shift + Q||Same||
-||To change the speed of the game to slowest,slower, normal, max, or ‘and then some more’||press 1, 2, 3, 4 or 5. ||Same||
-||To speed up your hospital to ‘And Then Some More’speed|| hold down W (release returns to previous speed)||hold down Z (release returns to previous speed)||
-||To open the first message||Not Available||M||
-||To open Bank Manager Screen||F7||F1||
-||To open Bank Statement Screen||F1||F2||
-||To open Staff Screen||F6||F3||
-||To open Town Map||Not Available||F4 or T||
-||To open Casebook||F2||F5 or C  (we also now an option to change this in config.txt to Shift + C if volume control is opening casebook)||
-||To open Research Screen||F4||F6 or R||
-||To open Status Screen||F8||F7||
-||To open Charts / Graphs Screen||F5||F8||
-||To open Hospital Policy Screen||F3||F9||
-||To Restart game||Not Used||Shift + F10||
-||To open the cheat menu (Debug mode only)||Not Available||F11||
-||To open the lua console window (Debug mode only)||Not Available||F12||
-||Turn off the Advisor||Shift + A||Same||
-||Take a screenshot||Not Available||press Ctrl + S||
-||Toggle Full Screen/Window mode||Not Available||press Alt + Enter||
-||Turn off the Information boxes on new rooms||Not Available||I||
-||To make walls transparent||Not Available||hold down X (returns to normal on release) ||
-||To open the jukebox||J||Same||
-||From Town Map, to be taken to that part of the hospital||right click on hospital plan and be taken to that location||Same||
-||To dump to the game log*||Not Available||press Ctrl + D !||
+To Quick Save your game|press Alt + S|Same
+To Quick Restore the last game saved in the Quick Save slot| press Alt + L|Same
+To open the save dialog|Not Available|Shift + S
+To open the load dialog|Not Available|Shift + L
+To turn off sound effects|Not Available|Alt + S
+To turn off music|Not Available|Alt + M
+To turn off the announcements|Not Available|Alt + A
+To speed up scroll (with arrow keys|Not Available|Shift + Arrow key
+To speed up scroll (with arrow keys|Not Available|Shift + Arrow key
+To Zoom in |Not Available | + (DirectX only)
+To Zoom out|Not Available | - (DirectX only)
+To Zoom in or out more|Not Available| Press Shift +/- (DirectX only)
+To Zoom in or out|Not Available| Mouse wheel (Not SDL)
+To Pause/Unpause the game| press P|Same
+To Quit the game and return to your operating system|Not available|Alt + F4
+To Quit the game and return to first menu|Shift + Q|Same
+To change the speed of the game to slowest,slower, normal, max, or ‘and then some more’|press 1, 2, 3, 4 or 5. |Same
+To speed up your hospital to ‘And Then Some More’speed| hold down W (release returns to previous speed)|hold down Z (release returns to previous speed)
+To open the first message|Not Available|M
+To open Bank Manager Screen|F7|F1
+To open Bank Statement Screen|F1|F2
+To open Staff Screen|F6|F3
+To open Town Map|Not Available|F4 or T
+To open Casebook|F2|F5 or C  (we also now an option to change this in config.txt to Shift + C if volume control is opening casebook)
+To open Research Screen|F4|F6 or R
+To open Status Screen|F8|F7
+To open Charts / Graphs Screen|F5|F8
+To open Hospital Policy Screen|F3|F9
+To Restart game|Not Used|Shift + F10
+To open the cheat menu (Debug mode only)|Not Available|F11
+To open the lua console window (Debug mode only)|Not Available|F12
+Turn off the Advisor|Shift + A|Same
+Take a screenshot|Not Available|press Ctrl + S
+Toggle Full Screen/Window mode|Not Available|press Alt + Enter
+Turn off the Information boxes on new rooms|Not Available|I
+To make walls transparent|Not Available|hold down X (returns to normal on release) 
+To open the jukebox|J|Same
+From Town Map, to be taken to that part of the hospital|right click on hospital plan and be taken to that location|Same
+To dump to the game log*|Not Available|press Ctrl + D !
 
 Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface menu) 
 
