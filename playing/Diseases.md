@@ -1,8 +1,8 @@
-
 Please update this page whenever you change/add something.
 
 Last updated: r1506
- Disease  | GP's Office | General Diagnosis | Cardiogram | Scanner | Ultrascan | Blood Machine | X-Ray | Psychiatric | Ward | Pharmacy 
+
+ Disease  | GP's Office | General Diagnosis | Cardiogram | Scanner | Ultrascan | Blood Machine | X-Ray | Psychiatric | Ward
  ---------|-------------|-------------------|------------|---------|-----------|---------------|-------|-------------|------|---------
  **Invisibility**         | Yes | | | Yes | | | Yes | | 
  **Sleeping Illness**     | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
@@ -16,7 +16,6 @@ Last updated: r1506
  **Discrete Itching**     | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Gastric Ejections**    | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Chronic Nose Hair**    | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
- Surgery 
  **Spare Ribs**           | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Kidney Beans**         | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Golf Stones**          | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
@@ -24,14 +23,12 @@ Last updated: r1506
  **Broken Heart**         | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Ruptured Nodules**     | Yes | Yes | | Yes | Yes | Yes | Yes | Yes | Yes 
  **Iron Lungs**           | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | 
- Psychiatric 
  **King Complex**         | Yes | | | Yes | | | Yes | | 
  **TV Personalities**     | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Infectious Laughter**  | Yes | | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Sweaty Palms**         | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **3rd Degree Sideburns** | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Fake Blood**           | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
- Clinics 
  **Bloaty Head**          | Yes | Yes | Yes | Yes | | | Yes | | 
  **Slack Tongue**         | Yes | | | Yes | | | Yes | | 
  **Fractured Bones**      | Yes | | | Yes | | | | | 
@@ -40,4 +37,3 @@ Last updated: r1506
  **Alien DNA**            | | | | | | | | | 
  **Jellyitis**            | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
  **Serious Radiation**    | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes | Yes 
- **Disease**  | GP's Office | General Diagnosis | Cardiogram | Scanner | Ultrascan | Blood Machine | X-Ray | Psychiatric | Ward 
