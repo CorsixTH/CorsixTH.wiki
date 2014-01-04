@@ -1,4 +1,3 @@
-# CorsixTH-related IRC channels
 
 All CorsixTH-related channels are currently hosted on **FreeNode**:
 - **#corsix-th** - General discussion
