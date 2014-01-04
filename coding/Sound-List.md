@@ -1,5 +1,3 @@
-# List and description of all available sounds in Theme Hospital
-
 # Introduction
 
 The table below consists of all of the sounds extracted from the English retail version of Theme Hospital. The sounds are located in **SOUND-0.DAT** under the **\SOUND\DATA** directory. The other **SOUND-X.DAT** files contain the sound for other language of the game.
@@ -18,11 +16,14 @@ http://i630.photobucket.com/albums/uu22/roberthunt87/dksound_main.png
 
 You can also use CorsixTH itself to extract the sound files from the game. This requires editing a line in the audio.lua file. 
 
-For extracting sound files, you can open CorsixTH's audio.lua and uncomment the line ''--self:dumpSoundArchive[Then it will look like this: 
+For extracting sound files, you can open CorsixTH's audio.lua and uncomment the line 
+> --self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] 
 
-fd6d0c169a64e7cb4a0427d000813109
+Then it will look like this: 
 
-You can do this with a program like [http://notepad-plus-plus.org/download Notepad++]([E:\CPP\2K8\CorsixTH\DataRaw\Sound\]]'').
+> self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ]
+
+You can do this with a program like [Notepad++](http://notepad-plus-plus.org/download).
 
 All of the .wav files will then be created in the named directory, which you can also edit if you want. Then it will be placed in the directory you've chosen. The path must to end with ''\'' or it won't work.
 
