@@ -1,6 +1,4 @@
-# Overview of how persistance (save / load) works
-
-<wiki:toc/>
+Overview of how persistance (save / load) works
 
 # Design Decisions
 
