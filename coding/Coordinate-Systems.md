@@ -1,6 +1,3 @@
-# Description of the different co-ordinate systems in use
-
-<wiki:toc max_depth="2" />
 
 # Introduction
 
