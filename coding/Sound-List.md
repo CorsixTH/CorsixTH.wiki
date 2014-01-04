@@ -241,7 +241,7 @@ The size of the extracted sounds will be 16,2 MB.
   NO4.WAV | 5744 | Menu item click
   NULL.WAV | 128 | Null sound
   OCABSHRT.WAV | 16144 | Filing cabinet
-  OPARM.WAV | 26272 | ?
+  OPARM.WAV | 26272 | Light above operating table
   OPENFLAP.WAV | 16208 | Open training chair?
   PAGETUR2.WAV | 8032 | Page turn
   PHCABCL.WAV | 10992 | Pharmacy cabinet
