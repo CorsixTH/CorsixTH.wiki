@@ -1,6 +1,3 @@
-
-## Research
-
 This page is dedicated to research that needs to be done on Theme Hospital so that we can, where needed mimic the same behaviour.  If you would like to contribute to the project, but you don't have any experience in coding then maybe you can help here.  You will need to be able to play Theme Hospital, this can either be via Doxbox, Compatibility mode or if you still have access to an older PC that can run the original game.
 
 This could involve hours of game play, making notes, theorising and then testing out those theories to see if they are correct. Then reporting your findings here as a comment.  It is important that it is actual research we use and not memories of how you thought something worked.  We all have different memories of the game and they don't 
