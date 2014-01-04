@@ -44,19 +44,22 @@ The following variables are used in both the original game and CorsixTH.
 ## awards_trophies
 
 Properties that define when the player wins trophies or awards, and how much one gets/loses. Currently only two trophies are implemented in CorsixTH, but many more will come in the future.
- **Fields** | **Effect**
- -----------|-----------
- CansOfCoke | How many cans of coke that needs to be sold during a year to get that trophy
- CansOfCokeBonus | How much is gained by doing so
- Reputation | The reputation barrier that must be exceeded throughout the whole year to get the corresponding trophy
- TrophyReputationBonus | What is gained from it
- TrophyDeathBonus | If the player didn't kill any patients during the year he/she will get this amount of money.
+
+Fields | Effect
+-------|-------
+CansOfCoke | How many cans of coke that needs to be sold during a year to get that trophy
+CansOfCokeBonus | How much is gained by doing so
+Reputation | The reputation barrier that must be exceeded throughout the whole year to get the corresponding trophy
+TrophyReputationBonus | What is gained from it
+TrophyDeathBonus | If the player didn't kill any patients during the year he/she will get this amount of money.
 
 ## computer
 
 Defines all possible AI opponents.
-|| **Fields** || **Effect** ||
-|| Playing || Whether this particular opponent is playing or not ||
+
+Fields | Effect
+-------|-------
+Playing | Whether this particular opponent is playing or not
 
 ## emergency_control
 
@@ -74,7 +77,8 @@ If a little more control is desired you can instead write
 where X and Y are mean and variance for a normal distribution. The amount of days between two consecutive emergencies is then roughly X +- Y days.
 
 
-  **Fields** | **Effect**
+Fields | Effect
+-------|-------
   Random | Tells the game that there are random emergencies on the level. Give it any number.
   Mean | The mean for a normal distribution.
   Variance | The variance for a normal distribution.
@@ -86,8 +90,8 @@ If you want complete control over your emergencies this is the way to write:
 
 {{{#emergency_control[where i starts at 0.
 
-
-  *Fields* | *Effect*
+Fields | Effect
+-------|-------
   StartMonth | StartMonth and EndMonth define the interval in which a given emergency should occur. For example February year 2 to April year 2 would translate to StartMonth = 14 and EndMonth = 16.
   EndMonth | See above
   Min | The interval Min-Max is how many patients should be affected by the disease.
@@ -103,35 +107,40 @@ Any number of such entries can be given.
 
 This property is a table of all diseases in the game, or more exactly the ones which show up in the drug casebook in-game including diagnoses.
  
-|| *Fields* || *Effect* ||
-|| Known || Defines if the treatment should be known from the beginning of the level ||
-|| RschReqd || How many research points that are required to improve the effectiveness of the drug - if this is a drug. The original game used this value to determine research required to discover rooms too, so if that information is not present in #objects for the related object this value is used instead. Try to always specify RschReqd for objects that needs to be researched! ||
+Fields |Effect
+-------|-------
+ Known | Defines if the treatment should be known from the beginning of the level
+RschReqd | How many research points that are required to improve the effectiveness of the drug - if this is a drug. The original game used this value to determine research required to discover rooms too, so if that information is not present in #objects for the related object this value is used instead. Try to always specify RschReqd for objects that needs to be researched!
 
 ## gbv
 
 This is some kind of general property gatherer where many different things are defined.
-|| *Fields* || *Effect* ||
-|| AbilityThreshold || A doctor needs to have a certain general skill to be able to fully master a new profession ||
-|| AllocDelay || Number of months before patient allocation starts to depend on reputation etc. ||
-|| ResearchPointsDivisor || How fast research points are accumulated. 5 is standard. ||
-|| RschImproveCostPercent || How many percent of the original research points that are required to improve the machine. ||
-|| RschImproveIncrementPercent || How many additional percentage points are added to the above value for each upgrade. If these are both 10, for example, the first improvement will cost 20 % of the amount needed to discover the machine. The next one 30 % and so on. ||
-|| SalaryAbilityDivisor || How much more expensive a very skilled doctor is. ||
-|| SalaryAdd || Table of modifiers to salary for doctors' skill level and their professions. ||
-|| StartCost || Drugs also cost money each time they're used ||
-|| StartRating || What effectiveness each new drug has from the beginning ||
-|| TrainingRate || How fast being taught in the training room goes ||
-|| TrainingValue || A table defining how much each type of object increases the effectiveness of the training room ||
+
+Fields | Effect
+-------|-------
+AbilityThreshold | A doctor needs to have a certain general skill to be able to fully master a new profession
+AllocDelay | Number of months before patient allocation starts to depend on reputation etc.
+ResearchPointsDivisor | How fast research points are accumulated. 5 is standard.
+RschImproveCostPercent | How many percent of the original research points that are required to improve the machine.
+RschImproveIncrementPercent | How many additional percentage points are added to the above value for each upgrade. If these are both 10, for example, the first improvement will cost 20 % of the amount needed to discover the machine. The next one 30 % and so on. 
+SalaryAbilityDivisor | How much more expensive a very skilled doctor is.
+SalaryAdd | Table of modifiers to salary for doctors' skill level and their professions.
+StartCost | Drugs also cost money each time they're used
+StartRating | What effectiveness each new drug has from the beginning
+TrainingRate | How fast being taught in the training room goes
+TrainingValue | A table defining how much each type of object increases the effectiveness of the training room
 
 ## objects
 
 This table contains all objects in the game. Have a look in base_config.lua to see which element corresponds to which object.
-|| *Fields* || *Effect* ||
-|| StartAvail || If the object is available from the start of the level ||
-|| StartStrength || What initial strength the object has. This value gets improved by research. Only for the machinery purchased after the improvement though. ||
-|| AvailableForLevel || If the object will ever become available on this level ||
-|| StartCost || How much the object costs to purchase. Machines get a lower cost when improved by research. ||
-|| RschReqd || Specifies how many research points are required to discover the object. Also have a look at expertise.RschReqd for related info. Try to always specify RschReqd for objects that needs to be researched! ||
+
+Fields | Effect
+-------|-------
+ StartAvail | If the object is available from the start of the level
+ StartStrength | What initial strength the object has. This value gets improved by research. Only for the machinery purchased after the improvement though.
+ AvailableForLevel || If the object will ever become available on this level
+ StartCost | How much the object costs to purchase. Machines get a lower cost when improved by research.
+ RschReqd | Specifies how many research points are required to discover the object. Also have a look at expertise.RschReqd for related info. Try to always specify RschReqd for objects that needs to be researched! 
 
 ## popn
 
@@ -148,7 +157,8 @@ results in an initial spawn rate of 4 patients per month, and then one more each
 would halt the increase in June so that there would be 9 patients each month thereafter. Note that these values are global. The patients are then divided among the competing hospitals according to the market share.
 
 
-  **Fields** | **Effect**
+Fields | Effect
+-------|-------
   Month | The month the new value starts to take effect.
   Change | The new population increase per month
 
@@ -156,30 +166,38 @@ would halt the increase in June so that there would be 9 patients each month the
 ## rooms
 
 All rooms are present here. Indexing starts at 7 for some strange reason. For a list of which room is which index, check out base_config.lua.
-|| **Fields** || **Effect** ||
-|| Cost || The only thing possible to specify at the moment is the cost of the room, excluding the required objects in it (the objects_needed list). ||
+
+Fields|Effect
+-------|-------
+ Cost | The only thing possible to specify at the moment is the cost of the room, excluding the required objects in it (the objects_needed list).
 
 ## staff
 
 A table where each element is a staff category.
-|| **Fields** || **Effect** ||
-|| MinSalary || The minimum salary for each staff type ||
+
+Fields | Effect
+-------|-------
+ MinSalary | The minimum salary for each staff type
 
 ## staff_levels
 
 Properties which specify the behaviour of the dialog where the player can hire new staff. May contain many elements.
-|| **Fields** || **Effect** ||
-|| Month || Which month this distribution gets active ||
-|| Nurses || How many new nurses to make available for hire ||
-|| Doctors || Doctors for hire ||
-|| Handymen || Handymen for hire ||
-|| Receptionists || Receptionists for hire ||
+
+Fields | Effect
+-------|-------
+ Month | Which month this distribution gets active
+ Nurses | How many new nurses to make available for hire
+ Doctors | Doctors for hire
+ Handymen | Handymen for hire
+ Receptionists | Receptionists for hire
 
 ## visuals and non-visuals
 
 Two tables which define which diseases the hospital may come across during the level. Note the difference between these tables and the expertise table even though they both regard diseases.
-|| **Fields** || **Effect** ||
-|| Value || Whether the disease is stumbled upon on this level ||
+
+Fields | Effect
+-------|-------
+ Value | Whether the disease is stumbled upon on this level 
 
 ## win_criteria and lose_criteria
 
@@ -198,7 +216,8 @@ Here winning and losing conditions are defined each table element is defined to 
 6 = Hospital value
 
 
-  **Fields** | **Effect**
+Fields | Effect
+-------|-------
   Criteria | The number of the criteria being defined
   Value | The value for this criteria to be met
 
@@ -209,6 +228,7 @@ Furthermore we are as time goes by introducing some new definitions:
 ## town
 
 
-  **Fields** | **Effect**
+  Fields | Effect
+-------|-------
   StartCash | Defines how much cash the player should have at the beginning of the level.
   InterestRate | The bank's interest rate for loans on this level.
