@@ -1,45 +1,46 @@
-# Guide for developers on how to compile CorsixTH.
-
-<wiki:toc/>
-
 # Prerequisite Applications
 
 In order to compile CorsixTH, the following applications need to be installed:
-|| **Application** || **Status** || **Windows Example** || **Linux Example** || **OSX Example** || **Notes ** ||
-||-----------------||------------||---------------------||-------------------||-----------------||------------||
-|| CMake || Required || [CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) || [CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) || [CMake OSX Universal](http://www.cmake.org/cmake/resources/software.html) || Version 2.8.3 or later is required. ||
-|| C++ compiler || Required || [Visual Studio](http://www.microsoft.com/express/vc/) || `g++` || [Xcode](http://developer.apple.com/technology/xcode.html) || The compiler must support C++ templates, which all modern compilers do. ||
-|| Subversion client || Optional || [TortoiseSVN](http://tortoisesvn.net/downloads) || `svn` || Xcode || Whilst technically optional, a subversion client is highly recommended. ||
+
+Application | Status | Windows Example | Linux Example | OSX Example | Notes 
+------------|--------|-----------------|---------------|-------------|------
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OSX Universal](http://www.cmake.org/cmake/resources/software.html) | Version 2.8.3 or later is required.
+ C++ compiler | Required | [Visual Studio](http://www.microsoft.com/express/vc/) | g++ | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ templates, which all modern compilers do.
+ Git client | Optional | [GitHub for Windows](http://windows.github.com/) | git | git | Whilst technically optional, a git client is highly recommended.
 
 # Prerequisite Libraries
 
 Before compiling, the following development libraries need to be installed:
-|| **Library** || **Minimum Version** || **Windows** || **Linux / OSX** || **Notes** ||
-|| [SDL](http://www.libsdl.org/download-1.2.php) || 1.2 || Required || Required || Required even when using DirectX9 or OpenGL for rendering. ||
-|| [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) || 5.1 / 1.1 || Required || Required || LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86. ||
-|| [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) || 1.2 || Optional || Optional || If not present, then there will be no audio.||
-|| [wxWidgets](http://www.wxwidgets.org/downloads/) || 2.8 / 2.9.2 || Optional || Optional || Required to build the AnimView and MapEdit tools, but not the game itself. Furthermore, MapEdit requires version 2.9.2 or later. ||
-|| [FreeType2](http://freetype.sourceforge.net/download.html) || 2.4.0 (?) || Optional || Optional || Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese. ||
-|| Windows Platform SDK || Any || Optional || Not required || Microsoft compilers come with the platform SDK already included. Required for DirectX9 renderer. ||
-|| [DirectX SDK](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=6812) || August 2004 (DX9) || Optional || Not required || SDL can be used as the rendering engine, even on Windows, making DirectX9 optional. ||
-|| [Timidity](http://timidity.sourceforge.net/) || Any || Not required || Optional || If not present on Linux, then background MIDIs may not be played. ||
-|| [msinttypes](http://code.google.com/p/msinttypes/) || Any || Optional ||Not required || Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio. ||
-|| [FFmpeg](http://ffmpeg.org/) || 0.10.6+ || Optional || Optional || Beginning with r1811 and version 0.20. FFmpeg is required for movie support. ||
+
+Library | Minimum Version | Windows | Linux / OSX |Notes
+--------|-----------------|---------|-------------|------
+ [SDL](http://www.libsdl.org/download-1.2.php) | 1.2 | Required | Required | Required even when using DirectX9 or OpenGL for rendering.
+ [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 1.2 | Optional | Optional | If not present, then there will be no audio.||
+ [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Furthermore, MapEdit requires version 2.9.2 or later.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.4.0 (?) | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
+Windows Platform SDK | Any | Optional | Not required | Microsoft compilers come with the platform SDK already included. Required for DirectX9 renderer.
+ [DirectX SDK](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=6812) | August 2004 (DX9) | Optional | Not required | SDL can be used as the rendering engine, even on Windows, making DirectX9 optional.
+[Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
+[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio.
+[FFmpeg](http://ffmpeg.org/) | 0.10.6+ | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
 
 # Getting the source code
 
-The very latest source code can be checked out from the Subversion repository. With a command line Subversion client, the [required command](http://code.google.com/p/corsix-th/source/checkout) is:
-    svn checkout http://corsix-th.googlecode.com/svn/trunk/ corsix-th-read-only
-If using a graphical Subversion client (for example, TortoiseSVN), then instruct it to checkout {{{http://corsix-th.googlecode.com/svn/trunk/}}}.
+The very latest source code can be cloned from the Git repository. With a command line Git client, the required command is:
 
-If you do not have a Subversion client, then the source code of the most recent release is available as a tarball from the [downloads page](http://code.google.com/p/corsix-th/downloads/list), or a [tarball of the subversion repository](http://th.corsix.org/corsix-th-latest.html) is also available.
+    git clone https://github.com/CorsixTH/CorsixTH
+If using a graphical Git client (for example, GitHub for Windows), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
+
+If you do not have a Git client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [tarball of the git repository](http://th.corsix.org/corsix-th-latest.html) is also available.
 
 # Compiling
 
 ## Basic CorsixTH CMake Options
 
 
-  **Option** | **Default** | **Description**
+  Option | Default | Description
+  -------|---------|------------
   WITH_OPENGL | OFF | Activate the OpenGL Renderer
   WITH_DIRECTX | OFF | Activate the DirectX renderer
   WITH_SDL | ON | Activate the SDL renderer
@@ -56,16 +57,25 @@ If you do not have a Subversion client, then the source code of the most recent 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
 **For Ubuntu/Debian-based distributions:**
+
     sudo apt-get install build-essential
+
     sudo apt-get install cmake
+
     sudo apt-get install liblua5.1-0-dev
+
     sudo apt-get install libsdl1.2-dev
+
     sudo apt-get install libsdl-mixer1.2-dev
+
     sudo apt-get install timidity
+
     sudo apt-get install libfreetype6-dev
+
 If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg).
 
 **For Arch Linux:**
+
     sudo pacman -Sy base-devel cmake lua sdl sdl_mixer timidity++ ffmpeg
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
