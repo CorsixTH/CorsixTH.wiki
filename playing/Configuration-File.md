@@ -51,7 +51,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 |alien_dna_must_stand|Allows you to decide if you want to allow aliens to sit|N/A|
 |alien_dna_can_knock_on_doors|Allows you to decide of you want aliens to knock on doors||N/A|
 |disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |Settings/Customise menu|
-|check_for_updates|Allow the game to tell you when there is an updated version of CorsixTH available |Settings/Customise menu |
+|check_for_updates|Allow the game to tell you when there is an updated version of CorsixTH available |N/A|
 |zoom_speed |So you can control how fast you zoom in/out (not available with SDL) |N/A |
 |scroll_speed|So you can control how fast you scroll in the game |N/A |
 | debug | Controls the presence of various debugging / development options. |N/A|
