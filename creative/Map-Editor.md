@@ -1,13 +1,13 @@
-
 # Getting the Map Editor
 
 For Windows users, there are three ways to get the map editor:
-1. Run the MapEdit.exe program included in the Beta 4 download.
-1. Download [the latest](http://th.corsix.org/corsix-th-latest.html) pre-built win32 *OpenGL game and MapEdit* package, and run the included MapEdit.exe application.
-1. Download a source code version of CorsixTH, and compile MapEdit from source.
+- Run the MapEdit.exe program included in the latest CorsixTH version.
+- Download [the latest](http://th.corsix.org/corsix-th-latest.html) pre-built win32 *OpenGL game and MapEdit* package, and run the included MapEdit.exe application.
+- Download a source code version of CorsixTH, and compile MapEdit from source.
+
 For users of other platforms, only the last option is available. To compile MapEdit, follow the HowToCompile page, noting that:
-- {{{WITH_OPENGL}}} and {{{BUILD_MAPEDITOR}}} should be specified to CMake
-- The very latest version of wxWidgets is required. This means at least wxWidgets 2.8 or 2.9.2.
+* **WITH_OPENGL** and **BUILD_MAPEDITOR** should be specified to CMake
+* The very latest version of wxWidgets is required. This means at least wxWidgets 2.8 or 2.9.2.
 
 # Controls Summary
 
