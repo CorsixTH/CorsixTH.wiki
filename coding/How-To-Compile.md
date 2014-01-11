@@ -80,13 +80,21 @@ If you would like in game movies you should also get ffmpeg from [Jon Severinsso
     sudo pacman -Sy base-devel cmake lua sdl sdl_mixer timidity++ ffmpeg
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
+
     cd <checkout-path>
+
     cmake .
+
     cd CorsixTH
+
     make
+
     ./CorsixTH
+
 If you do not have SDL_Mixer installed, then use the following command for CMake instead of the above:
+
     cmake -D WITH_AUDIO=OFF .
+
 In a similar vein, if you want to use the OpenGL renderer rather than the SDL renderer, then add `-D WITH_OPENGL=ON` to the `cmake` command line.
 
 ## Compiling on Windows
