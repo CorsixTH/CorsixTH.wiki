@@ -64,7 +64,7 @@ To allow for in-game emergencies to happen on your own maps, there must be helip
 ![The Helipad](http://koala.corsix.org/TH/mapeditor_helipad.png)
 
 
-Any such 5x5 region will automatically be detected by the map editor and marked as the helipad for the map. If there are multiple such regions, one will be chosen in an unspecified manner.
+Any such 5x5 region will automatically be detected by the map editor and marked as the helipad for the map. If there are multiple such regions, one will be chosen in an unspecified manner.  The orientation of the H must be as in the above picture and the planned helipad must be accessible to plot 1 from the start of the game.  If either of these conditions are not met, then the game will not see it as the helipad. 
 
 # Advanced Painting
 
