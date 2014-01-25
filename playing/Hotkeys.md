@@ -1,8 +1,8 @@
 ATTENTION!
 
-If you are adding documentation about a new keyboard shortcut please list the revision number in which it was added in brackets after the description, see the existing content below for examples.
+If you are adding documentation about a new keyboard shortcut please list the version number in which it was added in brackets after the description, see the existing content below for examples.
 
-The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a revision number in brackets after it is a new addition since Beta 2 and will require a build of CorsixTH with the listed revision or greater. Builds since the first beta can be found on the [CorsixTH forums](http://forums.corsixth.com/index.php/topic,45.0.html).
+The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a version number in brackets after it may not be available to you if you are running and old version of CorsixTH. Builds all the way back to the first beta can be found on the [CorsixTH forums](http://forums.corsixth.com/index.php/topic,45.0.html).
 
 ###General Hotkeys 
 These hotkeys can always be used.
@@ -10,9 +10,9 @@ These hotkeys can always be used.
 **Key** | **Effect** 
 ---|---
 Arrow keys | Scroll screen 
-Shift + Arrow keys | Scroll screen faster (r727)
+Shift + Arrow keys | Scroll screen faster
 + / - | Zoom in / out (DirectX only) 
-Shift + \ - | Zoom in / out 5x (DirectX only) 
+Shift + \ - | Zoom in / out 5x (DirectX and SDL2) 
 1 | Set game speed to "slowest" 
 2 | Set game speed to "slower" 
 3 | Set game speed to "normal" 
@@ -28,13 +28,13 @@ Shift + Q | Quit from the game back to the main menu
 Alt + A | Toggle the announcements 
 Alt + S | Toggle the sound effects 
 Alt + M | Toggle the music 
-Ctrl + S | Takes a screenshot (saved as screenshot#.bmp in game directory) (r752) 
+Ctrl + S | Takes a screenshot (saved as screenshot#.bmp where the Saves are located) 
 Shift + A | Toggle adviser 
 Esc | Close the topmost window (if any are open) 
 Alt + Enter | Toggle fullscreen 
 Ctrl + Drag Window | Restricts window movement to set increments 
 Ctrl + T | Dump all strings in the current language (Ctrl + Shift + D in versions 0.10-0.11) 
-Spacebar/Esc | Skip in-game movies from the original Theme Hospital (r1811) 
+Spacebar/Esc | Skip in-game movies from the original Theme Hospital (0.20) 
 
 ###Function Keys 
 
@@ -91,14 +91,14 @@ Spacebar | Rotate object
 
 **Key** | **Effect** 
 ---|---
-Ctrl + Click | Increase/decrease loan by maximum amount (r726)
+Ctrl + Click | Increase/decrease loan by maximum amount
 
 ###Queue Window 
 
 **Key** | **Effect** 
 ---|---
-Shift + Click | Increase/decrease maximum queue size by 5 (r701)
-Ctrl + Click | Increase/decrease maximum queue size by 10 (r701)
+Shift + Click | Increase/decrease maximum queue size by 5
+Ctrl + Click | Increase/decrease maximum queue size by 10
 
 ###Drug Casebook 
 
