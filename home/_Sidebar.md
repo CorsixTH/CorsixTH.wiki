@@ -1,5 +1,5 @@
 ### User Topics
-    * [Getting Started]]
+    * [[Getting Started]]
     * [[Frequently Asked Questions]]
     * [[Game Guide]]
     * [[Hotkeys]]
