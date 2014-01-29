@@ -1,5 +1,23 @@
 If you have never played this game before, then you may wonder what all the rooms are for and what do the other objects do etc. 
 
+[The Staff] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)
+
+[The Rooms](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-rooms)
+
+[Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-corridor-objects)
+
+[Main Screen Area](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-main-screen-area)
+
+[Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel)
+
+[Build/Hire Controls](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-buildhire-controls)
+
+[The Business Screen Buttons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-business-screen-buttons)
+
+[Other](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-other)
+
+[Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
+
 ##The Staff
 
 ###Nurse
