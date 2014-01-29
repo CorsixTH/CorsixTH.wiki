@@ -1,5 +1,5 @@
 ### User Topics
-    * [[Getting Started]]
+    * [Getting Started](https://github.com/CorsixTH/CorsixTH/wiki/Getting-Started)
     * [[Frequently Asked Questions]]
     * [[Game Guide]]
     * [[Hotkeys]]
