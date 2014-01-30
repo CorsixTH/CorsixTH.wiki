@@ -347,7 +347,7 @@ From left to right, the Control Panel is split into three sections. On the left 
 
 **Bank Balance** 
 
-![Screenshot of Bank Balance](https://www.dropbox.com/s/ije16o5e1klqgve/balance.png)
+![](https://www.dropbox.com/s/ije16o5e1klqgve/balance.png)
 
 This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See At the Bank for more information on these screens.
 
