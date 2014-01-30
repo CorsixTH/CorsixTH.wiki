@@ -1,6 +1,6 @@
 ### User Topics
-    * [[Getting Started]]*
-    * [[Frequently Asked Questions]]*
+    * [[Getting Started]]
+    * [[Frequently Asked Questions]]
     * [[Game Guide]]
     * [[Hotkeys]]
     * [[Media]]
