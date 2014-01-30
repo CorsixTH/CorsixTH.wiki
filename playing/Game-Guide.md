@@ -346,33 +346,33 @@ From left to right, the Control Panel is split into three sections. On the left 
 ###Finance Controls
 
 **Bank Balance** 
-![Bank Balance](https://www.dropbox.com/s/ije16o5e1klqgve/balance.png)
+(https://www.dropbox.com/s/ije16o5e1klqgve/balance.png)
 This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See At the Bank for more information on these screens.
 
 **Reputation Meter** 
-![Reputation Bar](https://www.dropbox.com/s/mca5mkni0kvu180/reputation.png)
+(https://www.dropbox.com/s/mca5mkni0kvu180/reputation.png)
 This indicates how your reputation in Theme World is doing. To begin with, it is average. Whether it rises or falls depends on how good you are overall–including curing Patients, coping with emergencies, and keeping your Hospital clean. Your reputation influences the flow of Patients who visit your Hospital, so keep it clean!
 
 **The Date** 
-![The Date](https://www.dropbox.com/s/z9718al4pir0ges/date.png)
+(https://www.dropbox.com/s/z9718al4pir0ges/date.png)
 A reminder of how long you have before your performance is judged. Running a Hospital keeps you very busy: sometimes it’s  difficult to remember what day it is! See Yearly Appraisal for more details.
 
 ##Build/Hire Controls
 
 ###Build Rooms 
-![Build Rooms](https://www.dropbox.com/s/74m1hmxt0frv2h3/build.png)
+(https://www.dropbox.com/s/74m1hmxt0frv2h3/build.png)
 Begin building any kind of room by left-clicking this control to make the Build Rooms Panel appear. See Build Rooms in Using Pop-up Panels to learn how this panel works.
 
 ###Place Corridor Items 
-![Corridor Items](https://www.dropbox.com/s/ui6jnyymet2ah14/corridor.png)
+(https://www.dropbox.com/s/ui6jnyymet2ah14/corridor.png)
 Provide important fixtures by left-clicking this control to make the Furnish Corridors Panel appear. See Furnish Corridors in Using Pop-up Panels to learn how this panel works.
 
 ###Edit Rooms/Items
-![Edit Rooms](https://www.dropbox.com/s/3bfpuursxdisu6q/edit_room.png)
+(https://www.dropbox.com/s/3bfpuursxdisu6q/edit_room.png)
 Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in Using Pop-up Panels to learn how this panel works.
 
 ###Hire Staff 
-![Hire Staff](https://www.dropbox.com/s/4gt4lf7im3o1p3s/hire.png)
+(https://www.dropbox.com/s/4gt4lf7im3o1p3s/hire.png)
 Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in Using Pop-up Panels to learn how this panel works.
 
 ##The Business Screen Buttons
