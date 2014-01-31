@@ -341,25 +341,27 @@ Hidden, until you move the pointer to the top edge of the screen, is the Menu Ba
 
 ##Using the Control Panel
 
+![bottom_bar](https://f.cloud.github.com/assets/4965487/2052529/5efc2522-8a98-11e3-8c87-f3d82a420cf3.png)
+
 From left to right, the Control Panel is split into three sections. On the left is the Finance section. In the middle is the Build/Hire section you’ll be using most. The right-hand third of the panel has two functions. If your mouse is pointing at it, the Business controls pop up from the base of the screen. If the mouse pointer is anywhere else, this section becomes the Dynamic Info Bar. The following paragraphs describe what each section does.
 
 ###Finance Controls
 
 **Bank Balance** 
 
-![Screenshot of Bank Balance](https://www.dropbox.com/s/ije16o5e1klqgve/balance.png)
+![balance](https://f.cloud.github.com/assets/4965487/2052490/d9e5869e-8a97-11e3-8a41-1d49f4482fce.png)
 
 This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See At the Bank for more information on these screens.
 
 **Reputation Meter** 
 
-![Screenshot of Reputation Meter](https://www.dropbox.com/s/mca5mkni0kvu180/reputation.png)
+![reputation](https://f.cloud.github.com/assets/4965487/2052503/0754eae8-8a98-11e3-9ad0-23db6fdefa06.png)
 
 This indicates how your reputation in Theme World is doing. To begin with, it is average. Whether it rises or falls depends on how good you are overall–including curing Patients, coping with emergencies, and keeping your Hospital clean. Your reputation influences the flow of Patients who visit your Hospital, so keep it clean!
 
 **The Date** 
 
-![Screenshot of The Date](https://www.dropbox.com/s/z9718al4pir0ges/date.png)
+![date](https://f.cloud.github.com/assets/4965487/2052509/1950d4f0-8a98-11e3-9a41-d05b4fbc6191.png)
 
 A reminder of how long you have before your performance is judged. Running a Hospital keeps you very busy: sometimes it’s  difficult to remember what day it is! See Yearly Appraisal for more details.
 
@@ -367,25 +369,23 @@ A reminder of how long you have before your performance is judged. Running a Hos
 
 ###Build Rooms 
 
-![Screenshot of Build Rooms](https://www.dropbox.com/s/74m1hmxt0frv2h3/build.png)
+![build](https://f.cloud.github.com/assets/4965487/2052516/2762558c-8a98-11e3-8b3a-f4661d29e884.png)
 
 Begin building any kind of room by left-clicking this control to make the Build Rooms Panel appear. See Build Rooms in Using Pop-up Panels to learn how this panel works.
 
 ###Place Corridor Items 
-
-![Screenshot of Place Corridor Items](https://www.dropbox.com/s/ui6jnyymet2ah14/corridor.png)
+![corridor](https://f.cloud.github.com/assets/4965487/2052539/8133468e-8a98-11e3-9519-134a48837c89.png)
 
 Provide important fixtures by left-clicking this control to make the Furnish Corridors Panel appear. See Furnish Corridors in Using Pop-up Panels to learn how this panel works.
 
 ###Edit Rooms/Items
-
-![Screenshot of Edit Rooms/Items](https://www.dropbox.com/s/3bfpuursxdisu6q/edit_room.png)
+![edit_room](https://f.cloud.github.com/assets/4965487/2052553/973d8980-8a98-11e3-9d88-dc707d12d53e.png)
 
 Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in Using Pop-up Panels to learn how this panel works.
 
 ###Hire Staff 
 
-![Screenshot of Hire Staff](https://www.dropbox.com/s/4gt4lf7im3o1p3s/hire.png)
+![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
 
 Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in Using Pop-up Panels to learn how this panel works.
 
