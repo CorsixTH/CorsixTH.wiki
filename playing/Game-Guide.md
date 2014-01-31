@@ -500,7 +500,7 @@ This option is best for later levels, when you can afford at least one Doctor fo
 
 ![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png)
 
-You can go to see the bank manager if you need extra money. The Current Loan option lets you borrow staggered amounts from the Bank, and will charge you interest. You can see Your Interest Payment for that loan on the left.
+You can go to see the bank manager if you need extra money. The Current Loan option lets you borrow staggered amounts from the Bank, and will charge you interest. You can see Your Interest Payment for that loan on the left, just under the loan amount.
 
 ![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png)
 
