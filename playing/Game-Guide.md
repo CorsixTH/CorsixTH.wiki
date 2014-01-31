@@ -384,7 +384,6 @@ Provide important fixtures by left-clicking this control to make the Furnish Cor
 Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in Using Pop-up Panels to learn how this panel works.
 
 ###Hire Staff 
-
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
 
 Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in Using Pop-up Panels to learn how this panel works.
@@ -394,6 +393,7 @@ Employ your Hospital’s Staff by left-clicking this control to bring up the Hir
 The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
 
 ###Staff management ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)
+![staff_list](https://f.cloud.github.com/assets/4965487/2054294/fc1d975e-8ab2-11e3-95e5-dabc0dde6bde.png)
 
 This is where you find a list of all your hired Staff. You can see information regarding their happiness, fatigue, and other concerns as well. You can also perform sackings and bonus payouts from this screen.
 You can use the cursor keys to move from section to section of the Staff Information area, as well as left-clicking the mouse to select the relevant section. If you have a large number of Staff, the big arrow buttons on the left will move you up and down the list, enabling you to see them all.
@@ -401,6 +401,7 @@ You can use the cursor keys to move from section to section of the Staff Informa
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
 
 ###Town map ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)
+![town_map](https://f.cloud.github.com/assets/4965487/2054297/0669ce80-8ab3-11e3-94f9-d1e6accf9580.png)
 
 Left-clicking on this button brings up a map showing both the Hospital and the local area around it. There is only one plot of land on the first level. However, from level two onwards you can buy extra plots of land to expand your Hospital. These appear in red. You can buy them by left-clicking on them. You can get information on each plot of land by simply moving your mouse pointer over them.
 
@@ -410,13 +411,14 @@ You can see the warmth zone of each radiator indicated as a red dot and a glow s
 By adjusting the plus and minus buttons next to the Heating Level bar on the left, you can increase or decrease the amount of heat produced by your radiators. Note that increasing the heat level will increase your monthly heating bill. You might wish to place more radiators and increase your heat coverage that way.
 You can view your heating bill below the Heating Level bar on the left. This is the monthly amount you have to pay to keep your radiators functioning at their current level. Buying more radiators increases the bill, as does increasing the heat produced by each one, as described above.
 
-You can change the warmth colours, which are shown on the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
+You can change the warmth colours, which are shown on the Town Map. To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
 
 In the bottom left of the screen, you are able to see your current bank balance, as well. Left-clicking on this takes you to the Bank Manager screen.
 
-You can also see patients, plants and equipment as little dots on the [Town map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). You can put one or more dots off by clicking on one of the pencil-buttons at the [Town map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). Left-clicking on a part of the hospital at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-) will bring you to that location of the hospital and closes the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
+You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
 ###Drug casebook ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) 
+![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
 
 This screen enables you to alter what you charge for each cure and diagnosis. The percentage of treatment charge tells you what your Hospital is charging based on the recommended price. This recommendation takes into account the reputation of your Hospital and the previous success rating for that particular treatment.
 You can alter your percentage of the recommended price by left-clicking on the +/- buttons next to it.
@@ -429,6 +431,7 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
 
 ###Research ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)
+![research](https://f.cloud.github.com/assets/4965487/2054293/f7605a3a-8ab2-11e3-8fca-d8173b930c1c.png)
 
 This screen is unavailable on the first level, and you must have built a Research Room before you can access it on any of the other levels.
 
@@ -448,6 +451,7 @@ The five areas of Research are as follows:
 
 ###Status ![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)
 (the pie chart and other players are not implemented)
+![status](https://f.cloud.github.com/assets/4965487/2054296/02193de8-8ab3-11e3-9e67-6d96b0d56f8b.png)
 
 This screen provides you with information regarding the progress of you and the other players in the game. In the top right, a pie chart indicates how the population is split between the four Hospitals. To the left of this are graphs showing your win criteria. You must gain 100 per cent in all of these criteria by the end of each quarterly cycle to win that level.
 
@@ -460,6 +464,7 @@ In the top right corner are the names of the Administrators of the four competin
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
 ###Charts ![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)
+![graphs](https://f.cloud.github.com/assets/4965487/2054290/f12ab1ce-8ab2-11e3-95e1-6a4f7c061b37.png)
 
 This screen displays your statistics in chart form:
 
@@ -475,6 +480,7 @@ This screen displays your statistics in chart form:
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
 ###Policy ![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)
+![policy](https://f.cloud.github.com/assets/4965487/2054291/f4884caa-8ab2-11e3-8f27-49a31e976d14.png)
 
 Firstly, you can set the Preferences as to whether a partially Diagnosed Patient will be treated anyway or sent home. If a Patient’s Partial Diagnosis percentage is lower than that of the Send Home Slider, the Patient is automatically sent home. If it is higher than the Guess at Cure slider, then the Patient is automatically sent to be cured. Any Patients with a percentage in between the two sliders will require you to make a decision.
 
