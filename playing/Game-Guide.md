@@ -492,18 +492,19 @@ This option is best for later levels, when you can afford at least one Doctor fo
 
 ## At The Bank
 
-![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png) 
+![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png)
+
 You can go to see the bank manager if you need extra money. The Current Loan option lets you borrow staggered amounts from the Bank, and will charge you interest. You can see Your Interest Payment for that loan on the left.
 
-|![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png) |The Insurance Buttons on the right of the screen show you how your Patients’ Insurance companies are paying you. Some Patients pay you in cash but others let you bill their Insurance companies. Some Insurance companies take more time to pay than others do (not implemented, they all take about 3 months). Left-click on their graphs to find out how efficiently your cash is flowing in. (not implemented)|
----
+![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png)
 
-|![loans](https://f.cloud.github.com/assets/4965487/2053700/9d30b2c8-8aab-11e3-9fb5-cc15777b7a46.png)| The Inflation Rate affects how much you charge for treatment (not implemented) and the Interest Rate governs how much your Interest Payments cost you.|
---- 
+The Insurance Buttons on the right of the screen show you how your Patients’ Insurance companies are paying you. Some Patients pay you in cash but others let you bill their Insurance companies. Some Insurance companies take more time to pay than others do (not implemented, they all take about 3 months). Left-click on their graphs to find out how efficiently your cash is flowing in. (not implemented)
 
-|![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) |Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the
-Hospital’s cash flow. Accountants love this page. It makes them feel needed.|
----
+![loans](https://f.cloud.github.com/assets/4965487/2053700/9d30b2c8-8aab-11e3-9fb5-cc15777b7a46.png) 
+
+The Inflation Rate affects how much you charge for treatment (not implemented) and the Interest Rate governs how much your Interest Payments cost you.
+
+![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the Hospital’s cash flow. Accountants love this page. It makes them feel needed.
 
 Left-clicking on the magazine on the table takes you to the Town Map.
 
