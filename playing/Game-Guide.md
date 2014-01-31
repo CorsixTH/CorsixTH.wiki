@@ -410,11 +410,11 @@ You can see the warmth zone of each radiator indicated as a red dot and a glow s
 By adjusting the plus and minus buttons next to the Heating Level bar on the left, you can increase or decrease the amount of heat produced by your radiators. Note that increasing the heat level will increase your monthly heating bill. You might wish to place more radiators and increase your heat coverage that way.
 You can view your heating bill below the Heating Level bar on the left. This is the monthly amount you have to pay to keep your radiators functioning at their current level. Buying more radiators increases the bill, as does increasing the heat produced by each one, as described above.
 
-You can change the warmth colours, which are shown on the Town Map. To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
+You can change the warmth colours, which are shown on the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
 
 In the bottom left of the screen, you are able to see your current bank balance, as well. Left-clicking on this takes you to the Bank Manager screen.
 
-You can also see patients, plants and equipment as little dots on the Town map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
+You can also see patients, plants and equipment as little dots on the [Town map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). You can put one or more dots off by clicking on one of the pencil-buttons at the [Town map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-). Left-clicking on a part of the hospital at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-) will bring you to that location of the hospital and closes the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
 
 ###Drug casebook ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) 
 
@@ -510,7 +510,7 @@ The Inflation Rate affects how much you charge for treatment (not implemented) a
 
 Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the Hospital’s cash flow. Accountants love this page. It makes them feel needed.
 
-Left-clicking on the magazine on the table takes you to the Town Map.
+Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
 
 ##Other
 
