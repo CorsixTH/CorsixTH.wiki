@@ -325,7 +325,7 @@ Really sick people lie around on these.
 
 The Control Panel is the technical name we’ve given to the area beneath the Hospital View window.
 The Control Panel is split into four main sections: Finance, Build/Hire, Business, and
-Dynamic Info Bar. How the panel works is described in Using the Control Panel, below.
+Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
 
 ###The Build Timer
 
