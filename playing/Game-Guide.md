@@ -323,6 +323,8 @@ Really sick people lie around on these.
 
 ###The Control Panel
 
+![bottom_bar](https://f.cloud.github.com/assets/4965487/2052529/5efc2522-8a98-11e3-8c87-f3d82a420cf3.png)
+
 The Control Panel is the technical name we’ve given to the area beneath the Hospital View window.
 The Control Panel is split into four main sections: Finance, Build/Hire, Business, and
 Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
@@ -340,8 +342,6 @@ The little chap who lurks in the bottom-right corner of the screen, just above t
 Hidden, until you move the pointer to the top edge of the screen, is the Menu Bar. From here, you can save your game, load saved games, alter different aspects of the game, such as game speed, for example, or find out information about your game. There are four menus on the Menu bar File, Options, Display
 
 ##Using the Control Panel
-
-![bottom_bar](https://f.cloud.github.com/assets/4965487/2052529/5efc2522-8a98-11e3-8c87-f3d82a420cf3.png)
 
 From left to right, the Control Panel is split into three sections. On the left is the Finance section. In the middle is the Build/Hire section you’ll be using most. The right-hand third of the panel has two functions. If your mouse is pointing at it, the Business controls pop up from the base of the screen. If the mouse pointer is anywhere else, this section becomes the Dynamic Info Bar. The following paragraphs describe what each section does.
 
@@ -393,14 +393,14 @@ Employ your Hospital’s Staff by left-clicking this control to bring up the Hir
 
 The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
 
-###Staff management
+###Staff management ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)
 
 This is where you find a list of all your hired Staff. You can see information regarding their happiness, fatigue, and other concerns as well. You can also perform sackings and bonus payouts from this screen.
 You can use the cursor keys to move from section to section of the Staff Information area, as well as left-clicking the mouse to select the relevant section. If you have a large number of Staff, the big arrow buttons on the left will move you up and down the list, enabling you to see them all.
 
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
 
-###Town map
+###Town map ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)
 
 Left-clicking on this button brings up a map showing both the Hospital and the local area around it. There is only one plot of land on the first level. However, from level two onwards you can buy extra plots of land to expand your Hospital. These appear in red. You can buy them by left-clicking on them. You can get information on each plot of land by simply moving your mouse pointer over them.
 
@@ -416,7 +416,7 @@ In the bottom left of the screen, you are able to see your current bank balance,
 
 You can also see patients, plants and equipment as little dots on the Town map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
-###Drug casebook
+###Drug casebook ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) 
 
 This screen enables you to alter what you charge for each cure and diagnosis. The percentage of treatment charge tells you what your Hospital is charging based on the recommended price. This recommendation takes into account the reputation of your Hospital and the previous success rating for that particular treatment.
 You can alter your percentage of the recommended price by left-clicking on the +/- buttons next to it.
@@ -428,7 +428,7 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
 
-###Research
+###Research ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)
 
 This screen is unavailable on the first level, and you must have built a Research Room before you can access it on any of the other levels.
 
@@ -446,7 +446,7 @@ The five areas of Research are as follows:
 
 * **Specialization**: This concentrates a percentage of your research on a specific cure that you are able to select in the Casebook screen.
 
-###Status
+###Status ![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)
 (the pie chart and other players are not implemented)
 
 This screen provides you with information regarding the progress of you and the other players in the game. In the top right, a pie chart indicates how the population is split between the four Hospitals. To the left of this are graphs showing your win criteria. You must gain 100 per cent in all of these criteria by the end of each quarterly cycle to win that level.
@@ -459,7 +459,7 @@ In the top right corner are the names of the Administrators of the four competin
 
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
-###Charts 
+###Charts ![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)
 
 This screen displays your statistics in chart form:
 
@@ -474,7 +474,7 @@ This screen displays your statistics in chart form:
 
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
-###Policy
+###Policy ![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)
 
 Firstly, you can set the Preferences as to whether a partially Diagnosed Patient will be treated anyway or sent home. If a Patient’s Partial Diagnosis percentage is lower than that of the Send Home Slider, the Patient is automatically sent home. If it is higher than the Guess at Cure slider, then the Patient is automatically sent to be cured. Any Patients with a percentage in between the two sliders will require you to make a decision.
 
@@ -490,7 +490,7 @@ The Staff Leave Rooms Button toggles whether you want your Staff to attend rooms
 
 This option is best for later levels, when you can afford at least one Doctor for each room. If Staff Leave Rooms is set to Yes, the Staff will leave their rooms if required elsewhere. This setting means that you may employ fewer Staff in your Hospital but it can lead to long queues and inefficiency, if Staff are forever rotating between rooms.
 
-## At The Bank
+## At The Bank ![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)
 
 ![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png)
 
@@ -504,7 +504,11 @@ The Insurance Buttons on the right of the screen show you how your Patients’ I
 
 The Inflation Rate affects how much you charge for treatment (not implemented) and the Interest Rate governs how much your Interest Payments cost you.
 
-![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the Hospital’s cash flow. Accountants love this page. It makes them feel needed.
+###Statement ![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png)
+
+![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) 
+
+Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the Hospital’s cash flow. Accountants love this page. It makes them feel needed.
 
 Left-clicking on the magazine on the table takes you to the Town Map.
 
