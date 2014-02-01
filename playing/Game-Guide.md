@@ -358,7 +358,7 @@ From left to right, the Control Panel is split into three sections. On the left 
 
 ![balance](https://f.cloud.github.com/assets/4965487/2052490/d9e5869e-8a97-11e3-8a41-1d49f4482fce.png)
 
-This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See [At the Bank](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank) for more information on these screens.
+This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See [At the Bank](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank-) for more information on these screens.
 
 **Reputation Meter** 
 
@@ -509,11 +509,9 @@ This option is best for later levels, when you can afford at least one Doctor fo
 
 You can go to see the bank manager if you need extra money. The Current Loan option lets you borrow staggered amounts from the Bank, and will charge you interest. You can see Your Interest Payment for that loan on the left, just under the loan amount.
 
-
-![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png) |
+![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png) 
 
 The Insurance Buttons on the right of the screen show you how your Patients’ Insurance companies are paying you. Some Patients pay you in cash but others let you bill their Insurance companies. Some Insurance companies take more time to pay than others do (not implemented, they all take about 3 months). Left-click on their graphs to find out how efficiently your cash is flowing in. (not implemented)
-----------------------------------------------------------------------|--------------------------------------------
 
 ![loans](https://f.cloud.github.com/assets/4965487/2053700/9d30b2c8-8aab-11e3-9fb5-cc15777b7a46.png) 
 
