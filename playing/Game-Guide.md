@@ -525,6 +525,27 @@ Left-clicking on the Bank Manager takes you to the Statement screen. Here you ca
 
 Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
 
+###Using Pop-up Panels
+
+##Build Rooms Panel
+![build_rooms](https://f.cloud.github.com/assets/4965487/2058548/11fa4fa8-8b77-11e3-9f77-bc1fc1093ced.png)
+
+Use the Build Rooms panel to select the room you want to build. There are four types of room from which to choose: Diagnosis, Treatment, Clinic, and Facility. When you left-click on one of these types, the right side of the panel opens into a list of all the rooms of that type. Left-click the room you want to build.
+This makes your pointer change into the shape of a trowel, indicating that you are ready to make a blueprint of your room. The Build Rooms panel is replaced on the screen by the Edit Rooms/Items panel for the second stage of the building process.
+The basic rooms all Hospitals require are listed and explained here.
+
+##Diagnosis
+
+#GP’s Office is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
+
+#General Diagnosis Room is where a Doctor can use specialized machinery to give Patients a more thorough examination than they could have in a GP’s Office.
+
+#The Ward can be used for diagnosing Patients, but a Ward also provides Patients with somewhere to rest before undergoing an operation in an Operating Theatre, so it is a Diagnosis Room and a Treatment Room. A Ward requires a Nurse.
+
+#Psychiatric Room can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
+
+There are other kinds of Diagnosis Rooms that you’ll come across as you play CorsixTH, but these are the ones you begin with.
+
 ##Other
 
 ###Yearly Appraisal (Trophy Room)
