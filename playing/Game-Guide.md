@@ -343,6 +343,7 @@ The little chap who lurks in the bottom-right corner of the screen, just above t
 ![main_menu](https://f.cloud.github.com/assets/4965487/2058477/fcccf53a-8b72-11e3-99bd-069372779259.png)
 
 Hidden, until you move the pointer to the top edge of the screen, is the Menu Bar. From here, you can save your game, load saved games, alter different aspects of the game, such as game speed, for example, or find out information about your game. There are three menus on the Menu bar 
+
 File | Options | Charts
 -----|---------|--------
 ![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) | ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
