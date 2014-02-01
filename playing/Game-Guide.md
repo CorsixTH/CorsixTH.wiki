@@ -244,7 +244,7 @@ Requires a Receptionist who directs patients to Doctors. You need to place at le
 **Bench**
 Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placement  with the left button.
 
-*Drinks machine* 
+**Drinks machine** 
 Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
 
 **Litter Bomb** 
@@ -509,9 +509,11 @@ This option is best for later levels, when you can afford at least one Doctor fo
 
 You can go to see the bank manager if you need extra money. The Current Loan option lets you borrow staggered amounts from the Bank, and will charge you interest. You can see Your Interest Payment for that loan on the left, just under the loan amount.
 
-![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png)
+
+![insurance](https://f.cloud.github.com/assets/4965487/2053698/99f0db42-8aab-11e3-9aa5-5f78ad2ae024.png) |
 
 The Insurance Buttons on the right of the screen show you how your Patients’ Insurance companies are paying you. Some Patients pay you in cash but others let you bill their Insurance companies. Some Insurance companies take more time to pay than others do (not implemented, they all take about 3 months). Left-click on their graphs to find out how efficiently your cash is flowing in. (not implemented)
+----------------------------------------------------------------------|--------------------------------------------
 
 ![loans](https://f.cloud.github.com/assets/4965487/2053700/9d30b2c8-8aab-11e3-9fb5-cc15777b7a46.png) 
 
