@@ -378,7 +378,7 @@ A reminder of how long you have before your performance is judged. Running a Hos
 
 ![build](https://f.cloud.github.com/assets/4965487/2052516/2762558c-8a98-11e3-8b3a-f4661d29e884.png)
 
-Begin building any kind of room by left-clicking this control to make the Build Rooms Panel appear. See Build Rooms in Using Pop-up Panels to learn how this panel works.
+Begin building any kind of room by left-clicking this control to make the Build Rooms Panel appear. See Build Rooms in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ###Place Corridor Items 
 ![corridor](https://f.cloud.github.com/assets/4965487/2052539/8133468e-8a98-11e3-9519-134a48837c89.png)
@@ -393,7 +393,7 @@ Approve the blueprint for a new room and alter the layout of objects in rooms or
 ###Hire Staff 
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
 
-Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in Using Pop-up Panels to learn how this panel works.
+Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ##The Business Screen Buttons
 
@@ -525,24 +525,24 @@ Left-clicking on the Bank Manager takes you to the Statement screen. Here you ca
 
 Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
 
-###Using Pop-up Panels
+##Using Pop-up Panels
 
-##Build Rooms Panel
+###Build Rooms Panel
 ![build_rooms](https://f.cloud.github.com/assets/4965487/2058548/11fa4fa8-8b77-11e3-9f77-bc1fc1093ced.png)
 
 Use the Build Rooms panel to select the room you want to build. There are four types of room from which to choose: Diagnosis, Treatment, Clinic, and Facility. When you left-click on one of these types, the right side of the panel opens into a list of all the rooms of that type. Left-click the room you want to build.
 This makes your pointer change into the shape of a trowel, indicating that you are ready to make a blueprint of your room. The Build Rooms panel is replaced on the screen by the Edit Rooms/Items panel for the second stage of the building process.
 The basic rooms all Hospitals require are listed and explained here.
 
-##Diagnosis
+###Diagnosis
 
-#GP’s Office is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
+*GP’s Office* is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
 
-#General Diagnosis Room is where a Doctor can use specialized machinery to give Patients a more thorough examination than they could have in a GP’s Office.
+*General Diagnosis Room* is where a Doctor can use specialized machinery to give Patients a more thorough examination than they could have in a GP’s Office.
 
-#The Ward can be used for diagnosing Patients, but a Ward also provides Patients with somewhere to rest before undergoing an operation in an Operating Theatre, so it is a Diagnosis Room and a Treatment Room. A Ward requires a Nurse.
+*The Ward* can be used for diagnosing Patients, but a Ward also provides Patients with somewhere to rest before undergoing an operation in an Operating Theatre, so it is a Diagnosis Room and a Treatment Room. A Ward requires a Nurse.
 
-#Psychiatric Room can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
+*Psychiatric Room* can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
 
 There are other kinds of Diagnosis Rooms that you’ll come across as you play CorsixTH, but these are the ones you begin with.
 
