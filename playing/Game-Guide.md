@@ -14,6 +14,8 @@ If you have never played this game before, then you may wonder what all the room
 
 [The Business Screen Buttons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-business-screen-buttons)
 
+[Using pop up panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels)
+
 [Other](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-other)
 
 [Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
@@ -545,6 +547,14 @@ The basic rooms all Hospitals require are listed and explained here.
 *Psychiatric Room* can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
 
 There are other kinds of Diagnosis Rooms that you’ll come across as you play CorsixTH, but these are the ones you begin with.
+
+###Treatment
+*Pharmacy* is where a Nurse can administer drugs to those Patients who are believed to be in need of them, following diagnosis.
+*The Psychiatric Room* and *Ward* are described under [Diagnosis](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-diagnosis), above. They are both Diagnosis and Treatment rooms.
+*The Operating Theatre* is also a type of Treatment Room. You won’t come across one in level one of The Campaign, because you need two qualified Doctors with Surgeon Skill to carry out operations.
+
+###Clinics
+There are several different types of clinics in CorsixTH. Doctors use these specially equipped rooms to cure many of the diseases you can actually see Patients suffering from, such as the *Inflation Clinic* that cures Bloaty Head. Being able to build all the different kinds of clinics in CorsixTH is a major achievement and something we don’t want to spoil by telling you all about it.
 
 ##Other
 
