@@ -330,16 +330,20 @@ The Control Panel is split into four main sections: Finance, Build/Hire, Busines
 Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
 
 ###The Build Timer
+![build_watch](https://f.cloud.github.com/assets/4965487/2058475/f7598cb2-8b72-11e3-9962-2b4e2d408046.png)
 
 The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
 
 ###The Advisor
+![adviser](https://f.cloud.github.com/assets/4965487/2058474/ef1a7d9a-8b72-11e3-993d-2403a80b83aa.png)
 
 The little chap who lurks in the bottom-right corner of the screen, just above the Control Panel, happens to be very well informed about all aspects of Hospital Management. He’s agreed to keep an eye on you every time you play and give you his good advice for free. Isn’t that nice?
 
 ###Menu Bar
+![main_menu](https://f.cloud.github.com/assets/4965487/2058477/fcccf53a-8b72-11e3-99bd-069372779259.png)
 
-Hidden, until you move the pointer to the top edge of the screen, is the Menu Bar. From here, you can save your game, load saved games, alter different aspects of the game, such as game speed, for example, or find out information about your game. There are four menus on the Menu bar File, Options, Display
+Hidden, until you move the pointer to the top edge of the screen, is the Menu Bar. From here, you can save your game, load saved games, alter different aspects of the game, such as game speed, for example, or find out information about your game. There are three menus on the Menu bar File, Options and Charts.
+![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
 
 ##Using the Control Panel
 
