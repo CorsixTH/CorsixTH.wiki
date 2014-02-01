@@ -538,23 +538,23 @@ The basic rooms all Hospitals require are listed and explained here.
 
 ###Diagnosis
 
-*GP’s Office* is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
+**GP’s Office** is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
 
-*General Diagnosis Room* is where a Doctor can use specialized machinery to give Patients a more thorough examination than they could have in a GP’s Office.
+**General Diagnosis Room** is where a Doctor can use specialized machinery to give Patients a more thorough examination than they could have in a GP’s Office.
 
-*The Ward* can be used for diagnosing Patients, but a Ward also provides Patients with somewhere to rest before undergoing an operation in an Operating Theatre, so it is a Diagnosis Room and a Treatment Room. A Ward requires a Nurse.
+**The Ward** can be used for diagnosing Patients, but a Ward also provides Patients with somewhere to rest before undergoing an operation in an Operating Theatre, so it is a Diagnosis Room and a Treatment Room. A Ward requires a Nurse.
 
-*Psychiatric Room* can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
+**Psychiatric Room** can be used to provide general diagnoses but it is also where diseases of the mind are actually cured by a Doctor with Psychiatric Skill. Like the Ward, it is both a Diagnosis Room and a Treatment Room.
 
 There are other kinds of Diagnosis Rooms that you’ll come across as you play CorsixTH, but these are the ones you begin with.
 
 ###Treatment
-*Pharmacy* is where a Nurse can administer drugs to those Patients who are believed to be in need of them, following diagnosis.
-*The Psychiatric Room* and *Ward* are described under [Diagnosis](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-diagnosis), above. They are both Diagnosis and Treatment rooms.
-*The Operating Theatre* is also a type of Treatment Room. You won’t come across one in level one of The Campaign, because you need two qualified Doctors with Surgeon Skill to carry out operations.
+**Pharmacy** is where a Nurse can administer drugs to those Patients who are believed to be in need of them, following diagnosis.
+**The Psychiatric Room** and **Ward** are described under [Diagnosis](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-diagnosis), above. They are both Diagnosis and Treatment rooms.
+**The Operating Theatre** is also a type of Treatment Room. You won’t come across one in level one of The Campaign, because you need two qualified Doctors with Surgeon Skill to carry out operations.
 
 ###Clinics
-There are several different types of clinics in CorsixTH. Doctors use these specially equipped rooms to cure many of the diseases you can actually see Patients suffering from, such as the *Inflation Clinic* that cures Bloaty Head. Being able to build all the different kinds of clinics in CorsixTH is a major achievement and something we don’t want to spoil by telling you all about it.
+There are several different types of clinics in CorsixTH. Doctors use these specially equipped rooms to cure many of the diseases you can actually see Patients suffering from, such as the **Inflation Clinic** that cures Bloaty Head. Being able to build all the different kinds of clinics in CorsixTH is a major achievement and something we don’t want to spoil by telling you all about it.
 
 ##Other
 
