@@ -550,11 +550,34 @@ There are other kinds of Diagnosis Rooms that you’ll come across as you play C
 
 ###Treatment
 **Pharmacy** is where a Nurse can administer drugs to those Patients who are believed to be in need of them, following diagnosis.
+
 **The Psychiatric Room** and **Ward** are described under [Diagnosis](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-diagnosis), above. They are both Diagnosis and Treatment rooms.
+
 **The Operating Theatre** is also a type of Treatment Room. You won’t come across one in level one of The Campaign, because you need two qualified Doctors with Surgeon Skill to carry out operations.
 
 ###Clinics
 There are several different types of clinics in CorsixTH. Doctors use these specially equipped rooms to cure many of the diseases you can actually see Patients suffering from, such as the **Inflation Clinic** that cures Bloaty Head. Being able to build all the different kinds of clinics in CorsixTH is a major achievement and something we don’t want to spoil by telling you all about it.
+
+###Facilities
+
+These ancillary rooms aren’t as glamorous as the Clinics or Treatment Rooms but they are essential to the continual smooth running of any Hospital. 
+There are four types of facility:
+Toilets, 
+Staff Rooms, 
+Research Rooms and 
+Training Rooms.
+
+**Toilets** are essential for the personal hygiene of Patients, who may be in your Hospital for a long time.
+
+**Staff Rooms** give your Doctors and Nurses somewhere to relax when they’re exhausted. Just like in real life, Doctors and Nurses in CorsixTH become very tired when they’ve been busy for a long time.
+
+**Research Rooms** enable Doctors with the Skill to investigate new cures, improvements to drugs and technology, and completely new medical equipment. Controlling Research is explained in Using Business Screens. You cannot build a Research Room on level one of campaign from Theme Hospital.
+
+**Training Rooms** are where Doctors of Consultant level experience can teach Skills to other Doctors. Doctors who attend training sessions improve their ability rating. When Doctors reach a high level of ability, they become eligible for promotion. Promotion is automatic. When a Doctor is promoted, he undergoes a period of probation. For a Junior being promoted to a Doctor, this period lasts six months. For a Doctor to be promoted to a Consultant, the probation period lasts twelve months. During probation periods, Doctors function at their new level but for the old salary.  Note: You cannot build Training rooms until later in the game.
+If the Consultant has a particular Skill-Surgeon Skill, Psychiatric Skill, or Research Skill he
+will train attendee Doctors in these Skills as well. A Consultant with two Skills will pass on both Skills during training.
+How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes.
+Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management-) ![small_f3_key](https://f.cloud.github.com/assets/4965487/2061162/88e669b2-8c44-11e3-8443-d2bfb24d8a72.png) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
 
 ##Other
 
