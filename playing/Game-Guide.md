@@ -350,7 +350,7 @@ File | Options | Charts
 -----|---------|--------
 ![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) | ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
 
-You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![small_enter_key](https://f.cloud.github.com/assets/4965487/2061231/df553b04-8c47-11e3-9d2b-9a5d4838c0e9.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
+You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061297/aa750b50-8c4a-11e3-9a7a-64f0f6cb60b8.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
 
 ![save](https://f.cloud.github.com/assets/4965487/2061218/83027e2a-8c47-11e3-97e8-bb0186a87892.png)
 
@@ -360,12 +360,13 @@ This opens the load game menu, just double left click on the game you want to lo
 
 ![load](https://f.cloud.github.com/assets/4965487/2061220/852420d2-8c47-11e3-8620-85ec961be608.png)
 
-There is also an Autosave function which will save your game each month to the Autosave folder.  You can also create a quick save with ![small_shift_key](https://f.cloud.github.com/assets/4965487/2061170/4c4d6cca-8c45-11e3-9e89-b15ffece1c83.jpg) +  ![small_alt_key](https://f.cloud.github.com/assets/4965487/2061172/535b3f10-8c45-11e3-989e-e144f8c48c13.jpg) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png) and to load your quick save press ![small_shift_key](https://f.cloud.github.com/assets/4965487/2061170/4c4d6cca-8c45-11e3-9e89-b15ffece1c83.jpg) +  ![small_alt_key](https://f.cloud.github.com/assets/4965487/2061172/535b3f10-8c45-11e3-989e-e144f8c48c13.jpg) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
+There is also an Autosave function which will save your game each month to the Autosave folder.  You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png) and to load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png)
+ +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
+There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
 
-![small_shift_key](https://f.cloud.github.com/assets/4965487/2061170/4c4d6cca-8c45-11e3-9e89-b15ffece1c83.jpg) + ![small_letter_r](https://f.cloud.github.com/assets/4965487/2061208/170fba70-8c47-11e3-9381-e93b92d02d1f.png) if you want to restart the current game from the beginning .
+![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_r](https://f.cloud.github.com/assets/4965487/2061208/170fba70-8c47-11e3-9381-e93b92d02d1f.png) if you want to restart the current game from the beginning .
 
-![small_shift_key](https://f.cloud.github.com/assets/4965487/2061170/4c4d6cca-8c45-11e3-9e89-b15ffece1c83.jpg) + ![small_letter_q](https://f.cloud.github.com/assets/4965487/2061207/15abe230-8c47-11e3-838d-85b21cafc7fb.png) if you want to quit back to the opening menu screen.
-
+![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_q](https://f.cloud.github.com/assets/4965487/2061207/15abe230-8c47-11e3-838d-85b21cafc7fb.png) if you want to quit back to the opening menu screen.
 
 ##Using the Control Panel
 
