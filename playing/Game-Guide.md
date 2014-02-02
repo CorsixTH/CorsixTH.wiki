@@ -363,8 +363,7 @@ This opens the load game menu, just double left click on the game you want to lo
 There is also an Autosave function which will save your game each month to the Autosave folder.  
 You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
 
-To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png)
- +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
+To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
 
 There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
 
