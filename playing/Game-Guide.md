@@ -350,20 +350,20 @@ File | Options | Charts
 -----|---------|--------
 ![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) | ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
 
-You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061297/aa750b50-8c4a-11e3-9a7a-64f0f6cb60b8.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
+You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
 
 ![save](https://f.cloud.github.com/assets/4965487/2061218/83027e2a-8c47-11e3-97e8-bb0186a87892.png)
 
-You can also load an existing save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png)
+You can also load an existing save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png)
   
 This opens the load game menu, just double left click on the game you want to load or click back if you have changed your mind.
 
 ![load](https://f.cloud.github.com/assets/4965487/2061220/852420d2-8c47-11e3-8620-85ec961be608.png)
 
 There is also an Autosave function which will save your game each month to the Autosave folder.  
-You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
+You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
 
-To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061293/9d6e153c-8c4a-11e3-8277-80723d8358d8.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
+To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
 
 There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
 
