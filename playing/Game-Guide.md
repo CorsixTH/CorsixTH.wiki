@@ -367,9 +367,9 @@ To load your quick save press ![shift_key](https://f.cloud.github.com/assets/496
 
 There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
 
-![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_r](https://f.cloud.github.com/assets/4965487/2061208/170fba70-8c47-11e3-9381-e93b92d02d1f.png) if you want to restart the current game from the beginning .
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_r](https://f.cloud.github.com/assets/4965487/2061208/170fba70-8c47-11e3-9381-e93b92d02d1f.png) if you want to restart the current game from the beginning .
 
-![shift_key](https://f.cloud.github.com/assets/4965487/2061292/9a5b4c52-8c4a-11e3-8d70-efc9910e0937.png) + ![small_letter_q](https://f.cloud.github.com/assets/4965487/2061207/15abe230-8c47-11e3-838d-85b21cafc7fb.png) if you want to quit back to the opening menu screen.
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_q](https://f.cloud.github.com/assets/4965487/2061207/15abe230-8c47-11e3-838d-85b21cafc7fb.png) if you want to quit back to the opening menu screen.
 
 ##Using the Control Panel
 
