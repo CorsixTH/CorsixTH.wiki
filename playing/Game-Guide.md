@@ -525,7 +525,7 @@ Provide important fixtures by left-clicking this control to make the Furnish Cor
 ###Edit Rooms/Items
 ![edit_room](https://f.cloud.github.com/assets/4965487/2052553/973d8980-8a98-11e3-9d88-dc707d12d53e.png)
 
-Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
+Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the [Edit Rooms/Items Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel). This panel is also automatically selected when you choose a room from the Build Rooms Panel. See [Edit Rooms/Items](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel) in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ###Hire Staff 
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
@@ -668,7 +668,7 @@ Left-clicking on the magazine on the table takes you to the [Town Map](https://g
 ![build_rooms](https://f.cloud.github.com/assets/4965487/2058548/11fa4fa8-8b77-11e3-9f77-bc1fc1093ced.png)
 
 Use the Build Rooms panel to select the room you want to build. There are four types of room from which to choose: Diagnosis, Treatment, Clinic, and Facility. When you left-click on one of these types, the right side of the panel opens into a list of all the rooms of that type. Left-click the room you want to build.
-This makes your pointer change into the shape of a trowel, indicating that you are ready to make a blueprint of your room. The Build Rooms panel is replaced on the screen by the Edit Rooms/Items panel for the second stage of the building process.
+This makes your pointer change into the shape of a trowel, indicating that you are ready to make a blueprint of your room. The Build Rooms panel is replaced on the screen by the [Edit Rooms/Items panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel) for the second stage of the building process.
 The basic rooms all Hospitals require are listed and explained here.
 
 ###Diagnosis
