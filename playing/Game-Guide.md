@@ -24,9 +24,13 @@ If you have never played this game before, then you may wonder what all the room
 
 ###Nurse
 
+![nurse](https://f.cloud.github.com/assets/4965487/2067152/94e2dfee-8cf7-11e3-8e5e-fce7cd464600.png)
+
 These ladies will work in the ward, pharmacy or fracture clinic. They can get very busy, so be prepared to hire more than one.
 
 ###Doctor
+
+![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
 
 There are three specialists and then a General Practitioner(GP) with no special skills. These are a Surgeon, Psychiatrist and a Researcher.  Some Doctors can have more than one of these specialisms.  Then there are the grades, which start with a Junior and end with a Consultant.
 
@@ -34,17 +38,23 @@ Juniors are trainees and are cheap to hire, but they are learning and will make 
 
 ###Handyman
 
+![handyman](https://f.cloud.github.com/assets/4965487/2067134/6a5022b4-8cf7-11e3-943b-9b7b37f59701.png)
+
 These guys work really hard, they repair your expensive machines so that they don't blow up, they water the plants and their worst job is sweeping up the litter, vomit and I won't say what else they have to clean up - yuk.
 
 In bigger hospitals they can be run off their feet, so make sure you employ enough of them.
 
 ###Receptionist
 
+![receptionist](https://f.cloud.github.com/assets/4965487/2067101/341bbeb0-8cf7-11e3-9c9d-76f3fa3dc0be.png)
+
 She works tirelessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
 
 ##The Rooms
 
 ###GP's Office
+
+![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
 Patients receive their initial consultation and results in the GP's Office
 
@@ -82,6 +92,8 @@ Patients are kept here for observation by a Nurse during diagnosis. They remain 
 _The Ward requires one Nurse_
 
 ###Operating Theatre
+
+![op_table](https://f.cloud.github.com/assets/4965487/2067112/421f38ca-8cf7-11e3-8e6f-c0bfb6b8e430.png)
 
 This important installation is where a variety of conditions are treated. The Theatre has to be a good size, and must be filled with the correct equipment. It is a vital part of your hospital.
 
@@ -130,6 +142,8 @@ _The Ultrascan requires any Doctor.
 It also requires maintenance_
 
 ###Blood Machine Room
+
+![blood_machine](https://f.cloud.github.com/assets/4965487/2067126/56204bc0-8cf7-11e3-92ca-0fbe29a375b8.png)
 
 A Doctor uses the Blood Machine Room to diagnose Patients.
 
@@ -204,6 +218,8 @@ _The Fracture Clinic requires a Nurse.
 It also needs maintenance every so often_
 
 ###Training
+
+![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
 
 A Training room with a Consultant can be used to train other Doctors.
 
@@ -293,6 +309,9 @@ Provides seating for one patient, making waiting more comfortable. Place these i
 Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
 
 **Litter Bomb** 
+
+![bomb](https://f.cloud.github.com/assets/4965487/2067122/52b6a48e-8cf7-11e3-8c97-86f387e95d97.png)
+
 So you can sabotage opponents' hospitals (neither are implemented.)
 
 - the following can also be purchased to go into rooms.
@@ -317,6 +336,8 @@ These cheer up your patients and purify the air, making it more healthy. Handyme
 
 **Bin** In theory patients put their rubbish here. You never actually see them being used though!
 
+![bin](https://f.cloud.github.com/assets/4965487/2067128/59c3d346-8cf7-11e3-9f35-a54e23c5c644.png)
+
 ###Staff Room Objects
 
 **Sofa** 
@@ -332,6 +353,9 @@ Employees resting in the Staff Room will sit quietly on a sofa unless there's a 
 Helps your male staff relax, nurses prefer the TV or video game.
 
 **TV** 
+
+![tv](https://f.cloud.github.com/assets/4965487/2067107/3ab40142-8cf7-11e3-9245-3f05bff7147f.png)
+
 Make sure your staff don't miss their favourite programmes.
 
 **Video Game** 
@@ -343,22 +367,37 @@ Let your staff relax with Hi-Octane playing space invaders.
 ###Training Room Objects
 
 **Projector** 
+
+![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
+
 The Consultant will use this when he is teaching 
 
 **Lecture chair** 
+
+![chair](https://f.cloud.github.com/assets/4965487/2067120/518f48c2-8cf7-11e3-8e6f-a5765ac3cad3.png)
+
 Your learning Doctors sit here to take notes, get bored and doodle idly. The more chairs you place, the larger your class sizes can be.
 
 - The next two can also be purchased to go into the Psychiatric Room
 
 **Bookcase** 
+
+![book_shelf](https://f.cloud.github.com/assets/4965487/2067232/5cf28c50-8cf8-11e3-81eb-8d7fca194730.png)
+
 Reference material for Doctors.
 
 **Skeleton**
+
+![skeleton](https://f.cloud.github.com/assets/4965487/2067238/6a8d73ca-8cf8-11e3-8cfc-4a852a31eea3.png)
+
 Used for training purposes and the Halloween party.
 
 ###Toilet
 
 **Sink** 
+
+![sink](https://f.cloud.github.com/assets/4965487/2067103/3706504a-8cf7-11e3-98bd-7cf56729ad7e.png)
+
 Your more hygiene-conscious patients may wash their soiled hands in this. If there aren't enough sinks, patients become unhappy.
 
 **Loo** 
@@ -372,9 +411,15 @@ Do you really need me to tell you what these are used for?!  You should place mo
 - These are common for a lot of the rooms
 
 **Desk** 
+
+![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
+
 Essential for a Doctor or Nurse to put to their PC on.
 
 **Filing cabinet** 
+
+![filing](https://f.cloud.github.com/assets/4965487/2067135/6f4043a8-8cf7-11e3-83ec-6e557eeeec9c.png)
+
 Contains patient files, notes and research documents.
 
 **Chair** 
