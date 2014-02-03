@@ -241,12 +241,18 @@ It also needs maintaining by a Handyman_
 ##Corridor Objects 
 
 **Reception desk**
+![reception_desk](https://f.cloud.github.com/assets/4965487/2065985/32c174aa-8ce9-11e3-9e84-bc6a8e1f3dd1.png)
+
 Requires a Receptionist who directs patients to Doctors. You need to place at least one of these near each entrance of your hospital to enable your Receptionist  to process patients and assign them to Diagnosis Rooms. Right-clicking will rotate the desk before placement.
 
 **Bench**
+![bench](https://f.cloud.github.com/assets/4965487/2065988/38f37382-8ce9-11e3-98a0-964398a68f22.png)
+
 Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placement  with the left button.
 
 **Drinks machine** 
+![vending](https://f.cloud.github.com/assets/4965487/2066000/5af6fa1c-8ce9-11e3-845c-1584f35794e0.png)
+
 Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
 
 **Litter Bomb** 
@@ -254,13 +260,19 @@ So you can sabotage opponents' hospitals (neither are implemented.)
 
 - the following can also be purchased to go into rooms.
 
-**Fire extinguisher** minimises danger from malfunctioning machinery.
+**Fire extinguisher**  VIP's like to see these and they minimise danger from malfunctioning machinery.
+![fire](https://f.cloud.github.com/assets/4965487/2065990/3eff5200-8ce9-11e3-8ec9-052368cb6511.png)
+
 Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning. When placed in corridors, they make the building overall safer. 
 
 **Radiator** keeps your hospital from getting cold.
+![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
+
 These moderate the temperatures in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned.
 
 **Plant** keeps patients happy and purifies the air.
+![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
+
 These cheer up your patients and purify the air, making it more healthy. Handymen will water the plants automatically, but you can adjust their priorities to make sure the plants stay healthy. 
 
 **Bin** In theory patients put their rubbish here. You never actually see them being used though!
@@ -332,12 +344,12 @@ The Control Panel is split into four main sections: Finance, Build/Hire, Busines
 Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
 
 ###The Build Timer
-![build_watch](https://f.cloud.github.com/assets/4965487/2058475/f7598cb2-8b72-11e3-9962-2b4e2d408046.png)
+![build_watch](https://f.cloud.github.com/assets/4965487/2065953/c5d032b4-8ce8-11e3-820b-d6ef661053e6.png)
 
 The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
 
 ###The Advisor
-![adviser](https://f.cloud.github.com/assets/4965487/2058474/ef1a7d9a-8b72-11e3-993d-2403a80b83aa.png)
+![adviser](https://f.cloud.github.com/assets/4965487/2065952/c402341e-8ce8-11e3-9042-ecbabed5cf0e.png)
 
 The little chap who lurks in the bottom-right corner of the screen, just above the Control Panel, happens to be very well informed about all aspects of Hospital Management. He’s agreed to keep an eye on you every time you play and give you his good advice for free. Isn’t that nice?
 
