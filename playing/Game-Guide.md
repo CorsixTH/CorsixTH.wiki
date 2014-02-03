@@ -252,6 +252,17 @@ Patients cursed with the risible illness Jellyitis must wobble their way to the 
 _The Jelly Vat Clinic requires any Doctor. 
 It also needs a Handyman for maintenance_
 
+###Decontamination
+
+![deconam](https://f.cloud.github.com/assets/4965487/2066201/b39ab940-8ceb-11e3-93da-6b78995d16f5.png)
+
+A Doctor uses the Decontamination Shower to cure Radioactivity.
+
+Patients who have been exposed to Radiation are quickly shown to the Decontamination Clinic. This room contains a shower which cleanses them off all the horrid radioactivity and muck. 
+
+_The Decontamination Shower requires any Doctor. 
+It also needs maintaining by a Handyman_
+
 ###Staff Room
 
 Doctors, handymen and Nurses relax in the staff room and become less tired.
@@ -276,17 +287,6 @@ _The Research Room requires a Doctor with Research qualifications_
 Build Toilets to stop Patients making a mess in your hospital!
 
 Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities.  You can build extra stalls and wash-basins if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
-
-###Decontamination
-
-![deconam](https://f.cloud.github.com/assets/4965487/2066201/b39ab940-8ceb-11e3-93da-6b78995d16f5.png)
-
-A Doctor uses the Decontamination Shower to cure Radioactivity.
-
-Patients who have been exposed to Radiation are quickly shown to the Decontamination Clinic. This room contains a shower which cleanses them off all the horrid radioactivity and muck. 
-
-_The Decontamination Shower requires any Doctor. 
-It also needs maintaining by a Handyman_
 
 ##Corridor Objects 
 
