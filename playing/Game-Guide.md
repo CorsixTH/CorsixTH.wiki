@@ -769,6 +769,51 @@ Once these structural elements have been added to your blueprint, the room is bu
 
 You may purchase additional special furnishings for the room by left-clicking on the Till Button. This opens a menu listing the items that belong in this room. You can order additional items, such as anatomical skeletons and bookcases for your Training Room. The better equipped a room is, the better it functions and the happier and more productive the staff who work in it will be.
 
+###Hire Staff Panel
+
+![hire_staff](https://f.cloud.github.com/assets/4965487/2068472/df229f3c-8d0a-11e3-8518-84381ff4548b.png)
+
+Using the Hire Staff Panel, you choose Doctors, Nurses, and other Staff for your Hospital from a selection of candidates who are available for work. If you select a new member of Staff–but change your mind before you’ve placed the individual in your Hospital–you can cancel the hiring process by right-clicking. There are four types of Staff to choose from; [Doctors](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-doctor), [Nurses](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-nurse), [Handymen]](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-handyman), and [Receptionists](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-receptionist).
+
+**Doctors** are a Hospital’s most valuable members of staff. They are also among the most varied
+in ability. A Doctor is described by three crucial characteristics: Seniority, Ability, and Skills.
+
+![skill_level](https://f.cloud.github.com/assets/4965487/2068605/fc7bd434-8d0c-11e3-883f-d56a22ceea9c.png)
+
+The stethoscope, bag, and car on a slider bar indicate the Doctor’s seniority. You can tell from
+the item the arrow points to whether the Doctor is a Junior (stethoscope), GP (bag), or
+Consultant (car)-or, to put it another way-whether a Doctor is poor, average, or excellent. The
+Doctor’s seniority influences the speed at which he cures Patients, the accuracy of his diagnoses
+and the size of his salary. Most importantly, only the most senior Doctors-the Consultants-can train other Doctors in your Hospital (see Training Rooms).
+
+![ability](https://f.cloud.github.com/assets/4965487/2068619/152c1fca-8d0d-11e3-9697-f21c094dc8cd.png)
+
+The bar with an abacus at one end and a computer at the other indicates a Doctor’s Ability level. Doctors with high innate abilities make intrinsically better diagnoses than Doctors with lower abilities.
+
+A Doctor can have up to three different Skills. The different Skills determine what the Doctor
+can do in your Hospital.
+
+![surgeon](https://f.cloud.github.com/assets/4965487/2068595/eb464820-8d0c-11e3-962f-8df760a98865.png)
+
+A scalpel indicates the Doctor is a Surgeon. Surgeons are required in Operating Theatres. Operating Theatres cannot function without Surgeons (in fact, two Surgeons are required for each Operating Theatre). When two Doctors with Surgeon Skill enter the Theatre, they don overalls and are ready to carry out operations.
+
+![phyc](https://f.cloud.github.com/assets/4965487/2068597/ed7ab838-8d0c-11e3-9454-87d535058563.png)
+
+A blot test book denotes a Psychiatrist. Only Psychiatrists can work in a Psychiatric Room and cure Patients with mental complaints.
+
+![researcher](https://f.cloud.github.com/assets/4965487/2068606/ff01e75c-8d0c-11e3-8881-6f72ba13d0d0.png)
+
+Research Skill is illustrated by a light bulb. A Doctor with Research Skill can explore ways to improve drugs and machinery or to design completely new Diagnosis and Treatment Rooms, if your Hospital has a Research Room.
+
+**Nurses** are only graded by their Ability level. This is indicated on an Ability bar, just as it is
+for Doctors. The higher her Ability level, the more the Nurse costs to employ. Nurses work in the Ward, the Pharmacy, and the Fracture Clinic.
+
+**Handymen** clean up your Hospital. Their Ability bar shows how good they are at detecting problems. They hurry around, sweeping away litter and other rubbish that falls on the floor, watering plants, looking after the radiators, and maintaining your expensive Hospital equipment.
+
+The more Handymen you have, the cleaner and safer your Hospital will be.
+
+**Receptionists** sit at their desks and direct Patients to their first GP’s Office. Without a Receptionist, Patients simply won’t come to your Hospital. The Receptionist’s Ability bar reflects how quickly she directs Patients to the Diagnosis Rooms. Busier Hospitals usually require more than one Receptionist.
+
 ##Other
 
 ###Yearly Appraisal (Trophy Room)
