@@ -55,12 +55,16 @@ _The GP's Office requires any Doctor_
 
 ###General Diagnosis
 
+![gen_diag](https://f.cloud.github.com/assets/4965487/2066087/7297ef9a-8cea-11e3-8863-76df7a4e2c1f.png)
+
 A Doctor uses the General Diagnosis Room for basic diagnosis of patients. Cheap and often very effective
 Patients who require further diagnosis are sent to be checked here. If a GP's Office doesn't find out what is wrong with them, General Diagnosis often will. From here they will be sent back to the GP's office for analysis of the results produced here. 
 
 _The General Diagnosis Room requires any Doctor_
 
 ###Psychiatric
+
+![couch](https://f.cloud.github.com/assets/4965487/2066170/4ccccdde-8ceb-11e3-8443-1c276e86ca3f.png)
 
 The Psychiatry Room cures mad patients and helps in the diagnosis of other patients, but needs a Doctor with Psychiatry skills.
 
@@ -69,6 +73,8 @@ Patients diagnosed with psychiatric illnesses must visit the Psychiatry Dept. to
 _The Psychiatry Dept. requires a Psychiatrically-trained Doctor_
 
 ###Ward
+
+![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
 
 Wards are useful for both diagnosis and pre-operative assessment. 
 Patients are kept here for observation by a Nurse during diagnosis. They remain here prior to having a operation. 
@@ -84,12 +90,16 @@ It also requires maintenance_
 
 ###Pharmacy
 
+![pharmacy](https://f.cloud.github.com/assets/4965487/2066071/5d7b4dd2-8cea-11e3-8ba5-6ec9c07e1bbe.png)
+
 The Nurse dispenses drugs here to cure patients
 Patients who have been diagnosed and whose treatment is a drug must visit the Pharmacy to take their medicine. As more and more drug cures are researched and become available, this room gets busier. You might want to build another Pharmacy later.
 
 _This room needs a nurse_
 
 ###Cardiogram
+
+![cardio](https://f.cloud.github.com/assets/4965487/2066083/6dc59300-8cea-11e3-970f-04d195ad7026.png)
 
 A Doctor uses the Cardio Room to diagnose Patients.
 
@@ -100,6 +110,8 @@ It also requires maintenance_
 
 ###Scanner
 
+![scanner](https://f.cloud.github.com/assets/4965487/2066110/bbbe05e2-8cea-11e3-9e8f-d04fba7b5ecf.png)
+
 A Doctor uses the Scanner Room to diagnose Patients.
 
 Patients are accurately diagnosed using the sophisticated Scanner. They then go and see a Doctor in the GP's Office for further treatment.
@@ -108,6 +120,8 @@ _The Scanner requires any Doctor.
 It also requires maintenance_
 
 ###Ultrascan
+
+![ultra_scanner](https://f.cloud.github.com/assets/4965487/2066069/5a79779e-8cea-11e3-83bc-5fb2af7b253f.png)
 
 A Doctor uses the Ultrascan Room to diagnose Patients
 The Ultrascan is virtually the ultimate in diagnostic equipment. It costs a lot but is worth it if you want superb diagnosing in your hospital. 
@@ -126,6 +140,8 @@ It also requires maintenance_
 
 ###X-ray
 
+![xray](https://f.cloud.github.com/assets/4965487/2066068/55e543f2-8cea-11e3-9cd4-bd24239a3821.png)
+
 A Doctor uses the X-ray Room to diagnose Patients.
 
 The X-Ray machine photographs people's insides using special radiation to provide staff with a good idea of what is wrong with them. 
@@ -134,6 +150,8 @@ _The x-ray requires any Doctor.
 It also requires maintenance_
 
 ###Inflation
+
+![inflator](https://f.cloud.github.com/assets/4965487/2066078/672edf10-8cea-11e3-94e6-ee0704fc1407.png)
 
 A Doctor uses the Inflator Room to cure Patients with Bloaty Heads.
 
@@ -144,6 +162,8 @@ It also requires on-going maintenance by a Handyman_
 
 ###DNA Clinic
 
+![dna](https://f.cloud.github.com/assets/4965487/2066084/6ff57f46-8cea-11e3-9339-4ace1c9d634b.png)
+
 A Doctor uses the DNA-Fixer Room to cure patients with Alien DNA.
 
 Patients who have been meddled with by aliens from another world must have their DNA replaced in this room. The DNA Fixer Machine is a very complex piece of equipment and it would be sensible to keep a fire extinguisher in the room with it, just in case.  
@@ -151,6 +171,8 @@ Patients who have been meddled with by aliens from another world must have their
 _It requires a Doctor with Research qualifications to work it_
 
 ###Hair Restoration
+
+![hair_restorer](https://f.cloud.github.com/assets/4965487/2066074/635330da-8cea-11e3-8729-0f5b4c228e0e.png)
 
 A Doctor uses the Hair-Restorer Room to cure Baldness.
 
@@ -161,6 +183,8 @@ It also requires periodic maintenance_
 
 ###Slack Tongue Clinic
 
+![tongue_trimmer](https://f.cloud.github.com/assets/4965487/2066066/52257282-8cea-11e3-8e2d-d9e38cc23ab6.png)
+
 A Doctor uses the Tongue-Slicing Room to cure Slack Tongues.
 
 Patients diagnosed in the GP's Office with Slack Tongue will be sent to this clinic for treatment. The Doctor will use a piece of high-tech machinery to extend the tongue and snip it off, thus returning the patient to normal good health. 
@@ -169,6 +193,8 @@ _The Slack Tongue Clinic requires any Doctor.
 It also needs maintenance every so often_
 
 ###Fracture Clinic
+
+![cast_remover](https://f.cloud.github.com/assets/4965487/2066080/6a37f0a2-8cea-11e3-98f0-9d053018c3fa.png)
 
 A Nurse uses the Fracture Clinic to repair Broken Bones.
 
@@ -190,6 +216,8 @@ _The Training Room requires a Consultant_
 
 ###Electrolysis Clinic
 
+![hair_remover](https://f.cloud.github.com/assets/4965487/2066114/c5fc4910-8cea-11e3-81c5-642476df9cd7.png)
+
 A Doctor uses the Electrolysis room to cure Hairyitis.
 
 Patients with Hairyitis are directed to this room, where a special machine called the Electrolyser yanks out the hairs and seals the pores electrically using a compound not unlike grout.  
@@ -200,6 +228,8 @@ It also needs maintenance by a Handyman_
 ###Jelly Vat
 
 A Doctor uses the Jelly-vat to cure Jellyitis.
+
+![jelly_vat](https://f.cloud.github.com/assets/4965487/2066073/61dc7fc2-8cea-11e3-8d1d-c057955c68de.png)
 
 Patients cursed with the risible illness Jellyitis must wobble their way to the Jelly Clinic, and be placed in the Jelly Vat. This cures them in a way still not fully understood by the medical profession. 
 
@@ -241,16 +271,19 @@ It also needs maintaining by a Handyman_
 ##Corridor Objects 
 
 **Reception desk**
+
 ![reception_desk](https://f.cloud.github.com/assets/4965487/2065985/32c174aa-8ce9-11e3-9e84-bc6a8e1f3dd1.png)
 
 Requires a Receptionist who directs patients to Doctors. You need to place at least one of these near each entrance of your hospital to enable your Receptionist  to process patients and assign them to Diagnosis Rooms. Right-clicking will rotate the desk before placement.
 
 **Bench**
+
 ![bench](https://f.cloud.github.com/assets/4965487/2065988/38f37382-8ce9-11e3-98a0-964398a68f22.png)
 
 Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placement  with the left button.
 
 **Drinks machine** 
+
 ![vending](https://f.cloud.github.com/assets/4965487/2066000/5af6fa1c-8ce9-11e3-845c-1584f35794e0.png)
 
 Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
@@ -261,16 +294,19 @@ So you can sabotage opponents' hospitals (neither are implemented.)
 - the following can also be purchased to go into rooms.
 
 **Fire extinguisher**  VIP's like to see these and they minimise danger from malfunctioning machinery.
+
 ![fire](https://f.cloud.github.com/assets/4965487/2065990/3eff5200-8ce9-11e3-8ec9-052368cb6511.png)
 
 Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning. When placed in corridors, they make the building overall safer. 
 
 **Radiator** keeps your hospital from getting cold.
+
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
 These moderate the temperatures in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned.
 
 **Plant** keeps patients happy and purifies the air.
+
 ![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
 
 These cheer up your patients and purify the air, making it more healthy. Handymen will water the plants automatically, but you can adjust their priorities to make sure the plants stay healthy. 
@@ -280,15 +316,24 @@ These cheer up your patients and purify the air, making it more healthy. Handyme
 ###Staff Room Objects
 
 **Sofa** 
+
+![sofa](https://f.cloud.github.com/assets/4965487/2066047/0b1146f0-8cea-11e3-88d7-d35dd0f483b0.png)
+
 Employees resting in the Staff Room will sit quietly on a sofa unless there's a better way of relaxing.
 
 **Pool table** 
+
+![pool_table](https://f.cloud.github.com/assets/4965487/2066050/102869de-8cea-11e3-9368-2bd9f864851d.png)
+
 Helps your male staff relax, nurses prefer the TV or video game.
 
 **TV** 
 Make sure your staff don't miss their favourite programmes.
 
 **Video Game** 
+
+![video_game](https://f.cloud.github.com/assets/4965487/2066054/1497cda2-8cea-11e3-8a5e-1403a41ec362.png)
+
 Let your staff relax with Hi-Octane playing space invaders.
 
 ###Training Room Objects
@@ -344,11 +389,13 @@ The Control Panel is split into four main sections: Finance, Build/Hire, Busines
 Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
 
 ###The Build Timer
+
 ![build_watch](https://f.cloud.github.com/assets/4965487/2065953/c5d032b4-8ce8-11e3-820b-d6ef661053e6.png)
 
 The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
 
 ###The Advisor
+
 ![adviser](https://f.cloud.github.com/assets/4965487/2065952/c402341e-8ce8-11e3-9042-ecbabed5cf0e.png)
 
 The little chap who lurks in the bottom-right corner of the screen, just above the Control Panel, happens to be very well informed about all aspects of Hospital Management. He’s agreed to keep an eye on you every time you play and give you his good advice for free. Isn’t that nice?
@@ -377,7 +424,7 @@ You can also create a quick save with ![shift_key](https://f.cloud.github.com/as
 
 To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
 
-There is only one quick save slot, so once you create another one the previous one is gone for ever, you can only load your quick save from within an existing game.
+There is only one quick save slot, so once you create another one the previous one is gone forever, you can only load your quick save from within an existing game.
 
 ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_r](https://f.cloud.github.com/assets/4965487/2061208/170fba70-8c47-11e3-9381-e93b92d02d1f.png) if you want to restart the current game from the beginning .
 
