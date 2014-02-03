@@ -520,12 +520,12 @@ Begin building any kind of room by left-clicking this control to make the Build 
 ###Place Corridor Items 
 ![corridor](https://f.cloud.github.com/assets/4965487/2052539/8133468e-8a98-11e3-9519-134a48837c89.png)
 
-Provide important fixtures by left-clicking this control to make the Furnish Corridors Panel appear. See Furnish Corridors in Using Pop-up Panels to learn how this panel works.
+Provide important fixtures by left-clicking this control to make the Furnish Corridors Panel appear. See Furnish Corridors in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ###Edit Rooms/Items
 ![edit_room](https://f.cloud.github.com/assets/4965487/2052553/973d8980-8a98-11e3-9d88-dc707d12d53e.png)
 
-Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in Using Pop-up Panels to learn how this panel works.
+Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the Edit Rooms/Items Panel. This panel is also automatically selected when you choose a room from the Build Rooms Panel. See Edit Rooms/Items in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ###Hire Staff 
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
@@ -747,6 +747,16 @@ How you furnish your Hospital’s corridors is important. The Corridor Furnishin
 Plants, Radiators, and Fire extinguishers can be placed in rooms, as well as corridors. Drink
 Machines, Benches, and Reception Desks can only be placed in corridors. Generally, the more furnishings
 you add to a room, the more important its Staff feel. This makes them a better, happier Staff.
+
+###Edit Rooms/Items Panel
+
+![editing_room](https://f.cloud.github.com/assets/4965487/2068254/9e979fb0-8d07-11e3-97cb-6d95db8394b8.png)
+
+When you left-click the Edit Rooms/Items icon and pass the pointer over an object or room to edit it, the room or item beneath the pointer starts flashing. (using this tool to edit objects is not implemented, right click an object to move or remove it) Left-click again to rebuild it, erase it for extra cash or move it somewhere else. Note that at any time, you can right-click on a Corridor Furnishing to edit it.
+The Edit Rooms/Items Panel also appears when you have selected a specific room type from the Build Rooms Panel. When the pointer is shaped like a trowel, you can layout the blueprint of the room. The blueprint shows the size and location of a room. Select a point where you want one corner of the room to be. Then left-click and drag the mouse until you’re happy with the size of the room. Pressing the green cross button on the Edit Rooms/Items Panel cancels the blueprint and allows you to start again.
+
+Note: Some rooms need more space than others. If the blueprint is red, then you need to increase the size of the room, or move it elsewhere. Valid blueprints appear blue. Once you’ve pressed the green tick to confirm that you are happy with the blueprint you’ve placed, the panel prompts you to place the door. You do this by left-clicking on one of the blueprint’s walls (you’ll see the blueprint’s outline of the door in the wall, as you move your mouse along it). Again, you can cancel a door placement you’re unhappy with by left-clicking on the Cancel button.
+Then you are prompted to place any windows. You place windows in exactly the same way that you place a door. Unlike a door, however, a window is not a requirement of the room. You don’t have to have any windows if you don’t want them.
 
 ##Other
 
