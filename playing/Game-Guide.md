@@ -255,11 +255,15 @@ _The Research Room requires a Doctor with Research qualifications_
 
 ###Toilets
 
+![loo](https://f.cloud.github.com/assets/4965487/2066218/d7ad3eca-8ceb-11e3-83fb-fed611552a3f.png)
+
 Build Toilets to stop Patients making a mess in your hospital!
 
 Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities.  You can build extra stalls and wash-basins if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
 
 ###Decontamination
+
+![deconam](https://f.cloud.github.com/assets/4965487/2066201/b39ab940-8ceb-11e3-93da-6b78995d16f5.png)
 
 A Doctor uses the Decontamination Shower to cure Radioactivity.
 
@@ -358,6 +362,9 @@ Used for training purposes and the Halloween party.
 Your more hygiene-conscious patients may wash their soiled hands in this. If there aren't enough sinks, patients become unhappy.
 
 **Loo** 
+
+![loo](https://f.cloud.github.com/assets/4965487/2066218/d7ad3eca-8ceb-11e3-83fb-fed611552a3f.png)
+
 Do you really need me to tell you what these are used for?!  You should place more than one if you don't want it messy or queues to build up!
 
 ###Room Objects 
@@ -376,6 +383,9 @@ Patients sit here and discuss their illnesses.
 and then there are:
 
 **Beds** 
+
+![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
+
 Really sick people lie around on these.
 
 ##Main Screen Area
