@@ -530,7 +530,7 @@ Approve the blueprint for a new room and alter the layout of objects in rooms or
 ###Hire Staff 
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
 
-Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See Hire Staff in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
+Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See [Hire Staff](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-hire-staff-panel) in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
 ##The Business Screen Buttons
 
@@ -773,7 +773,7 @@ You may purchase additional special furnishings for the room by left-clicking on
 
 ![hire_staff](https://f.cloud.github.com/assets/4965487/2068472/df229f3c-8d0a-11e3-8518-84381ff4548b.png)
 
-Using the Hire Staff Panel, you choose Doctors, Nurses, and other Staff for your Hospital from a selection of candidates who are available for work. If you select a new member of Staff–but change your mind before you’ve placed the individual in your Hospital–you can cancel the hiring process by right-clicking. There are four types of Staff to choose from; [Doctors](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-doctor), [Nurses](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-nurse), [Handymen]](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-handyman), and [Receptionists](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-receptionist).
+Using the Hire Staff Panel, you choose Doctors, Nurses, and other Staff for your Hospital from a selection of candidates who are available for work. If you select a new member of Staff–but change your mind before you’ve placed the individual in your Hospital–you can cancel the hiring process by right-clicking. There are four types of Staff to choose from; [Doctors](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-doctor), [Nurses](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-nurse), [Handymen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-handyman), and [Receptionists](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-receptionist).
 
 **Doctors** are a Hospital’s most valuable members of staff. They are also among the most varied
 in ability. A Doctor is described by three crucial characteristics: Seniority, Ability, and Skills.
