@@ -719,23 +719,34 @@ Furnishing the Training Room with Skeletons and Bookcases helps to reduce this l
 ![corridor_items](https://f.cloud.github.com/assets/4965487/2058549/15da6e6e-8b77-11e3-89b2-3801d98fc572.png)
 
 How you furnish your Hospital’s corridors is important. The Corridor Furnishings you can choose are as follows:
+
 ![reception_desk](https://f.cloud.github.com/assets/4965487/2065985/32c174aa-8ce9-11e3-9e84-bc6a8e1f3dd1.png)
+
 **The Reception Desk** is the most important feature you can build. Without it, no Patients come to your Hospital. Each Reception Desk requires one Receptionist in order to function. When two Reception desks are close enough together, they will deal with the same queue. When Receptionists Desks are placed far enough away from each other, they handle different queues.
+
 ![bench](https://f.cloud.github.com/assets/4965487/2065988/38f37382-8ce9-11e3-98a0-964398a68f22.png)
+
 **Benches** give Patients something comfortable on which to sit. Patients who can’t sit down quickly become fed up. Place benches in areas where Patients need to sit; outside Treatment Rooms, by Reception or in waiting areas you design.
+
 ![vending](https://f.cloud.github.com/assets/4965487/2066000/5af6fa1c-8ce9-11e3-845c-1584f35794e0.png)
+
 **Drinks Machines** quench your Patients’ thirst. Place them where you think they’ll be most effective and you can generate a lot of revenue from them. The more people drink, the more they need to relieve themselves. You will have to design for this contingency...
+
 ![fire](https://f.cloud.github.com/assets/4965487/2065990/3eff5200-8ce9-11e3-8ec9-052368cb6511.png)
+
 **Fire Extinguishers** are looked for by Very Important People - VIPs. VIPs like being safe. If they don’t see a reassuring number of Fire Extinguishers when they visit, their reports to the Ministry won’t be very favourable. Fire Extinguishers also increase safety levels around Hospital equipment, and their presence makes Patients and Staff alike happier.
+
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
+
 **Radiators** spread warmth through your Hospital. When Patients become too cold, they get up and walk out. Staff are also affected by radiators and are happier when they’re working in a pleasantly warm Hospital. The warmer a Hospital is, the thirstier Patients become, so Patients spend more on Drinks Machines. However, should your Hospital become too hot, people become just as fed up as they would if it was too cold.
+
 ![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
+
 **Plants** should help to keep everyone happy. Remember that they need watering. Dead Plants make people unhappy. Plants need Handymen to water them and they’d really like you if you placed them where the Handymen could get to them easily. Thank you.
 
 Plants, Radiators, and Fire extinguishers can be placed in rooms, as well as corridors. Drink
 Machines, Benches, and Reception Desks can only be placed in corridors. Generally, the more furnishings
 you add to a room, the more important its Staff feel. This makes them a better, happier Staff.
-
 
 ##Other
 
