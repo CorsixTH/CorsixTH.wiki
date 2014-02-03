@@ -756,7 +756,18 @@ When you left-click the Edit Rooms/Items icon and pass the pointer over an objec
 The Edit Rooms/Items Panel also appears when you have selected a specific room type from the Build Rooms Panel. When the pointer is shaped like a trowel, you can layout the blueprint of the room. The blueprint shows the size and location of a room. Select a point where you want one corner of the room to be. Then left-click and drag the mouse until you’re happy with the size of the room. Pressing the green cross button on the Edit Rooms/Items Panel cancels the blueprint and allows you to start again.
 
 Note: Some rooms need more space than others. If the blueprint is red, then you need to increase the size of the room, or move it elsewhere. Valid blueprints appear blue. Once you’ve pressed the green tick to confirm that you are happy with the blueprint you’ve placed, the panel prompts you to place the door. You do this by left-clicking on one of the blueprint’s walls (you’ll see the blueprint’s outline of the door in the wall, as you move your mouse along it). Again, you can cancel a door placement you’re unhappy with by left-clicking on the Cancel button.
+
+![editing_room_1](https://f.cloud.github.com/assets/4965487/2068435/3cf25446-8d0a-11e3-8707-ef2309495ebb.png)
+
 Then you are prompted to place any windows. You place windows in exactly the same way that you place a door. Unlike a door, however, a window is not a requirement of the room. You don’t have to have any windows if you don’t want them.
+
+![editing_room_2](https://f.cloud.github.com/assets/4965487/2068436/3f5ed358-8d0a-11e3-8b58-b2e6b358fc19.png)
+
+Once these structural elements have been added to your blueprint, the room is built. All that remains is to furnish it. Each room has its own particular furnishings. It’s up to you to place these items into the room that you have designed. For instance, if you build a Training Room, it comes with a bookcase and an anatomical skeleton. Right-click to rotate an object through ninety degrees while it’s attached to the pointer. Left-click to drop the item in the room.
+
+![editing_room_3](https://f.cloud.github.com/assets/4965487/2068438/45255352-8d0a-11e3-9ba5-e82ee182d27c.png)
+
+You may purchase additional special furnishings for the room by left-clicking on the Till Button. This opens a menu listing the items that belong in this room. You can order additional items, such as anatomical skeletons and bookcases for your Training Room. The better equipped a room is, the better it functions and the happier and more productive the staff who work in it will be.
 
 ##Other
 
