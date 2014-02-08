@@ -828,7 +828,7 @@ Patients prefer to walk as little as possible and are more likely to choose a cl
 Hold down your left mouse button on a Patient to drag it over the Door or green Queue icon, to move the Patient to the front or back of a queue.
 You can also lift a Patient out of a queue to another room of the same type. For example, if you have two GP’s Offices and a crowd is developing outside one of them, bring up the Queue Panel and click on a Patient. You can then move the Patient into the other GP’s Office queue. The Patient then leaves the current queue and joins the queue for the other office. When you click on a Patient in the Queue Panel, the Patient flashes in the Hospital View. (not implemented)
 
-##Patient Redirection Panel
+###Patient Redirection Panel
 
 ![queue_2](https://f.cloud.github.com/assets/4965487/2118175/1b529af8-90f7-11e3-8aee-104f682bcbd7.png)
 
