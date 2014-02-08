@@ -814,6 +814,80 @@ The more Handymen you have, the cleaner and safer your Hospital will be.
 
 **Receptionists** sit at their desks and direct Patients to their first GP’s Office. Without a Receptionist, Patients simply won’t come to your Hospital. The Receptionist’s Ability bar reflects how quickly she directs Patients to the Diagnosis Rooms. Busier Hospitals usually require more than one Receptionist.
 
+###Queue Panel
+
+Managing queues is useful when you see, for example, that someone towards the back of the queue is suffering from a disease that you can cure. The sooner the disease is diagnosed, the sooner you get your cash. When you move your mouse over a door, all the Patients who are in the queue for that room display Queue icons above their heads. 
+
+![queue](https://f.cloud.github.com/assets/4965487/2118154/e369ea8e-90f5-11e3-9898-ebd659c9a6e5.png)
+
+**Visitor Count** displays the total number of Patients that have visited a room.
+**The Max Queue Size** is the recommended queue size for that room. It is set at 6 by default but can be increased or decreased. Patients prefer to walk as little as possible and are more likely to choose a closer room than one that is further away. By limiting the Max Queue Size of rooms, you are helping to prevent bottlenecks. Queues may grow larger than the maximum sizes, but only when all alternative queues have also reached their limit. Experimentation is the key.
+
+Hold down your left mouse button on a Patient to drag it over the Door or green Queue icon, to move the Patient to the front or back of a queue.
+You can also lift a Patient out of a queue to another room of the same type. For example, if you have two GP’s Offices and a crowd is developing outside one of them, bring up the Queue Panel and click on a Patient. You can then move the Patient into the other GP’s Office queue. The Patient then leaves the current queue and joins the queue for the other office. When you click on a Patient in the Queue Panel, the Patient flashes in the Hospital View. (not implemented)
+
+##Patient Redirection Panel
+
+![queue_2](https://f.cloud.github.com/assets/4965487/2118175/1b529af8-90f7-11e3-8aee-104f682bcbd7.png)
+
+This panel is accessed by holding down the right mouse button over a Patient.
+* To select an icon from this panel, click the right mouse button down on the patient and move the pointer over the icon you want. Then click on the icon, it is then selected.
+* Receptionist Queues should be kept as low as possible. Receptionists who are close to each other share the same queue. (not implemented) Receptionists further away deal with their own queues.
+* You can move patients from one Receptionists to another, as you would handle any room queue but you can’t move Patients from a Receptionist queue straight into a room queue. (not implemented)
+The icon in the left sends the Patient back to the Receptionist. This is useful if you have too many Patients in a queue and you don’t have time to move them manually. This way, the Receptionist sorts them out for you.
+The icon in the right discharges Patients and sends them home.
+The three icons below represent the three other Hospitals you’re competing with. By selecting one, you can refer the Patient to one of those Hospitals. This is not a bad thing to do, if you have an epidemic on your hands and you’d like to share it with your opponent. (not implemented)
+
+###Staff Information Panels
+
+![doctors](https://f.cloud.github.com/assets/4965487/2118208/c8530a38-90f9-11e3-88e5-7e8800cd7f1e.png)
+
+There are three of these Information Panels: one for Doctors, one for Nurses and Receptionists, and one for Handymen.
+**Doctors Panel** To access the Doctors Panel, left-click on a Doctor.
+
+![skill_level](https://f.cloud.github.com/assets/4965487/2068605/fc7bd434-8d0c-11e3-883f-d56a22ceea9c.png)
+
+**The Doctor’s seniority bar** indicates whether he is a Junior, a GP, or a Consultant.
+
+![happiness](https://f.cloud.github.com/assets/4965487/2118252/c5d14b74-90fb-11e3-8997-70e19bf83dcf.png)
+
+: How happy the Doctor is can be seen on this panel. An unhappy Doctor may try to resign, in order to receive a pay rise or bonus.
+
+![tiredness](https://f.cloud.github.com/assets/4965487/2118243/8e4c5ee6-90fb-11e3-9a7b-7d7751329738.png)
+
+: You can also see how tired a Doctor is. Exhausted Doctors soon become unhappy. A spell in the Staff Room perks up tired Staff.
+
+: The panel also displays the Doctor’s Ability rating. The higher it is, the better the Doctor is at
+all aspects of his job.
+: Any Skills a Doctor possesses are also displayed, so you can quickly tell if he has Surgeon,
+Psychiatric, or Research Skills. Doctors acquire new Skills in the Training Room.
+: You can also check a Doctor’s salary, and his monthly pay cheque. The higher it is above market
+level, the happier he is.
+If you want to be rid of a particular Doctor, left-click on the Sack icon to fire him. You will be
+asked to confirm this.
+: Left-click the Pick Up Button to close the panel, leaving you holding the Doctor. You can place
+him directly in a room, if he’s needed in one, in a corridor, if his services are not required
+immediately, or in the Staff Room, if he’s exhausted.
+: If you place a Doctor in a room already occupied by another one, the less able Doctor leaves
+and the more capable one takes over.
+4 Note: You can also pick up Doctors and other staff by right-clicking
+on them.
+: The spy window shows the Doctor as he walks around the Hospital. If you left-click on the
+picture then the Hospital zooms there. Holding down the left mouse button and right-clicking
+on the spy window lets you zoom to one Doctor after another, around the Hospital.
+: Left-click on the cancel button to exit the panel.
+: Nurses And Receptionists Panel: The Nurses and Receptionists Information Panel is almost
+identical to the Doctors Information Panel apart from the fact that there are no Skill or
+Seniority details. All the other buttons work in the same way.
+: Handyman Panel: The Handyman Panel is the same as the Nurses’ Panel except for the three
+middle buttons:
+These buttons show how much attention he gives to each of his three main duties (sweeping,
+watering plants, and carrying out repairs). The bar below each picture shows you the degree
+of attention he is devoting to each duty. By left-clicking on a picture button, you change his
+priorities. You increase the amount of attention the Handyman will pay to the duty you click
+on, at the price of the other two duties. Experiment with different settings so you get the
+best out of your Handymen at all times.
+
 ##Other
 
 ###Yearly Appraisal (Trophy Room)
