@@ -941,7 +941,8 @@ As the objects begin to malfunction, they begin to smoke. (not implemented) The 
 
 ![jukebox](https://f.cloud.github.com/assets/4965487/2120892/473940d6-91c9-11e3-945f-55642172e7e2.png)
 
-Our musical score is made up of eight different tunes. You can select tunes you don’t want to hear or select new ones by going to the Jukebox Panel. The Jukebox Panel is available from the Menu Bar (see the [Menu Bar](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)) or by pressing ![letter_j](https://f.cloud.github.com/assets/4965487/2120896/993cd974-91c9-11e3-866f-5009f56e73bf.png). 
+Our musical score is made up of eight different tunes. You can select tunes you don’t want to hear or select new ones by going to the Jukebox Panel. The Jukebox Panel is available from the Menu Bar (see the [Menu Bar](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)) or by pressing ![letter_j](https://f.cloud.github.com/assets/4965487/2120896/993cd974-91c9-11e3-866f-5009f56e73bf.png).
+ 
 Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
 
 ##Other
