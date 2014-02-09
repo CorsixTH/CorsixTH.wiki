@@ -6,6 +6,8 @@ Just to the right you can find various topics that you might find interesting. M
 
 **[[How To compile]]**
 
+**[[Testing-Builds]]**
+
 **[[Frequently Asked Questions]]**
 
 **[[Hotkeys]]**
