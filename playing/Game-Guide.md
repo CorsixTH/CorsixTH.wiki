@@ -903,6 +903,40 @@ Left-click on the cancel button to exit the panel.
 
 These buttons show how much attention he gives to each of his three main duties (sweeping, watering plants  and carrying out repairs). The bar below each picture shows you the degree of attention he is devoting to each duty. By left-clicking on a picture button, you change his priorities. You increase the amount of attention the Handyman will pay to the duty you click on, at the price of the other two duties. Experiment with different settings so you get the best out of your Handymen at all times.
 
+###Zones
+
+![zones](https://f.cloud.github.com/assets/4965487/2120811/eccbb78a-91c5-11e3-8963-7a78fa844318.png)
+
+You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
+
+###Machine Maintenance Panel
+
+![machine](https://f.cloud.github.com/assets/4965487/2068471/db2be5be-8d0a-11e3-8aa5-57ea541891cb.png)
+
+![strength](https://f.cloud.github.com/assets/4965487/2120869/04198d0c-91c8-11e3-9f08-74977d644607.png)
+
+The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. (not implemented) Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter.
+
+You can find out the Strength of a machine by passing the mouse over it and looking at what the Dynamic Info Bar says. Most machines have a Strength of 10 when they are built. This can be increased through research carried out on machine improvements (see [Research](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research-) in Using Business Screens).
+
+**To repair a machine**, left-click the mouse button on it. The Machine Maintenance Panel appears. By right-clicking on the machine’s name in the Machine Maintenance Panel, you can cycle through all the machines in your Hospital. Machines that have had Handymen called to attend to them will have brackets around their names.
+
+![usage](https://f.cloud.github.com/assets/4965487/2120870/0533ac72-91c8-11e3-8d0a-859c44c5f11a.png)
+
+**Used Count** This indicates how many times the machine has been used since it was first built. The more it has been used, the more worn out it is. Earthquakes also increase the Used Count (see Earthquake! below). Once a machine’s Used Count exceeds its Strength, continued usage will lead to malfunction and you’ll need a Handyman to put things right. The bar also indicates exactly how worn out a machine is.
+
+Continual use leads to deterioration. This bar shows you that process, falling from right to left.
+
+As the objects begin to malfunction, they begin to smoke. (not implemented) The longer this continues, the more likely it is that the machine will explode. When a machine explodes, it kills all occupants of the room and renders the room useless. You will not be able to edit or delete the room once it has been destroyed.
+
+![repair](https://f.cloud.github.com/assets/4965487/2120871/06a219e0-91c8-11e3-9610-a81372ad8bc5.png)
+
+**Repair Machine** This calls a Handyman to repair the machine. When a Handyman repairs a machine, the Used Count in the Dynamic-Info bar returns to zero, but the machine’s strength sometimes decreases by one, which means it will wear out more quickly next time. This is especially likely to happen if the Used Count is high when the machine is repaired.
+
+![replace](https://f.cloud.github.com/assets/4965487/2120872/07c8122a-91c8-11e3-823f-942dcfef426d.png)
+
+**Improve Machine** This replaces the machine with a spanking new one, at a cost. The machine’s strength is returned to its original state. If you have researched improvements, the machine may have a higher strength than before so you won’t have to repair it as often.
+
 ##Other
 
 ###Yearly Appraisal (Trophy Room)
