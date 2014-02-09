@@ -923,7 +923,7 @@ You can find out the Strength of a machine by passing the mouse over it and look
 
 ![usage](https://f.cloud.github.com/assets/4965487/2120870/0533ac72-91c8-11e3-8d0a-859c44c5f11a.png)
 
-**Used Count** This indicates how many times the machine has been used since it was first built. The more it has been used, the more worn out it is. Earthquakes also increase the Used Count (see Earthquake! below). Once a machine’s Used Count exceeds its Strength, continued usage will lead to malfunction and you’ll need a Handyman to put things right. The bar also indicates exactly how worn out a machine is.
+**Used Count** This indicates how many times the machine has been used since it was first built. The more it has been used, the more worn out it is. Earthquakes also increase the Used Count (see [Earthquake](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-earthquake) below). Once a machine’s Used Count exceeds its Strength, continued usage will lead to malfunction and you’ll need a Handyman to put things right. The bar also indicates exactly how worn out a machine is.
 
 Continual use leads to deterioration. This bar shows you that process, falling from right to left.
 
@@ -936,6 +936,13 @@ As the objects begin to malfunction, they begin to smoke. (not implemented) The 
 ![replace](https://f.cloud.github.com/assets/4965487/2120872/07c8122a-91c8-11e3-823f-942dcfef426d.png)
 
 **Improve Machine** This replaces the machine with a spanking new one, at a cost. The machine’s strength is returned to its original state. If you have researched improvements, the machine may have a higher strength than before so you won’t have to repair it as often.
+
+###Jukebox Panel
+
+![jukebox](https://f.cloud.github.com/assets/4965487/2120892/473940d6-91c9-11e3-945f-55642172e7e2.png)
+
+Our musical score is made up of eight different tunes. You can select tunes you don’t want to hear or select new ones by going to the Jukebox Panel. The Jukebox Panel is available from the Menu Bar (see the [Menu Bar](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)) or by pressing ![letter_j](https://f.cloud.github.com/assets/4965487/2120896/993cd974-91c9-11e3-866f-5009f56e73bf.png). 
+Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
 
 ##Other
 
