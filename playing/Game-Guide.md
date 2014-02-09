@@ -1022,7 +1022,8 @@ If you have a lot of radiators and not many Handymen, there’s a risk that all 
 
 The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore.
 
-###Rats (not implemented)
+###Rats 
+not implemented)
 
 The appearance of rats in your Hospital is a by-product of litter and other filth. Rats get in through holes in the skirting boards. If you see a rat, point your cursor over it and shoot! Splat one rat! Just make sure a Handyman cleans it up.
 
