@@ -923,7 +923,7 @@ You can find out the Strength of a machine by passing the mouse over it and look
 
 ![usage](https://f.cloud.github.com/assets/4965487/2120870/0533ac72-91c8-11e3-8d0a-859c44c5f11a.png)
 
-**Used Count** This indicates how many times the machine has been used since it was first built. The more it has been used, the more worn out it is. Earthquakes also increase the Used Count (see [Earthquake](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-earthquake) below). Once a machine’s Used Count exceeds its Strength, continued usage will lead to malfunction and you’ll need a Handyman to put things right. The bar also indicates exactly how worn out a machine is.
+**Used Count** This indicates how many times the machine has been used since it was first built. The more it has been used, the more worn out it is. Earthquakes also increase the Used Count (see [Earthquake!](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-earthquake) below). Once a machine’s Used Count exceeds its Strength, continued usage will lead to malfunction and you’ll need a Handyman to put things right. The bar also indicates exactly how worn out a machine is.
 
 Continual use leads to deterioration. This bar shows you that process, falling from right to left.
 
