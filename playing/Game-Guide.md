@@ -22,7 +22,7 @@ The next button on that first menu is for custom games, these are maps you have 
 
 ![freebuild mode](https://f.cloud.github.com/assets/4965487/2129827/dfff057c-928b-11e3-82a1-42d31bdfdefd.png)
 
-On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lost.  This is nice if you want to practise your building skills or test out your own map creations.
+On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lose.  This is nice if you want to practice your building skills or test out your own map creations.
 
 Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
