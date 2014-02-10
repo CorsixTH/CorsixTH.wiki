@@ -34,7 +34,7 @@ There are also two further menus that can be accessed from the Settings Menu, th
 
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
-Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was release in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these.
+Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these.
 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
