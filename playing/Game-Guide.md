@@ -939,11 +939,11 @@ Left-click on the cancel button to exit the panel.
 
 **Nurses And Receptionists Panel** The Nurses and Receptionists Information Panel is almost identical to the Doctors Information Panel apart from the fact that there are no Skill or Seniority details. All the other buttons work in the same way.
 
-![handyman](https://f.cloud.github.com/assets/4965487/2118288/31e236a6-90fd-11e3-9d27-a96e645ce3ca.png)
+![handyman](https://f.cloud.github.com/assets/4965487/2129245/b9bb7c76-9284-11e3-9df6-a8b4cffe1acc.png)
 
 **Handyman Panel** The Handyman Panel is the same as the Nurses’ Panel except for the three middle buttons.
 
-![handyman](https://f.cloud.github.com/assets/4965487/2129245/b9bb7c76-9284-11e3-9df6-a8b4cffe1acc.png)
+![handyman_2](https://f.cloud.github.com/assets/4965487/2130128/a541dc1c-928f-11e3-813f-3c8d41f383e9.png)
 
 These buttons show how much attention he gives to each of his three main duties (sweeping, watering plants  and carrying out repairs). The bar below each picture shows you the degree of attention he is devoting to each duty. By left-clicking on a picture button, you change his priorities. You increase the amount of attention the Handyman will pay to the duty you click on, at the price of the other two duties. Experiment with different settings so you get the best out of your Handymen at all times.
 
