@@ -899,7 +899,7 @@ Left-click on the cancel button to exit the panel.
 
 **Handyman Panel** The Handyman Panel is the same as the Nurses’ Panel except for the three middle buttons.
 
-![handyman_2](https://f.cloud.github.com/assets/4965487/2118285/2c6089a8-90fd-11e3-82b8-225b2d603824.png)
+![handyman](https://f.cloud.github.com/assets/4965487/2129245/b9bb7c76-9284-11e3-9df6-a8b4cffe1acc.png)
 
 These buttons show how much attention he gives to each of his three main duties (sweeping, watering plants  and carrying out repairs). The bar below each picture shows you the degree of attention he is devoting to each duty. By left-clicking on a picture button, you change his priorities. You increase the amount of attention the Handyman will pay to the duty you click on, at the price of the other two duties. Experiment with different settings so you get the best out of your Handymen at all times.
 
