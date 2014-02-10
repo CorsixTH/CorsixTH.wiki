@@ -1,5 +1,28 @@
 If you have not played in a while or never played this game before, then you may have forgotten how things work or wonder what all the rooms are for and what do the other objects do etc. 
 
+
+[The Staff] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)
+
+[The Rooms](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-rooms)
+
+[Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-corridor-objects)
+
+[Main Screen Area](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-main-screen-area)
+
+[Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel)
+
+[Build/Hire Controls](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-buildhire-controls)
+
+[The Business Screen Buttons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-business-screen-buttons)
+
+[Using pop up panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels)
+
+[Other](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-other)
+
+[Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
+
+##Opening screen
+
 ![opening screen menu](https://f.cloud.github.com/assets/4965487/2129820/d111d6fc-928b-11e3-90ef-7e70e62d8081.png)
 
 We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
@@ -39,26 +62,6 @@ Folder Locations can be changed from the default to wherever you want, although 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
 Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does.
-
-[The Staff] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)
-
-[The Rooms](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-rooms)
-
-[Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-corridor-objects)
-
-[Main Screen Area](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-main-screen-area)
-
-[Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel)
-
-[Build/Hire Controls](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-buildhire-controls)
-
-[The Business Screen Buttons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-business-screen-buttons)
-
-[Using pop up panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels)
-
-[Other](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-other)
-
-[Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
 
 ##The Staff
 
