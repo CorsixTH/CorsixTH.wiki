@@ -1,5 +1,6 @@
 If you have not played in a while or never played this game before, then you may have forgotten how things work or wonder what all the rooms are for and what do the other objects do etc. 
 
+[Opening Screen] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-opening-screen)
 
 [The Staff] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)
 
