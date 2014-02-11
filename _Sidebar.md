@@ -1,2 +1,0 @@
-**Main topics**
-    [[Getting Started]]
