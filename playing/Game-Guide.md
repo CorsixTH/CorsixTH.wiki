@@ -953,6 +953,53 @@ These buttons show how much attention he gives to each of his three main duties 
 
 You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
 
+###Patient Information Panel
+
+![patient_menu](https://f.cloud.github.com/assets/4965487/2141274/6aaf89fa-9357-11e3-985c-96130618ac78.png)
+
+You can see any Patient’s Information Panel by left-clicking on a Patient. From here you can obtain detailed information about the Patient’s state of health and manipulate the individual Patient if you want.
+
+![patient_graph](https://f.cloud.github.com/assets/4965487/2141278/6ffabee8-9357-11e3-8479-f67d2f46fe52.png)
+
+**Health Chart** This is a graphic representation of a Patient’s health since entering Hospital.
+If health continues to deteriorate, the Patient will die. (graph not implemented) Left-click the graph to bring up a Patient History which lists the rooms this Patient has visited.
+
+![skull](https://f.cloud.github.com/assets/4965487/2141336/0feba066-9358-11e3-955f-ece3fee71f20.png)
+
+If a Patient is close to death, a warning Skull icon appears above the Patient’s head.
+
+![patient_happiness](https://f.cloud.github.com/assets/4965487/2141280/7809423a-9357-11e3-821e-923ba27ffb04.png)
+
+**Happiness** This bar indicates how happy the Patient is. If it’s too low, the Patient will become fed up and leave.
+
+![thirst](https://f.cloud.github.com/assets/4965487/2141282/7b24b076-9357-11e3-8e12-966c2afb9bf5.png)
+
+**Thirst Level** This illustrates how thirsty the Patient is. If the thirst level falls too low, the Patient buys a drink.
+
+![warmth](https://f.cloud.github.com/assets/4965487/2141281/7958af40-9357-11e3-9362-b7e2f5aaa4ca.png)
+
+**Warmth** Patients can become either uncomfortably hot or freezing cold, depending on the number of radiators and the condition they’re in. Either extreme is bad for a Patient, who will become fed up and leave, unless the temperature returns to normal.
+
+![patient_view_window](https://f.cloud.github.com/assets/4965487/2141289/87718520-9357-11e3-83b3-c964d7cfa142.png)
+
+**Spy Window** Watch over the Patient in your Hospital. If you right-click on the window, you can scroll through all the Patients, one after another. If you hold down the left mouse button and right-click, you can zoom the Hospital View to each Patient in turn.
+
+![patient_queue](https://f.cloud.github.com/assets/4965487/2141290/8b1faf80-9357-11e3-9a66-1b78078ff296.png)
+
+**Queue Button** This opens the [Queue Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-queue-panel) for whichever room the Patient is waiting for.
+
+![guess_cure](https://f.cloud.github.com/assets/4965487/2141284/8000582a-9357-11e3-9a56-1f994a97ba5c.png)
+
+**Go For Cure** This sends the Patient straight for a cure. The stage of diagnosis that has been reached determines the Patient’s percentage chance of being cured. This button proves useful when a Patient is going to die soon and you decide to gamble your reputation on whether or not you can cure them–and earn more money.
+
+![casebook](https://f.cloud.github.com/assets/4965487/2141285/816c5d30-9357-11e3-8ea5-c271b79c569c.png)
+
+**Casebook** This option is available when a Patient has been diagnosed. Left-clicking on it takes you to the Drug Casebook (see [Using Business Screens[(https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook-)).
+
+![send_home](https://f.cloud.github.com/assets/4965487/2141287/85b8f416-9357-11e3-9887-5b6dcde648ba.png)
+
+**Discharge Patient** This button commands the Patient to leave the Hospital. This would be the best advice you could give to a Patient who’s come to your Hospital with a condition you cannot treat.
+
 ###Machine Maintenance Panel
 
 ![machine](https://f.cloud.github.com/assets/4965487/2068471/db2be5be-8d0a-11e3-8aa5-57ea541891cb.png)
