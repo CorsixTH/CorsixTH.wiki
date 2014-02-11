@@ -994,7 +994,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patientâ€
 
 ![casebook](https://f.cloud.github.com/assets/4965487/2141285/816c5d30-9357-11e3-8ea5-c271b79c569c.png)
 
-**Casebook** This option is available when a Patient has been diagnosed. Left-clicking on it takes you to the Drug Casebook (see [Using Business Screens[(https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook-)).
+**Casebook** This option is available when a Patient has been diagnosed. Left-clicking on it takes you to the Drug Casebook (see [Using Business Screens](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook-)).
 
 ![send_home](https://f.cloud.github.com/assets/4965487/2141287/85b8f416-9357-11e3-9887-5b6dcde648ba.png)
 
