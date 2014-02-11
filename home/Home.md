@@ -1,10 +1,12 @@
 Welcome to the CorsixTH wiki!
 
-Just to the right you can find various topics that you might find interesting. Maybe you are looking for
+Here are some quick links to get you started. The full list can be found on the right hand side of the page.
 
 **[[Getting Started]]**
 
 **[[How To compile]]**
+
+**[[Game Guide]]**
 
 **[[Testing-Builds]]**
 
