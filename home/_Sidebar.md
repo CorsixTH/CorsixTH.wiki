@@ -12,6 +12,7 @@
 -   [[Map Editor]]
 - [[IRC (Chat)]]
 - [[Theme Hospital Multiplayer]]
+
 **DEVELOPER TOPICS**
 - [[How to Compile]]
 - [[Coding Conventions]]
@@ -39,6 +40,7 @@
 - [[Version Numbers]]
 - [[How to Create Windows installer]]
 - [[How to Create Debian Package]]
+
 **RELEASES**
 - [[CorsixTH 0.21 - 2013-05-05|CorsixTH 0.21]]
 - [[CorsixTH 0.20 - 2013-03-24|CorsixTH 0.20]]
@@ -53,8 +55,10 @@
 - [[About Beta 3 - 2010-06-24|About Beta3]]
 - [[About Beta 2 - 2010-03-24|About Beta2]]
 - [[About Beta 1 - 2009-12-24|About Beta1]]
+
 **PLANNED RELEASES**
 - [[Planning Future Versions]]
+
 **PLANNING HISTORY**
 - [[Planning Version 0.30]]
 - [[Planning Hotfix Version 0.21]]
