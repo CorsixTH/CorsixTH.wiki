@@ -509,6 +509,8 @@ Hidden, until you move the pointer to the top edge of the screen, is the Menu Ba
 File | Options | Charts
 -----|---------|--------
 ![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) | ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
+From the File Menu, you load, save or quit | From the Options Menu, you can change sound settings and volume, toggle the Announcer’s
+Voice on or off, alter the speed of the game, choose the music from the Jukebox Panel, change the clock format, change heating colour scheme and opt to always pay wage requests. | From the Charts Menu, you can access the Business Screens and re-read the Briefing for the current level.
 
 You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
 
