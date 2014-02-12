@@ -1076,7 +1076,7 @@ diagnosed or who has been successfully diagnosed with an illness your Hospital c
 
 **Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to their outrageous salary demands or sack them for their impudence. If you ignore them, they’ll just leave! 
 
-Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu you can opt to always pay their demands instead WAGE REQUESTS).
+Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu you can opt to always pay their demands instead (WAGE REQUESTS).
 
 ![s49](https://f.cloud.github.com/assets/4965487/2141708/4e45c842-935c-11e3-98b4-e8be490bb851.png)
 
