@@ -1055,8 +1055,36 @@ Some cures take longer than others so make sure you haven’t overestimated your
 Epidemics are revealed when a Patient is diagnosed with a contagious disease. All other Patients the contagious Patient has been in contact with will also be infected. You have a choice:
 
 **Declare An Epidemic** If you declare an Epidemic then treatment of this disease proceeds as normal. Your Patients are automatically vaccinated, halting the spread of the disease. You are fined and your Reputation suffers.
+
 **Attempt A Cover-Up** A Cover-Up is a race against time. All infected Patients are denoted by a flashing Bug icon above their heads. The Epidemic Watch then starts counting down the time before a suspicious Health Inspector is due to call round. When he arrives at the Reception, he begins looking for infected patients. Each one he finds costs you a fine and a loss of Reputation.  To stop the disease spreading, left-click on the Epidemic Watch to mark Patients with Bug icons above their heads for vaccination. Any spare Nurses then charge through your Hospital, attempting to reach and vaccinate each marked infected Patient. The Patient who
 should be vaccinated next is indicated by an arrow above his or her head. Vaccination prevents Patients spreading the disease further but they still have to be cured. Beating the battle against an Epidemic before the clock count down earns you financial compensation and a Reputation boost.
+
+**Miscellaneous**
+
+Several of other, less important Pop Up icons appear from time to time.
+
+![s53](https://f.cloud.github.com/assets/4965487/2141710/4e48f90e-935c-11e3-906d-6bdce878de0e.png)
+
+**New Disease** Your GPs have diagnosed a Patient with a disease new to this level. You will find yourself rediscovering the same disease on different levels of the game. Each Hospital you run has to discover each disease for itself.
+
+![s51](https://f.cloud.github.com/assets/4965487/2141709/4e4808dc-935c-11e3-9fa3-50ca5f99c81c.png)
+
+**Decision** You have to make a decision about what to do with a Patient who has not been successfully
+diagnosed or who has been successfully diagnosed with an illness your Hospital cannot treat. Good luck.
+
+![s47](https://f.cloud.github.com/assets/4965487/2141711/4e4ad9e0-935c-11e3-8146-efa23f508f04.png)
+
+**Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to their outrageous salary demands or sack them for their impudence. If you ignore them, they’ll just leave! 
+
+Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu you can opt to always pay their demands instead WAGE REQUESTS).
+
+![s49](https://f.cloud.github.com/assets/4965487/2141708/4e45c842-935c-11e3-98b4-e8be490bb851.png)
+
+**VIP** When this icon appears, it means a VIP wants to pay your Hospital a visit. You can either grant his desire or make excuses. VIPs are actually quite important to your Hospital. If they like it, you receive a cash bonus and a reputation boost. If they don’t, your reputation can take a sudden turn for the worse. Refusing visits is an easy dodge-but do it too often and the VIP will make a surprise visit anyway. (not implemented surprise visits)
+
+ ![s55](https://f.cloud.github.com/assets/4965487/2141706/4e3bf60a-935c-11e3-8e20-c4437bccc093.png)
+
+**Fax Message** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.
 
 ##Other
 
