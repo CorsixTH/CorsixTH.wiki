@@ -18,6 +18,8 @@ If you have not played in a while or never played this game before, then you may
 
 [Using pop up panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels)
 
+[Pop up Icons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-pop-up-icons)
+
 [Other](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-other)
 
 [Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
