@@ -1061,9 +1061,7 @@ Epidemics are revealed when a Patient is diagnosed with a contagious disease. Al
 **Attempt A Cover-Up** A Cover-Up is a race against time. All infected Patients are denoted by a flashing Bug icon above their heads. The Epidemic Watch then starts counting down the time before a suspicious Health Inspector is due to call round. When he arrives at the Reception, he begins looking for infected patients. Each one he finds costs you a fine and a loss of Reputation.  To stop the disease spreading, left-click on the Epidemic Watch to mark Patients with Bug icons above their heads for vaccination. Any spare Nurses then charge through your Hospital, attempting to reach and vaccinate each marked infected Patient. The Patient who
 should be vaccinated next is indicated by an arrow above his or her head. Vaccination prevents Patients spreading the disease further but they still have to be cured. Beating the battle against an Epidemic before the clock count down earns you financial compensation and a Reputation boost.
 
-**Miscellaneous**
-
-Several of other, less important Pop Up icons appear from time to time.
+**Miscellaneous** Several of other, less important Pop Up icons appear from time to time.
 
 ![s53](https://f.cloud.github.com/assets/4965487/2141710/4e48f90e-935c-11e3-906d-6bdce878de0e.png)
 
