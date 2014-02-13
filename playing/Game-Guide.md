@@ -1182,3 +1182,48 @@ The Status Screen shows you, in terms of percentage, how close you are to meetin
 At the end of each quarter (three months), you are judged on how you have performed. If you have satisfied all the objectives, you may proceed to the next Hospital or remain where you are. Remaining where you are lets you build up your score and money. However, you must proceed through all the levels to complete the game. As well as having to meet all the criteria for winning, you must avoid meeting any of the losing criteria that were also outlined in the Briefing.
 
 If you meet the lose criteria, scandal strikes your Hospital and the game ends. 
+
+##Keyboard Commands
+
+**Key** | **Action** 
+-----------|---------
+![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png) | Bank Manager 
+![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png) | Statement Screen 
+![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png) | Staff Screen 
+![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png) | Town Map 
+![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) | Casebook 
+![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png) | Research Screen (Research Room must be in hospital to view screen) 
+![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png) | Status Screen 
+![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png) | Charts / Graph Screen 
+![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png) | Policy Screen 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![f10_key](https://f.cloud.github.com/assets/4965487/2164067/ff6ea644-94e6-11e3-8019-7a0a78e28606.png) | Reloads the game 
+![computer_key_arrow_left](https://f.cloud.github.com/assets/4965487/2164367/1a6d649a-94eb-11e3-9b1e-3b94cba49853.png)  ![computer_key_arrow_right](https://f.cloud.github.com/assets/4965487/2164368/1a6f580e-94eb-11e3-990e-71905c9d7279.png)  ![computer_key_arrow_up] (https://f.cloud.github.com/assets/4965487/2164369/1a7175b2-94eb-11e3-9e6c-a6c7a4faa862.png)  ![computer_key_arrow_down](https://f.cloud.github.com/assets/4965487/2164365/1a6aa0ac-94eb-11e3-871b-e31058d512d1.png) | Scroll screen 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![computer_key_arrow_left](https://f.cloud.github.com/assets/4965487/2164367/1a6d649a-94eb-11e3-9b1e-3b94cba49853.png)  ![computer_key_arrow_right](https://f.cloud.github.com/assets/4965487/2164368/1a6f580e-94eb-11e3-990e-71905c9d7279.png)  ![computer_key_arrow_up] (https://f.cloud.github.com/assets/4965487/2164369/1a7175b2-94eb-11e3-9e6c-a6c7a4faa862.png)  ![computer_key_arrow_down](https://f.cloud.github.com/assets/4965487/2164365/1a6aa0ac-94eb-11e3-871b-e31058d512d1.png)| Scroll screen faster
+![computer_key_plus](https://f.cloud.github.com/assets/4965487/2164366/1a6ca938-94eb-11e3-975c-0fbf5c0e928e.png) / ![computer_key_minus](https://f.cloud.github.com/assets/4965487/2164370/1a75b5d2-94eb-11e3-85cb-66837bef32a4.png) | Zoom in / out (DirectX only) 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) ![computer_key_plus](https://f.cloud.github.com/assets/4965487/2164366/1a6ca938-94eb-11e3-975c-0fbf5c0e928e.png) \ ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) ![computer_key_minus](https://f.cloud.github.com/assets/4965487/2164370/1a75b5d2-94eb-11e3-85cb-66837bef32a4.png) | Zoom in / out 5x (DirectX and SDL2) 
+![computer_key_num_row_1](https://f.cloud.github.com/assets/4965487/2164371/1a885f7a-94eb-11e3-87f3-486411ec418d.png) | Set game speed to "slowest" 
+![computer_key_num_row_2](https://f.cloud.github.com/assets/4965487/2164372/1a8a0a5a-94eb-11e3-808f-b114d37515f2.png) | Set game speed to "slower" 
+![computer_key_num_row_3](https://f.cloud.github.com/assets/4965487/2164374/1a8c8b9a-94eb-11e3-9b58-828057279ed5.png) | Set game speed to "normal" 
+![computer_key_num_row_4](https://f.cloud.github.com/assets/4965487/2164373/1a8c4b9e-94eb-11e3-87ea-29774065b4fd.png) | Set game speed to "max speed" 
+![computer_key_num_row_5](https://f.cloud.github.com/assets/4965487/2164375/1a924300-94eb-11e3-8ab0-4bd661283dff.png) | Set game speed to "and then some more" 
+![letter_z](https://f.cloud.github.com/assets/4965487/2164010/8f8ee79e-94e6-11e3-89f5-0c84819fc216.png) | Speeds game to "and then some more" whilst being held down, returning to previous speed on release
+![letter_p](https://f.cloud.github.com/assets/4965487/2164000/8f724fc6-94e6-11e3-8441-c101eb4c0ae2.png) | Pause / Un-pause game 
+![letter_c](https://f.cloud.github.com/assets/4965487/2164013/8f9ffaac-94e6-11e3-964c-3f6213152fd3.png) | Open the Drug Casebook 
+![letter_t](https://f.cloud.github.com/assets/4965487/2164005/8f78892c-94e6-11e3-9f21-d8d073f33f74.png) | Open the Town Map 
+![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Open first fax message (if any are waiting) 
+![letter_x](https://f.cloud.github.com/assets/4965487/2164008/8f8b97f6-94e6-11e3-81bd-402a146619a7.png) | Make walls transparent whilst being held down, returning to solid walls on release
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Open the save game dialog 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_l](https://f.cloud.github.com/assets/4965487/2164022/8fbc144e-94e6-11e3-94a3-2460ea40a4ca.png) | Open the load game dialog 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_r](https://f.cloud.github.com/assets/4965487/2164003/8f76e540-94e6-11e3-93b3-ff345cc78ae0.png) | Re-starts Current Game From the Beginning
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_q](https://f.cloud.github.com/assets/4965487/2164002/8f76876c-94e6-11e3-82cc-d17115c33ce8.png) | Quit from the game back to the main menu
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Quick Save Current Game
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_l](https://f.cloud.github.com/assets/4965487/2164022/8fbc144e-94e6-11e3-94a3-2460ea40a4ca.png) | Load Last Quick Save
+![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | Toggle the announcements 
+![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Toggle the sound effects 
+![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Toggle the music 
+![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Takes a screenshot  
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | Toggle adviser 
+![esc_key](https://f.cloud.github.com/assets/4965487/2164343/bd19365c-94ea-11e3-90f3-9a9be1aec440.png) | Close the topmost window (if any are open) 
+![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png) | Toggle full screen 
+![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + Drag Window | Restricts window movement to set increments  
+![space_key_l](https://f.cloud.github.com/assets/4965487/2164659/bafc0aa8-94ee-11e3-9852-13b728bb0d42.png) or ![esc_key](https://f.cloud.github.com/assets/4965487/2164343/bd19365c-94ea-11e3-90f3-9a9be1aec440.png) | Skip in-game movies
