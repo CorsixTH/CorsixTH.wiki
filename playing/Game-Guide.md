@@ -585,7 +585,8 @@ Employ your Hospital’s Staff by left-clicking this control to bring up the Hir
 
 The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
 
-###Staff management ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or**  ![staff](https://f.cloud.github.com/assets/4965487/2238594/d1db9842-9bf6-11e3-869c-d1d716a3b12b.png)
+###Staff management 
+![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or**  ![staff](https://f.cloud.github.com/assets/4965487/2238594/d1db9842-9bf6-11e3-869c-d1d716a3b12b.png)
 
 ![staff_list](https://f.cloud.github.com/assets/4965487/2054294/fc1d975e-8ab2-11e3-95e5-dabc0dde6bde.png)
 
@@ -594,7 +595,8 @@ You can use the cursor keys to move from section to section of the Staff Informa
 
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
 
-###Town map ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
+###Town map 
+![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
 
 ![town_map](https://f.cloud.github.com/assets/4965487/2054297/0669ce80-8ab3-11e3-94f9-d1e6accf9580.png)
 
@@ -612,7 +614,8 @@ In the bottom left of the screen, you are able to see your current bank balance,
 
 You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
-###Drug casebook ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
+###Drug casebook 
+![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
 
 ![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
 
@@ -626,7 +629,8 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
 
-###Research ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
+###Research 
+![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
 
 ![research](https://f.cloud.github.com/assets/4965487/2054293/f7605a3a-8ab2-11e3-8fca-d8173b930c1c.png)
 
@@ -646,7 +650,8 @@ The five areas of Research are as follows:
 
 * **Specialization**: This concentrates a percentage of your research on a specific cure that you are able to select in the Casebook screen.
 
-###Status ![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** ![status](https://f.cloud.github.com/assets/4965487/2238605/0e36d23e-9bf7-11e3-846b-b66b625239f8.png) 
+###Status 
+![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** ![status](https://f.cloud.github.com/assets/4965487/2238605/0e36d23e-9bf7-11e3-846b-b66b625239f8.png) 
 (the pie chart and other players are not implemented)
 
 ![status](https://f.cloud.github.com/assets/4965487/2054296/02193de8-8ab3-11e3-9e67-6d96b0d56f8b.png)
@@ -661,7 +666,8 @@ In the top right corner are the names of the Administrators of the four competin
 
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
-###Charts ![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** ![graphs](https://f.cloud.github.com/assets/4965487/2238604/0942d502-9bf7-11e3-9c3a-36c36966df42.png)
+###Charts 
+![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** ![graphs](https://f.cloud.github.com/assets/4965487/2238604/0942d502-9bf7-11e3-9c3a-36c36966df42.png)
 
 ![graphs](https://f.cloud.github.com/assets/4965487/2054290/f12ab1ce-8ab2-11e3-95e1-6a4f7c061b37.png)
 
@@ -678,7 +684,8 @@ This screen displays your statistics in chart form:
 
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
-###Policy ![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** ![policy](https://f.cloud.github.com/assets/4965487/2238606/0fb4ddc2-9bf7-11e3-9304-f3a4c53a86c2.png)
+###Policy 
+![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** ![policy](https://f.cloud.github.com/assets/4965487/2238606/0fb4ddc2-9bf7-11e3-9304-f3a4c53a86c2.png)
 
 ![policy](https://f.cloud.github.com/assets/4965487/2054291/f4884caa-8ab2-11e3-8f27-49a31e976d14.png)
 
@@ -696,7 +703,8 @@ The Staff Leave Rooms Button toggles whether you want your Staff to attend rooms
 
 This option is best for later levels, when you can afford at least one Doctor for each room. If Staff Leave Rooms is set to Yes, the Staff will leave their rooms if required elsewhere. This setting means that you may employ fewer Staff in your Hospital but it can lead to long queues and inefficiency, if Staff are forever rotating between rooms.
 
-## At The Bank ![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)  **or** ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png)
+## At The Bank 
+![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)  **or** ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png)
 
 ![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png)
 
@@ -710,7 +718,8 @@ The Insurance Buttons on the right of the screen show you how your Patients’ I
 
 The Inflation Rate affects how much you charge for treatment (not implemented) and the Interest Rate governs how much your Interest Payments cost you.
 
-###Statement ![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png)  **or** left click ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png) 
+###Statement 
+![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png)  **or** left click ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png) 
 
 ![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) 
 
