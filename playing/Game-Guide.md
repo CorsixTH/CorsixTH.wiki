@@ -96,6 +96,16 @@ In bigger hospitals they can be run off their feet, so make sure you employ enou
 
 She works tirelessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
 
+###Others
+
+![vip](https://f.cloud.github.com/assets/4965487/2067099/322e8bdc-8cf7-11e3-962b-6e01ad0b2d46.png)
+
+Apart from all the patients that will visit your hospital, from time to time you will get important visitor, these are VIP's that will walk around your hospital and check to see how well things are being run.
+
+![reaper](https://f.cloud.github.com/assets/4965487/2067108/3edeb21c-8cf7-11e3-8d6c-63fbf67e0f59.png)
+
+You might also see the Grim Reaper wandering the corridors, this will happen if you get a treatment wrong, have wrongly guessed the cure or your drugs just weren't up to the job.  You won't want to see him often, as this means you are making a mess of things and will soon be getting the push.  Not all dead patients are dispatched this way, the good ones get a better send off!
+
 ##The Rooms
 
 ###GP's Office
