@@ -1217,6 +1217,40 @@ At the end of each quarter (three months), you are judged on how you have perfor
 
 If you meet the lose criteria, scandal strikes your Hospital and the game ends. 
 
+###Staff and Patient Mood Icons
+
+|**Staff** |    |  |
+----|----|-----------
+![hot](https://f.cloud.github.com/assets/4965487/2238845/0c725bf4-9c05-11e3-9f35-85b314b58104.png)|Hot |Staff are overheating. You might have too many radiators, or the boiler thermostat might be malfunctioning. In this case, you can do nothing until it’s automatically fixed.
+![cold](https://f.cloud.github.com/assets/4965487/2238847/17447bca-9c05-11e3-988f-284c66fe1cf8.png)|Cold | Either Staff require more radiators to warm them up or the boiler is on the blink and your radiators are temporarily out of order.
+![diagnosis_complete](https://f.cloud.github.com/assets/4965487/2238869/34337c9e-9c06-11e3-86f3-e89ff51253e8.png)|Diagnosis Complete | This is self explanatory, isn’t it?
+![more diagnosis](https://f.cloud.github.com/assets/4965487/2238872/4573e7e6-9c06-11e3-9c6a-b3f28990e0f6.png)|Patient Needs More Diagnosis| This Patient will be sent for further diagnosis  automatically.
+![resign_b](https://f.cloud.github.com/assets/4965487/2238862/e6e2e074-9c05-11e3-8bd5-f0abbf7cc3be.png)|Staff Resigning | This member of Staff is threatening to leave the Hospital in disgust. A Pop-Up Icon will inform you of the demands being made or it maybe they have had enough and there is nothing you can do to keep them.
+![tired](https://f.cloud.github.com/assets/4965487/2238856/a03ffdc8-9c05-11e3-958b-31c228cab55c.png)|Staff Tired | The Staff member will soon be heading for the Staff Room for a rest. If you’ve built one, that is.
+![waitingforpatient](https://f.cloud.github.com/assets/4965487/2238854/8cc477b0-9c05-11e3-99be-82c26842e912.png)|Staff Waiting For Patient| This Staff member is ready to see the next Patient.
+![no more diagnosis](https://f.cloud.github.com/assets/4965487/2240258/731de5f8-9c82-11e3-940c-a324bcf73836.png) |No More Diagnosis |Your Staff have exhausted all the possibilities for  For diagnosing this Patient, without finding exactly what is what with him or her.
+**Patients** | | |
+![hot](https://f.cloud.github.com/assets/4965487/2238845/0c725bf4-9c05-11e3-9f35-85b314b58104.png)|Hot |Patients will soon require visits to Drinks machines. You might have too many radiators, or the boiler thermostat might be malfunctioning. In this case, you can do nothing until it is fixed automatically. 
+![cold](https://f.cloud.github.com/assets/4965487/2238847/17447bca-9c05-11e3-988f-284c66fe1cf8.png)|Cold |Either Patients require more radiators to warm them up or the boiler is on the blink and your radiators are temporarily out of order.
+![thirsty](https://f.cloud.github.com/assets/4965487/2240277/26cfc91c-9c84-11e3-8d07-704c9cfef8fc.png)|Thirsty |Patients will visit Drinks machines, if any exist in your Hospital.
+![sad](https://f.cloud.github.com/assets/4965487/2240250/72fa913e-9c82-11e3-8a7f-0251d7c8b82c.png)|Unhappy |Patients require treatment that is more prompt, drinks, toilet facilities, more moderate temperatures, plants and fire extinguishers, or greater cleanliness from your Hospital.
+![kicked](https://f.cloud.github.com/assets/4965487/2240252/7307f874-9c82-11e3-9283-20b6157f6c33.png)|Leaving/Fed Up | Patients achieve this state when they’ve been unhappy for a considerable length of time.
+![cured](https://f.cloud.github.com/assets/4965487/2240249/72f9feea-9c82-11e3-88e8-39e21caef03f.png)|Patient Cured |Your treatment has been 100 per cent successful. The Patient will now leave, happy.
+![notcured](https://f.cloud.github.com/assets/4965487/2240260/7320581a-9c82-11e3-992b-9d3714d8e4a0.png)|Patient Not Cured | Treatment has been unsuccessful. The Patient is about to meet his or make or worse!
+![notpaying](https://f.cloud.github.com/assets/4965487/2240259/732000c2-9c82-11e3-9c29-0d3169c5f86f.png)|Patient Not Paying | Your charges for treatment are almost certainly set too high, and the Patient, although cured successfully, is refusing to cough up the readies.
+![needtoilet](https://f.cloud.github.com/assets/4965487/2240256/730e4d1e-9c82-11e3-8979-7a1b47d6de7e.png)|Patient Going To The Toilet | Even characters in computer games need to relieve themselves occasionally.
+![a3578e](https://f.cloud.github.com/assets/4965487/2240291/1372b4fa-9c85-11e3-862e-1848ae469ff1.png)|Contagious Disease |Patient must be treated soon and is at risk of  starting an epidemic.
+![marked](https://f.cloud.github.com/assets/4965487/2240254/730d25f6-9c82-11e3-9288-dc51d76a4a6d.png)|Waiting For Vaccination |During an epidemic, the Patient has contracted  a contagious disease and must be vaccinated as soon as possible.
+![next](https://f.cloud.github.com/assets/4965487/2240257/73172b50-9c82-11e3-8df3-1ec29c3f70bd.png)|Next In Line For Cure |Patient is at the head of the queue for cure.
+![vac](https://f.cloud.github.com/assets/4965487/2240247/72f61ce4-9c82-11e3-9373-83b12e530c60.png)|Vaccinated |Patient has been vaccinated in time, and no longer presents an epidemic threat to the Hospital.
+![emergency](https://f.cloud.github.com/assets/4965487/2240248/72f9ac24-9c82-11e3-990e-2efdab0e6004.png)|Patient In Emergency|Patient has been admitted under Emergency conditions,  and must be seen as soon as possible.
+![waiting](https://f.cloud.github.com/assets/4965487/2240246/72f4b67e-9c82-11e3-9d73-27859c8b4c5d.png)|Patient Waiting For Decision | You must decide what course of action to take with  this individual. A Pop-Up Icon will inform you of the possible selections.
+![queue](https://f.cloud.github.com/assets/4965487/2240262/73238daa-9c82-11e3-9474-26caf4079761.png)|Patient In Queue system.|Patient is waiting for diagnosis or treatment in a queue  This icon indicates that the Patient is reasonably happy.
+![skull](https://f.cloud.github.com/assets/4965487/2240245/72f2718e-9c82-11e3-9f0f-c9523057c483.png)|Patient Close To Death |There are four variations on this icon to depict how  close the Patient is to death. It’s up to you to try a last minute cure or to send them home...
+![quarter](https://f.cloud.github.com/assets/4965487/2240261/7322e7c4-9c82-11e3-802d-3223e7f59ea4.png)|![half](https://f.cloud.github.com/assets/4965487/2240251/73058b98-9c82-11e3-8970-71b182c47193.png)|![nearly](https://f.cloud.github.com/assets/4965487/2240253/730ccb92-9c82-11e3-993e-01e73e99b3db.png)
+**Other** | | |
+![duerepair](https://f.cloud.github.com/assets/4965487/2240323/453b1d4a-9c87-11e3-9326-963fd8e81d30.png) |Machine Due For Repair | This icon pops up wherever you mark a machine for repair by a Handyman.
+
 ##Keyboard Commands
 
 **Key** | **Action** 
