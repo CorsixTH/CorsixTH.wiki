@@ -24,6 +24,10 @@ If you have not played in a while or never played this game before, then you may
 
 [Disasters](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-disasters)
 
+[Mood Icons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-and-patient-mood-icons)
+
+[Keyboard Commands](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-keyboard-commands)
+
 ##Opening screen
 
 ![opening screen menu](https://f.cloud.github.com/assets/4965487/2129820/d111d6fc-928b-11e3-90ef-7e70e62d8081.png)
@@ -1225,7 +1229,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![cold](https://f.cloud.github.com/assets/4965487/2238847/17447bca-9c05-11e3-988f-284c66fe1cf8.png)|Cold | Either Staff require more radiators to warm them up or the boiler is on the blink and your radiators are temporarily out of order.
 ![diagnosis_complete](https://f.cloud.github.com/assets/4965487/2238869/34337c9e-9c06-11e3-86f3-e89ff51253e8.png)|Diagnosis Complete | This is self explanatory, isn’t it?
 ![more diagnosis](https://f.cloud.github.com/assets/4965487/2238872/4573e7e6-9c06-11e3-9c6a-b3f28990e0f6.png)|Patient Needs More Diagnosis| This Patient will be sent for further diagnosis  automatically.
-![resign_b](https://f.cloud.github.com/assets/4965487/2238862/e6e2e074-9c05-11e3-8bd5-f0abbf7cc3be.png)|Staff Resigning | This member of Staff is threatening to leave the Hospital in disgust. A Pop-Up Icon will inform you of the demands being made or it maybe they have had enough and there is nothing you can do to keep them.
+![resign_b](https://f.cloud.github.com/assets/4965487/2238862/e6e2e074-9c05-11e3-8bd5-f0abbf7cc3be.png)|Staff Resigning | This member of Staff is threatening to leave the Hospital in disgust. A [Pop-Up](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-pop-up-icons) Icon will inform you of the demands being made or it maybe they have had enough and there is nothing you can do to keep them.
 ![tired](https://f.cloud.github.com/assets/4965487/2238856/a03ffdc8-9c05-11e3-958b-31c228cab55c.png)|Staff Tired | The Staff member will soon be heading for the Staff Room for a rest. If you’ve built one, that is.
 ![waitingforpatient](https://f.cloud.github.com/assets/4965487/2238854/8cc477b0-9c05-11e3-99be-82c26842e912.png)|Staff Waiting For Patient| This Staff member is ready to see the next Patient.
 ![no more diagnosis](https://f.cloud.github.com/assets/4965487/2240258/731de5f8-9c82-11e3-940c-a324bcf73836.png) |No More Diagnosis |Your Staff have exhausted all the possibilities for  For diagnosing this Patient, without finding exactly what is what with him or her.
@@ -1244,7 +1248,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![next](https://f.cloud.github.com/assets/4965487/2240257/73172b50-9c82-11e3-8df3-1ec29c3f70bd.png)|Next In Line For Cure |Patient is at the head of the queue for cure.
 ![vac](https://f.cloud.github.com/assets/4965487/2240247/72f61ce4-9c82-11e3-9373-83b12e530c60.png)|Vaccinated |Patient has been vaccinated in time, and no longer presents an epidemic threat to the Hospital.
 ![emergency](https://f.cloud.github.com/assets/4965487/2240248/72f9ac24-9c82-11e3-990e-2efdab0e6004.png)|Patient In Emergency|Patient has been admitted under Emergency conditions,  and must be seen as soon as possible.
-![waiting](https://f.cloud.github.com/assets/4965487/2240246/72f4b67e-9c82-11e3-9d73-27859c8b4c5d.png)|Patient Waiting For Decision | You must decide what course of action to take with  this individual. A Pop-Up Icon will inform you of the possible selections.
+![waiting](https://f.cloud.github.com/assets/4965487/2240246/72f4b67e-9c82-11e3-9d73-27859c8b4c5d.png)|Patient Waiting For Decision | You must decide what course of action to take with  this individual. A [Pop-Up Icon](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-pop-up-icons) will inform you of the possible selections.
 ![queue](https://f.cloud.github.com/assets/4965487/2240262/73238daa-9c82-11e3-9474-26caf4079761.png)|Patient In Queue system.|Patient is waiting for diagnosis or treatment in a queue  This icon indicates that the Patient is reasonably happy.
 ![skull](https://f.cloud.github.com/assets/4965487/2240245/72f2718e-9c82-11e3-9f0f-c9523057c483.png)|Patient Close To Death |There are four variations on this icon to depict how  close the Patient is to death. It’s up to you to try a last minute cure or to send them home...
 ![quarter](https://f.cloud.github.com/assets/4965487/2240261/7322e7c4-9c82-11e3-802d-3223e7f59ea4.png)|![half](https://f.cloud.github.com/assets/4965487/2240251/73058b98-9c82-11e3-8970-71b182c47193.png)|![nearly](https://f.cloud.github.com/assets/4965487/2240253/730ccb92-9c82-11e3-993e-01e73e99b3db.png)
