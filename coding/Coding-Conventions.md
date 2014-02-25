@@ -101,28 +101,21 @@ After the scope prefix, all variables (including local variables) should have a 
   Floating point (`float`, `double`, etc.) | `f`
   Boolean (`bool`, or `int` when used as a boolean) | `b`
   Enumerations | `e`
-
   **Pointer types** | **Prefix**
-  ------------------|-----------
   Fixed-length array | `a` (optionally followed by the element type)
   Pointer to pointer | `p` or `pp`
   String (`char*`) | `s`
   Function pointer | `fn`
   `lua_State` pointer | None if the variable name is `L`
   Other pointer | `p`
-
   **Object types** | **Prefix**
-  -----------------|-----------
   Rectangle | `rc`
   Stack (`std::stack`, or similar) | `stk`
   Map (`std::map`, or similar) | `map`
   Vector (`std::vector`, or similar) | `v`
   Other objects (classes, structures, etc.) | `o`
-
   **Miscellaneous types** | **Prefix**
-  ------------------------|-----------
   `typename` (template variables) | `T`
-
 
 After the prefixes, variable names should use CamelCase, with the first character after the type prefix being upper-case:
 
