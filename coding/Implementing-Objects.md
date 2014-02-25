@@ -1,10 +1,10 @@
-# A guide to implementing objects.
+## A guide to implementing objects.
 
-# Prerequisites
+## Prerequisites
 
 This guide assumes that graphics (animations) already exist for the object, as currently the tools and guidelines do not exist for implementing new animations. It is also assumed that you have a copy of the AnimationViewer to view and find animations.
 
-# Creating the Lua descriptor file
+## Creating the Lua descriptor file
 
 The first thing which needs to be done is to create a Lua file which contains details of the object. Create a new Lua file in the `CorsixTH\Lua\objects`, and paste in the following minimal template. Convention dictates that filenames be lowercase with underscores to separate words (for example, `my_new_object.lua` rather than `My New Object.Lua`).
 
@@ -34,12 +34,13 @@ The first thing which needs to be done is to create a Lua file which contains de
 
 The license declaration is not a technical requirement, but it is required if you want to commit the object to the CorsixTH code repository. The `return object` line must be the last line of the file, and the `local object = {}` line must be the first (apart from the license declaration), so anything you add to this file must be inserted between these two lines.
 
-# Basic object properties
+## Basic object properties
 
 There are some fairly simple properties which must be specified for all objects. These properties as set as fields on the `object` table.
 
 
   **Property** | **Data type** | **Example** | **How to choose the correct value**
+---|---|---|---
   `id` | string | `"my_new_object"` | This should be a string which uniquely identifies the object. By convention, this value is the same as the filename, but without the `.lua` extension.
   `thob` | number | `42` | If the object was present in the original Theme Hospital, then take the value from the table on the [wiki page. If the object was not present in the original, then choose a unique integer between 1 and 255 inclusive which is either marked as unused on [THObjects](THObjects]), or not listed at all.
   `name` | localised string | `_S(2, 43)` | Find the line `--self:dumpStrings"debug-strings.txt"` in `CorsixTH\Lua\app.lua`, uncomment the line (by removing the two hyphens at the start of the line), and then run CorsixTH. This will create a file called `debug-strings.txt` along-side `CorsixTH.exe`. Open this text file, and find the correct name in section 2. Commonly, the correct identifier for objects will be one greater than the THOB value.
@@ -48,6 +49,7 @@ There are some fairly simple properties which must be specified for all objects.
 
 
 After implementing these properties, the Lua file should be looking something like the following (after the license declaration):
+
     local object = {}
     object.id = "my_new_object"
     object.thob = 42
@@ -56,7 +58,7 @@ After implementing these properties, the Lua file should be looking something li
     object.build_cost = 1000
     return object
 
-# Simple animation properties
+## Simple animation properties
 
 The simple animations for an object are the build preview animation and the idle animations.
 
@@ -86,6 +88,7 @@ Like idle animations, there can be between one and four orientations for each ob
 
 
   **Orientation** | **Preferred Animations** | **Backup Animations**
+---|---|---
   `north` | `north` | `west`, mirrored
   `east` | `east` | `south`, mirrored
   `south` | `south` | `east`, mirrored
@@ -99,17 +102,20 @@ The only compulsory property on an orientation is `footprint`. This is a list of
 http://koala.corsix.org/TH/footprint_coords.gif
 
 There are two different kinds of footprint tile:
-|| **Name** || **Code** || **Flags required to place object** || **Flags set when object placed** ||
-|| Normal || `{x, y}` || buildable and passable || not buildable, not passable ||
-|| Passable || `{x, y, only_passable = true}` || passable || not buildable ||
+ **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
+---|---|---|---
+ Normal | `{x, y}` || buildable and passable || not buildable, not passable ||
+ Passable | `{x, y, only_passable = true}` || passable || not buildable ||
 
 Additionally, two more flags are available:
-|| **Name** || **Example code** || **Effect** ||
-|| invisible || `{x, y, only_passable = true, invisible = true}` || The tile is still a part of the footprint, but the tile it is on is not highlighted to the player when placing the object. ||
-|| optional || `{x, y, optional = true}` || When many tiles in the same footprint has this flag set only one of said tiles' criteria for placement need to be met to be able to place the object. ||
+ **Name** | **Example code** | **Effect** 
+---|---|---
+ invisible | `{x, y, only_passable = true, invisible = true}` | The tile is still a part of the footprint, but the tile it is on is not highlighted to the player when placing the object. 
+ optional | `{x, y, optional = true}` | When many tiles in the same footprint has this flag set only one of said tiles' criteria for placement need to be met to be able to place the object. 
 
 
 A footprint is then a list of footprint tiles, for example:
+
     object.orientations = {
       north = {
         footprint = { {-1, -1}, {0, -1}, {1, -1}, {-1, 0}, {0, 0, only_passable = true}, {1, 0} },
