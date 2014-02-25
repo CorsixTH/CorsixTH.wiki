@@ -40,79 +40,79 @@ An interface to [SDL](http://www.libsdl.org/) is always available via `require "
 
 **` sdl.init([["audio",]("video",]) [["*"]("timer",])) `**
 
-Initialises the SDL components specified via string arguments, or all components if {{{"*"}}} is an argument. Returns **true** on success and **false** on error.
+Initialises the SDL components specified via string arguments, or all components if `"*"` is an argument. Returns **true** on success and **false** on error.
 
-**{{{ sdl.getFPS() }}}**
+**` sdl.getFPS() `**
 
-If the frame rate is being tracked (which it isn't by default, but it can be by calling {{{sdl.trackFPS}}}), then returns (as an integer) the number of frames rendered in the last 1000 milliseconds. If the frame rate is not being tracked, then **nil** is returned.
+If the frame rate is being tracked (which it isn't by default, but it can be by calling `sdl.trackFPS`), then returns (as an integer) the number of frames rendered in the last 1000 milliseconds. If the frame rate is not being tracked, then **nil** is returned.
 
-**{{{ sdl.trackFPS([}}}*
+**` sdl.trackFPS([false])`*
 
 Enables or disables frame rate tracking.
 
-*{{{ sdl.limitFPS([false](false]))) }}}**
+*` sdl.limitFPS([false](false]))) `**
 
-If called with no arguments, or **true**, then frames are only rendered when required (which is the default behaviour if {{{limitFPS}}} is never called). If called with **false**, then frames are rendered all the time except for when there are events to handle. Should only be called when comparing rendering engines or other similar situations. Note that the DX9 rendering engine is also limited to the screen refresh rate unless {{{CORSIX_TH_DX9_UNLIMITED_FPS}}} is defined in C.
+If called with no arguments, or **true**, then frames are only rendered when required (which is the default behaviour if `limitFPS` is never called). If called with **false**, then frames are rendered all the time except for when there are events to handle. Should only be called when comparing rendering engines or other similar situations. Note that the DX9 rendering engine is also limited to the screen refresh rate unless    `CORSIX_TH_DX9_UNLIMITED_FPS` is defined in C.
 
-**{{{ sdl.mainloop(thread) }}}**
+**` sdl.mainloop(thread) `**
 
 Waits for events to occur, and calls the given coroutine to handle each one. Also calls the coroutine every 30 milliseconds to handle a timer event, and calls it with a frame event whenever a frame needs to be rendered.
 
-The coroutine should yield **true** if a repaint is required in response to the event. If the coroutine finishes execution, then {{{mainloop}}} will return, passing the return values of the coroutine. If the coroutine has an error, then {{{mainloop}}} will also return, passing the error message.
+The coroutine should yield **true** if a repaint is required in response to the event. If the coroutine finishes execution, then `mainloop` will return, passing the return values of the coroutine. If the coroutine has an error, then `mainloop` will also return, passing the error message.
 
-**{{{ sdl.getTicks() }}}**
+**` sdl.getTicks() `**
 
 Returns the number of milliseconds since the SDL library initialization. Note that this value wraps if the program runs for more than ~49 days.
 
-**{{{ sdl.wm.setCaption(string) }}}**
+**` sdl.wm.setCaption(string) `**
 
 Sets the window title to the given string.
 
-**{{{ sdl.wm.setIconWin32() }}}**
+**` sdl.wm.setIconWin32() `**
 
-On Windows, sets the window icon to the icon contained as a resource in the executable and returns **true** if successful. On other platforms, or in the event of an error, returns **false**. Note that this must be called after {{{sdl.video.setMode}}}.
+On Windows, sets the window icon to the icon contained as a resource in the executable and returns **true** if successful. On other platforms, or in the event of an error, returns **false**. Note that this must be called after `sdl.video.setMode`.
 
-**{{{ sdl.wm.showCursor([}}}*
+**` sdl.wm.showCursor([true])`*
 
 If called with no arguments, or *false*, then the operating system cursor is hidden. If called with any other value, the operating system cursor is shown.
 
-*{{{ sdl.audio.loaded }}}*
+*` sdl.audio.loaded `*
 
 Boolean value which is set to *true* if audio functions are available, and *false* is they are not.
 
-*{{{ sdl.audio.init([frequency [, num_channels [, buffer_size]]](true]))) }}}**
+*` sdl.audio.init([frequency [, num_channels [, buffer_size]]](true]))) `**
 
 Initialises the SDL_Mixer library using the given settings. Note that `buffer_size` must be a power of 2. Returns **true**, or **false** and an error string.
 
-**{{{ sdl.audio.transcodeXmiToMid(xmi_data) }}}**
+**` sdl.audio.transcodeXmiToMid(xmi_data) `**
 
 TODO
 
-**{{{ sdl.audio.loadMusic(midi_data) }}}**
+**` sdl.audio.loadMusic(midi_data) `**
 
 TODO
 
-**{{{ sdl.audio.loadMusicAsync(midi_data, callback) }}}**
+**` sdl.audio.loadMusicAsync(midi_data, callback) `**
 
 TODO
 
-**{{{ sdl.audio.playMusic(music [num_loops](,)) }}}**
+**` sdl.audio.playMusic(music [num_loops](,)) `**
 
 TODO
 
-**{{{ sdl.audio.stopMusic() }}}**
+**` sdl.audio.stopMusic() `**
 
 TODO
 
-**{{{ sdl.audio.pauseMusic() }}}**
+**` sdl.audio.pauseMusic() `**
 
 TODO
 
-**{{{ sdl.audio.resumeMusic() }}}**
+**` sdl.audio.resumeMusic() `**
 
 TODO
 
-**{{{ sdl.audio.setMusicVolume(volume) }}}**
+**` sdl.audio.setMusicVolume(volume) `**
 
 TODO
 
@@ -120,13 +120,13 @@ TODO
 
 A selection of Theme Hospital related classes and functions will always be available via {{{require "TH"}}}.
 
-**{{{ TH.LoadStrings(string) }}}**
+**` TH.LoadStrings(string) `**
 
 Expects the contents of a Theme Hospital strings file as a string argument, and returns a two-dimensional array of strings. The first dimension is the section number (1-based), and the second dimension is the string number within that section (1-based). In the event of an error, **false** is returned.
 
 ##### TH.map
 
-Wraps the C++ class **{{{THMap}}}**.
+Wraps the C++ class **`THMap`**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
@@ -149,11 +149,11 @@ Wraps the C++ class **{{{THMap}}}**.
 
 ##### TH.palette
 
-Wraps the C++ class **{{{THPalette}}}**.
+Wraps the C++ class **`THPalette`**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
-  **{{{load}}}** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
+  **`load`** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
 
 
 
