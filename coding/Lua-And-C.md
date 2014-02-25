@@ -126,7 +126,7 @@ Expects the contents of a Theme Hospital strings file as a string argument, and 
 
 ##### TH.map
 
-Wraps the C++ class **`THMap`**.
+Wraps the C++ class **`  THMap  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
@@ -149,17 +149,17 @@ Wraps the C++ class **`THMap`**.
 
 ##### TH.palette
 
-Wraps the C++ class **`THPalette`**.
+Wraps the C++ class **`  THPalette  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
-  **`load`** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
+  **`  load  `** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
 
 
 
 ##### TH.bitmap
 
-Wraps the C++ class **{{{THRawBitmap}}}**.
+Wraps the C++ class **`  THRawBitmap  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
@@ -171,7 +171,7 @@ Wraps the C++ class **{{{THRawBitmap}}}**.
 
 ##### TH.sheet
 
-Wraps the C++ class **{{{THSpriteSheet}}}**.
+Wraps the C++ class **`  THSpriteSheet  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
@@ -185,7 +185,7 @@ Wraps the C++ class **{{{THSpriteSheet}}}**.
 
 ##### TH.font
 
-Wraps the C++ class **{{{THFont}}}**.
+Wraps the C++ class **`  THFont  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
@@ -311,12 +311,12 @@ Wraps the C++ class **{{{THSoundArchive}}}**.
 
 ##### TH.soundEffects
 
-Wraps the C++ class **{{{THSoundEffects}}}**.
+Wraps the C++ class **`  THSoundEffects  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
-  **{{{setSoundArchive}}}** | **{{{THSoundEffects::setSoundArchive}}}** | **{{{l_soundfx_set_archive}}}**
-  **{{{play}}}** | **{{{THSoundEffects::playSound}}}**, **{{{THSoundEffects::playSoundAt}}}** | **{{{l_soundfx_play}}}**
-  **{{{setSoundEffectsOn}}}** | **{{{THSoundEffects::setSoundEffectsOn}}}** | **{{{l_soundfx_sound_effects_on}}}**
-  **{{{setSoundVolume}}}** | **{{{THSoundEffects::setSoundEffectsVolume}}}** | **{{{l_soundfx_set_sound_volume}}}**
-  **{{{setCamera}}}** | **{{{THSoundEffects::setCamera}}}** | **{{{l_soundfx_set_camera}}}**
+  **`  setSoundArchive  `** | **`  THSoundEffects::setSoundArchive  `** | **`  l_soundfx_set_archive  `**
+  **`  play  `** | **`  THSoundEffects::playSound  `**, **`  THSoundEffects::playSoundAt  `** | **`  l_soundfx_play  `**
+  **`  setSoundEffectsOn  `** | **`  THSoundEffects::setSoundEffectsOn  `** | **`  l_soundfx_sound_effects_on   `**
+  **`  setSoundVolume  `** | **`  THSoundEffects::setSoundEffectsVolume  `** | **`  l_soundfx_set_sound_volume  `**
+  **`  setCamera  `** | **`  THSoundEffects::setCamera  `** | **`  l_soundfx_set_camera  `**
