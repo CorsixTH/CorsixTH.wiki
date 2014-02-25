@@ -70,9 +70,16 @@ As can be seen in the above table, the are complex requirements on functions and
 C functions must be permanent objects - they cannot be persisted any other way. Lua functions can be persisted as permanent objects, or as explicitly named persistable functions.
 
 If a Lua function is instantiated exactly once (which is usually true for top-level functions in source files), then it can be persisted as a permanent object. To do this, it must be given a name which is unique across all other permanent objects, and unchanging in future revisions. Global functions and class methods are automatically marked as permanent objects, using their existing names. Local functions can be marked as permanent objects by defining them using syntax like the following:
-5fdfacf02350f6b36db2cc67bb57ac19
+
+    local f; f = persistable"unique name"( function(x, y)
+      return x^2 + y^2
+    end)
+
 Where the original, non-persistable function was:
-91e8409854afd18724d7f3a48377e484
+
+    local function f(x, y)
+      return x^2 + y^2
+    end
 
 If a Lua function is instantiated a variable number of times (which is usually true for anonymous functions and local functions defined within other functions), then it can be persisted, as long as it conforms to certain rules. Firstly, the file containing the function must have been loaded by `persist.dofile` (rather than `loadfile`, `require`, etc.) - unless you are doing some major restructuring, then this point will not need to be considered. Secondly, the function must be given a name which is unique across all other non-permanent persistable functions. This name must be given as a comment immediately before the `function` keyword, in the format `--[[persistable:unique name]]`. As an implementation detail, there can only be one function with a persistable decorator per source file line. Lastly, the function cannot have any *strong* upvalues.
 
