@@ -1,4 +1,4 @@
-# Prerequisite Applications
+#### Prerequisite Applications
 
 In order to compile CorsixTH, the following applications need to be installed:
 
@@ -8,7 +8,7 @@ Application | Status | Windows Example | Linux Example | OSX Example | Notes
  C++ compiler | Required | [Visual Studio](http://www.microsoft.com/express/vc/) | g++ | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ templates, which all modern compilers do.
  Git client | Optional | [GitHub for Windows](http://windows.github.com/) | git | git | Whilst technically optional, a git client is highly recommended.
 
-# Prerequisite Libraries
+#### Prerequisite Libraries
 
 Before compiling, the following development libraries need to be installed:
 
@@ -25,7 +25,7 @@ Windows Platform SDK | Any | Optional | Not required | Microsoft compilers come 
 [msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio.
 [FFmpeg](http://ffmpeg.org/) | 0.10.6+ | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
 
-# Getting the source code
+#### Getting the source code
 
 The very latest source code can be cloned from the main Git repository. With a command line Git client, the required command is:
 
@@ -34,9 +34,9 @@ If using a graphical Git client (for example, GitHub for Windows), then instruct
 
 If you do not have a Git client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [tarball of the git repository](http://th.corsix.org/corsix-th-latest.html) is also available.
 
-# Compiling
+#### Compiling
 
-## Basic CorsixTH CMake Options
+### Basic CorsixTH CMake Options
 
 
   Option | Default | Description
@@ -53,7 +53,7 @@ If you do not have a Git client, then the source code of the most recent release
 
 
 
-## Compiling on Linux
+### Compiling on Linux
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
@@ -97,7 +97,7 @@ If you do not have SDL_Mixer installed, then use the following command for CMake
 
 In a similar vein, if you want to use the OpenGL renderer rather than the SDL renderer, then add `-D WITH_OPENGL=ON` to the `cmake` command line.
 
-## Compiling on Windows
+### Compiling on Windows
 
 Note: This section assumes usage of Visual Studio 2008 or Visual C++ Express 2008. Other versions of Visual Studio will be similar, and other compilers will be similar for CMake part.
 
@@ -128,11 +128,11 @@ By pressing *Generate*, CMake will have produced a file called `CorsixTH.sln` wi
 
 This will create the file `CorsixTH\Release\CorsixTH.exe`. Note that if DLL versions of Lua, SDL, and/or SDL_mixer were used for compilation, then said DLLs will need to be copied to be alongside `CorsixTH.exe`.
 
-## Compiling on OS X
+### Compiling on OS X
 
 I'm going to focus on building a universal bundle here which will work on modern Intel Macs as well as the older PPC Macs. Lets do it from scratch. After you've downloaded the source, you need some tools:
 
-### LUA
+#### LUA
 
 You can obtain binaries of Lua from a number of different sources. From [luabinaries](http://http://luabinaries.sourceforge.net), [MacPorts](http://www.macports.org), [Fink](http://www.finkproject.org) and there's even a [Lua framework](http://www.malcolmhardie.com/opensource/LuaFramework) available. However, most of these binaries were only compiled for Intel so I'm going to ignore them. That leaves us with two options, an easy option and a harder (but probably better) option.
 
@@ -222,7 +222,7 @@ After you've installed the libraries above, you now need CMake. Download and ins
 10. Test if compilation works by clicking *Build and Run*. If this completes successfully then you are ready to start developing, if that's what you wish to do.
 
 ----
-*IMPORTANT: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.*
+*IMPORTANT*: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.*
 ----
 
 To produce a redistributable build, perform these extra steps:
@@ -233,11 +233,11 @@ To produce a redistributable build, perform these extra steps:
 
 If you can't get this to work, let us know...
 
-### Compiling MapEdit and AnimViewer
+#### Compiling MapEdit and AnimViewer
 
 To be compile these tools you will first need to build and install wxWidgets.
 
-### wxWidgets
+#### wxWidgets
 
 Version 2.9.2 or above is required but, at the time of writing, this version is yet to be released (TODO Update). As a result, you will have to get the latest code from SVN and use that instead. A couple of changes need to be made before the build too. The instructions below take you through this.
 
@@ -258,17 +258,17 @@ Version 2.9.2 or above is required but, at the time of writing, this version is 
 
 Directly after it put:
 
-    cross_compiling=yes
+    `cross_compiling=yes`
 
 This will allow you to build a universal version of the libraries.
 
 3. Open wxWidgets/setup.h.in in your favourite text editor and find this line:
 
-    #define wxDIALOG_UNIT_COMPATIBILITY   0
+    `#define wxDIALOG_UNIT_COMPATIBILITY   0`
 
 Directly after it put:
 
-    #define wxDEBUG_LEVEL 0
+    `#define wxDEBUG_LEVEL 0`
 
 This will remove some debug features which stay present in a release build.
 
@@ -290,22 +290,26 @@ wxWidgets should now be installed and you can build the map editor and anim view
 In terms of prerequisite libraries, Lua is fairly simple, whereas SDL is not quite so simple. For Lua, either use a system like MacPorts to install it, or make and compile an XCode dynamic library project (what is the exact term for a C (not Obj-C) dynamic library (not-framework) in XCode?) from all the files in the `src` directory of [http://www.lua.org/ftp/lua-5.1.4.tar.gz lua-5.1.4.tar.gz](http://th.corsix.org/eeerlend/cmake-success.jpg]) excluding `lua.c`, `luac.c`, and `print.c`.
 
 For SDL, the easiest approach is to download and extract [SDL-1.2.14.tar.gz](http://www.libsdl.org/release/SDL-1.2.14.tar.gz). Then open a terminal/console/command-prompt window in the exacted directory, and enter the following three commands:
-    ./configure
-    make
-    sudo make install
+
+    ./configure  
+    make  
+    sudo make install  
+
 For SDL_Mixer, follow a similar process with [SDL_mixer-1.2.11.tar.gz](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.11.tar.gz).
 
-## Common errors
+#### Common errors
 
 ### CMake version check warning
 
 If, when running CMake, you get (as part of the output) a warning like the one below:
+
     CMake Warning (dev) in CMakeLists.txt:
       No cmake_minimum_required command is present.  A line of code such as
         cmake_minimum_required(VERSION 2.8)
        should be added at the top of the file.
+
 Then you are pointing CMake at the wrong directory. Ensure that CMake is using the top-level CorsixTH directory containing a single file named CMakeLists.txt, not the lower-level CorsixTH directory containing CMakeLists.txt, config.txt, CorsixTH.lua, etc.
 
-### Exit with status 255 on OS X
+#### Exit with status 255 on OS X
 
 If after compiling, XCode reports error/status 255 when you try to run CorsixTH, then most likely there was an issue with your configuration file. Launch CorsixTH from a terminal to see what it was.
