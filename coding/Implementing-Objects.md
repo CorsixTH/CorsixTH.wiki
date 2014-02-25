@@ -110,6 +110,7 @@ There are two different kinds of footprint tile:
 
 
 Additionally, two more flags are available:
+
  **Name** | **Example code** | **Effect** 
 ---|---|---
  invisible | `{x, y, only_passable = true, invisible = true}` | The tile is still a part of the footprint, but the tile it is on is not highlighted to the player when placing the object. 
