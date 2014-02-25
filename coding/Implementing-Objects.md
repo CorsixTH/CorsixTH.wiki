@@ -66,7 +66,7 @@ The build preview animation (a numeric property called `build_preview_animation`
 
 Idle animations are slightly more complex, as there can be up to four idle animations (one for each compass direction). As stated on the CoordinateSystems page, compass directions translate into the isometric viewpoint as in the following image:
 
-http://koala.corsix.org/TH/directions.gif
+(http://koala.corsix.org/TH/directions.gif)
 
 The property for idle animations is a table called `idle_animations` containing between one and four numeric properties called `north`, `east`, `south`, and/or `west`. To determine the values for these properties, look through every animation and find animations where the object is not being used, and the animation is tile-aligned. By convention, if there is only one idle animation, then this is called `north`, even if looks more like another direction. Remember that if any of the idle animations are actually animated (i.e. have more than one frame), then `object.ticks` must be set to `true`, or only the first frame will be shown ingame.
 
@@ -80,7 +80,7 @@ After implementing these properties, the relevant section of the Lua file should
       west  = 172,
     }
 
-# Orientations
+## Orientations
 
 An orientation table provides information on how an object behaves when facing in a particular direction. The number of different directions you can have an object facing ingame is the same as the number of orientation tables. The terms "orientation" and "orientation table" are used interchangeably from here on.
 
@@ -99,7 +99,7 @@ A common pattern for objects with only one idle animation is to specify that ani
 
 The only compulsory property on an orientation is `footprint`. This is a list of tiles which the object occupies. In a footprint, tile `{0,0}` is the origin tile of the animation, which in the AnimationViewer is the tile with a blue outline. The following image gives some examples of footprint tile co-ordinates:
 
-http://koala.corsix.org/TH/footprint_coords.gif
+(http://koala.corsix.org/TH/footprint_coords.gif)
 
 There are two different kinds of footprint tile:
  **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
@@ -126,6 +126,7 @@ After `footprint`, there are a number of optional properties on an orientation t
 
 
   **Property** | **Data type** | **Default value** | **Description**
+---|---|---|---
   `use_position` | table or string | `{0, 0}` | The footprint tile which a humanoid must be standing on to begin using the object. The string `"passable"` can be specified instead of a position, which causes the first passable footprint tile to be used. The specified tile should be a passable footprint tile adjacent to a normal footprint tile.
   `use_position_secondary` | table | `nil` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid must be standing on to begin using the object.
   `use_animate_from_use_position` | boolean | `false` | Should be set to `false` (the default) if the origin of the usage animations is the same as the origin of the idle animations (i.e. see animations 82 and 90), and set to `true` if the origin of the usage animations corresponds to `use_position` on the idle animations (i.e. see animations 80 and 88).
@@ -140,6 +141,7 @@ After `footprint`, there are a number of optional properties on an orientation t
 
 
 The completed orientations part of the object should look at least slightly similar to this:
+
     object.orientations = {
       north = {
         footprint = { {0, 0}, {0, 1, only_passable = true} },
@@ -154,7 +156,7 @@ The completed orientations part of the object should look at least slightly simi
       },
     }
 
-# Making the object purchasable
+## Making the object purchasable
 
 There are two ways to make the object purchasable, corresponding to the two different ways in which an object can be purchased.
 
@@ -162,7 +164,7 @@ To allow the object to be placed in the corridor, and hence purchasable from the
 
 To allow the object to be placed in a room, and hence purchasable during room creation, the `object.id` property must be inserted into the room's `objects_needed` or `objects_additional` list.
 
-# Making the object usable
+## Making the object usable
 
 To allow the object to be used via the standard `use_object` or `multi_use_object` actions, there are some additional properties which must be set on the object. If the object is used via a different action, then disregard this section.
 
@@ -175,6 +177,7 @@ If the object is used by a single humanoid at a time - and hence is used via `us
 1. `finish_use_2`
 1. `finish_use_3`
 The user is one of the humanoid class names from `CorsixTH\Lua\humanoid.lua`. The completed `usage_animations` property might then look like:
+
     object.usage_animations = {
       north = {
         begin_use = {
@@ -205,6 +208,7 @@ The user is one of the humanoid class names from `CorsixTH\Lua\humanoid.lua`. Th
         },
       },
     }
+
 It is worth noting that instead of a single animation number, a table containing a list of animation numbers can be given instead. In this case, a single animation from said list is chosen at random.
 
 If the object is used by two humanoids simultaneously (typically by a staff member and a patient) - and hence is used via `multi_use_object` - then the `multi_usage_animations` property must be specified for the object. `multi_usage_animations` is a multi-level table of animation numbers organised by user pair, then direction, then phase. The user pair is a string consisting of two humanoid class names separated by a hyphen (for example `"Standard Male Patient - Doctor"`, which makes the patient the primary user, and the doctor the secondary user). The directions must correspond to the directions of the idle animations. The phases can be any of:
@@ -219,6 +223,7 @@ If you don't have eagle eyes, then the difference between these phases and the p
 Normally, the animation will include both humanoids, however there are some cases where one animation includes the object and the primary user, and there is a separate animation for the secondary user. In this case, along-side the phases can go a table called `secondary`, which contains phase / animation number pairs for the secondary user. In extreme cases, some of the usage animations will include both humanoids, and some will contain only one. In these cases, just specify secondary animations for the phases which require them.
 
 The completed `multi_usage_animations` property might then look like:
+
     object.multi_usage_animations = {
       ["Stripped Male Patient - Doctor"] = {
         north = {
