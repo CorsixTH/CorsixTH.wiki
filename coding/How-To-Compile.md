@@ -210,7 +210,7 @@ After you've installed the libraries above, you now need CMake. Download and ins
 10. Test if compilation works by clicking *Build and Run*. If this completes successfully then you are ready to start developing, if that's what you wish to do.
 
 ----
-**IMPORTANT**: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.*
+**IMPORTANT**: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.
 ----
 
 To produce a redistributable build, perform these extra steps:
