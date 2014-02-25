@@ -27,9 +27,9 @@ Despite these problems, the implementation of Pluto is nice, and so there are si
 
 ## Basic API
 
-    **`persist.dump(value, permanent_objects)`**    
+    `persist.dump(value, permanent_objects)`    
 
-Takes a single Lua value, and a table of *object* => *key* relations, and returns a string representing         value.
+Takes a single Lua value, and a table of *object* => *key* relations, and returns a string representing value.
 
     persist.load(data, permanent_objects)
 
@@ -39,7 +39,7 @@ For simple values (numbers, strings, etc.), `persist.dump` will just prepend a m
 
     persist.dofile(filename)   
 
-Equivalent to the standard `dofile` function, with the added effect of interpreting   `--[[persitable:name]]` on functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
+Equivalent to the standard `dofile` function, with the added effect of interpreting `--[[persitable:name]]` on functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
 
 ## Permanent Objects
 
