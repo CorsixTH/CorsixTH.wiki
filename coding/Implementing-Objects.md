@@ -66,7 +66,7 @@ The build preview animation (a numeric property called `build_preview_animation`
 
 Idle animations are slightly more complex, as there can be up to four idle animations (one for each compass direction). As stated on the CoordinateSystems page, compass directions translate into the isometric viewpoint as in the following image:
 
-(http://koala.corsix.org/TH/directions.gif)
+![directions](https://f.cloud.github.com/assets/4965487/2258840/1fd39e9e-9e2e-11e3-876d-0ff61daf2434.gif)
 
 The property for idle animations is a table called `idle_animations` containing between one and four numeric properties called `north`, `east`, `south`, and/or `west`. To determine the values for these properties, look through every animation and find animations where the object is not being used, and the animation is tile-aligned. By convention, if there is only one idle animation, then this is called `north`, even if looks more like another direction. Remember that if any of the idle animations are actually animated (i.e. have more than one frame), then `object.ticks` must be set to `true`, or only the first frame will be shown ingame.
 
@@ -99,7 +99,7 @@ A common pattern for objects with only one idle animation is to specify that ani
 
 The only compulsory property on an orientation is `footprint`. This is a list of tiles which the object occupies. In a footprint, tile `{0,0}` is the origin tile of the animation, which in the AnimationViewer is the tile with a blue outline. The following image gives some examples of footprint tile co-ordinates:
 
-(http://koala.corsix.org/TH/footprint_coords.gif)
+![footprint_coords](https://f.cloud.github.com/assets/4965487/2258837/1d08e05c-9e2e-11e3-90af-bfd31e25c408.gif)
 
 There are two different kinds of footprint tile:
  **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
