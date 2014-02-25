@@ -297,10 +297,10 @@ Wraps the C++ class **{{{THRenderTarget}}}**.
 
 ##### TH.soundArchive
 
-Wraps the C++ class **{{{THSoundArchive}}}**.
-
+Wraps the C++ class **`  THSoundArchive   `**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
+--|--|--
   metamethod **{{{__len}}}** | **{{{THSoundArchive::getSoundCount}}}** | **{{{l_soundarc_count}}}**
   **{{{load}}}** | **{{{THSoundArchive::loadFromTHFile}}}** | **{{{l_soundarc_load}}}**
   **{{{getFilename}}}** | **{{{THSoundArchive::getSoundFilename}}}** | **{{{l_soundarc_filename}}}**
@@ -313,8 +313,8 @@ Wraps the C++ class **{{{THSoundArchive}}}**.
 
 Wraps the C++ class **`  THSoundEffects  `**.
 
-
   **Lua method** | **C++ function(s)** | **Glue function**
+--|--|--
   **`  setSoundArchive  `** | **`  THSoundEffects::setSoundArchive  `** | **`  l_soundfx_set_archive  `**
   **`  play  `** | **`  THSoundEffects::playSound  `**, **`  THSoundEffects::playSoundAt  `** | **`  l_soundfx_play  `**
   **`  setSoundEffectsOn  `** | **`  THSoundEffects::setSoundEffectsOn  `** | **`  l_soundfx_sound_effects_on   `**
