@@ -1,23 +1,23 @@
-Overview of how persistance (save / load) works
+Overview of how persistence (save / load) works
 
-# Design Decisions
+## Design Decisions
 
-To understand some of the design decisions in the persistance logic, it is useful to review the objectives of the persistance logic:
+To understand some of the design decisions in the persistence logic, it is useful to review the objectives of the persistence logic:
 1. Allow the game to be saved to a file, and then later reloaded from said file
-1. Work with as many major implementations of Lua as possible (5.1 and 5.2 from lua.org, LuaJIT 1 and 2, etc.).
-1. Have a platform independent file format (endianness, size of data types, Lua implementation, etc.)
-1. Have a file format which is somewhat forward and backward compatible between revisions
+2. Work with as many major implementations of Lua as possible (5.1 and 5.2 from lua.org, LuaJIT 1 and 2, etc.).
+3. Have a platform independent file format (endianness, size of data types, Lua implementation, etc.)
+4. Have a file format which is somewhat forward and backward compatible between revisions
 
-The implication of the second objective is that the persistance library must use only the Lua 5.1 public API. There were two obvious paths to go down for implementing persistance:
-1. Write code for persisting every part of the game to binary, and then depersisting it again
-1. Take a snapshot of the Lua universe, and write code for persisting every type of Lua value to binary, and then depersisting it again
+The implication of the second objective is that the persistence library must use only the Lua 5.1 public API. There were two obvious paths to go down for implementing persistence:
+1. Write code for persisting every part of the game to binary, and then de-persisting it again
+2. Take a snapshot of the Lua universe, and write code for persisting every type of Lua value to binary, and then de-persisting  it again
 
 The second option was chosen. The reason being that there are only a small number of different Lua data types, whereas there are a much larger number of game parts. There are also new game parts being implemented as time goes on, whereas Lua data types are fixed in number. With this decision made, [LuaPluto](http://lua-users.org/wiki/PlutoLibrary) was one option which seemed to fit the bill, however further inspection revealed that Pluto did not satisfy our objectives:
 - Pluto uses the private Lua internals, limiting it to lua.org's Lua 5.1 and other very similar implementations of Lua. As a result, Pluto is incompatible with LuaJIT 2, and is probably incompatible with with lua.org's 5.2.
-- Pluto persists functions to Lua bytecode, which kills platform independence (and introduces security concerns - malicious bytecode can be dangerous).
+- Pluto persists functions to Lua byte code, which kills platform independence (and introduces security concerns - malicious byte code can be dangerous).
 - Pluto's writing of binary integers seems to have no regard for different endianness and different sizes of the underlying types on different platforms.
 
-Despite these problems, the implementation of Pluto is nice, and so there are similarities between Pluto the bespoke persistance library implemented for CorsixTH.
+Despite these problems, the implementation of Pluto is nice, and so there are similarities between Pluto the bespoke persistence library implemented for CorsixTH.
 
 # Basic API
 
@@ -39,7 +39,7 @@ Equivalent to the standard {{{dofile}}} function, with the added effect of inter
 
 In following the massive web of references from the original object, {{{persist.dump}}} will often encounter objects which should not, or cannot, be persisted. The solution to this is the permanent objects table. When {{{persist.dump}}} stumbles upon an object which is present in the permanent objects table, it will persist the key associated with the object instead of persisting the object, and will not follow any references from the object.
 
-In order to be depersist the value, {{{persist.load}}} must be given an inverted permanent objects table, so that it can turn keys back into values. For every permanent key persisted by {{{persist.dump}}}, there must be some value associated with that key in the table passed to {{{persist.load}}}, though the value does not need to be the same as the one originally encountered by {{{persist.dump}}}. For example, if the application is closed between a savegame being taken and it being loaded, then all of the permanent objects will naturally be different, though they should represent the same things.
+In order to be de-persist the value, {{{persist.load}}} must be given an inverted permanent objects table, so that it can turn keys back into values. For every permanent key persisted by {{{persist.dump}}}, there must be some value associated with that key in the table passed to {{{persist.load}}}, though the value does not need to be the same as the one originally encountered by {{{persist.dump}}}. For example, if the application is closed between a savegame being taken and it being loaded, then all of the permanent objects will naturally be different, though they should represent the same things.
 
 Note that while permanent objects are not recursively persisted, if some other persisted object contains a reference to something inside of the permanent object, then that part of the permanent object will get persisted.
 
@@ -69,7 +69,7 @@ If a Lua function is instantiated exactly once (which is usually true for top-le
 Where the original, non-persistable function was:
 91e8409854afd18724d7f3a48377e484
 
-If a Lua function is instantiated a variable number of times (which is usually true for anonymous functions and local functions defined within other functions), then it can be persisted, as long as it conforms to certain rules. Firstly, the file containging the function must have been loaded by {{{persist.dofile}}} (rather than {{{loadfile}}}, {{{require}}}, etc.) - unless you are doing some major restructuring, then this point will not need to be considered. Secondly, the function must be given a name which is unique across all other non-permanent persistable functions. This name must be given as a comment immediately before the {{{function}}} keyword, in the format {{{--[[persistable:unique name]]([persistable:<name>]]}}})}}}. As an implementation detail, there can only be one function with a persistable decorator per source file line. Lastly, the function cannot have any *strong* upvalues.
+If a Lua function is instantiated a variable number of times (which is usually true for anonymous functions and local functions defined within other functions), then it can be persisted, as long as it conforms to certain rules. Firstly, the file containing the function must have been loaded by {{{persist.dofile}}} (rather than {{{loadfile}}}, {{{require}}}, etc.) - unless you are doing some major restructuring, then this point will not need to be considered. Secondly, the function must be given a name which is unique across all other non-permanent persistable functions. This name must be given as a comment immediately before the {{{function}}} keyword, in the format {{{--[[persistable:unique name]]([persistable:<name>]]}}})}}}. As an implementation detail, there can only be one function with a persistable decorator per source file line. Lastly, the function cannot have any *strong* upvalues.
 
 Note: The term *closure* means an instance of a function, along with a value for each upvalue of that function (and also along with an environment table).
 
