@@ -39,7 +39,7 @@ For simple values (numbers, strings, etc.), `persist.dump` will just prepend a m
 
     persist.dofile(filename)   
 
-Equivalent to the standard `dofile` function, with the added effect of interpreting `--[[persitable:name]]` on functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
+Equivalent to the standard `dofile` function, with the added effect of interpreting `--[[persitable:name]]` on functions. See the [section on persisting functions](https://github.com/CorsixTH/CorsixTH/wiki/Persistance#wiki-persisting-functions) for further information. 
 
 ## Permanent Objects
 
