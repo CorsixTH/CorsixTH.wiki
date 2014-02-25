@@ -3,13 +3,19 @@ Overview of how persistence (save / load) works
 ## Design Decisions
 
 To understand some of the design decisions in the persistence logic, it is useful to review the objectives of the persistence logic:
+
 1. Allow the game to be saved to a file, and then later reloaded from said file
+
 2. Work with as many major implementations of Lua as possible (5.1 and 5.2 from lua.org, LuaJIT 1 and 2, etc.).
+
 3. Have a platform independent file format (endianness, size of data types, Lua implementation, etc.)
+
 4. Have a file format which is somewhat forward and backward compatible between revisions
 
 The implication of the second objective is that the persistence library must use only the Lua 5.1 public API. There were two obvious paths to go down for implementing persistence:
+
 1. Write code for persisting every part of the game to binary, and then de-persisting it again
+
 2. Take a snapshot of the Lua universe, and write code for persisting every type of Lua value to binary, and then de-persisting  it again
 
 The second option was chosen. The reason being that there are only a small number of different Lua data types, whereas there are a much larger number of game parts. There are also new game parts being implemented as time goes on, whereas Lua data types are fixed in number. With this decision made, [LuaPluto](http://lua-users.org/wiki/PlutoLibrary) was one option which seemed to fit the bill, however further inspection revealed that Pluto did not satisfy our objectives:
