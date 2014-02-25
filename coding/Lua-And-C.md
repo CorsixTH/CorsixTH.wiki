@@ -130,6 +130,7 @@ Wraps the C++ class **`  THMap  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{load}}}** | **{{{THMap::loadFromTHFile}}}** | **{{{l_map_load}}}**
   **{{{size}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}** | **{{{l_map_getsize}}}**
   **{{{getCell}}}** | **{{{THMap::getNode}}}** | **{{{l_map_getcell}}}**
@@ -153,6 +154,7 @@ Wraps the C++ class **`  THPalette  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **`  load  `** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
 
 
@@ -163,6 +165,7 @@ Wraps the C++ class **`  THRawBitmap  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{load}}}** | **{{{THRawBitmap::loadFromTHFile}}}** | **{{{l_rawbitmap_load}}}**
   **{{{setPalette}}}** | **{{{THRawBitmap::setPalette}}}** | **{{{l_rawbitmap_set_pal}}}**
   **{{{draw}}}** | **{{{THRawBitmap::draw}}}** | **{{{l_rawbitmap_draw}}}**
@@ -175,6 +178,7 @@ Wraps the C++ class **`  THSpriteSheet  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   metamethod **{{{__len}}}** | **{{{THSpriteSheet::getSpriteCount}}}** | **{{{l_spritesheet_count}}}**
   **{{{load}}}** | **{{{THSpriteSheet::loadFromTHFile}}}** | **{{{l_spritesheet_load}}}**
   **{{{setPalette}}}** | **{{{THSpriteSheet::setPalette}}}** | **{{{l_spritesheet_set_pal}}}**
@@ -189,6 +193,7 @@ Wraps the C++ class **`  THFont  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{sizeOf}}}** | **{{{THFont::getTextSize}}}** | **{{{l_font_get_size}}}**
   **{{{setSheet}}}** | **{{{THFont::setSpriteSheet}}}** | **{{{l_font_set_spritesheet}}}**
   **{{{setSeparation}}}** | **{{{THFont::setSeparation}}}** | **{{{l_font_set_sep}}}**
@@ -199,10 +204,11 @@ Wraps the C++ class **`  THFont  `**.
 
 ##### TH.layers
 
-Wraps the C++ class **{{{THLayers_t}}}**.
+Wraps the C++ class **`  THLayers_t  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   metamethod **{{{__index}}}** | **{{{THLayers_t::iLayerContents}}}** | **{{{l_layers_get}}}**
   metamethod **{{{__newindex}}}** | **{{{THLayers_t::iLayerContents}}}** | **{{{l_layers_set}}}**
 
@@ -210,10 +216,11 @@ Wraps the C++ class **{{{THLayers_t}}}**.
 
 ##### TH.anims
 
-Wraps the C++ class **{{{THAnimationManager}}}**.
+Wraps the C++ class **`  THAnimationManager  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{load}}}** | **{{{THAnimationManager::loadFromTHFile}}}** | **{{{l_anims_load}}}**
   **{{{setSheet}}}** | **{{{THAnimationManager::setSpriteSheet}}}** | **{{{l_anims_set_spritesheet}}}**
   **{{{getFirstFrame}}}** | **{{{THAnimationManager::getFirstFrame}}}** | **{{{l_anims_getfirst}}}**
@@ -225,10 +232,11 @@ Wraps the C++ class **{{{THAnimationManager}}}**.
 
 ##### TH.animation
 
-Wraps the C++ class **{{{THAnimation}}}**.
+Wraps the C++ class **`  THAnimation  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{setAnimation}}}** | **{{{THAnimation::setFlags}}}**, **{{{THAnimation::setAnimation}}}** | **{{{l_anim_set_anim}}}**
   **{{{setMorph}}}** | **{{{THAnimation::setMorphTarget}}}** | **{{{l_anim_set_morph}}}**
   **{{{setFrame}}}** | **{{{THAnimation::setFrame}}}** | **{{{l_anim_set_frame}}}**
@@ -254,10 +262,11 @@ Wraps the C++ class **{{{THAnimation}}}**.
 
 ##### TH.pathfinder
 
-Wraps the C++ class **{{{THPathfinder}}}**.
+Wraps the C++ class **`  THPathfinder   `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{findDistance}}}** | **{{{THPathfinder::findPath}}}**, **{{{THPathfinder::getPathLength}}}** | **{{{l_path_distance}}}**
   **{{{isReachableFromHospital}}}** | **{{{THPathfinder::findPathToHospital}}}**, **{{{THPathfinder::getPathEnd}}}** | **{{{l_path_is_reachable_from_hospital}}}**
   **{{{findPath}}}** | **{{{THPathfinder::findPath}}}**, **{{{THPathfinder::pushResult}}}** | **{{{l_path_path}}}**
@@ -269,10 +278,11 @@ Wraps the C++ class **{{{THPathfinder}}}**.
 
 ##### TH.cursor
 
-Wraps the C++ class **{{{THCursor}}}**.
+Wraps the C++ class **`  THCursor  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{load}}}** | **{{{THCursor::createFromSprite}}}** | **{{{l_cursor_load}}}**
   **{{{use}}}** | **{{{THCursor::use}}}** | **{{{l_cursor_use}}}**
   **{{{setPosition}}}** |  | **{{{l_cursor_position}}}**
@@ -281,10 +291,11 @@ Wraps the C++ class **{{{THCursor}}}**.
 
 ##### TH.surface
 
-Wraps the C++ class **{{{THRenderTarget}}}**.
+Wraps the C++ class **`   THRenderTarget   `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
+---|---|---
   **{{{fillBlack}}}** | **{{{THRenderTarget::fillBlack}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_fill_black}}}**
   **{{{startFrame}}}** | **{{{THRenderTarget::startFrame}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_start_frame}}}**
   **{{{endFrame}}}** | **{{{THRenderTarget::endFrame}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_end_frame}}}**
@@ -300,7 +311,7 @@ Wraps the C++ class **{{{THRenderTarget}}}**.
 Wraps the C++ class **`  THSoundArchive   `**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
-  --|--|--
+  ---|---|---
   metamethod **`  __len  `** | **{{{THSoundArchive::getSoundCount}}}** | **{{{l_soundarc_count}}}**
   **{{{load}}}** | **{{{THSoundArchive::loadFromTHFile}}}** | **{{{l_soundarc_load}}}**
   **{{{getFilename}}}** | **{{{THSoundArchive::getSoundFilename}}}** | **{{{l_soundarc_filename}}}**
