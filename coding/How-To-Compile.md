@@ -105,7 +105,7 @@ After obtaining the prerequisites and source code, run the CMake (cmake-gui) app
 
 Note: The express editions of Visual Studio do not include 64 bit compilers, even on 64 bit platforms. Hence if using an express edition, do not choose the 64 bit version of Visual Studio in CMake (If using an express edition, you'll also need to trim the {{{CorsixTH.rc}}} file to [avoid error RC1015](http://www.graphicscode.com/Articles/VCExpressGotchas.html#RC1015)).
 
-http://koala.corsix.org/TH/cmake_build_1.png
+![cmake_build_1](https://f.cloud.github.com/assets/4965487/2261749/872b1882-9e52-11e3-97a2-0afe3115b05b.png)
 
 In order to continue, CMake needs to be told where certain libraries are:
 - `LUA_INCLUDE_DIR` - Browse to the `src` folder of the Lua 5.1 source code.
@@ -122,7 +122,7 @@ Note that if the Lua settings do not appear, but you want to set them regardless
 
 Pressing *Configure* again should cause most of the red lines to become white, and the `SDL_LIBRARY_TEMP` line to become `SDL_LIBRARY`. Pressing *Configure* a second time should cause all lines to become white, and the *Generate* button to become enabled. Hence press the *Generate* button. If all went well, CMake should now be looking something similar to the following:
 
-http://koala.corsix.org/TH/cmake_build_2.png
+![cmake_build_2](https://f.cloud.github.com/assets/4965487/2261752/8d3a80f0-9e52-11e3-91fb-636d625b3798.png)
 
 By pressing *Generate*, CMake will have produced a file called `CorsixTH.sln` within the `CorsixTH` subdirectory. Open this file with Visual Studio. Change the active configuration from `Debug` to `Release` in the normal way (the dropdown box on the toolbar), and then build the solution in the normal way (<u>B</u>uild -> <u>B</u>uild Solution (F7)).
 
@@ -222,7 +222,7 @@ After you've installed the libraries above, you now need CMake. Download and ins
 10. Test if compilation works by clicking *Build and Run*. If this completes successfully then you are ready to start developing, if that's what you wish to do.
 
 ----
-*IMPORTANT*: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.*
+**IMPORTANT**: The build produced in step 10 isn't a redistributable build that will work on other machines. It does not copy across the frameworks that would be required to run the build on a machine that doesn't have them installed.*
 ----
 
 To produce a redistributable build, perform these extra steps:
@@ -245,7 +245,7 @@ Version 2.9.2 or above is required but, at the time of writing, this version is 
 
 2. Open wxWidgets/configure in your favourite text editor and find this bit of code:
 
-    # FIXME: To remove some day.
+    *FIXME: To remove some day.*
     if test "x$host_alias" != x; then
       if test "x$build_alias" = x; then
         cross_compiling=maybe
@@ -297,9 +297,9 @@ For SDL, the easiest approach is to download and extract [SDL-1.2.14.tar.gz](htt
 
 For SDL_Mixer, follow a similar process with [SDL_mixer-1.2.11.tar.gz](http://www.libsdl.org/projects/SDL_mixer/release/SDL_mixer-1.2.11.tar.gz).
 
-#### Common errors
+### Common errors
 
-### CMake version check warning
+#### CMake version check warning
 
 If, when running CMake, you get (as part of the output) a warning like the one below:
 
