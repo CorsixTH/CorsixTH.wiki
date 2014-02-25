@@ -152,7 +152,7 @@ The harder option is to compile Lua yourself from source. This is probably the b
 ...and change it to look like...
 
     macosx:
-    	$(MAKE) all MYCFLAGS="-DLUA_USE_MACOSX -isysroot /Developer/SDKs/MacOSX10.5.sdk -mmacosx-version-min=10.5 -arch ppc -arch i386 -arch x86_64" "MYLDFLAGS=-Wl,-syslibroot,/Developer/SDKs/MacOSX10.5.sdk -arch ppc -arch i386 -arch x86_64 -mmacosx-version-min=10.5"
+    	$(MAKE) all MYCFLAGS="-DLUA_USE_MACOSX -isysroot /Developer/SDKs/MacOSX10.5.sdk -mmacosx-version-min=10.5 -arch ppc -arch i386 -arch x86_64" "MYLDFLAGS=-Wl,-syslibroot,/Developer/SDKs/MacOSX10.5.sdk -arch ppc -arch i386 -arch x86_64 -mmacosx-version-min=10.5"  
 
 ...then save it.
 
@@ -187,6 +187,7 @@ After you've installed the libraries above, you now need CMake. Download and ins
 4. You should select **XCode** as generator for the project and **Use default native compilers**
 
 5. You should now get some red fields. That is normal. If you scroll the log in the bottom, you should check that SDL, Lua and SDL_mixer are found:
+
     Building CorsixTH
       SDL found
       Lua 5.1 found
@@ -263,17 +264,19 @@ This will allow you to build a universal version of the libraries.
 
 3. Open wxWidgets/setup.h.in in your favourite text editor and find this line:
 
-4749b0ff638e29981d7e8f0a67f2ddf4
+    #define wxDIALOG_UNIT_COMPATIBILITY   0
 
 Directly after it put:
 
-175cb6baf423d8ab3239eedc8d4973ca
+    #define wxDEBUG_LEVEL 0
 
 This will remove some debug features which stay present in a release build.
 
 4. In the terminal window, ensure you are in the root of the wxWidgets directory and run the following command:
 
-3da490fb558e4c030dcb90f9fdf6a1d1
+    ./configure --prefix=/usr/local --with-macosx-
+    sdk=/Developer/SDKs/MacOSX10.5.sdk --with-macosx-version-min
+    =10.5 --with-osx_cocoa --disable-shared --enable-universal-binary
 
 5. Once the above has completed type "make" and press return. This will perform the build process and this can take quite a while.
 
