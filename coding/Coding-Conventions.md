@@ -38,6 +38,7 @@ Each source file must be MIT licensed, and should have a header along the lines 
 ### Indentation (C/C++)
 
 Code should be indented using 4 spaces, not tabs. Braces for control statements should go on their own line, with indentation equal to that of the control statement:
+
     do_something();
     if(some_var)
     {
@@ -49,15 +50,18 @@ Code should be indented using 4 spaces, not tabs. Braces for control statements 
 ### Include guards
 
 To prevent preprocessor inclusion loops, each `.h` file should have an include guard immediately after the license header, like the following:
+
     #ifndef CORSIX_TH_<filename>_H_
     #define CORSIX_TH_<filename>_H_
     /* File contents */
     #endif // CORSIX_TH_<filename>_H_
+
 Where `<filename>` is the name of the file translated to upper-case, and without the `.h` extension.
 
 ### Class & structure naming
 
 Class names should use CamelCase, starting with an upper-case character. Plain old data structures should have lower-case names, with underscores between words, and the `*t` suffix. For example:
+
     class SomeComplexClass
     {
     public:
@@ -121,6 +125,7 @@ After the scope prefix, all variables (including local variables) should have a 
 
 
 After the prefixes, variable names should use CamelCase, with the first character after the type prefix being upper-case:
+
     int64_t g_iSomeGlobal64BitInteger;
     class SomeClass
     {
@@ -145,6 +150,7 @@ Functions intended to be called from Lua should have the `l_` prefix, and then b
 ### License (Lua)
 
 Each source file must be MIT licensed, and should have a header along the lines of:
+
     --[[ Copyright (c) <year> <forename> "<nickname>" <surname>
     
     Permission is hereby granted, free of charge, to any person obtaining a copy of
@@ -180,9 +186,12 @@ Global variables and global functions should be used sparingly, and must be expl
 ### Aliasing globals to locals
 
 Invariant global functions and variables which are used a lot in a source file should be aliased at the top of the source file to improve the time it takes to use them. For example:
+
     local ipairs, _G, table_remove
         = ipairs, _G, table.remove
+
 Similarly, packages should be saved to a local variable when they are loaded, for example:
+
     local TH = require "TH"
 
 ### Class naming
@@ -208,6 +217,7 @@ The following Lua idioms are noted as being useful in certain situations and bei
 #### continue statements
 
 If a particular `for`/`while`/`repeat` loop does not need to use the `break` statement, and could be simplified by the (non-existent) `continue` statement, then the loop body can be wrapped in `repeat ... until true` in order to transform `break` into `continue`:
+
     for i = 1, 10 do repeat
       if i == 2 or i == 3 or i == 5 or i == 7 then
         break -- continue
@@ -227,9 +237,13 @@ If it is convenient to place an if-statement inside an expression, then the foll
 #### Bracketless function calls
 
 When a function call contains a single argument, and that argument is a literal string or table, then the parentheses can be dropped from the function call. For example:
+
     print "Hello World"
     table.concat {"a", "b", "c"}
+
 Instead of:
+
     print("Hello World")
     table.concat({"a", "b", "c"})
+
 In some situations, this increases code readability (although in others it does not).
