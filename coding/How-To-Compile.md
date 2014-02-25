@@ -51,8 +51,6 @@ If you do not have a Git client, then the source code of the most recent release
   BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.  Requires WITH_OPENGL
   BUILD_MAPEDITOR | OFF | Build the map editor as part of the build process.  Requires WITH_OPENGL
 
-
-
 ### Compiling on Linux
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
@@ -60,17 +58,11 @@ The following commands may be suitable for installing the prerequisites; consult
 **For Ubuntu/Debian-based distributions:**
 
     sudo apt-get install build-essential
-
     sudo apt-get install cmake
-
     sudo apt-get install liblua5.1-0-dev
-
     sudo apt-get install libsdl1.2-dev
-
     sudo apt-get install libsdl-mixer1.2-dev
-
     sudo apt-get install timidity
-
     sudo apt-get install libfreetype6-dev
 
 If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg).
@@ -82,13 +74,9 @@ If you would like in game movies you should also get ffmpeg from [Jon Severinsso
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
     cd <checkout-path>
-
     cmake .
-
     cd CorsixTH
-
     make
-
     ./CorsixTH
 
 If you do not have SDL_Mixer installed, then use the following command for CMake instead of the above:
