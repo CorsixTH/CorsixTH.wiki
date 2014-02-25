@@ -27,7 +27,7 @@ Despite these problems, the implementation of Pluto is nice, and so there are si
 
 ## Basic API
 
-    `persist.dump(value, permanent_objects)`    
+    persist.dump(value, permanent_objects)    
 
 Takes a single Lua value, and a table of *object* => *key* relations, and returns a string representing value.
 
@@ -145,7 +145,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
     }
 
 The metatable may also contain:
-- `__pre_depersist` - a C function which takes the userdata being depersisted as an argument. This function is called before `__depersist`, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistance of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls `LuaPersistReader::readStackObject()` to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used `__pre_depersist` to initialise itself before its environment table was depersisted.
+- ``__pre_depersist`` - a C function which takes the userdata being depersisted as an argument. This function is called before `__depersist`, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistance of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls `LuaPersistReader::readStackObject()` to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used ``__pre_depersist`` to initialise itself before its environment table was depersisted.
 
 ## Writing code which is compatible with the save / load system
 
