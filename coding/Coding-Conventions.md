@@ -1,17 +1,16 @@
+## All code
 
-# All code
-
-## Line widths
+### Line widths
 
 Where it makes sense, lines should be broken to avoid having more than 80 characters on a line.
 
-## Line breaks
+### Line breaks
 
 All source code files should have the `svn:eol-style` property set to `native`, and hence use whatever line break is most appropriate for the platform.
 
-# C/C++ code
+## C/C++ code
 
-## License (C/C++)
+### License (C/C++)
 
 Each source file must be MIT licensed, and should have a header along the lines of:
     /*
@@ -36,7 +35,7 @@ Each source file must be MIT licensed, and should have a header along the lines 
     SOFTWARE.
     */
 
-## Indentation (C/C++)
+### Indentation (C/C++)
 
 Code should be indented using 4 spaces, not tabs. Braces for control statements should go on their own line, with indentation equal to that of the control statement:
     do_something();
@@ -47,7 +46,7 @@ Code should be indented using 4 spaces, not tabs. Braces for control statements 
     }
     do_final_thing();
 
-## Include guards
+### Include guards
 
 To prevent preprocessor inclusion loops, each `.h` file should have an include guard immediately after the license header, like the following:
     #ifndef CORSIX_TH_<filename>_H_
@@ -56,7 +55,7 @@ To prevent preprocessor inclusion loops, each `.h` file should have an include g
     #endif // CORSIX_TH_<filename>_H_
 Where `<filename>` is the name of the file translated to upper-case, and without the `.h` extension.
 
-## Class & structure naming
+### Class & structure naming
 
 Class names should use CamelCase, starting with an upper-case character. Plain old data structures should have lower-case names, with underscores between words, and the `*t` suffix. For example:
     class SomeComplexClass
@@ -75,7 +74,7 @@ Class names should use CamelCase, starting with an upper-case character. Plain o
         bool bSomeBoolean;
     };
 
-## Variable naming
+### Variable naming
 
 All variables, with the exception of local variables, should have a prefix on their name giving their scope:
 
@@ -135,15 +134,15 @@ After the prefixes, variable names should use CamelCase, with the first characte
 
 The major exception in variable naming is the naming of member variables of plain old data structures. Provided that all the members of a POD structure follow the exception, then all of the member variables can be lower-case, underscore separated, and have no prefixes.
 
-## Function naming (C/C++)
+### Function naming (C/C++)
 
 Method names should use CamelCase, starting with a lower-case character. Private and protected method names should be prefixed by a single underscore.
 
 Functions intended to be called from Lua should have the `l_` prefix, and then be lower-case and underscore-separated. Functions which are Lua helpers should have the `luaT_` prefix, and then be lower-case. Other functions should either use CamelCase, starting with an upper-case character, or be lower-case and underscore-separated.
 
-# Lua code
+## Lua code
 
-## License (Lua)
+### License (Lua)
 
 Each source file must be MIT licensed, and should have a header along the lines of:
     --[[ Copyright (c) <year> <forename> "<nickname>" <surname>
@@ -166,11 +165,11 @@ Each source file must be MIT licensed, and should have a header along the lines 
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE. --]]
 
-## Indentation (Lua)
+### Indentation (Lua)
 
 Code should be indented using 2 spaces, not tabs.
 
-## Globals
+### Globals
 
 Global variables and global functions should be used sparingly, and must be explicitly declared using `strict_declare_global`. There are several reasons for discouraging the use of globals:
 - Typos in variable names can (in most cases) be caught as accesses to non-existent globals
@@ -178,7 +177,7 @@ Global variables and global functions should be used sparingly, and must be expl
 - All variables must be defined (using `local` or `strict_declare_global`), preventing cases of variables which were intended to be local, but the local definition forgotten
 - The global namespace is kept cleaner
 
-## Aliasing globals to locals
+### Aliasing globals to locals
 
 Invariant global functions and variables which are used a lot in a source file should be aliased at the top of the source file to improve the time it takes to use them. For example:
     local ipairs, _G, table_remove
@@ -186,11 +185,11 @@ Invariant global functions and variables which are used a lot in a source file s
 Similarly, packages should be saved to a local variable when they are loaded, for example:
     local TH = require "TH"
 
-## Class naming
+### Class naming
 
 Class names should use CamelCase, starting with an upper-case character.
 
-## Variable & field naming
+### Variable & field naming
 
 Global variables should use CamelCase, starting with an upper-case character.
 
@@ -198,15 +197,15 @@ Local variables and table fields should use lower case underscore-separated name
 
 Local variables which need to exist in order to discard parts of a multiple-return-value function, but are never otherwise used, should be given a single underscore as a name.
 
-## Function naming (Lua)
+### Function naming (Lua)
 
 Function names should use CamelCase. Global function names should begin with an upper-case character, whereas locals and method names should begin with a lower-case character.
 
-## Idioms
+### Idioms
 
 The following Lua idioms are noted as being useful in certain situations and being not immediately obvious to those beginning Lua programming.
 
-### continue statements
+#### continue statements
 
 If a particular `for`/`while`/`repeat` loop does not need to use the `break` statement, and could be simplified by the (non-existent) `continue` statement, then the loop body can be wrapped in `repeat ... until true` in order to transform `break` into `continue`:
     for i = 1, 10 do repeat
@@ -216,16 +215,16 @@ If a particular `for`/`while`/`repeat` loop does not need to use the `break` sta
       print(i, "is not prime")
     until true end
 
-### pairs and ipairs
+#### pairs and ipairs
 
 When iterating over tables, `pairs` or `ipairs` should be used in the generic for loop, unless there are good reasons against it (for example, when `table.remove` can be called from the body of an `ipairs`-based loop, or when fields can be added to a table from the body of a `pairs`-based loop).
 
-### Inline if
+#### Inline if
 
 If it is convenient to place an if-statement inside an expression, then the following idiom can be used, provided that `value_if_true` is neither nil nor false:
     condition and value_if_true or value_if_false
 
-## = Bracketless function calls
+#### Bracketless function calls
 
 When a function call contains a single argument, and that argument is a literal string or table, then the parentheses can be dropped from the function call. For example:
     print "Hello World"
