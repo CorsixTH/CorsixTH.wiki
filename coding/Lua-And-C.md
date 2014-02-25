@@ -1,45 +1,44 @@
+### Introduction
 
-# Introduction
+CorsixTH is coded in a mixture of [Lua 5.1](http://www.lua.org/) and C++, along with a tiny smidgen of C. All high-level logic is written in Lua, and all the C/C++ code is bootstrapping Lua, or providing libraries for Lua code to use. This provides an environment where high-level logic can be written quickly in a modern garbage-collected language, and low-level code which needs to be fast can still be written in C/C++. Other advantages of Lua include:  
+  - Stack traces whenever an error occurs (stack traces are hard to do in portable C)
+  - Much more difficult to cause segmentation faults / memory access violations
+  - Easier for non-coders to edit
+  - Compiler not required to make changes
 
-CorsixTH is coded in a mixture of [Lua 5.1](http://www.lua.org/) and C++, along with a tiny smidgen of C. All high-level logic is written in Lua, and all the C/C++ code is bootstrapping Lua, or providing libraries for Lua code to use. This provides an environment where high-level logic can be written quickly in a modern garbage-collected language, and low-level code which needs to be fast can still be written in C/C++. Other advantages of Lua include:
-- Stack traces whenever an error occurs (stack traces are hard to do in portable C)
-- Much more difficult to cause segmentation faults / memory access violations
-- Easier for non-coders to edit
-- Compiler not required to make changes
+### Bootstrapping of Lua
 
-# Bootstrapping of Lua
+When the CorsixTH executable is launched, execution starts in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)'s `main`. This creates a Lua state with standard libraries loaded, transfers control to the Lua C function `l_main`, and catches any errors.
 
-When the CorsixTH executable is launched, execution starts in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)'s {{{main}}}. This creates a Lua state with standard libraries loaded, transfers control to the Lua C function {{{l_main}}}, and catches any errors.
-
-{{{l_main}}} (still in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)) adds various libraries to {{{package.preload}}} for <a href="http://www.lua.org/manual/5.1/manual.html#pdf-require">`require`</a> to find, and starts the JIT optimiser if LuaJIT is being used. Finally, it loads and transfers control to [CorsixTH.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/CorsixTH.lua), passing the command line arguments as parameters.
+`l_main` (still in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)) adds various libraries to `package.preload` for <a href="http://www.lua.org/manual/5.1/manual.html#pdf-require">`require`</a> to find, and starts the JIT optimiser if LuaJIT is being used. Finally, it loads and transfers control to [CorsixTH.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/CorsixTH.lua), passing the command line arguments as parameters.
 
 This is the end of the hardcoded initialisation; all further initialisation is performed by Lua code. Execution continues in Lua mode until the application finishes (except for when Lua calls back into C/C++).
 
-{{{CorsixTH.lua}}} redefines the standard {{{dofile}}} function to load from the {{{Lua}}} subdirectory and only do a file a maximum of one time. It proceeds to load [Lua/strict.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/strict.lua), [Lua/class.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/class.lua), and [Lua/app.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/app.lua). Finally it creates an instance of the {{{App}}} class, assigns it to the global {{{TheApp}}}, calls {{{setCommandLine}}} and then {{{init}}} on the instance, and ends by calling {{{run}}}.
+`CorsixTH.lua` redefines the standard `dofile` function to load from the `Lua` subdirectory and only do a file a maximum of one time. It proceeds to load [Lua/strict.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/strict.lua), [Lua/class.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/class.lua), and [Lua/app.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/app.lua). Finally it creates an instance of the `App` class, assigns it to the global `TheApp`, calls `setCommandLine` and then `init` on the instance, and ends by calling `run`.
 
-# C/C++ Libraries visible to Lua
+### C/C++ Libraries visible to Lua
 
-## Lua 5.1 Standard Libraries
+#### Lua 5.1 Standard Libraries
 
-All of the [Lua 5.1 standard libraries](http://www.lua.org/manual/5.1/manual.html#5) (basic library, {{{coroutine}}}, {{{string}}}, {{{table}}}, {{{math}}}, {{{io}}}, {{{os}}}, and {{{debug}}}) are available to Lua scripts. If LuaJIT is being used rather than standard Lua, then the {{{jit}}} library is also available.
+All of the [Lua 5.1 standard libraries](http://www.lua.org/manual/5.1/manual.html#5) (basic library, `coroutine`, `string`, `table`, `math`, `io`, `os`, and `debug`) are available to Lua scripts. If LuaJIT is being used rather than standard Lua, then the `jit` library is also available.
 
-## Lua File System
+#### Lua File System
 
-The semi-standard [LuaFileSystem](http://www.keplerproject.org/luafilesystem/manual.html#reference) library will always be available via {{{require "lfs"}}}. This can be used to iterate directories and perform other file system actions which are not available in the standard {{{os}}} or {{{io}}} libraries.
+The semi-standard [LuaFileSystem](http://www.keplerproject.org/luafilesystem/manual.html#reference) library will always be available via `require "lfs"`. This can be used to iterate directories and perform other file system actions which are not available in the standard `os` or `io` libraries.
 
-## RNC decompression
+#### RNC decompression
 
-To decompress the original Theme Hospital data files, the RNC library will always be available via {{{require "rnc"}}}.
+To decompress the original Theme Hospital data files, the RNC library will always be available via `require "rnc"`.
 
-**{{{ rnc.decompress(string) }}}**
+**` rnc.decompress(string) `**
 
 Takes RNC compressed data as a string argument, and returns a string containing decompressed data, or **nil** and an error message if the input is not RNC compressed, or an error occurred during decomprssion.
 
-## SDL
+#### SDL
 
-An interface to [SDL](http://www.libsdl.org/) is always available via {{{require "sdl"}}}, and is used to handle events, create windows, and play music.
+An interface to [SDL](http://www.libsdl.org/) is always available via `require "sdl"`, and is used to handle events, create windows, and play music.
 
-**{{{ sdl.init([["audio",]("video",]) [["*"]("timer",])) }}}**
+**` sdl.init([["audio",]("video",]) [["*"]("timer",])) `**
 
 Initialises the SDL components specified via string arguments, or all components if {{{"*"}}} is an argument. Returns **true** on success and **false** on error.
 
@@ -117,7 +116,7 @@ TODO
 
 TODO
 
-## Theme Hospital library
+#### Theme Hospital library
 
 A selection of Theme Hospital related classes and functions will always be available via {{{require "TH"}}}.
 
@@ -125,7 +124,7 @@ A selection of Theme Hospital related classes and functions will always be avail
 
 Expects the contents of a Theme Hospital strings file as a string argument, and returns a two-dimensional array of strings. The first dimension is the section number (1-based), and the second dimension is the string number within that section (1-based). In the event of an error, **false** is returned.
 
-### TH.map
+##### TH.map
 
 Wraps the C++ class **{{{THMap}}}**.
 
@@ -148,7 +147,7 @@ Wraps the C++ class **{{{THMap}}}**.
 
 
 
-### TH.palette
+##### TH.palette
 
 Wraps the C++ class **{{{THPalette}}}**.
 
@@ -158,7 +157,7 @@ Wraps the C++ class **{{{THPalette}}}**.
 
 
 
-### TH.bitmap
+##### TH.bitmap
 
 Wraps the C++ class **{{{THRawBitmap}}}**.
 
@@ -170,7 +169,7 @@ Wraps the C++ class **{{{THRawBitmap}}}**.
 
 
 
-### TH.sheet
+##### TH.sheet
 
 Wraps the C++ class **{{{THSpriteSheet}}}**.
 
@@ -184,7 +183,7 @@ Wraps the C++ class **{{{THSpriteSheet}}}**.
 
 
 
-### TH.font
+##### TH.font
 
 Wraps the C++ class **{{{THFont}}}**.
 
@@ -198,7 +197,7 @@ Wraps the C++ class **{{{THFont}}}**.
 
 
 
-### TH.layers
+##### TH.layers
 
 Wraps the C++ class **{{{THLayers_t}}}**.
 
@@ -209,7 +208,7 @@ Wraps the C++ class **{{{THLayers_t}}}**.
 
 
 
-### TH.anims
+##### TH.anims
 
 Wraps the C++ class **{{{THAnimationManager}}}**.
 
@@ -224,7 +223,7 @@ Wraps the C++ class **{{{THAnimationManager}}}**.
 
 
 
-### TH.animation
+##### TH.animation
 
 Wraps the C++ class **{{{THAnimation}}}**.
 
@@ -253,7 +252,7 @@ Wraps the C++ class **{{{THAnimation}}}**.
 
 
 
-### TH.pathfinder
+##### TH.pathfinder
 
 Wraps the C++ class **{{{THPathfinder}}}**.
 
@@ -268,7 +267,7 @@ Wraps the C++ class **{{{THPathfinder}}}**.
 
 
 
-### TH.cursor
+##### TH.cursor
 
 Wraps the C++ class **{{{THCursor}}}**.
 
@@ -280,7 +279,7 @@ Wraps the C++ class **{{{THCursor}}}**.
 
 
 
-### TH.surface
+##### TH.surface
 
 Wraps the C++ class **{{{THRenderTarget}}}**.
 
@@ -296,7 +295,7 @@ Wraps the C++ class **{{{THRenderTarget}}}**.
 
 
 
-### TH.soundArchive
+##### TH.soundArchive
 
 Wraps the C++ class **{{{THSoundArchive}}}**.
 
@@ -310,7 +309,7 @@ Wraps the C++ class **{{{THSoundArchive}}}**.
 
 
 
-### TH.soundEffects
+##### TH.soundEffects
 
 Wraps the C++ class **{{{THSoundEffects}}}**.
 
