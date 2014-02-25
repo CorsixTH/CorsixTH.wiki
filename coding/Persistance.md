@@ -39,7 +39,7 @@ For simple values (numbers, strings, etc.), **persist.dump** will just prepend a
 
     persist.dofile(filename)   
 
-Equivalent to the standard **dofile** function, with the added effect of interpreting    --[decorators on functions. See the [Persistance#Persisting_Functions section on persisting functions]([persistable:name]]) for further information.
+Equivalent to the standard **dofile** function, with the added effect of interpreting    --[decorators on]] functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
 
 ## Permanent Objects
 
