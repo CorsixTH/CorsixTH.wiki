@@ -134,7 +134,7 @@ The harder option is to compile Lua yourself from source. This is probably the b
 
 3. Find the line which looks like...
 
-    macosx:
+    macosx: 
     	$(MAKE) all MYCFLAGS=-DLUA_USE_LINUX MYLIBS="-lreadline"
 
 ...and change it to look like...
