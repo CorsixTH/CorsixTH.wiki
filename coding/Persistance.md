@@ -56,11 +56,11 @@ Note that while permanent objects are not recursively persisted, if some other p
   nil | None.
   boolean | None.
   light userdata | Can only be persisted as a permanent object.
-  number | Must be storable as a C {{{double}}} (which will be trivial unless Lua was compiled with {{{int64_t}}} or {{{long double}}} as it's number type).
+  number | Must be storable as a C `double` (which will be trivial unless Lua was compiled with `int64_t` or `long double` as it's number type).
   string | None.
   table | None.
-  function | Must either be a permanent object, or a Lua function defined in a source file loaded by {{{persist.dofile}}} with a unique {{{--[decorator and no _strong_ upvalues (see below).
-  userdata | Must be zero-length, or have {{{__persist}}} and {{{__depersist}}} metamethods and a {{{__depersist_size}}} metafield. If a metatable is present, it must either be a permanent object, or have no references back to the userdata.
+  function | Must either be a permanent object, or a Lua function defined in a source file loaded by `persist.dofile` with a unique `--[decorator and no _strong_ upvalues` (see below).
+  userdata | Must be zero-length, or have `__persist` and `__depersist` metamethods and a `__depersist_size` metafield. If a metatable is present, it must either be a permanent object, or have no references back to the userdata.
   thread (coroutine) | Can only be persisted as a permanent object.
 
 As can be seen in the above table, the are complex requirements on functions and on userdata, which are explained in more detail below.
@@ -74,7 +74,7 @@ If a Lua function is instantiated exactly once (which is usually true for top-le
 Where the original, non-persistable function was:
 91e8409854afd18724d7f3a48377e484
 
-If a Lua function is instantiated a variable number of times (which is usually true for anonymous functions and local functions defined within other functions), then it can be persisted, as long as it conforms to certain rules. Firstly, the file containing the function must have been loaded by {{{persist.dofile}}} (rather than {{{loadfile}}}, {{{require}}}, etc.) - unless you are doing some major restructuring, then this point will not need to be considered. Secondly, the function must be given a name which is unique across all other non-permanent persistable functions. This name must be given as a comment immediately before the {{{function}}} keyword, in the format {{{--[[persistable:unique name]]([persistable:<name>]]}}})}}}. As an implementation detail, there can only be one function with a persistable decorator per source file line. Lastly, the function cannot have any *strong* upvalues.
+If a Lua function is instantiated a variable number of times (which is usually true for anonymous functions and local functions defined within other functions), then it can be persisted, as long as it conforms to certain rules. Firstly, the file containing the function must have been loaded by `persist.dofile` (rather than `loadfile`, `require`, etc.) - unless you are doing some major restructuring, then this point will not need to be considered. Secondly, the function must be given a name which is unique across all other non-permanent persistable functions. This name must be given as a comment immediately before the `function` keyword, in the format `--[[persistable:unique name]]`. As an implementation detail, there can only be one function with a persistable decorator per source file line. Lastly, the function cannot have any *strong* upvalues.
 
 Note: The term *closure* means an instance of a function, along with a value for each upvalue of that function (and also along with an environment table).
 
