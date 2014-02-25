@@ -46,7 +46,7 @@ Initialises the SDL components specified via string arguments, or all components
 
 If the frame rate is being tracked (which it isn't by default, but it can be by calling `sdl.trackFPS`), then returns (as an integer) the number of frames rendered in the last 1000 milliseconds. If the frame rate is not being tracked, then **nil** is returned.
 
-**` sdl.trackFPS([false])`*
+**` sdl.trackFPS([false])  `*
 
 Enables or disables frame rate tracking.
 
@@ -76,11 +76,11 @@ On Windows, sets the window icon to the icon contained as a resource in the exec
 
 If called with no arguments, or *false*, then the operating system cursor is hidden. If called with any other value, the operating system cursor is shown.
 
-*` sdl.audio.loaded `*
+**` sdl.audio.loaded `**
 
 Boolean value which is set to *true* if audio functions are available, and *false* is they are not.
 
-*` sdl.audio.init([frequency [, num_channels [, buffer_size]]](true]))) `**
+**` sdl.audio.init([frequency [, num_channels [, buffer_size]]](true]))) `**
 
 Initialises the SDL_Mixer library using the given settings. Note that `buffer_size` must be a power of 2. Returns **true**, or **false** and an error string.
 
@@ -131,14 +131,14 @@ Wraps the C++ class **`  THMap  `**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{load}}}** | **{{{THMap::loadFromTHFile}}}** | **{{{l_map_load}}}**
-  **{{{size}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}** | **{{{l_map_getsize}}}**
-  **{{{getCell}}}** | **{{{THMap::getNode}}}** | **{{{l_map_getcell}}}**
-  **{{{getCellFlags}}}** | **{{{THMap::getNode}}}** | **{{{l_map_getcellflags}}}**
-  **{{{setCellFlags}}}** | **{{{THMap::getNode}}}** | **{{{l_map_setcellflags}}}**
-  **{{{setCell}}}** | **{{{THMap::getNode}}}** | **{{{l_map_setcell}}}**
-  **{{{setWallDrawFlags}}}** | **{{{THMap::setAllWallDrawFlags}}}** | **{{{l_map_setwallflags}}}**
-  **{{{updateRoomBlueprint}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}** | **{{{l_map_updateblueprint}}}**
+  **`  load  `** | **{{{THMap::loadFromTHFile}}}** | **{{{l_map_load}}}**
+  **`  size  `** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}** | **{{{l_map_getsize}}}**
+  **`  getCell  `** | **{{{THMap::getNode}}}** | **{{{l_map_getcell}}}**
+  **`  getCellFlags  `** | **{{{THMap::getNode}}}** | **{{{l_map_getcellflags}}}**
+  **`  setCellFlags  `** | **{{{THMap::getNode}}}** | **{{{l_map_setcellflags}}}**
+  **`  setCell  `** | **{{{THMap::getNode}}}** | **{{{l_map_setcell}}}**
+  **`  setWallDrawFlags  `** | **{{{THMap::setAllWallDrawFlags}}}** | **{{{l_map_setwallflags}}}**
+  **`  updateRoomBlueprint  `** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}** | **{{{l_map_updateblueprint}}}**
   **{{{updateShadows}}}** | **{{{THMap::updateShadows}}}** | **{{{l_map_updateshadows}}}**
   **{{{markRoom}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}**, **{{{THMap::updatePathfinding}}}**, **{{{THMap::updateShadows}}}** | **{{{l_map_mark_room}}}**
   **{{{unmarkRoom}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}**, **{{{THMap::getOriginalNodeUnchecked}}}**, **{{{THMap::updatePathfinding}}}**, **{{{THMap::updateShadows}}}** | **{{{l_map_unmark_room}}}**
@@ -155,8 +155,7 @@ Wraps the C++ class **`  THPalette  `**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **`  load  `** | **{{{THPalette::loadFromTHFile}}}** | **{{{l_palette_load}}}**
-
+  **`  load  `** | **`  THPalette::loadFromTHFile  `** | **`  l_palette_load  `**
 
 
 ##### TH.bitmap
@@ -166,10 +165,9 @@ Wraps the C++ class **`  THRawBitmap  `**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{load}}}** | **{{{THRawBitmap::loadFromTHFile}}}** | **{{{l_rawbitmap_load}}}**
-  **{{{setPalette}}}** | **{{{THRawBitmap::setPalette}}}** | **{{{l_rawbitmap_set_pal}}}**
-  **{{{draw}}}** | **{{{THRawBitmap::draw}}}** | **{{{l_rawbitmap_draw}}}**
-
+  **``  load  `** | **`  THRawBitmap::loadFromTHFile  `** | **`  l_rawbitmap_load  `**
+  **`  setPalette  `** | **`  THRawBitmap::setPalette  `** | **`  l_rawbitmap_set_pal  `**
+  **`  draw  `** | **`  THRawBitmap::draw  `** | **`  l_rawbitmap_draw  `**
 
 
 ##### TH.sheet
