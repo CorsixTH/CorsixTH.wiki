@@ -91,6 +91,7 @@ In the following example, `value` is a *weak* upvalue, as it is read-from and wr
     end
 
 In the following example, `self` is a *weak* upvalue, as it is only read-from, despite being in multiple closures (the fields of `self` are written to, but the upvalue itself is not written to):
+
     local self = {x = 0, y = 0}
     local --[[persistable:mover_x]] function moveX(x)
       self.x = self.x + x
@@ -121,7 +122,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
 - `__depersist_size` - an integer to be passed to `lua_newuserdata` in order to re-create the userdata during depersistance. Given that the size of a userdata is often platform-dependant, userdata metatables are usually permanent objects (which also avoids references from the metatable back to the userdata). The presence of this field is what causes the requirement of the metatable not referencing the userdata, as that would create a circular reference before the userdata could be recreated.
 - `__persist` - a C function which takes two arguments: the userdata being persisted, and a `LuaPersistWriter` userdata. If the userdata needs to persist extra data beyond it's metatable and environment table, then this function must swap the position of its arguments, cast the `LuaPersistWriter` userdata to a pointer, and then call methods on it. For example:
     
-    static int l_layers_persist(lua_State *L)
+    `static int l_layers_persist(lua_State *L)
     {
         THLayers_t* pSelf = luaT_testuserdata<THLayers_t>(L);
         lua_settop(L, 2);
@@ -129,7 +130,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
         LuaPersistWriter* pWriter = (LuaPersistWriter*)lua_touserdata(L, 1);
         pWriter->writeByteStream(pSelf->aiLayerContents, 13);
         return 0;
-    }
+    }`
 
 - `__depersist` - a C function which takes two arguments: the userdata being depersisted, and a `LuaPersistReader` userdata. If this function returns **`true`**, then it will be called again with just a single argument (the userdata being depersisted) after all other non-userdata values have been fully depersisted, which is useful if part of the depersistance process depends on other values which might only be partially depersisted at the time of the first call. This function should, in most cases, call a constructor on the userdata, as the memory contents of the userdata is undefined otherwise. If `__persist` wrote anything, then this function must swap the position of its arguments, cast the `LuaPersistReader` userdata to a pointer, and then call methods on it, being sure that in comparision to `__persist`, it calls the equivalent methods and in the order order. For example:
 
