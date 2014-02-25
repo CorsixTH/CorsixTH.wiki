@@ -25,7 +25,7 @@ The second option was chosen. The reason being that there are only a small numbe
 
 Despite these problems, the implementation of Pluto is nice, and so there are similarities between Pluto the bespoke persistence library implemented for CorsixTH.
 
-# Basic API
+## Basic API
 
 <strong>{{{persist.dump(value, permanent_objects)}}}</strong>
 
@@ -41,7 +41,7 @@ For simple values (numbers, strings, etc.), {{{persist.dump}}} will just prepend
 
 Equivalent to the standard {{{dofile}}} function, with the added effect of interpreting {{{--[decorators on functions. See the [Persistance#Persisting_Functions section on persisting functions]([persistable:name]]}}}) for further information.
 
-# Permanent Objects
+## Permanent Objects
 
 In following the massive web of references from the original object, {{{persist.dump}}} will often encounter objects which should not, or cannot, be persisted. The solution to this is the permanent objects table. When {{{persist.dump}}} stumbles upon an object which is present in the permanent objects table, it will persist the key associated with the object instead of persisting the object, and will not follow any references from the object.
 
@@ -49,7 +49,7 @@ In order to be de-persist the value, {{{persist.load}}} must be given an inverte
 
 Note that while permanent objects are not recursively persisted, if some other persisted object contains a reference to something inside of the permanent object, then that part of the permanent object will get persisted.
 
-# Persistence Requirements
+## Persistence Requirements
 
 
   **Data type** | **Requirements**
@@ -144,7 +144,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
 The metatable may also contain:
 - {{{__pre_depersist}}} - a C function which takes the userdata being depersisted as an argument. This function is called before {{{__depersist}}}, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistance of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls {{{LuaPersistReader::readStackObject()}}} to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used {{{__pre_depersist}}} to initialise itself before its environment table was depersisted.
 
-# Writing code which is compatible with the save / load system
+## Writing code which is compatible with the save / load system
 
 The most important thing is to ensure that any functions which might get referenced by a game object are persistable, as detailed in the [section on persisting functions](Persistance#Persisting_Functions).
 
