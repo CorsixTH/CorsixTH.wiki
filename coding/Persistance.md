@@ -147,6 +147,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
     }
 
 The metatable may also contain:
+
 - `__pre_depersist` - a C function which takes the userdata being depersisted as an argument. This function is called before `__depersist`, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistance of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls `LuaPersistReader::readStackObject()` to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used `__pre_depersist` to initialise itself before its environment table was depersisted.
 
 ## Writing code which is compatible with the save / load system
@@ -154,9 +155,11 @@ The metatable may also contain:
 The most important thing is to ensure that any functions which might get referenced by a game object are persistable, as detailed in the [section on persisting functions](Persistance#Persisting_Functions).
 
 If compatibility of savegames is desired between different versions of the source code (i.e. taking a savegame, then moving to a newer revision of the source, then loading said savegame), then there are other things to consider:
+
 - Remember that any new fields on a table (i.e. ones which weren't used when the save was taken, but acquired a use in the new code) may be `nil` after loading a savegame from a previous version. This must be gracefully handled at all places where the field is used.
 
     For example, if the `Hospital` class didn't have a `reputation` field, and a save was taken, then in some newer version of the code, the `reputation` field got initialised in the `Hospital` constructor and used throughout the code, and then said save was loaded, then the `reputation` field would be nil in all `Hospital` instances, despite there being no way of that happening normally.
+
 - If new upvalues are added to a non-permanent persistable function (for example, the new code uses a local variable from a parent function which the old code didn't), then when an older savegame is loaded, accesses to these new upvalues will act like accesses to globals with the same names. Hence the introduction of new upvalues should be avoided if savegame compatibility is desired. Alternatively, if new upvalues need to be introduced, and savegame compatibility needs to be maintained, then a copy of the original persistable function can be made somewhere, and the new code given a new persistable name.
 
 - Non-permanent persistable functions should not be deleted - move them to the end of the file or to a new file specially for deprecated persistable functions.
