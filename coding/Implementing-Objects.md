@@ -102,6 +102,7 @@ The only compulsory property on an orientation is `footprint`. This is a list of
 ![footprint_coords](https://f.cloud.github.com/assets/4965487/2258837/1d08e05c-9e2e-11e3-90af-bfd31e25c408.gif)
 
 There are two different kinds of footprint tile:
+
  **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
 ---|---|---|---
  Normal | `{x, y}` | buildable and passable | not buildable, not passable 
