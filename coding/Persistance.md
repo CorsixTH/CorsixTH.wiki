@@ -33,19 +33,19 @@ Takes a single Lua value, and a table of *object* => *key* relations, and return
 
     persist.load(data, permanent_objects)
 
-Takes a string previously created by    persist.dump   , and a table of *key* => *object* relations, and returns the value originally passed to    persist.dump   .
+Takes a string previously created by `persist.dump`   , and a table of *key* => *object* relations, and returns the value originally passed to `persist.dump`   .
 
-For simple values (numbers, strings, etc.), **persist.dump** will just prepend a minimal header to the value. For complex values (tables, functions, userdata, etc.), **persist.dump** will persist the value, as well as (recursively) everything that the value references: keys and values and metatables for tables, upvalues and environments for functions, metatables and environments for userdata, etc.
+For simple values (numbers, strings, etc.), `persist.dump` will just prepend a minimal header to the value. For complex values (tables, functions, userdata, etc.), `persist.dump` will persist the value, as well as (recursively) everything that the value references: keys and values and metatables for tables, upvalues and environments for functions, metatables and environments for userdata, etc.
 
     persist.dofile(filename)   
 
-Equivalent to the standard **dofile** function, with the added effect of interpreting    --[[decorators on]] functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
+Equivalent to the standard `dofile` function, with the added effect of interpreting   `--[[persitable:name]]` on functions. See the [section on persisting functions](http://code.google.com/p/corsix-th/wiki/Persistance#Persisting_Functions) for further information. 
 
 ## Permanent Objects
 
-In following the massive web of references from the original object, **persist.dump** will often encounter objects which should not, or cannot, be persisted. The solution to this is the permanent objects table. When **persist.dump** stumbles upon an object which is present in the permanent objects table, it will persist the key associated with the object instead of persisting the object, and will not follow any references from the object.
+In following the massive web of references from the original object, `persist.dump` will often encounter objects which should not, or cannot, be persisted. The solution to this is the permanent objects table. When `persist.dump` stumbles upon an object which is present in the permanent objects table, it will persist the key associated with the object instead of persisting the object, and will not follow any references from the object.
 
-In order to be de-persist the value, **persist.load** must be given an inverted permanent objects table, so that it can turn keys back into values. For every permanent key persisted by **persist.dump**, there must be some value associated with that key in the table passed to **persist.load**, though the value does not need to be the same as the one originally encountered by **persist.dump**. For example, if the application is closed between a savegame being taken and it being loaded, then all of the permanent objects will naturally be different, though they should represent the same things.
+In order to be de-persist the value, `persist.load` must be given an inverted permanent objects table, so that it can turn keys back into values. For every permanent key persisted by `persist.dump`, there must be some value associated with that key in the table passed to `persist.load`, though the value does not need to be the same as the one originally encountered by `persist.dump`. For example, if the application is closed between a savegame being taken and it being loaded, then all of the permanent objects will naturally be different, though they should represent the same things.
 
 Note that while permanent objects are not recursively persisted, if some other persisted object contains a reference to something inside of the permanent object, then that part of the permanent object will get persisted.
 
