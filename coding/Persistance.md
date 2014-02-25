@@ -27,11 +27,11 @@ Despite these problems, the implementation of Pluto is nice, and so there are si
 
 ## Basic API
 
-    **persist.dump(value, permanent_objects)**    
+    persist.dump(value, permanent_objects)    
 
-Takes a single Lua value, and a table of *object* => *key* relations, and returns a string representing {{{value}}}.
+Takes a single Lua value, and a table of *object* => *key* relations, and returns a string representing         value.
 
-    **persist.load(data, permanent_objects)**
+    persist.load(data, permanent_objects)
 
 Takes a string previously created by    persist.dump   , and a table of *key* => *object* relations, and returns the value originally passed to    persist.dump   .
 
