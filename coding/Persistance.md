@@ -132,6 +132,7 @@ Other userdata **must** have a metatable in order to be persisted, and as previo
     }
 
 - `__depersist` - a C function which takes two arguments: the userdata being depersisted, and a `LuaPersistReader` userdata. If this function returns **`true`**, then it will be called again with just a single argument (the userdata being depersisted) after all other non-userdata values have been fully depersisted, which is useful if part of the depersistance process depends on other values which might only be partially depersisted at the time of the first call. This function should, in most cases, call a constructor on the userdata, as the memory contents of the userdata is undefined otherwise. If `__persist` wrote anything, then this function must swap the position of its arguments, cast the `LuaPersistReader` userdata to a pointer, and then call methods on it, being sure that in comparision to `__persist`, it calls the equivalent methods and in the order order. For example:
+
     static int l_layers_depersist(lua_State *L)
     {
         THLayers_t* pSelf = luaT_testuserdata<THLayers_t>(L);
