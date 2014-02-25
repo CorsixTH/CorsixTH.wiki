@@ -81,6 +81,7 @@ Note: The term *closure* means an instance of a function, along with a value for
 An upvalue (a local variable used within a function which is not defined in that function) is *strong* if it is written to by at least one closure, and is read from by any other closure(s). Otherwise, an upvalue is *weak* (that is, an upvalue is *weak* if it is only in one closure, or it is in multiple closures but not written to). The important point is that *weak* upvalues can be separated with no observable differences in behaviour (if Lua 5.2 was set as a minimum requirement, then upvalues could be rejoined, allowing *strong* upvalues to be persisted too).
 
 In the following example, `value` is a *weak* upvalue, as it is read-from and written-to, but only by one closure:
+
     function make_counter(starting_value)
       local value = starting_value
       return --[[persistable:counter_function]] function()
