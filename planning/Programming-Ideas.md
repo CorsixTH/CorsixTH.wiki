@@ -36,7 +36,7 @@ Estimated Difficulty 2/5
 ### Epidemics
 
  
-Started by: Sadger, Date verified: July 19th, Target release:  0.40 (now under testing)  
+Started by: Sadger, Date verified: Jan 2014, Target release:  0.40 (under testing)  
 
 Need to decide exactly how these will work, as the original Theme Hospital implementation seems a little odd.
 
@@ -45,7 +45,7 @@ Estimated Difficulty: 2/5 to 4/5, depending on behaviour.
 ### Patients dying by going to hell
 
  
-Started by: Luís Duarte/Joe  , Date verified: July 19th, Target release:  0.40 (nearly ready for testing)  
+Started by: Luís Duarte and completed by Joseph Sheppard, Date verified: Feb 2014, Target release:  0.40 (ready for testing)  
 
 At the moment, when patients die, they always go to heaven. Sometimes they should go to hell instead. Requires investigation of the animations used by the Grim Reaper and the Hell object.
 
