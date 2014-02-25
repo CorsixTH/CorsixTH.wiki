@@ -40,12 +40,12 @@ There are some fairly simple properties which must be specified for all objects.
 
 
   **Property** | **Data type** | **Example** | **How to choose the correct value**
----|---|---|---
-  `id` | string | `"my_new_object"` | This should be a string which uniquely identifies the object. By convention, this value is the same as the filename, but without the `.lua` extension.
-  `thob` | number | `42` | If the object was present in the original Theme Hospital, then take the value from the table on the [wiki page. If the object was not present in the original, then choose a unique integer between 1 and 255 inclusive which is either marked as unused on [THObjects](https://github.com/CorsixTH/CorsixTH/wiki/Object-List), or not listed at all.
-  `name` | localised string | `_S(2, 43)` | Find the line `--self:dumpStrings"debug-strings.txt"` in `CorsixTH\Lua\app.lua`, uncomment the line (by removing the two hyphens at the start of the line), and then run CorsixTH. This will create a file called `debug-strings.txt` along-side `CorsixTH.exe`. Open this text file, and find the correct name in section 2. Commonly, the correct identifier for objects will be one greater than the THOB value.
-  `ticks` | boolean | `false` | Start by setting this value to `false`. After you've implemented the `idle_animations` property, come back and change this value to `true` if any of the idle animations contain multiple frames.
-  `build_cost` | number | `1000` | Take the correct value from the table on the [wiki page, or run the original Theme Hospital and find the cost, or decide on a cost which seems reasonable.
+---|---|---|--------
+`id` | string | `"my_new_object"` | This should be a string which uniquely identifies the object. By convention, this value is the same as the filename, but without the `.lua` extension.
+`thob` | number | `42` | If the object was present in the original Theme Hospital, then take the value from the table on the [wiki page. If the object was not present in the original, then choose a unique integer between 1 and 255 inclusive which is either marked as unused on [THObjects](https://github.com/CorsixTH/CorsixTH/wiki/Object-List), or not listed at all.
+`name` | localised string | `_S(2, 43)` | Find the line `--self:dumpStrings"debug-strings.txt"` in `CorsixTH\Lua\app.lua`, uncomment the line (by removing the two hyphens at the start of the line), and then run CorsixTH. This will create a file called `debug-strings.txt` along-side `CorsixTH.exe`. Open this text file, and find the correct name in section 2. Commonly, the correct identifier for objects will be one greater than the THOB value.
+`ticks` | boolean | `false` | Start by setting this value to `false`. After you've implemented the `idle_animations` property, come back and change this value to `true` if any of the idle animations contain multiple frames.
+`build_cost` | number | `1000` | Take the correct value from the table on the wiki page, or run the original Theme Hospital and find the cost, or decide on a cost which seems reasonable.
 
 
 After implementing these properties, the Lua file should be looking something like the following (after the license declaration):
@@ -128,17 +128,17 @@ After `footprint`, there are a number of optional properties on an orientation t
 
   **Property** | **Data type** | **Default value** | **Description**
 ---|---|---|---
-  `use_position` | table or string | `{0, 0}` | The footprint tile which a humanoid must be standing on to begin using the object. The string `"passable"` can be specified instead of a position, which causes the first passable footprint tile to be used. The specified tile should be a passable footprint tile adjacent to a normal footprint tile.
-  `use_position_secondary` | table | `nil` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid must be standing on to begin using the object.
-  `use_animate_from_use_position` | boolean | `false` | Should be set to `false` (the default) if the origin of the usage animations is the same as the origin of the idle animations (i.e. see animations 82 and 90), and set to `true` if the origin of the usage animations corresponds to `use_position` on the idle animations (i.e. see animations 80 and 88).
-  `finish_use_position` | table | `use_position` | The footprint tile which a humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
+`use_position` | table or string | `{0, 0}` | The footprint tile which a humanoid must be standing on to begin using the object. The string `"passable"` can be specified instead of a position, which causes the first passable footprint tile to be used. The specified tile should be a passable footprint tile adjacent to a normal footprint tile.
+`use_position_secondary` | table | `nil` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid must be standing on to begin using the object.
+`use_animate_from_use_position` | boolean | `false` | Should be set to `false` (the default) if the origin of the usage animations is the same as the origin of the idle animations (i.e. see animations 82 and 90), and set to `true` if the origin of the usage animations corresponds to `use_position` on the idle animations (i.e. see animations 80 and 88).
+`finish_use_position` | table | `use_position` | The footprint tile which a humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
   `finish_use_position_secondary` | table | `use_position_secondary` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
-  `finish_use_orientation_secondary` | string | `nil` | If the object can be used by two humanoids simultaneously, then the orientation the secondary user should be looking at the end of object usage. Can be "north", "east", "south" or "west". This only needs to be specified if the secondary user needs to be visible again before end of animation and the desired orientation is different from his starting orientation.
-  `animation_offset` | table | `{0, 0}` | The number of pixels (not tiles) to offset the object by.
-  `added_animation_offset_while_in_use` | table | `{0, 0}` | The additional number of pixels to offset the object by when it is in use.
-  `render_attach_position` | table | `{0, 0}` | The footprint tile which the object should be attached to for rendering purposes. Failure to set this value correctly will result in graphical glitches. To split the rendering of the object over several tiles (which is less efficient than doing it all on one tile, but often useful), specify a list of tiles (e.g. `{{0, 0}, {0, 1}}`) for this setting. See the [[Rendering]] wiki page for full details.
-  `early_list` | boolean | `false` | Should be set to `true` if the rectangle formed by the render attach tile and the normal footprint tiles to the north and west of the render attach tile is wider than it is long (for example, animation 2124 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
-  `early_list_while_in_use` | boolean | `early_list` | Should be set to `true` if the rectangle formed by the in-use render attach tile and the normal footprint tiles and in-use passable tiles to the north and west of the in-use render attach tile is wider than it is long (for example, animation 3700 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
+`finish_use_orientation_secondary` | string | `nil` | If the object can be used by two humanoids simultaneously, then the orientation the secondary user should be looking at the end of object usage. Can be "north", "east", "south" or "west". This only needs to be specified if the secondary user needs to be visible again before end of animation and the desired orientation is different from his starting orientation.
+`animation_offset` | table | `{0, 0}` | The number of pixels (not tiles) to offset the object by.
+`added_animation_offset_while_in_use` | table | `{0, 0}` | The additional number of pixels to offset the object by when it is in use.
+`render_attach_position` | table | `{0, 0}` | The footprint tile which the object should be attached to for rendering purposes. Failure to set this value correctly will result in graphical glitches. To split the rendering of the object over several tiles (which is less efficient than doing it all on one tile, but often useful), specify a list of tiles (e.g. `{{0, 0}, {0, 1}}`) for this setting. See the [[Rendering]] wiki page for full details.
+`early_list` | boolean | `false` | Should be set to `true` if the rectangle formed by the render attach tile and the normal footprint tiles to the north and west of the render attach tile is wider than it is long (for example, animation 2124 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
+`early_list_while_in_use` | boolean | `early_list` | Should be set to `true` if the rectangle formed by the in-use render attach tile and the normal footprint tiles and in-use passable tiles to the north and west of the in-use render attach tile is wider than it is long (for example, animation 3700 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
 
 
 The completed orientations part of the object should look at least slightly similar to this:
@@ -215,12 +215,14 @@ The user is one of the humanoid class names from `CorsixTH\Lua\humanoid.lua`. Th
 It is worth noting that instead of a single animation number, a table containing a list of animation numbers can be given instead. In this case, a single animation from said list is chosen at random.
 
 If the object is used by two humanoids simultaneously (typically by a staff member and a patient) - and hence is used via `multi_use_object` - then the `multi_usage_animations` property must be specified for the object. `multi_usage_animations` is a multi-level table of animation numbers organised by user pair, then direction, then phase. The user pair is a string consisting of two humanoid class names separated by a hyphen (for example `"Standard Male Patient - Doctor"`, which makes the patient the primary user, and the doctor the secondary user). The directions must correspond to the directions of the idle animations. The phases can be any of:
-1. `begin_use`
-1. `begin_use_2`
-1. `begin_use_3`
-1. `in_use` (this phase can, if required, repeat multiple times)
-1. `finish_use`
-1. `finish_use_2`
+
+1. `begin_use`  
+1. `begin_use_2`  
+1. `begin_use_3`  
+1. `in_use` (this phase can, if required, repeat multiple times)  
+1. `finish_use`  
+1. `finish_use_2`  
+
 If you don't have eagle eyes, then the difference between these phases and the phases for `usage_animations`, is the absence of the `finish_use_3` phase.
 
 Normally, the animation will include both humanoids, however there are some cases where one animation includes the object and the primary user, and there is a separate animation for the secondary user. In this case, along-side the phases can go a table called `secondary`, which contains phase / animation number pairs for the secondary user. In extreme cases, some of the usage animations will include both humanoids, and some will contain only one. In these cases, just specify secondary animations for the phases which require them.
