@@ -315,7 +315,7 @@ Wraps the C++ class **`  THSoundEffects  `**.
 
 
   **Lua method** | **C++ function(s)** | **Glue function**
-  --|--|--
+  ---|---|---
   **`  setSoundArchive  `** | **`  THSoundEffects::setSoundArchive  `** | **`  l_soundfx_set_archive  `**
   **`  play  `** | **`  THSoundEffects::playSound  `**, **`  THSoundEffects::playSoundAt  `** | **`  l_soundfx_play  `**
   **`  setSoundEffectsOn  `** | **`  THSoundEffects::setSoundEffectsOn  `** | **`  l_soundfx_sound_effects_on   `**
