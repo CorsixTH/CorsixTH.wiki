@@ -169,13 +169,15 @@ To allow the object to be placed in a room, and hence purchasable during room cr
 To allow the object to be used via the standard `use_object` or `multi_use_object` actions, there are some additional properties which must be set on the object. If the object is used via a different action, then disregard this section.
 
 If the object is used by a single humanoid at a time - and hence is used via `use_object` - then the `usage_animations` property must be specified for the object. `usage_animations` is a multi-level table of animation numbers organised by direction, then phase, then user. The directions must correspond to the directions of the idle animations. The phases can be any of:
-1. `begin_use`
-1. `begin_use_2`
-1. `begin_use_3`
-1. `in_use` (this phase can, if required, repeat multiple times)
-1. `finish_use`
-1. `finish_use_2`
-1. `finish_use_3`
+
+1. `begin_use`  
+1. `begin_use_2`  
+1. `begin_use_3`  
+1. `in_use` (this phase can, if required, repeat multiple times)  
+1. `finish_use`  
+1. `finish_use_2`  
+1. `finish_use_3`  
+
 The user is one of the humanoid class names from `CorsixTH\Lua\humanoid.lua`. The completed `usage_animations` property might then look like:
 
     object.usage_animations = {
