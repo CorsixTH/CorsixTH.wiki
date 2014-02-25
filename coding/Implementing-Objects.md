@@ -104,8 +104,9 @@ The only compulsory property on an orientation is `footprint`. This is a list of
 There are two different kinds of footprint tile:
  **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
 ---|---|---|---
- Normal | `{x, y}` || buildable and passable || not buildable, not passable ||
- Passable | `{x, y, only_passable = true}` || passable || not buildable ||
+ Normal | `{x, y}` | buildable and passable | not buildable, not passable 
+ Passable | `{x, y, only_passable = true}` | passable | not buildable 
+
 
 Additionally, two more flags are available:
  **Name** | **Example code** | **Effect** 
