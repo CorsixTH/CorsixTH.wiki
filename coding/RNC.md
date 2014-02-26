@@ -11,6 +11,7 @@ The descriptions given in this page are based on a study of the RNC decompressio
 An RNC file begins with a fixed-length 18 byte header, then the remainder of the file consists of an interleaved bit-stream and byte-stream containing the actual compressed data.
 
 The fields of the header are:
+
  **Offset** | **Size** | **Type** | **Description** 
 ---|---|---|---
  0 | 4 | String literal | File signature (`"RNC\001"`). 
