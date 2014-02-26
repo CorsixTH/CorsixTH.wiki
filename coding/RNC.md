@@ -11,22 +11,26 @@ The descriptions given in this page are based on a study of the RNC decompressio
 An RNC file begins with a fixed-length 18 byte header, then the remainder of the file consists of an interleaved bit-stream and byte-stream containing the actual compressed data.
 
 The fields of the header are:
-|| **Offset** || **Size** || **Type** || **Description** ||
-|| 0 || 4 || String literal || File signature (`"RNC\001"`). ||
-|| 4 || 4 || Big-endian unsigned integer || Size (in bytes) of the decompressed data. ||
-|| 8 || 4 || Big-endian unsigned integer || Size (in bytes) of the bit-stream / byte-stream which makes up the remainder of the file. ||
-|| 12 || 2 || Big-endian unsigned integer || Checksum of the decompressed data. ||
-|| 14 || 2 || Big-endian unsigned integer || Checksum of the bit-stream / byte-stream which makes up the remainder of the file. ||
-|| 16 || 2 || Unknown || Unknown ||
+ **Offset** | **Size** | **Type** | **Description** 
+---|---|---|---
+ 0 | 4 | String literal | File signature (`"RNC\001"`). 
+ 4 | 4 | Big-endian unsigned integer | Size (in bytes) of the decompressed data. 
+ 8 | 4 | Big-endian unsigned integer | Size (in bytes) of the bit-stream / byte-stream which makes up the remainder of the file. 
+ 12 | 2 | Big-endian unsigned integer | Checksum of the decompressed data. 
+ 14 | 2 | Big-endian unsigned integer | Checksum of the bit-stream / byte-stream which makes up the remainder of the file. 
+ 16 | 2 | Unknown | Unknown 
 
 ### Checksums
 
 An RNC checksum is a 16 bit unsigned integer, used to check archive integrity and correct decoding. Given an array of bytes b,,0,, through b,,n,,, the pseudo-code for calculating the checksum is:
+
     checksum := 0
     for i = 0 to n do
       checksum := checksum XOR b[i]
       checksum := (HIGH BYTE OF checksum) XOR f(LOW BYTE OF checksum)
+
 Where the function *f(x)* is calculated by the pseudo-code:
+
     result := x;
     for i = 0 to 7 do
       if LSB(result) IS SET then
@@ -39,14 +43,16 @@ Where the function *f(x)* is calculated by the pseudo-code:
 Immediately after the header, the bit-stream / byte-stream begins. The first two bits of the bit stream have an unknown meaning. The remainder of the bit-stream / byte-stream consists of zero or more compressed chunks.
 
 The bit-stream / byte-stream is primarily a stream of bits consisting of variously sized (unsigned) integer values, each value being between 1 and 16 bits. Each value is stored with the least significant bit first, and with no regard for traditional byte boundaries. Occasionally, a stream of bytes appears in the bit stream, but when it does so, the bytes are delayed such that they occur after a multiple of 16 bits have appeared in the bit stream. For example, if the following fields were written:
-1. 5 bit unsigned integer
-1. 3 bytes
-1. 1 bit unsigned integer
-1. 16 bit unsigned integer
+
+1. 5 bit unsigned integer  
+1. 3 bytes  
+1. 1 bit unsigned integer  
+1. 16 bit unsigned integer  
+
 Then the result would look like:
 
-
   ** Byte Number ** | ** Contents (from LSB to MSB)**
+---|---
   0 | <5 bit value> <1 bit value> <least significant 2 bits of the 16 bit value>
   1 | <the next 8 bits of the 16 bit value>
   2, 3, 4 | The 3 bytes
