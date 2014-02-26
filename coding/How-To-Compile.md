@@ -253,11 +253,11 @@ This will allow you to build a universal version of the libraries.
 
 3. Open wxWidgets/setup.h.in in your favourite text editor and find this line:
 
-    `#define wxDIALOG_UNIT_COMPATIBILITY   0`
+    ` #define wxDIALOG_UNIT_COMPATIBILITY   0 `
 
 Directly after it put:
 
-    `#define wxDEBUG_LEVEL 0`
+    ` #define wxDEBUG_LEVEL 0 `
 
 This will remove some debug features which stay present in a release build.
 
