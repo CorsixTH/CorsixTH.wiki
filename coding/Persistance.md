@@ -127,7 +127,8 @@ Userdata which are zero-size (like those created by the standard, though undocum
 
 Other userdata **must** have a metatable in order to be persisted, and as previously, this metatable cannot contain a reference back to the userdata. The metatable must contain at least the following fields:
   - `__depersist_size` - an integer to be passed to `lua_newuserdata` in order to re-create the userdata during depersistance. Given that the size of a userdata is often platform-dependant, userdata metatables are usually permanent objects (which also avoids references from the metatable back to the userdata). The presence of this field is what causes the requirement of the metatable not referencing the userdata, as that would create a circular reference before the userdata could be recreated.
-  - `__persist` - a C function which takes two arguments: the userdata being persisted, and a `LuaPersistWriter` userdata. If the userdata needs to persist extra data beyond it's metatable and environment table, then this function must swap the position of its arguments, cast the `LuaPersistWriter` userdata to a pointer, and then call methods on it. For example:
+  - `__persist` - a C function which takes two arguments: the userdata being persisted, and a `LuaPersistWriter` userdata. If the userdata needs to persist extra data beyond it's metatable and environment table, then this function must swap the position of its arguments, cast the `LuaPersistWriter` userdata to a pointer, and then call methods on it.  
+For example:
     
     static int l_layers_persist(lua_State *L)  
     {  
