@@ -1,7 +1,5 @@
 ### Tools for development and debugging
 
-<wiki:toc />
-
 #### Developer mode
 
 A developer mode which dynamically reloads Lua.
@@ -13,9 +11,9 @@ This should also work from parent classes.
 
 ##### Example
 
-_function UIBottomPanel:dialogStatus()
-  self:reloadFile("dialogs/fullscreen/progress_report.lua")
-  self:addDialog(UIProgressReport(self.ui))
-end_
+    function UIBottomPanel:dialogStatus()
+      self:reloadFile("dialogs/fullscreen/progress_report.lua")
+      self:addDialog(UIProgressReport(self.ui))
+    end
 
 This will reload the ProgressReport dialog every time you click the progress report button.
