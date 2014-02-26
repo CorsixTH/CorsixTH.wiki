@@ -1,12 +1,12 @@
 Technical description of the Rob Northern Compression system used by Theme Hospital
 
-# Introduction
+### Introduction
 
 Many of the original Theme Hospital data files (along with [Dungeon Keeper data files](http://www.yoda.arachsys.com/dk/rnc.html)) are compressed using a scheme called Rob Northern (lossless) Compression, typically referred to by the initials RNC. In most situations, RNC does not compress data as well as modern compression schemes like DEFLATE (aka. zlib / zip), but it is a compression scheme which we need to support in order to load the original game's data files. This document provides a technical description of exactly what RNC is - for actual source code, see the subversion repository, or a [Dungeon Keeper tools page](http://www.yoda.arachsys.com/dk/utils.html).
 
 The descriptions given in this page are based on a study of the RNC decompression code found at the aforementioned Dungeon Keeper site.
 
-# Overall structure
+### Overall structure
 
 An RNC file begins with a fixed-length 18 byte header, then the remainder of the file consists of an interleaved bit-stream and byte-stream containing the actual compressed data.
 
@@ -19,7 +19,7 @@ The fields of the header are:
 || 14 || 2 || Big-endian unsigned integer || Checksum of the bit-stream / byte-stream which makes up the remainder of the file. ||
 || 16 || 2 || Unknown || Unknown ||
 
-# Checksums
+### Checksums
 
 An RNC checksum is a 16 bit unsigned integer, used to check archive integrity and correct decoding. Given an array of bytes b,,0,, through b,,n,,, the pseudo-code for calculating the checksum is:
     checksum := 0
@@ -34,7 +34,7 @@ Where the function *f(x)* is calculated by the pseudo-code:
       else
         result := result / 2
 
-# The bit-stream / byte-stream
+### The bit-stream / byte-stream
 
 Immediately after the header, the bit-stream / byte-stream begins. The first two bits of the bit stream have an unknown meaning. The remainder of the bit-stream / byte-stream consists of zero or more compressed chunks.
 
@@ -57,7 +57,7 @@ This seems slightly complex, but it has two advantages:
 - Whole bytes can be copied directly from the byte-stream, as they are aligned to whole-byte boundaries.
 - It is always safe to read 16 bits at a time from the bit-stream, which is useful, as individual fields in the bit-stream can be up to 16 bits wide.
 
-# Compressed Chunks
+### Compressed Chunks
 
 A compressed chunk consists of 3 Huffman tables, and then between 1 and 65535 tuples, where each tuple consists of zero or more raw bytes and a length-distance pair. The raw bytes are copied directly from the byte-stream to the decompressed output. The length-distance pair causes each of the next *length* bytes of decompressed output to be equal to the byte *distance* bytes prior to it. It is these length-distance pairs which lead to the actual compression in RNC (by causing duplicated byte sequences to only be written out in full once). In a length-distance pair, the length must be at least 2 (and the distance at least 1), and hence the final tuple in each compressed chunk is truncated to just the raw bytes, as it cannot be guaranteed that the input data finishes with two bytes which have previously been seen together.
 
