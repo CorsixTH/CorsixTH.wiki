@@ -1235,7 +1235,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![queue](https://f.cloud.github.com/assets/4965487/2240262/73238daa-9c82-11e3-9474-26caf4079761.png)|Patient In Queue system.|Patient is waiting for diagnosis or treatment in a queue  This icon indicates that the Patient is reasonably happy.
 ![skull](https://f.cloud.github.com/assets/4965487/2240245/72f2718e-9c82-11e3-9f0f-c9523057c483.png)|Patient Close To Death |There are four variations on this icon to depict how  close the Patient is to death. It’s up to you to try a last minute cure or to send them home...
 ![quarter](https://f.cloud.github.com/assets/4965487/2240261/7322e7c4-9c82-11e3-802d-3223e7f59ea4.png)|![half](https://f.cloud.github.com/assets/4965487/2240251/73058b98-9c82-11e3-8970-71b182c47193.png)|![nearly](https://f.cloud.github.com/assets/4965487/2240253/730ccb92-9c82-11e3-993e-01e73e99b3db.png)
-**Other** | | |
+  **Other** | | |
 ![duerepair](https://f.cloud.github.com/assets/4965487/2240323/453b1d4a-9c87-11e3-9326-963fd8e81d30.png) |Machine Due For Repair | This icon pops up wherever you mark a machine for repair by a Handyman.
 
 ###Keyboard Commands
