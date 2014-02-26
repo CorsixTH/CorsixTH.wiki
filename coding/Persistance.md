@@ -33,7 +33,7 @@ Takes a single Lua value, and a table of *object* => *key* relations, and return
 
 **`  persist.load(data, permanent_objects)  `** 
 
-Takes a string previously created by `persist.dump`   , and a table of *key* => *object* relations, and returns the value originally passed to `persist.dump`   .
+Takes a string previously created by `persist.dump`, and a table of *key* => *object* relations, and returns the value originally passed to `persist.dump`   .
 
 For simple values (numbers, strings, etc.), `persist.dump` will just prepend a minimal header to the value. For complex values (tables, functions, userdata, etc.), `persist.dump` will persist the value, as well as (recursively) everything that the value references: keys and values and metatables for tables, upvalues and environments for functions, metatables and environments for userdata, etc.
 
