@@ -145,17 +145,17 @@ For example:
 
 For example:
 
-   static int l_layers_depersist(lua_State *L)  
-      {  
-          THLayers_t* pSelf = luaT_testuserdata<THLayers_t>(L);  
-          lua_settop(L, 2);  
-          lua_insert(L, 1);  
-          LuaPersistReader* pReader = (LuaPersistReader*)lua_touserdata(L, 1);  
-          new (pSelf) THLayers_t; // Call default constructor  
-          if(!pReader->readByteStream(pSelf->aiLayerContents, 13))  
-                  return 0; // If a read fails, do not attempt any further reads  
-          return 0;  
-      }  
+     static int l_layers_depersist(lua_State *L)  
+        {  
+            THLayers_t* pSelf = luaT_testuserdata<THLayers_t>(L);  
+            lua_settop(L, 2);  
+            lua_insert(L, 1);  
+            LuaPersistReader* pReader = (LuaPersistReader*)lua_touserdata(L, 1);  
+            new (pSelf) THLayers_t; // Call default constructor  
+            if(!pReader->readByteStream(pSelf->aiLayerContents, 13))  
+                    return 0; // If a read fails, do not attempt any further reads  
+            return 0;  
+        }  
 
 The metatable may also contain:
 
