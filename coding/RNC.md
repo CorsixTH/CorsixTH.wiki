@@ -52,12 +52,12 @@ The bit-stream / byte-stream is primarily a stream of bits consisting of various
 
 Then the result would look like:
 
-  ** Byte Number ** | ** Contents (from LSB to MSB)**
+  **Byte Number** | **Contents (from LSB to MSB)**
 ---|---
-  0 | <5 bit value> <1 bit value> <least significant 2 bits of the 16 bit value>
-  1 | <the next 8 bits of the 16 bit value>
+  0 | `<5 bit value> <1 bit value> <least significant 2 bits of the 16 bit value>`
+  1 | `<the next 8 bits of the 16 bit value>`
   2, 3, 4 | The 3 bytes
-  5 | <the most significant 6 bits of the 16 bit value> <2 unused bits>
+  5 | `<the most significant 6 bits of the 16 bit value> <2 unused bits>`
 
 
 This seems slightly complex, but it has two advantages:
@@ -71,6 +71,6 @@ A compressed chunk consists of 3 Huffman tables, and then between 1 and 65535 tu
 Each tuple consists of an unsigned integer in the bit stream giving the number of raw bytes, then that many bytes, then for every tuple excluding the final one, an unsigned integer giving the distance minus 1, and finally an unsigned integer giving the length minus 2. These integers are encoded in a slightly unusual way: the length (in bits) of the integer is encoded using a Huffman table, and then followed by the integer itself, sans the most significant bit (as that bit is implied by the length of the integer). This means that the maximum value for each integer is 2^18^-1, as this becomes a Huffman-encoding of the value 17, followed by a 16 bit value in the bit-stream.
 
 The three Huffman tables correspond to the three integers in each tuple. The first table is used for decoding the lengths (in bits) of the first value in each tuple, the second table for the second value, and the third table for the third value. Each table contains between 1 and 18 code / value pairs, as the value part of each pair is itself an integer between 0 and 17. Note that when there is only one pair in the table, the code for it must be at least 1 bit long, and if there are 18 pairs in the table, then no code must exceed 16 bits (technically, no code must ever exceed 16 bits, but it is only a possibility when there are more than 17 pairs). The tables themselves are written as:
-- `<N>` - a 5 bit unsigned integer, where `N` is one greater than the maximum value in the table
-- For `<i>` from `0` to `N-1` (inclusive) - a 4 bit unsigned integer giving the size (in bits) of the code corresponding to the value `i`. A size of zero indicates that the given value is not present in the table.
+  - `<N>` - a 5 bit unsigned integer, where `N` is one greater than the maximum value in the table
+  - For `<i>` from `0` to `N-1` (inclusive) - a 4 bit unsigned integer giving the size (in bits) of the code corresponding to the value `i`. A size of zero indicates that the given value is not present in the table.
 [Canonical Huffman codes](http://en.wikipedia.org/wiki/Canonical_Huffman_code) are then created for each value in the table from these code lengths.
