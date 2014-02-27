@@ -161,7 +161,7 @@ Hence, starting from r373 (having been discussed in [issue 139](http://code.goog
 
 Strings from the original game are given names by the `CorsixTH\Lua\languages\original_strings.lua` file. At the current time, not all strings have been given names, so a temporary mechanism is in place to allow existing Lua code to still use the deprecated `_S(x, y)` method for accessing strings.
 
-_Technical note: The values returned by indexing or calling `_S` are not actually strings, but infact clever userdata which look a lot like strings. Most of the time this shouldn't be an issue, but there are a few gotchas: string methods should be called using the method syntax (`s:gsub(...)` rather than `string.gsub(s, ...)`), equality testing between two strings cannot be done in the normal manner (for technical reasons), and the `byte`,`find`,`gmatch`,`match`, and `sub` methods are unavailable._
+*Technical note: The values returned by indexing or calling ` _S ` are not actually strings, but are infact clever userdata which look a lot like strings. Most of the time this shouldn't be an issue, but there are a few gotchas: string methods should be called using the method syntax (` s:gsub(...) ` rather than ` string.gsub(s, ...)) `, equality testing between two strings cannot be done in the normal manner (for technical reasons), and the ` byte `, ` find `, ` gmatch `, ` match ` , and ` sub ` methods are unavailable.*
 
 
 ## Additional Information
