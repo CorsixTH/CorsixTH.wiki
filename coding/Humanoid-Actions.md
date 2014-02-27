@@ -43,13 +43,13 @@ From a practical point of view, an action is just a Lua table. As such, it has f
 
 #### die
 
-##### =*Valid target:* Patients not in any room=
+##### Valid target: Patients not in any room
 
 This action tells the patient to immediately die. As of March 2010 all patients die by going to heaven.
 
 #### idle
 
-##### _*Valid target:_ Any humanoid*
+##### Valid target: Any humanoid
 
 An idle humanoid does not do anything but stand still. By default this action does never end.
 
@@ -64,7 +64,7 @@ An idle humanoid does not do anything but stand still. By default this action do
 
 #### knock_door
 
-##### =*Valid target:* Patients standing next to a door=
+##### Valid target: Patients standing next to a door
 
 This action makes the patient knock on the door specified. To avoid graphical glitches he/she has to stand next to the door when this action is started.
   **Field** | **Status** | **Default** | **Purpose** 
@@ -74,7 +74,7 @@ This action makes the patient knock on the door specified. To avoid graphical gl
 
 #### meander
 
-##### =*Valid target:* Any humanoid=
+##### Valid target: Any humanoid
 
 The meander action lets the humanoid walk a little, possibly idle for a while, and then repeat this process over again. *Note: If there are no free tiles in the vicinity the humanoid will turn idle instead or, if there are actions in the action queue, move on to the next action.*
 
@@ -88,7 +88,7 @@ The meander action lets the humanoid walk a little, possibly idle for a while, a
 
 #### multi_use_object
 
-##### =*Valid target:* Any humanoid standing on a use_position tile=
+##### Valid target: Any humanoid standing on a use_position tile
 
 When two humanoids are about to use an object, this is the action to choose. One of the humanoids get the actual action while the other one should be idling. Interrupting this action when prolonged_usage is set to {{{true}}} will abort the loop and finish the action in a nice way.
 
@@ -107,7 +107,7 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 #### pickup
 
-##### =*Valid target:* Staff members=
+##### Valid target: Staff members
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -119,7 +119,7 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 #### queue
 
-##### =*Valid target:* Patients=
+##### Valid target: Patients
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -135,13 +135,13 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 #### seek_reception
 
-##### =*Valid target:* Patients=
+##### Valid target: Patients
 
 Simply tells the patient to try to find a reception nearby and start queueing for it. If the desk is far away the patient will first walk towards it.
 
 #### seek_room
 
-##### =*Valid target:* Patients=
+##### Valid target: Patients
 
 This action tells the patient to try to find the specified room. If it is not found and the room is a diagnosis room other possible diagnosis rooms for the patient's disease will be tried, and after that a fax will be created (depending on hospital policy of course). If it is a treatment room and it is not found a fax is sent immediately.
 
@@ -155,19 +155,19 @@ This action tells the patient to try to find the specified room. If it is not fo
 
 #### seek_staffroom
 
-##### =*Valid target:* Staff=
+##### Valid target: Staff
 
 Just asks the staff member to try to find a staff room nearby. If none is found nothing will be done either.
 
 #### seek_toilets
 
-##### =*Valid target:* Patients=
+##### Valid target: Patients
 
 Another seek action that tries to find some toilets nearby.
 
 #### spawn
 
-##### =*Valid target:* Patients=
+##### Valid target: Patients
 
 This action is (almost) always the first and last action to be issued for patients.
 
@@ -182,13 +182,13 @@ This action is (almost) always the first and last action to be issued for patien
 
 #### staff_reception
 
-##### =*Valid target:* Receptionists=
+##### Valid target: Receptionists
 
 The action issued to receptionists when standing in the reception.
 
 #### use_object
 
-##### =*Valid target:* Any humanoid standing on a use_position tile=
+##### Valid target: Any humanoid standing on a use_position tile
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -201,7 +201,7 @@ The action issued to receptionists when standing in the reception.
 
 #### use_screen
 
-##### =*Valid target:* Patients (Staff pending)=
+##### Valid target: Patients (Staff pending)
 
 When a patient is using the screen in rooms this is the active action.
 
@@ -214,13 +214,13 @@ When a patient is using the screen in rooms this is the active action.
 
 #### use_staffroom
 
-##### =*Valid target:* Staff inside a staff room=
+##### Valid target: Staff inside a staff room
 
 When inside a staff room this action is responsible for making staff use various leisure equipment in the room, and tell them when fully rested.
 
 #### walk
 
-##### =*Valid target:* Any humanoid=
+##### Valid target: Any humanoid
 
 A very common action which tells the humanoid to walk to a specified tile. By default this action truncates the path and ends prematurely if it is interrupted.
 
