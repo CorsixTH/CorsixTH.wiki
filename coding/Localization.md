@@ -69,7 +69,7 @@ Depending on how technical you are, there are then two ways to get started:
 **A**
 The first way is to simply get stuck in, and start editing files. (More information can be found below or in our translation guide in the forum [Once you are comfortable, we can provide access to the google code site and let you submit your files/updates directly to the trunk.
 
-*B*
+**B**
 The second is where we provide you a little assistance. Providing the text in a generic format via e-mail, which you can easily work on. When you´re done, just send the edited file back to us and we will add it to the game ourselves. 
 
 ### Finding Translatable Strings
