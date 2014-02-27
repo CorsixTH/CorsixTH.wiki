@@ -1,4 +1,4 @@
-# List of correspondence between text and numeric identifies for cursors
+### List of correspondence between text and numeric identifies for cursors
 
  ***Number*** | ***Text*** | ***Description*** 
 --------------|------------|------------------
