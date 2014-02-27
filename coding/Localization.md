@@ -1,6 +1,6 @@
 Description of how to implement and use different text for different languages
 
-# Localisation in CorsixTH
+## Localisation in CorsixTH
 
 We have two types of languages in the game:
 
@@ -9,45 +9,44 @@ The first one is languages that are already in the original game. Most of the tr
 We also have languages that weren't in the original game - Russian and Dutch for example. These are 100% new to the game and at present stand at around 2,500 lines of text. 
 
 
-## List of our languages
+### List of our languages
 
 (CorsixTH 0.11+)
 
 **Original languages (from original game)**
 
-||English||	
-||French (francais)||	
-||Spanish (castellano)||	
-||German (deutsch)||	
-||Swedish (svenska)||	
-||Italian (italiano)||	
+  English	
+  French (francais)	
+  Spanish (castellano)	
+  German (deutsch)	
+  Swedish (svenska)	
+  Italian (italiano)	
 
 
 **New languages**
 
 
   Chinese (simplified)
-
-||Chinese (traditional)||	
-||Czech||	
-||Dutch (nederlands)||	
-||Finnish (suomi)||
-||Norwegian (norsk)||	
-||Polish||	
-||Portuguese||	
-||Russian||	
-||Danish||
-||Brazilian Portuguese||
-||Hungarian||		
+  Chinese (traditional)	
+  Czech
+  Dutch (nederlands)	
+  Finnish (suomi)
+  Norwegian (norsk)	
+  Polish	
+  Portuguese	
+  Russian	
+  Danish
+  Brazilian Portuguese
+  Hungarian		
 
 
 **Not yet implemented (But in progress)**
 
-||Romanian||	
-||Arabic||	
-||Greek **NEW!**||
+  Romanian
+  Arabic	
+  Greek **NEW!**
 
-## Status
+### Status
 
 The status of every translation can be seen in the translation-forum: 
 [A more detailed overview can be found in the language topic of each language, found here:
@@ -57,7 +56,7 @@ The status of every translation can be seen in the translation-forum:
 Official translators will also receive an e-mail if there are translation requests. (If you´d like to contribute, please contact us)
 
 
-# Working on an existing language
+## Working on an existing language
 
 If you´d like to help out with our current translations, please get in touch with our Localisation Management team. The easiest way to do this is through our forum [via PM (Bluebaerry and/or SimplyRyan). Please send us a message with your language as subject and your e-mail address. Once you have done this, you will become one of our official translators.
 
@@ -73,24 +72,25 @@ The first way is to simply get stuck in, and start editing files. (More informat
 *B*
 The second is where we provide you a little assistance. Providing the text in a generic format via e-mail, which you can easily work on. When you´re done, just send the edited file back to us and we will add it to the game ourselves. 
 
-## Finding Translatable Strings
+### Finding Translatable Strings
 
 To see what strings can be translated, consult the existing language files [http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/languages/](http://forums.corsixth.com/index.php/topic,5288.0.html])) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
 This should create several text files in the directory your config file and your savegames are also located in.
-- debug-strings-orig.txt: Contains strings of the legacy system
-- debug-strings-new-lines.txt: Contains strings of the new string system line-by-line
-- debug-strings-new-grouped.txt: Contains strings of the new string system in a grouped manner **(Can be used as a template for new languages)**
-- debug-strings-diff.txt: Contains strings that are missing and strings that are superfluous in the currently selected language. **(The strings we need translated)**
+  - debug-strings-orig.txt: Contains strings of the legacy system
+  - debug-strings-new-lines.txt: Contains strings of the new string system line-by-line
+  - debug-strings-new-grouped.txt: Contains strings of the new string system in a grouped manner **(Can be used as a template for new languages)**
+  - debug-strings-diff.txt: Contains strings that are missing and strings that are superfluous in the currently selected language. **(The strings we need translated)**
 
 
-# Implementing a new language
+## Implementing a new language
 
 If you'd like to see CorsixTH presented in a language not currently implemented, then you are able to implement a new language. The only restriction is that if you need to use characters / symbols / glyphs which are not present in the original Theme Hospital fonts, glyphs that are used in English, French, German, Italian, Spanish, and/or Swedish, you will also need a font file when playing the game.
 
-## Header
+### Header
 
 To start creating your language, you should create a file called `language_name.lua` in the `CorsixTH\Lua\languages` directory. Then open said file in a text editor, and add the following standard header:
-    --[[ Copyright (c) 2013 <your name>
+
+    --[[ Copyright (c) 2014 <your name>
     
     Permission is hereby granted, free of charge, to any person obtaining a copy of
     this software and associated documentation files (the "Software"), to deal in
@@ -122,7 +122,7 @@ To make the process of adding a new language easier, you should include an `Inhe
     Language("Deutsch", "German", "de", "ger", "deu")
     Inherit("English")
 
-## Translations
+### Translations
 
 The remainder of the file lists all of the translations for the language, in the format `a.b.c.d = "translation";`. To avoid repetition, translations can be grouped together inside curly braces, making the following two code blocks equivalent:
 
@@ -142,7 +142,7 @@ The remainder of the file lists all of the translations for the language, in the
 *Technical note: The normal rules of Lua assignment do not apply, so the above two blocks really are equivalent, and the second block does not erase any other keys present in `menu`.*
 
 
-# Adding new strings
+## Adding new strings
 
 As features are added which were not in the original game, or things are implemented slightly differently, it can become necessary to display text to the player which was not present in the original game.
 
@@ -150,7 +150,7 @@ In this case, new translatable strings should be added. Rather than just writing
 Note that new strings should always be provided in at least English, as all other languages (directly or indirectly) inherit from it for strings which are not yet translated into that other language.
 
 
-# Legacy System and New System
+## Legacy System and New System
 
 Prior to r373, the original Theme Hospital string tables are used to provide text in different languages. In this system, each string was identified by two numbers (for example, (44, 107) identified the string describing the cause of broken wind), and Lua code referenced strings using the global `_S` **function** (for example, `_S(44, 107)` returned the string describing the cause of broken wind in the current language). There were several issues with this system:
 1. String tables were binary files, making them hard to inspect or edit.
@@ -164,9 +164,9 @@ Strings from the original game are given names by the `CorsixTH\Lua\languages\or
 _Technical note: The values returned by indexing or calling `_S` are not actually strings, but infact clever userdata which look a lot like strings. Most of the time this shouldn't be an issue, but there are a few gotchas: string methods should be called using the method syntax (`s:gsub(...)` rather than `string.gsub(s, ...)`), equality testing between two strings cannot be done in the normal manner (for technical reasons), and the `byte`,`find`,`gmatch`,`match`, and `sub` methods are unavailable._
 
 
-# Additional Information
+## Additional Information
 
-## Localisation Management Team
+### Localisation Management Team
 
 
   Suse(Forum: Bluebaerry) - Localisation Management (Organisation)
@@ -174,7 +174,7 @@ _Technical note: The values returned by indexing or calling `_S` are not actuall
 
 
 
-## FAQ
+### FAQ
 
 
   Q: I want to help but I'm quite new to the game
@@ -186,5 +186,5 @@ _Technical note: The values returned by indexing or calling `_S` are not actuall
   A: Not right now, you can use any text editor that supports UTF-8. But we recommend Notepad++.
 
 
-||Q: I want to create a new language that you don’t already have|| 
-||A: Wonderful! Firstly it's a huge undertaking as we have thousands and thousands of lines of text, so ideally we would like a few people to work on a new language, but don’t let the amount of text worry you - contact us and let's talk!||
+  Q: I want to create a new language that you don’t already have 
+  A: Wonderful! Firstly it's a huge undertaking as we have thousands and thousands of lines of text, so ideally we would like a few people to work on a new language, but don’t let the amount of text worry you - contact us and let's talk!
