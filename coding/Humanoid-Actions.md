@@ -1,7 +1,6 @@
-
 Humanoids are a subclass of entities - specifically, the entities which can walk or otherwise move about. As they are mobile, some system is required to keep track of where they are going, or what they are doing, as well as where or what they will be doing soon. At the moment, an action queue system is employed for this task. This document should assist in understanding how the action system works.
 
-# Action queue basics
+### Action queue basics
 
 Each humanoid has it's own action queue. An action queue contains one or more actions, with the head of this queue being called the current action. The remainder of the queue holds actions which will probably happen after the current action finishes, though for various reasons they may not happen.
 
@@ -10,27 +9,27 @@ The important things to remember are that the current action has complete contro
 
 There are are three key methods on a Humanoid for manipulating the action queue of said humanoid:
 
-## {{{setNextAction}}}
+#### ` setNextAction `
 
 The idea behind this method is for it to erase the entire action queue, and replace it with a new queue containing just the given action. In practice, things aren't usually that simple. To allow for clean termination of the current action, it is more common for some tail of the action queue to be replaced by the given action, and for the remaining actions to be asked asked to finish quickly.
 
 Hence a statement like {{{human:setNextAction(X)}}} should be interpreted as asking human to finish whatever it is currently doing, forget about anything else it had previously been asked to do, and then do X.
 
-## {{{queueAction}}}
+#### ` queueAction `
 
 In the most simple case, this method appends the given action onto the end of the existing action queue. In the slightly more complex case, it inserts the given action at some position into the existing action queue. The only complication which arises is when the given action is inserted at the very front of the action queue, thus becoming the current action.
 
 Hence a statement like {{{human:queueAction(X)}}} should be interpreted as asking human to do X after everything else which it has been asked to do, a statement like {{{human:queueAction(X, N)}}} for non-zero N should be interpreted as asking human to do X after finishing the N actions at the front of the queue, then continuing with the rest of it's tasks after doing X, and a statement like {{{human:queueAction(X, 0)}}} should be interpreted as telling human to do X right now, and then go back to doing whatever it was doing (and was going to do) after X is finished.
 
-## {{{finishAction}}}
+#### ` finishAction `
 
 The method simply removes the current action from the action queue, making the action following it the current action.
 
-# Actions
+### Actions
 
 From a practical point of view, an action is just a Lua table. As such, it has fields, some of which are mandatory, some of which are optional. The fields with status "Special" are rarely used and often fix a graphical glitch or similar.
 
-## General fields
+#### General fields
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -42,15 +41,15 @@ From a practical point of view, an action is just a Lua table. As such, it has f
 
 || 
 
-## die
+#### die
 
-### =*Valid target:* Patients not in any room=
+##### =*Valid target:* Patients not in any room=
 
 This action tells the patient to immediately die. As of March 2010 all patients die by going to heaven.
 
-## idle
+#### idle
 
-### =*Valid target:* Any humanoid=
+##### _*Valid target:_ Any humanoid*
 
 An idle humanoid does not do anything but stand still. By default this action does never end.
 
@@ -63,9 +62,9 @@ An idle humanoid does not do anything but stand still. By default this action do
 
 || 
 
-## knock_door
+#### knock_door
 
-### =*Valid target:* Patients standing next to a door=
+##### =*Valid target:* Patients standing next to a door=
 
 This action makes the patient knock on the door specified. To avoid graphical glitches he/she has to stand next to the door when this action is started.
   **Field** | **Status** | **Default** | **Purpose** 
@@ -73,9 +72,9 @@ This action makes the patient knock on the door specified. To avoid graphical gl
  {{{door}}} | Mandatory | n/a | The door that the patient should knock on.
 
 
-## meander
+#### meander
 
-### =*Valid target:* Any humanoid=
+##### =*Valid target:* Any humanoid=
 
 The meander action lets the humanoid walk a little, possibly idle for a while, and then repeat this process over again. *Note: If there are no free tiles in the vicinity the humanoid will turn idle instead or, if there are actions in the action queue, move on to the next action.*
 
@@ -87,9 +86,9 @@ The meander action lets the humanoid walk a little, possibly idle for a while, a
 
 || 
 
-## multi_use_object
+#### multi_use_object
 
-### =*Valid target:* Any humanoid standing on a use_position tile=
+##### =*Valid target:* Any humanoid standing on a use_position tile=
 
 When two humanoids are about to use an object, this is the action to choose. One of the humanoids get the actual action while the other one should be idling. Interrupting this action when prolonged_usage is set to {{{true}}} will abort the loop and finish the action in a nice way.
 
@@ -106,9 +105,9 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 || 
 
-## pickup
+#### pickup
 
-### =*Valid target:* Staff members=
+##### =*Valid target:* Staff members=
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -118,9 +117,9 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 || 
 
-## queue
+#### queue
 
-### =*Valid target:* Patients=
+##### =*Valid target:* Patients=
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -134,15 +133,15 @@ When two humanoids are about to use an object, this is the action to choose. One
 
 || 
 
-## seek_reception
+#### seek_reception
 
-### =*Valid target:* Patients=
+##### =*Valid target:* Patients=
 
 Simply tells the patient to try to find a reception nearby and start queueing for it. If the desk is far away the patient will first walk towards it.
 
-## seek_room
+#### seek_room
 
-### =*Valid target:* Patients=
+##### =*Valid target:* Patients=
 
 This action tells the patient to try to find the specified room. If it is not found and the room is a diagnosis room other possible diagnosis rooms for the patient's disease will be tried, and after that a fax will be created (depending on hospital policy of course). If it is a treatment room and it is not found a fax is sent immediately.
 
@@ -154,21 +153,21 @@ This action tells the patient to try to find the specified room. If it is not fo
 
 || 
 
-## seek_staffroom
+#### seek_staffroom
 
-### =*Valid target:* Staff=
+##### =*Valid target:* Staff=
 
 Just asks the staff member to try to find a staff room nearby. If none is found nothing will be done either.
 
-## seek_toilets
+#### seek_toilets
 
-### =*Valid target:* Patients=
+##### =*Valid target:* Patients=
 
 Another seek action that tries to find some toilets nearby.
 
-## spawn
+#### spawn
 
-### =*Valid target:* Patients=
+##### =*Valid target:* Patients=
 
 This action is (almost) always the first and last action to be issued for patients.
 
@@ -181,15 +180,15 @@ This action is (almost) always the first and last action to be issued for patien
 
 || 
 
-## staff_reception
+#### staff_reception
 
-### =*Valid target:* Receptionists=
+##### =*Valid target:* Receptionists=
 
 The action issued to receptionists when standing in the reception.
 
-## use_object
+#### use_object
 
-### =*Valid target:* Any humanoid standing on a use_position tile=
+##### =*Valid target:* Any humanoid standing on a use_position tile=
 
 
   **Field** | **Status** | **Default** | **Purpose**
@@ -200,9 +199,9 @@ The action issued to receptionists when standing in the reception.
   {{{after_use}}} | Optional | **{{{function () end}}}** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
  
 
-## use_screen
+#### use_screen
 
-### =*Valid target:* Patients (Staff pending)=
+##### =*Valid target:* Patients (Staff pending)=
 
 When a patient is using the screen in rooms this is the active action.
 
@@ -213,15 +212,15 @@ When a patient is using the screen in rooms this is the active action.
   {{{after_use}}} | Optional | **{{{function () end}}}** | When the screen has been used this function is called prior to starting the next action in the patient's action queue.
 
 
-## use_staffroom
+#### use_staffroom
 
-### =*Valid target:* Staff inside a staff room=
+##### =*Valid target:* Staff inside a staff room=
 
 When inside a staff room this action is responsible for making staff use various leisure equipment in the room, and tell them when fully rested.
 
-## walk
+#### walk
 
-### =*Valid target:* Any humanoid=
+##### =*Valid target:* Any humanoid=
 
 A very common action which tells the humanoid to walk to a specified tile. By default this action truncates the path and ends prematurely if it is interrupted.
 
