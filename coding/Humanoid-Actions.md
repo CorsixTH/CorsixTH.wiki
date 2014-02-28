@@ -193,10 +193,10 @@ The action issued to receptionists when standing in the reception.
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{object}}} | Mandatory | n/a | The object to use.
-  {{{prolonged_usage}}} | Optional | nil | If true the {{{in_use}}} animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the {{{loop_callback}}} function. Not that if it is not set at all, and both {{{begin_use, in_use}}} and {{{finish_use}}} exist for the object it will still be set to true.
-  {{{loop_callback}}} | Optional | **{{{function () end}}}** | If this function is set it will be called each time an {{{in_use}}} animation sequence is about to begin and {{{prolonged_usage}}} is still set to {{{true}}}, i.e. no calls if it is not set.
-  {{{after_use}}} | Optional | **{{{function () end}}}** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
+  ` object ` | Mandatory | n/a | The object to use.
+  ` prolonged_usage ` | Optional | nil | If true the  `in_use ` animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the ` loop_callback ` function. Not that if it is not set at all, and both ` begin_use `, ` in_use ` and ` finish_use ` exist for the object it will still be set to true.
+  ` loop_callback ` | Optional | **` function () end `** | If this function is set it will be called each time an ` in_use ` animation sequence is about to begin and ` prolonged_usage ` is still set to ` true `, i.e. no calls if it is not set.
+  ` after_use ` | Optional | **` function () end `** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
  
 
 #### use_screen
@@ -208,8 +208,8 @@ When a patient is using the screen in rooms this is the active action.
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{object}}} | Mandatory | n/a | The screen to use.
-  {{{after_use}}} | Optional | **{{{function () end}}}** | When the screen has been used this function is called prior to starting the next action in the patient's action queue.
+  ` object`  | Mandatory | n/a | The screen to use.
+  ` after_use ` | Optional | **` function () end `** | When the screen has been used this function is called prior to starting the next action in the patient's action queue.
 
 
 #### use_staffroom
@@ -227,9 +227,9 @@ A very common action which tells the humanoid to walk to a specified tile. By de
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{x}}} | Mandatory | n/a | This is the x coordinate of the destination.
-  {{{y}}} | Mandatory | n/a | The y coordinate of the destination.
-  {{{no_truncate}}} | Optional | false | Set to {{{true}}} to force the whole path to be taken before ending the action.
-  {{{is_entering}}} | Optional | false | A flag used when a humanoid is ordered to enter a room. Is automatically set if the {{{createEnterAction}}} function of the room is used.
-  {{{is_leaving}}} | Optional | false | Flag to set when the humanoid is leaving a room. Automatically set if {{{createLeaveAction}}} is used.
+  ` x ` | Mandatory | n/a | This is the x coordinate of the destination.
+  ` y ` | Mandatory | n/a | The y coordinate of the destination.
+  ` no_truncate ` | Optional | false | Set to ` true ` to force the whole path to be taken before ending the action.
+  ` is_entering ` | Optional | false | A flag used when a humanoid is ordered to enter a room. Is automatically set if the ` createEnterAction ` function of the room is used.
+  ` is_leaving ` | Optional | false | Flag to set when the humanoid is leaving a room. Automatically set if ` createLeaveAction ` is used.
 
