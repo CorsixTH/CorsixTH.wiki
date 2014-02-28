@@ -63,9 +63,10 @@ An idle humanoid does not do anything but stand still. By default this action do
 ##### Valid target: Patients standing next to a door
 
 This action makes the patient knock on the door specified. To avoid graphical glitches he/she has to stand next to the door when this action is started.
+
   **Field** | **Status** | **Default** | **Purpose** 
-  ----------|------------|-------------|------------
- ` door ` | Mandatory | n/a | The door that the patient should knock on.
+  ---|---|---|---
+ ` door `| Mandatory |    n/a | The door that the patient should knock on.
 
 
 #### meander
