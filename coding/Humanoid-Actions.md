@@ -131,7 +131,6 @@ When two humanoids are about to use an object, this is the action to choose. One
   {{{face_y}}} | Optional | nil | The y coordinate of the tile mentioned above.
   {{{reserve_when_done}}} | Optional | nil | This is the door object that should be reserved when the patient is about to enter the associated room.
 
-|| 
 
 #### seek_reception
 
@@ -148,10 +147,8 @@ This action tells the patient to try to find the specified room. If it is not fo
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{room_type}}} | Mandatory | n/a | The id of the room to try to find.
-  {{{diagnosis_room}}} | Optional | nil | The diagnosis room that should be found. Both tells the action what room to remove from the list on success, and that other rooms need to be sought on failure.
-
-|| 
+  ` room_type ` | Mandatory | n/a | The id of the room to try to find.
+  ` diagnosis_room ` | Optional | nil | The diagnosis room that should be found. Both tells the action what room to remove from the list on success, and that other rooms need to be sought on failure.
 
 #### seek_staffroom
 
@@ -174,11 +171,9 @@ This action is (almost) always the first and last action to be issued for patien
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{mode}}} | Mandatory | n/a | Should be either "spawn" or "despawn"
-  {{{point}}} | Mandatory | n/a | The point ({x, y, direction}) and direction at which to spawn/despawn. If despawning the patient will first go to this point.
-  {{{offset}}} | Optional | {2, 2} | The offset away from the actual spawn tile the patient should start walking. Only the coordinate in the current walk direction is considered.
-
-|| 
+  ` mode ` | Mandatory | n/a | Should be either "spawn" or "despawn"
+  ` point ` | Mandatory | n/a | The point ({x, y, direction}) and direction at which to spawn/despawn. If despawning the patient will first go to this point.
+  ` offset ` | Optional | ` {2, 2} ` | The offset away from the actual spawn tile the patient should start walking. Only the coordinate in the current walk direction is considered.
 
 #### staff_reception
 
@@ -194,7 +189,7 @@ The action issued to receptionists when standing in the reception.
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
   ` object ` | Mandatory | n/a | The object to use.
-  ` prolonged_usage ` | Optional | nil | If true the  `in_use ` animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the ` loop_callback ` function. Not that if it is not set at all, and both ` begin_use `, ` in_use ` and ` finish_use ` exist for the object it will still be set to true.
+  ` prolonged_usage ` | Optional | nil | If true the  `in_use ` animation of the object will loop until this variable has been changed to ` false `, preferably in the ` loop_callback ` function. Not that if it is not set at all, and both ` begin_use `, ` in_use ` and ` finish_use ` exist for the object it will still be set to true.
   ` loop_callback ` | Optional | **` function () end `** | If this function is set it will be called each time an ` in_use ` animation sequence is about to begin and ` prolonged_usage ` is still set to ` true `, i.e. no calls if it is not set.
   ` after_use ` | Optional | **` function () end `** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
  
