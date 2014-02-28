@@ -56,7 +56,7 @@ An idle humanoid does not do anything but stand still. By default this action do
   ----------|------------|-------------|------------
   ` count ` | Optional | nil | If set the action will last ` count ` ticks before ending by itself. If ` after_use ` below is set that function will be called before finishing this action.
   ` loop_callback ` | Optional | **` function () end `** | This function is called once the idle action has been initialized.
-  ` after_use ` | Optional | **` function () end `** | If this function is set it will be called when the number of ticks according to {{{count}}} has passed, just before ending the current action. Note that if ` count ` is not set this function will still be called when the action is interrupted.
+  ` after_use ` | Optional | **` function () end `** | If this function is set it will be called when the number of ticks according to ` count ` has passed, just before ending the current action. Note that if ` count ` is not set this function will still be called when the action is interrupted.
 
 #### knock_door
 
@@ -91,14 +91,13 @@ When two humanoids are about to use an object, this is the action to choose. One
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
   ` use_with ` | Mandatory | n/a | Specifies which other humanoid is involved when using the ` object `.
-  ` object ` | Mandatory | n/a | The object to use together with the {{{use_width}}} humanoid.
+  ` object ` | Mandatory | n/a | The object to use together with the ` use_width ` humanoid.
   ` prolonged_usage ` | Optional | nil | If true the ` in_use ` animation of the object will loop until this variable has been changed to ` false `, preferably in the ` loop_callback ` function.
-  {{{loop_callback}}} | Optional | **{{{function () end}}}** | If this function is set it will be called each time an {{{in_use}}} animation sequence is about to begin and {{{prolonged_usage}}} is still set to {{{true}}}, i.e. no calls if it is not set.
-  {{{after_use}}} | Optional | **{{{function () end}}}** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
-  {{{layer3}}} | Special | nil | This field changes layer 3 of the humanoid when the action is underway.
-  {{{invisible_phase_span}}} | Special | nil | In some cases the secondary user should **not** turn invisible right away (check blood machine for example), so by setting this field to a table with two values the humanoid will only be invisible between those phases. For example phase -3 is {{{begin_use_3}}} and if this field is set to {-2, 1} the humanoid will be visible in phase -3, turn invisible and then become visible again after phase 1 (finish_use).
+  ` loop_callback ` | Optional | **` function () end `** | If this function is set it will be called each time an ` in_use ` animation sequence is about to begin and ` prolonged_usage ` is still set to ` true `, i.e. no calls if it is not set.
+  ` after_use ` | Optional | **` function () end `** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
+  ` layer3 ` | Special | nil | This field changes layer 3 of the humanoid when the action is underway.
+  ` invisible_phase_span ` | Special | nil | In some cases the secondary user should **not** turn invisible right away (check blood machine for example), so by setting this field to a table with two values the humanoid will only be invisible between those phases. For example phase -3 is ` begin_use_3 ` and if this field is set to ` {-2, 1} ` the humanoid will be visible in phase -3, turn invisible and then become visible again after phase 1 (finish_use).
 
-|| 
 
 #### pickup
 
@@ -107,10 +106,9 @@ When two humanoids are about to use an object, this is the action to choose. One
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{ui}}} | Mandatory | n/a | The active ui.
-  {{{todo_close}}} | Optional | nil | This window will be closed as soon as the action starts.
+  ` ui ` | Mandatory | n/a | The active ui.
+  ` todo_close ` | Optional | nil | This window will be closed as soon as the action starts.
 
-|| 
 
 #### queue
 
@@ -119,12 +117,12 @@ When two humanoids are about to use an object, this is the action to choose. One
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{queue}}} | Mandatory | n/a | The queue to start queueing in. Most often the queue is associated with a room (door), but it could also be any other object.
-  {{{x}}} | Mandatory | n/a | This is the x coordinate of the starting point of the queue.
-  {{{y}}} | Mandatory | n/a | The y coordinate of the starting point of the queue.
-  {{{face_x}}} | Optional | nil | Specifies the x coordinate of the tile relative to the queue starting point the humanoid at the front of the queue should face.
-  {{{face_y}}} | Optional | nil | The y coordinate of the tile mentioned above.
-  {{{reserve_when_done}}} | Optional | nil | This is the door object that should be reserved when the patient is about to enter the associated room.
+  ` queue ` | Mandatory | n/a | The queue to start queueing in. Most often the queue is associated with a room (door), but it could also be any other object.
+  ` x ` | Mandatory | n/a | This is the x coordinate of the starting point of the queue.
+  ` y ` | Mandatory | n/a | The y coordinate of the starting point of the queue.
+  ` face_x ` | Optional | nil | Specifies the x coordinate of the tile relative to the queue starting point the humanoid at the front of the queue should face.
+  ` face_y ` | Optional | nil | The y coordinate of the tile mentioned above.
+  ` reserve_when_done ` | Optional | nil | This is the door object that should be reserved when the patient is about to enter the associated room.
 
 
 #### seek_reception
