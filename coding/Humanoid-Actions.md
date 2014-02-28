@@ -13,13 +13,13 @@ There are are three key methods on a Humanoid for manipulating the action queue 
 
 The idea behind this method is for it to erase the entire action queue, and replace it with a new queue containing just the given action. In practice, things aren't usually that simple. To allow for clean termination of the current action, it is more common for some tail of the action queue to be replaced by the given action, and for the remaining actions to be asked asked to finish quickly.
 
-Hence a statement like {{{human:setNextAction(X)}}} should be interpreted as asking human to finish whatever it is currently doing, forget about anything else it had previously been asked to do, and then do X.
+Hence a statement like ` human:setNextAction(X) ` should be interpreted as asking human to finish whatever it is currently doing, forget about anything else it had previously been asked to do, and then do X.
 
 #### ` queueAction `
 
 In the most simple case, this method appends the given action onto the end of the existing action queue. In the slightly more complex case, it inserts the given action at some position into the existing action queue. The only complication which arises is when the given action is inserted at the very front of the action queue, thus becoming the current action.
 
-Hence a statement like {{{human:queueAction(X)}}} should be interpreted as asking human to do X after everything else which it has been asked to do, a statement like {{{human:queueAction(X, N)}}} for non-zero N should be interpreted as asking human to do X after finishing the N actions at the front of the queue, then continuing with the rest of it's tasks after doing X, and a statement like {{{human:queueAction(X, 0)}}} should be interpreted as telling human to do X right now, and then go back to doing whatever it was doing (and was going to do) after X is finished.
+Hence a statement like ` human:queueAction(X) ` should be interpreted as asking human to do X after everything else which it has been asked to do, a statement like ` human:queueAction(X, N) ` for non-zero N should be interpreted as asking human to do X after finishing the N actions at the front of the queue, then continuing with the rest of it's tasks after doing X, and a statement like ` human:queueAction(X, 0) ` should be interpreted as telling human to do X right now, and then go back to doing whatever it was doing (and was going to do) after X is finished.
 
 #### ` finishAction `
 
@@ -34,12 +34,10 @@ From a practical point of view, an action is just a Lua table. As such, it has f
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{name}}} | Mandatory | n/a | A string giving the general type of the action. Must match one of the names given below.
-  {{{must_happen}}} | Optional | **{{{false}}}** | Used for marking an action as being one which should not be removed from the head of the action queue, apart from by being the current action and finishing.
-  {{{on_interrupt}}} | Optional | **{{{function () end}}}** | Provides a function to be called in order to try and cause the action to finish earlier than it otherwise would have.
-  {{{until_leave_queue}}} | Optional | **{{{nil}}}** | Used for marking an action which should be discarded from the head of the action queue when the humanoid leaves a waiting queue. The value of the field should be the waiting queue in question.
-
-|| 
+  ` name ` | Mandatory | n/a | A string giving the general type of the action. Must match one of the names given below.
+  ` must_happen ` | Optional | **` false `** | Used for marking an action as being one which should not be removed from the head of the action queue, apart from by being the current action and finishing.
+  ` on_interrupt ` | Optional | **` function () end `** | Provides a function to be called in order to try and cause the action to finish earlier than it otherwise would have.
+  ` until_leave_queue ` | Optional | **` nil `** | Used for marking an action which should be discarded from the head of the action queue when the humanoid leaves a waiting queue. The value of the field should be the waiting queue in question.
 
 #### die
 
@@ -56,11 +54,9 @@ An idle humanoid does not do anything but stand still. By default this action do
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{count}}} | Optional | nil | If set the action will last {{{count}}} ticks before ending by itself. If {{{after_use}}} below is set that function will be called before finishing this action.
-  {{{loop_callback}}} | Optional | **{{{function () end}}}** | This function is called once the idle action has been initialized.
-  {{{after_use}}} | Optional | **{{{function () end}}}** | If this function is set it will be called when the number of ticks according to {{{count}}} has passed, just before ending the current action. Note that if {{{count}}} is not set this function will still be called when the action is interrupted.
-
-|| 
+  ` count ` | Optional | nil | If set the action will last ` count ` ticks before ending by itself. If ` after_use ` below is set that function will be called before finishing this action.
+  ` loop_callback ` | Optional | **` function () end `** | This function is called once the idle action has been initialized.
+  ` after_use ` | Optional | **` function () end `** | If this function is set it will be called when the number of ticks according to {{{count}}} has passed, just before ending the current action. Note that if ` count ` is not set this function will still be called when the action is interrupted.
 
 #### knock_door
 
@@ -69,7 +65,7 @@ An idle humanoid does not do anything but stand still. By default this action do
 This action makes the patient knock on the door specified. To avoid graphical glitches he/she has to stand next to the door when this action is started.
   **Field** | **Status** | **Default** | **Purpose** 
   ----------|------------|-------------|------------
- {{{door}}} | Mandatory | n/a | The door that the patient should knock on.
+ ` door ` | Mandatory | n/a | The door that the patient should knock on.
 
 
 #### meander
@@ -81,23 +77,21 @@ The meander action lets the humanoid walk a little, possibly idle for a while, a
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{count}}} | Optional | "infinity" | By default the humanoid will continue to meander forever, but this field sets how many times it should happen before continuing to the next action.
-  {{{loop_callback}}} | Optional | **{{{function() end}}}** | If {{{count}}} is not set a function can be specified that will be called each time a new meander action is about to begin. Note that if this function sets {{{count}}} to 0 one more meander action will still be carried out.
-
-|| 
+  ` count ` | Optional | "infinity" | By default the humanoid will continue to meander forever, but this field sets how many times it should happen before continuing to the next action.
+  ` loop_callback ` | Optional | **` function() end `** | If ` count ` is not set a function can be specified that will be called each time a new meander action is about to begin. Note that if this function sets ` count ` to 0 one more meander action will still be carried out.
 
 #### multi_use_object
 
 ##### Valid target: Any humanoid standing on a use_position tile
 
-When two humanoids are about to use an object, this is the action to choose. One of the humanoids get the actual action while the other one should be idling. Interrupting this action when prolonged_usage is set to {{{true}}} will abort the loop and finish the action in a nice way.
+When two humanoids are about to use an object, this is the action to choose. One of the humanoids get the actual action while the other one should be idling. Interrupting this action when prolonged_usage is set to ` true ` will abort the loop and finish the action in a nice way.
 
 
   **Field** | **Status** | **Default** | **Purpose**
   ----------|------------|-------------|------------
-  {{{use_with}}} | Mandatory | n/a | Specifies which other humanoid is involved when using the {{{object}}}.
-  {{{object}}} | Mandatory | n/a | The object to use together with the {{{use_width}}} humanoid.
-  {{{prolonged_usage}}} | Optional | nil | If true the {{{in_use}}} animation of the object will loop until this variable has been changed to {{{false}}}, preferably in the {{{loop_callback}}} function.
+  ` use_with ` | Mandatory | n/a | Specifies which other humanoid is involved when using the ` object `.
+  ` object ` | Mandatory | n/a | The object to use together with the {{{use_width}}} humanoid.
+  ` prolonged_usage ` | Optional | nil | If true the ` in_use ` animation of the object will loop until this variable has been changed to ` false `, preferably in the ` loop_callback ` function.
   {{{loop_callback}}} | Optional | **{{{function () end}}}** | If this function is set it will be called each time an {{{in_use}}} animation sequence is about to begin and {{{prolonged_usage}}} is still set to {{{true}}}, i.e. no calls if it is not set.
   {{{after_use}}} | Optional | **{{{function () end}}}** | When the object has been used this function is called prior to starting the next action in the humanoid's action queue.
   {{{layer3}}} | Special | nil | This field changes layer 3 of the humanoid when the action is underway.
