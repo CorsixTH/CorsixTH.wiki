@@ -4,28 +4,28 @@ The table below consists of all of the sounds extracted from the English retail 
 
 There are various tools that can be used to extract the sounds from the game. I used a tool called [DKSound (Dungeon Keeper Sound v1.0)](http://dungeon-keeper.net/index.php?option=com_remository&Itemid=79&func=startdown&id=108) which was designed for Dungeon Keeper but uses the same file format. When opening a file you can choose the option for Theme Hospital format files. The program is in French but it is pretty easy to figure out, the "Extract Selected" feature is a button on the toolbar and does not appear on the menus.
 
-http://i630.photobucket.com/albums/uu22/roberthunt87/dksound_open.png
+![dksound_open](https://f.cloud.github.com/assets/4965487/2302258/c6456da0-a173-11e3-8e4b-716d0253cbd1.png)
 
 **Above:** When using the DKSound tool you can select the option to open Theme Hospital sound files.
 
-http://i630.photobucket.com/albums/uu22/roberthunt87/dksound_main.png
+![dksound_main](https://f.cloud.github.com/assets/4965487/2302259/c6460774-a173-11e3-86ea-e3074f0fae88.png)
 
 **Above:** Once you have opened the DAT file you will see its contents.
 
-# Extract sounds using CorsixTH
+### Extract sounds using CorsixTH
 
 You can also use CorsixTH itself to extract the sound files from the game. This requires editing a line in the audio.lua file. 
 
-For extracting sound files, you can open CorsixTH's audio.lua and uncomment the line 
-> --self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] 
+For extracting sound files, you can open CorsixTH's audio.lua and uncomment the line  
+` --self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] `
 
 Then it will look like this: 
 
-> self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ]
+` self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] `
 
 You can do this with a program like [Notepad++](http://notepad-plus-plus.org/download).
 
-All of the .wav files will then be created in the named directory, which you can also edit if you want. Then it will be placed in the directory you've chosen. The path must to end with ''\'' or it won't work.
+All of the .wav files will then be created in the named directory, which you can also edit if you want. Then it will be placed in the directory you've chosen. The path must end with ''\'' or it won't work.
 
 The size of the extracted sounds will be 16,2 MB.
 
@@ -72,7 +72,7 @@ The size of the extracted sounds will be 16,2 MB.
   BUCKET.WAV | 21312 | Metal bucket being placed on floor (cast remover machine)
   BUCKUP.WAV | 28192 | Metal bucket being picked up (cast remover machine)
   BUILDCLK.WAV | 6864 | Building click (place window/door)
-  CAMCLICK.WAV | 4576 | Camera click?
+  CAMCLICK.WAV | 4576 | Camera click (sound you hear when taking a screenshot)
   CANDROP.WAV | 36208 | Soda can dropping (drinks machine)
   CARDIO1.WAV | 15088 | Cardiogram machine footstep 1
   CARDIO2.WAV | 11776 | Cardiogram machine footstep 2
