@@ -1,6 +1,6 @@
 Description of all available rooms in Theme Hospital
 
-# Diagnosis
+### Diagnosis
 
 
   Room | Cost | Minimum Size  | Wall Type | Floor Tile | Objects needed | Additional objects
@@ -16,7 +16,7 @@ Description of all available rooms in Theme Hospital
   Ward | 2000 | 6x6 | White | 21 | Desk, Bed | Fire Extinguisher, Radiator, Plant, Bin, Bed
 
 
-# Treatment
+### Treatment
 
 
   Room | Cost | Minimum Size  | Wall Type | Floor Tile | Objects needed | Additional objects
@@ -27,7 +27,7 @@ Description of all available rooms in Theme Hospital
   Pharmacy | 1500 | 4x4 | White | 19 | Pharmacy Cabinet | Fire Extinguisher, Radiator, Plant, Bin
 
 
-# Clinics
+### Clinics
 
 
   Room | Cost | Minimum Size  | Wall Type | Floor Tile | Objects needed | Additional objects
@@ -42,7 +42,7 @@ Description of all available rooms in Theme Hospital
   Decontamination | 15000 | 5x5 | Blue | 19 | Console, Shower | Fire Extinguisher, Radiator, Plant, Bin
 
 
-# Facilities
+### Facilities
 
 
   Room | Cost | Minimum Size  | Wall Type | Floor Tile | Objects needed | Additional objects
