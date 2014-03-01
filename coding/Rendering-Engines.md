@@ -12,7 +12,7 @@ A rendering engine must provide two APIs; one for C++ code, and one for Lua code
 
 ### Built-in rendering engines
 
-At the moment, CorsixTH has a number of rendering engines. The engine is chosen at compile time by defining the appropriate flag in ` {config.h `.
+At the moment, CorsixTH has a number of rendering engines. The engine is chosen at compile time by defining the appropriate flag in ` config.h `.
 
 
   **Name** | **Notes** | **Define** | **Header** | **C++ API** | **Lua API**
