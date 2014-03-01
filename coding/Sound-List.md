@@ -1,4 +1,4 @@
-# Introduction
+### Introduction
 
 The table below consists of all of the sounds extracted from the English retail version of Theme Hospital. The sounds are located in **SOUND-0.DAT** under the **\SOUND\DATA** directory. The other **SOUND-X.DAT** files contain the sound for other language of the game.
 
@@ -29,7 +29,7 @@ All of the .wav files will then be created in the named directory, which you can
 
 The size of the extracted sounds will be 16,2 MB.
 
-# Sounds
+### Sounds
 
 
   Filename | Size (bytes) | Description
