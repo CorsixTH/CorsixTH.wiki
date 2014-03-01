@@ -1,6 +1,6 @@
 List and description of all available videos in Theme Hospital
 
-# Introduction
+### Introduction
 
 The table below consists of all available videos from the retail version of Theme Hospital. The files are located in the 'Intro' and 'Anims' folders in the installation directory of the game.
 If you want to play a video or convert it to another format, do like this: 
@@ -10,12 +10,12 @@ If you want to play a video or convert it to another format, do like this:
 - Download and install [The RAD Video Tools](http://www.radgametools.com/smkdown.htm).
 - Use Radvideo.exe to play or convert videos.
 
-# Sounds
+### Sounds
 
 The LOSE and 320X240 files seem to be the same (same video), but file size and lenght varies a little bit.
 The ATTRACT files are the same, but the one in 'Intro' has music on it, the other is silent.
 
-## Anims
+#### Anims
 
 
   Filename | Description | Length (sec)
@@ -54,7 +54,7 @@ The ATTRACT files are the same, but the one in 'Intro' has music on it, the othe
   WINLEVEL | Win level screen: letter opens up | 02
 
 
-## Intro
+#### Intro
 
 
   Filename | Description | Length (sec)
