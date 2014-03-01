@@ -69,7 +69,7 @@ If you would like in game movies you should also get ffmpeg from [Jon Severinsso
 
 **For Arch Linux:**
 
-    sudo pacman -Sy base-devel cmake lua sdl sdl_mixer timidity++ ffmpeg
+    sudo pacman -Sy base-devel cmake lua51 sdl sdl_mixer timidity++ ffmpeg
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
@@ -78,6 +78,12 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
     cd CorsixTH
     make
     ./CorsixTH
+
+If you also have lua 5.2 installed, you may have to use the following command for CMake instead of the above:
+
+    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.1 .  # if using lua51
+    cmake -D LUA_INCLUDE_DIR=/usr/include/luajit-2.0 .  # if using luajit
+    # Note that if you had already run cmake you should rm CMakeCache.txt first
 
 If you do not have SDL_Mixer installed, then use the following command for CMake instead of the above:
 
