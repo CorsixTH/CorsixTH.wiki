@@ -17,3 +17,7 @@ This should also work from parent classes.
     end
 
 This will reload the ProgressReport dialog every time you click the progress report button.
+
+#### Reference documentation
+
+Reference documentation can be generated with [LDocGen].
