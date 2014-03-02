@@ -1,7 +1,6 @@
-
 CorsixTH uses the fonts provided with Theme Hospital by default. This means that only the languages present in the original game will work correctly at first glance. However, CorsixTH also supports TrueType fonts through FreeType2.
 
-# Configure for more characters
+#### Configure for more characters
 
 To use the support for additional fonts there are two steps you need to take:
 
