@@ -1,4 +1,4 @@
-LDocGen is a documentation generator written for CorsixTH.
+LDocGen is a documentation generator written for CorsixTH. It works for both c++ and lua source files.
 
 ### Install dependencies
 
@@ -23,4 +23,31 @@ Then install with luarocks as noted in previous section, where the binary name i
     cd $root_of_repo/LDocGen
     lua main.lua # or luajit, lua5.1 (as long as it's lua v5.1)
 
-Generated documents can be found in TODO
+Generated documents can be found in LDocGen/output. There is no index.html, instead open class_hierarchy.html, class_index.html or class_list.html.
+
+### LDocGen syntax
+
+LDocGen looks for reference documentation in comments.
+
+Syntax explained by example:
+
+    //! This is applied to what comes after
+    void func();
+
+    void func2(); //!< This is applied to what comes before
+
+    //! Description of func3
+    void func3();
+
+    //! Also works on variables
+    int x;
+
+    //! And classes
+    class X {};
+
+    //! Describe func4
+    //!param x X coord. When negative
+    //!  the function will also peel a banana.
+    //!  This is still more info about param x.
+    //!param y Y coord
+    void func4(int x, int y)
