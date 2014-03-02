@@ -27,16 +27,16 @@ Generated documents can be found in LDocGen/output. There is no index.html, inst
 
 ### LDocGen syntax
 
-LDocGen looks for reference documentation in comments.
+LDocGen looks for reference documentation in comments, much like DoxyGen.
 
 Syntax explained by example:
 
-    //! This is applied to what comes after
+    //! This documents func
     void func();
 
-    void func2(); //!< This is applied to what comes before
+    void func2(); //!< This documents func2
 
-    //! Description of func3
+    //! Description of func3 (There's no distinction between short/long description, as with doxygen)
     void func3();
 
     //! Also works on variables
@@ -50,4 +50,4 @@ Syntax explained by example:
     //!  the function will also peel a banana.
     //!  This is still more info about param x.
     //!param y Y coord
-    void func4(int x, int y)
+    void func4(int x, int y);
