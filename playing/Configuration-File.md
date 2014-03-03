@@ -6,6 +6,8 @@ When you first run CorsixTH, a configuration file will be created, and (unless t
 
 Should you need to edit your configuration file by hand, you'll need to find it first. By default, the CorsixTH configuration file is stored in the following location:
 
+**NOTE:**  If after making changes (either direct in the config file or from one of the menus) you find the game will no longer start, you can delete the config.txt file and then try and run the game again.  The game will now ask you where the TH data is located just as it did on the first install (unless the installer did it for you the first time) and it will create a new config file for you with standard settings.
+
 | *Operating System* | *Location (typical)* |
 |--------------------------|--------------------------------------------------|
 | Linux / OS X | `${XDG_CONFIG_HOME}/CorsixTH/config.txt` or `~/.config/CorsixTH/config.txt` |
