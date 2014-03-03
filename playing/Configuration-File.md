@@ -43,17 +43,13 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | audio_mp3 | A directory containing MP3 files to play instead of the default MIDI background tunes. |Settings/Folders menu|
 | savegames | A directory to store saved games in. |Settings/Folders menu|
 | screenshots | A directory to store in-game screenshots in. |Settings/Folders menu|
-| movies | Disable or enable the in-game movies. |Settings/Customise menu|
-| play_intro|Disable or enable the intro movie.|Settings/Customise menu|
-| allow_user_actions_while_paused | Allow or not allow user actions when the game is paused. |Settings/Customise menu|
+| movies | Disable or enable the in-game movies. | [Settings/Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| play_intro|Disable or enable the intro movie.|[Settings/Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|| allow_user_actions_while_paused | Allow or not allow user actions when the game is paused. |Settings/Customise menu|
 | scrolling_momentum | Determines the amount of momentum when scrolling the map with the middle mouse button. |N/A|
-| volume_opens_casebook | Use Shift + C to resolve the issue where both C and the keyboard volume down could open the Drug Casebook. |Settings/Customise menu|
-| enable_avg_contents | The game will remember the extra objects you add to rooms |Settings/Customise menu|
-|alien_dna_only_by_emergency|Allows you to decide if you want alien patients other than by an emergency|Settings/Customise menu|
-|alien_dna_must_stand|Allows you to decide if you want to allow aliens to sit|N/A|
+| volume_opens_casebook | Use Shift + C to resolve the issue where both C and the keyboard volume down could open the Drug Casebook. |[Settings/Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|| enable_avg_contents | The game will remember the extra objects you add to rooms |Settings/Customise menu|
+|alien_dna_only_by_emergency|Allows you to decide if you want alien patients other than by an emergency|[Settings/Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)||alien_dna_must_stand|Allows you to decide if you want to allow aliens to sit|N/A|
 |alien_dna_can_knock_on_doors|Allows you to decide of you want aliens to knock on doors||N/A|
-|disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |Settings/Customise menu|
-|check_for_updates|Allow the game to tell you when there is an updated version of CorsixTH available |N/A|
+|disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |[Settings/Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)||check_for_updates|Allow the game to tell you when there is an updated version of CorsixTH available |N/A|
 |zoom_speed |So you can control how fast you zoom in/out (not available with SDL) |N/A |
 |scroll_speed|So you can control how fast you scroll in the game |N/A |
 | debug | Controls the presence of various debugging / development options. |N/A|
