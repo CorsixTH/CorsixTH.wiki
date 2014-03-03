@@ -31,19 +31,12 @@ LDocGen looks for reference documentation in comments. It's similar to DoxyGen, 
 
 Syntax explained by example:
 
-    //! This documents func
-    void func();
-
-    void func2(); //!< This documents func2
-
-    //! Description of func3 (There's no distinction between short/long description, as with doxygen)
+    --! Description of func3 (There's no distinction between short/long description)
+    --! Continuation of description
     void func3();
 
-    //! Also works on variables
-    int x;
-
-    //! And classes
-    class X {};
+    --! Also works on classes
+    class "GameUI" (UI);
 
     //! Describe func4
     //!param x X coord. When negative
