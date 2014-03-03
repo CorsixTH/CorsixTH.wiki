@@ -24,12 +24,12 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 
 | *Option* | *Description* | *Location in the game* |
 |----------------|-----------------------------------------------------------|----------------|
-| fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. |Settings menu|
-| width, height | The size (in pixels) of the CorsixTH window. |Settings menu|
-| language | The name or code of the language to use for in-game text and speech. |Settings menu|
-| theme_hospital_install | A directory which contains the original Theme Hospital data files. Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. |Settings menu|
+| fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| width, height | The size (in pixels) of the CorsixTH window. |Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| language | The name or code of the language to use for in-game text and speech. |Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| theme_hospital_install | A directory which contains the original Theme Hospital data files. Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. |Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | unicode_font | If using freetype this is the font file to use. |Settings/Folders menu|
-| free_build_mode | You can choose that you cannot win or lose custom made maps and also don't have to worry about money. |Custom Games menu|
+| free_build_mode | You can choose that you cannot win or lose custom made maps and also don't have to worry about money. |[Custom Games menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-custom-game)|
 |play_sounds & sound_volume|Turn sound off or on and set the volume |Options menu|
 |play_announcements & announcement_volume |Turn announcements off or on and set the volume |Options menu|
 |play_music & music_volume |Turn music off or on and set the volume |Options menu|
@@ -37,7 +37,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 |adviser_disabled|Turn off or on the adviser|Options menu or Shift+A in-game|
 | twentyfour_hour_clock | Set the time clock at the menu bar to display the time in AM/PM or twentyfour hours. |Options menu|
 | warmth_colors_display_default | This specifies which display method is set for warmth colours by default. |Options menu|
-| audio | Global on/off setting for in-game speech and sound effects. |Settings menu|
+| audio | Global on/off setting for in-game speech and sound effects. |Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | audio_channels | The number of audio channels (1 for mono, or 2 for stereo) |N/A|
 | audio_frequency, audio_buffer_size | The number of audio samples per channel per second to play, and the number of samples per channel to store in a buffer. Higher frequency and lower buffer size may result in better audio, but only if your computer is fast enough. |N/A|
 | audio_mp3 | A directory containing MP3 files to play instead of the default MIDI background tunes. |Settings/Folders menu|
@@ -58,4 +58,4 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 |scroll_speed|So you can control how fast you scroll in the game |N/A |
 | debug | Controls the presence of various debugging / development options. |N/A|
 | track_fps | Controls the visibility of frames-per-second and other useful values in the dynamic information bar. If enabled, then the FPS limiter will be disabled, resulting in higher CPU utilisation. |N/A|
-| player_name | The name you wish to be referred to as in the game  |Campaign menu|
+| player_name | The name you wish to be referred to as in the game  |[Campaign menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-campaign)|
