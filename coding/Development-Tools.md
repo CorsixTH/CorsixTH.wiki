@@ -18,4 +18,6 @@ This will reload the ProgressReport dialog every time you click the progress rep
 
 ### Reference documentation
 
-Reference documentation can be generated with [[LDocGen]].
+Reference documentation for Lua can be generated with [[LDocGen]].
+
+Reference documentation for C++ code can be generated with [[DoxyGen]].
