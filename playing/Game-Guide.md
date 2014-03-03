@@ -383,7 +383,7 @@ Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning.
 
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
-These moderate the [temperatures[(https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned. 
+These moderate the [temperatures](https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned. 
 
 **Plant** keeps patients happy and purifies the air.
 
