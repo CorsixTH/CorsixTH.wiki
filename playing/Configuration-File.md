@@ -1,6 +1,6 @@
 #### Configuration Process 
 
-When you first run CorsixTH, a configuration file will be created, and (unless the installer did it for you) you'll be prompted for the location of the Theme Hospital data files. This will be remembered in the configuration file for future usage. Once the Theme Hospital directory is properly set, other common settings like language and screen resolution can be set from the _Settings_ page on the main menu. finally, some in-game options like the speed of the game or whether announcements should be turned on can be changed from within the game's [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).
+When you first run CorsixTH, a configuration file will be created, and (unless the installer did it for you) you'll be prompted for the location of the Theme Hospital data files. This will be remembered in the configuration file for future usage. Once the Theme Hospital directory is properly set, other common settings like language and screen resolution can be set from the [Settings Menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings) on the main menu. finally, some in-game options like the speed of the game or whether announcements should be turned on can be changed from within the game's [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).
 
 #### Location of Configuration File 
 
