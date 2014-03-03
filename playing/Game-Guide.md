@@ -45,17 +45,17 @@ Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Gu
 
 ![settings](https://f.cloud.github.com/assets/4965487/2129842/079147d0-928c-11e3-8ae1-3c62ed8859ec.png)
 
-Then there is the Settings button,  here you can change from Full screen to Windowed mode, change the size of the resolution to match your monitors settings, change the in-game language and turn off all sounds.  Note: with the language settings that unless Theme Hospital was released in your language that only the menus and Adviser will change, any announcements will not alter.  You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File.
+Then there is the Settings button,  here you can change from Full screen to Windowed mode, change the size of the resolution to match your monitors settings, change the in-game language and turn off all sounds.  Note: with the language settings that unless Theme Hospital was released in your language that only the menus and Adviser will change, any announcements will not alter.  You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 There are also two further menus that can be accessed from the Settings Menu, the first one is Customise and then Folders.
 
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
-Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these. You can also edit these and other folder locations direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File.
+Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these. You can also edit these and other folder locations direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
-Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File.
+Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ###The Staff
 
