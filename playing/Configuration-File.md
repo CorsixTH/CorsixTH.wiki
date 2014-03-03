@@ -1,6 +1,6 @@
 #### Configuration Process 
 
-When you first run CorsixTH, a configuration file will be created, and (unless the installer did it for you) you'll be prompted for the location of the Theme Hospital data files. This will be remembered in the configuration file for future usage. Once the Theme Hospital directory is properly set, other common settings like language and screen resolution can be set from the _Settings_ page on the main menu. finally, some in-game options like the speed of the game or whether announcements should be turned on can be changed from within the game's Options menu.
+When you first run CorsixTH, a configuration file will be created, and (unless the installer did it for you) you'll be prompted for the location of the Theme Hospital data files. This will be remembered in the configuration file for future usage. Once the Theme Hospital directory is properly set, other common settings like language and screen resolution can be set from the _Settings_ page on the main menu. finally, some in-game options like the speed of the game or whether announcements should be turned on can be changed from within the game's [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).
 
 #### Location of Configuration File 
 
@@ -30,13 +30,13 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | theme_hospital_install | A directory which contains the original Theme Hospital data files. Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | unicode_font | If using freetype this is the font file to use. | [Settings/Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
 | free_build_mode | You can choose that you cannot win or lose custom made maps and also don't have to worry about money. |[Custom Games menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-custom-game)|
-|play_sounds & sound_volume|Turn sound off or on and set the volume |Options menu|
-|play_announcements & announcement_volume |Turn announcements off or on and set the volume |Options menu|
-|play_music & music_volume |Turn music off or on and set the volume |Options menu|
-|prevent_edge_scrolling|Prevent edge scrolling|Options menu|
-|adviser_disabled|Turn off or on the adviser|Options menu or Shift+A in-game|
-| twentyfour_hour_clock | Set the time clock at the menu bar to display the time in AM/PM or twentyfour hours. |Options menu|
-| warmth_colors_display_default | This specifies which display method is set for warmth colours by default. |Options menu|
+|play_sounds & sound_volume|Turn sound off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+|play_announcements & announcement_volume |Turn announcements off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+|play_music & music_volume |Turn music off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+|prevent_edge_scrolling|Prevent edge scrolling|[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+|adviser_disabled|Turn off or on the adviser|[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) or Shift+A in-game|
+| twentyfour_hour_clock | Set the time clock at the menu bar to display the time in AM/PM or twentyfour hours. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| warmth_colors_display_default | This specifies which display method is set for warmth colours by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | audio | Global on/off setting for in-game speech and sound effects. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | audio_channels | The number of audio channels (1 for mono, or 2 for stereo) |N/A|
 | audio_frequency, audio_buffer_size | The number of audio samples per channel per second to play, and the number of samples per channel to store in a buffer. Higher frequency and lower buffer size may result in better audio, but only if your computer is fast enough. |N/A|
