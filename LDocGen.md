@@ -1,4 +1,4 @@
-LDocGen is a documentation generator written for CorsixTH. It works for both c++ and lua source files.
+LDocGen is a documentation generator for lua written for CorsixTH.
 
 ### Install dependencies
 
@@ -27,7 +27,7 @@ Generated documents can be found in LDocGen/output. There is no index.html, inst
 
 ### LDocGen syntax
 
-LDocGen looks for reference documentation in comments, much like DoxyGen.
+LDocGen looks for reference documentation in comments. It's similar to DoxyGen, but its syntax is more limited. (DoxyGen doesn't support lua.)
 
 Syntax explained by example:
 
