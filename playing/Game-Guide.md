@@ -21,6 +21,8 @@ If you have not played in a while or never played this game before, then you may
 
 We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
 
+######Campaign
+
 ![campaign menu](https://f.cloud.github.com/assets/4965487/2129821/d52e35a0-928b-11e3-8a71-b6a511da7c79.png)
 
 At the top there is a space for you to enter a name, this will be the name you will be known as in the game or in other words the name of your hospital.  Usually this will show your login name the first time you open this menu, but if you change it, this will be remembered the next time you open this menu.
@@ -33,6 +35,8 @@ Then we have the Tutorial button, this is off by default and once turned on you 
 
 There are three difficulty settings with the campaign, easy, medium and hard.  The campaign are the twelve original levels from Theme Hospital.
 
+######Custom Game
+
 ![custom game](https://f.cloud.github.com/assets/4965487/2129824/dd98cb4c-928b-11e3-84c0-a63112cdc52f.png)
 
 The next button on that first menu is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, at the moment these are single levels, but in the future we hope to add some campaigns of our own.
@@ -43,15 +47,21 @@ On the custom game menu there is an option to turn on Free Build.  In this mode 
 
 Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
+######Settings
+
 ![settings](https://f.cloud.github.com/assets/4965487/2129842/079147d0-928c-11e3-8ae1-3c62ed8859ec.png)
 
 Then there is the Settings button,  here you can change from Full screen to Windowed mode, change the size of the resolution to match your monitors settings, change the in-game language and turn off all sounds.  Note: with the language settings that unless Theme Hospital was released in your language that only the menus and Adviser will change, any announcements will not alter.  You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 There are also two further menus that can be accessed from the Settings Menu, the first one is Customise and then Folders.
 
+######Folder Locations
+
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
 Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+
+######Customise
 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
