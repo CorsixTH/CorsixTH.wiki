@@ -383,7 +383,7 @@ Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning.
 
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
-These moderate the temperatures in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned.
+These moderate the [temperatures[(https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned. 
 
 **Plant** keeps patients happy and purifies the air.
 
@@ -616,7 +616,7 @@ Left-clicking on this button brings up a map showing both the Hospital and the l
 Note: Plots of land cost significant amounts of money and, once bought cannot be sold.
 
 You can see the warmth zone of each radiator indicated as a red dot and a glow surrounding it.
-By adjusting the plus and minus buttons next to the Heating Level bar on the left, you can increase or decrease the amount of heat produced by your radiators. Note that increasing the heat level will increase your monthly heating bill. You might wish to place more radiators and increase your heat coverage that way.
+By adjusting the plus and minus buttons next to the Heating Level bar on the left, you can increase or decrease the amount of [heat](https://github.com/CorsixTH/CorsixTH/wiki/Heating) produced by your radiators. Note that increasing the heat level will increase your monthly heating bill. You might wish to place more radiators and increase your heat coverage that way.
 You can view your heating bill below the Heating Level bar on the left. This is the monthly amount you have to pay to keep your radiators functioning at their current level. Buying more radiators increases the bill, as does increasing the heat produced by each one, as described above.
 
 You can change the warmth colours, which are shown on the Town Map. To do this you must click on "Options" and then on "Warmth colours". Now you can choose one of the colours.
@@ -820,7 +820,7 @@ How you furnish your Hospital’s corridors is important. The Corridor Furnishin
 
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
-**Radiators** spread warmth through your Hospital. When Patients become too cold, they get up and walk out. Staff are also affected by radiators and are happier when they’re working in a pleasantly warm Hospital. The warmer a Hospital is, the thirstier Patients become, so Patients spend more on Drinks Machines. However, should your Hospital become too hot, people become just as fed up as they would if it was too cold.
+**Radiators** spread [warmth](https://github.com/CorsixTH/CorsixTH/wiki/Heating) through your Hospital. When Patients become too cold, they get up and walk out. Staff are also affected by radiators and are happier when they’re working in a pleasantly warm Hospital. The warmer a Hospital is, the thirstier Patients become, so Patients spend more on Drinks Machines. However, should your Hospital become too hot, people become just as fed up as they would if it was too cold.
 
 ![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
 
@@ -1016,7 +1016,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patient�
 
 ![warmth](https://f.cloud.github.com/assets/4965487/2141281/7958af40-9357-11e3-9362-b7e2f5aaa4ca.png)
 
-**Warmth** Patients can become either uncomfortably hot or freezing cold, depending on the number of radiators and the condition they’re in. Either extreme is bad for a Patient, who will become fed up and leave, unless the temperature returns to normal.
+**Warmth** Patients can become either uncomfortably hot or freezing cold, depending on the number of radiators and the condition they’re in. Either extreme is bad for a Patient, who will become fed up and leave, unless the [temperature](https://github.com/CorsixTH/CorsixTH/wiki/Heating) returns to normal.
 
 ![patient_view_window](https://f.cloud.github.com/assets/4965487/2141289/87718520-9357-11e3-83b3-c964d7cfa142.png)
 
