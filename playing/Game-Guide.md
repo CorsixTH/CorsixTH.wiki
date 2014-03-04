@@ -1046,14 +1046,6 @@ Our musical score is made up of eight different tunes. You can select tunes you 
  
 Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
 
-####Fax Message
-
-![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
-
-####Wage Increase Request Panel
-
-![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
-
 ###Pop Up Icons
 
 Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png).
@@ -1090,7 +1082,7 @@ diagnosed or who has been successfully diagnosed with an illness your Hospital c
 
 ![s47](https://f.cloud.github.com/assets/4965487/2141711/4e4ad9e0-935c-11e3-8146-efa23f508f04.png)
 
-**Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to their outrageous salary demands or sack them for their impudence. If you ignore them, they’ll just leave! 
+**Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to their outrageous salary demands or sack them for their impudence. If you ignore [them](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-wage-increase-request-panel), they’ll just leave! 
 
 Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu you can opt to always pay their demands instead (WAGE REQUESTS).
 
@@ -1100,7 +1092,15 @@ Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Gam
 
  ![s55](https://f.cloud.github.com/assets/4965487/2141706/4e3bf60a-935c-11e3-8e20-c4437bccc093.png)
 
-**Fax Message** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.
+####Fax Message
+
+![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
+
+Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.  If you don't open them they will disappear after a short while and you will never know what that message was about!
+
+####Wage Increase Request Panel
+
+![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
 
 ###Other
 
