@@ -1092,11 +1092,11 @@ Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Gam
 
  ![s55](https://f.cloud.github.com/assets/4965487/2141706/4e3bf60a-935c-11e3-8e20-c4437bccc093.png)
 
+**Miscellaneous Messages** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.  If you don't open them they will disappear after a short while and you will never know what that message was about!
+
 ####Fax Message
 
 ![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
-
-Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.  If you don't open them they will disappear after a short while and you will never know what that message was about!
 
 ####Wage Increase Request Panel
 
