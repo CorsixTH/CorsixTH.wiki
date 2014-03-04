@@ -1,4 +1,3 @@
-
 ###Frequent issue 2013 
 
 ####The game crashes on startup or after clicking start game
@@ -127,10 +126,10 @@ Please install the DirectX Runtime from here to solve this issue: http://www.mic
 
 ####Cannot hire staff or/and no patients enter the hospital or the message ''There are no diseases on this level! Please add some to your level!'' is displayed.
 
-Firstly you need to open the HIRE STAFF menu to hire staff, not the STAFF MANAGEMENT menu!
+Firstly you need to open the [HIRE STAFF](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-hire-staff-panel) menu to hire staff, not the [STAFF MANAGEMENT](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) menu!
 Make sure you have built a reception desk and hired a receptionist as you will not get any patients until you have a staffed reception.
 
-Check to see if the build timer is still running, it will close on its own after several months, but you should close this when you are ready for patients.  Patients will not start to arrive if the build timer is still running.
+Check to see if the [build timer](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-build-timer) is still running, it will close on its own after several months, but you should close this when you are ready for patients.  Patients will not start to arrive if the build timer is still running.
 
 When this doesn't solve your issue, you probably using corrupt .sam files (original level files from TH.) You can solve this issue by directly copy the HOSP folder from the Theme Hospital CD and use these files.
  
