@@ -1247,6 +1247,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![letter_p](https://f.cloud.github.com/assets/4965487/2164000/8f724fc6-94e6-11e3-8441-c101eb4c0ae2.png) | Pause / Un-pause game 
 ![letter_c](https://f.cloud.github.com/assets/4965487/2164013/8f9ffaac-94e6-11e3-964c-3f6213152fd3.png) | Open the Drug Casebook 
 ![letter_t](https://f.cloud.github.com/assets/4965487/2164005/8f78892c-94e6-11e3-9f21-d8d073f33f74.png) | Open the Town Map 
+![letter_j](https://f.cloud.github.com/assets/4965487/2164020/8fb78e92-94e6-11e3-99f3-1cc85741c104.png) | Open the [Jukebox Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-jukebox-panel)
 ![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Open first fax message (if any are waiting) 
 ![letter_x](https://f.cloud.github.com/assets/4965487/2164008/8f8b97f6-94e6-11e3-81bd-402a146619a7.png) | Make walls transparent whilst being held down, returning to solid walls on release
 ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Open the save game dialog 
