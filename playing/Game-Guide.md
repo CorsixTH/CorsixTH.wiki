@@ -1048,7 +1048,7 @@ Your choice of music doesn’t affect the psychiatric well being of Staff or Pat
 
 ###Pop Up Icons
 
-Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png).
+Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png) to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message) or [Resignation Message](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-wage-increase-request-panel).
 
 ####Emergencies
 
