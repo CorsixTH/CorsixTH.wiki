@@ -1245,7 +1245,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![computer_key_num_row_5](https://f.cloud.github.com/assets/4965487/2164375/1a924300-94eb-11e3-8ab0-4bd661283dff.png) | Set game speed to "and then some more" 
 ![letter_z](https://f.cloud.github.com/assets/4965487/2164010/8f8ee79e-94e6-11e3-89f5-0c84819fc216.png) | Speeds game to "and then some more" whilst being held down, returning to previous speed on release
 ![letter_p](https://f.cloud.github.com/assets/4965487/2164000/8f724fc6-94e6-11e3-8441-c101eb4c0ae2.png) | Pause / Un-pause game
-![letter_r](https://f.cloud.github.com/assets/4965487/2164003/8f76e540-94e6-11e3-93b3-ff345cc78ae0.png) | [Open Research Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) (Research Room must be in hospital to view screen)
+![letter_r](https://f.cloud.github.com/assets/4965487/2164003/8f76e540-94e6-11e3-93b3-ff345cc78ae0.png) | Open [Research Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) (Research Room must be in hospital to view screen)
 ![letter_c](https://f.cloud.github.com/assets/4965487/2164013/8f9ffaac-94e6-11e3-964c-3f6213152fd3.png) | Open the [Drug Casebook](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook) 
 ![letter_t](https://f.cloud.github.com/assets/4965487/2164005/8f78892c-94e6-11e3-9f21-d8d073f33f74.png) | Open the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map) 
 ![letter_j](https://f.cloud.github.com/assets/4965487/2164020/8fb78e92-94e6-11e3-99f3-1cc85741c104.png) | Open the [Jukebox Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-jukebox-panel)
