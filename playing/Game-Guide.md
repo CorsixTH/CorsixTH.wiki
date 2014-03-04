@@ -1050,6 +1050,10 @@ Your choice of music doesn’t affect the psychiatric well being of Staff or Pat
 
 ![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
 
+####Wage Increase Request Panel
+
+![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
+
 ###Pop Up Icons
 
 Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png).
@@ -1059,21 +1063,21 @@ Pop Up icons are used to convey important information about emergencies and impe
 ![s43](https://f.cloud.github.com/assets/4965487/2141705/4e266b5a-935c-11e3-9144-67e58fc6333c.png)
 
 Emergencies are special circumstances in which a number of Patients have a certain disease or condition.
-You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency. If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and go to the Receptionist. You can identify them by the flashing blue lights above their heads. The Receptionist sends them to the correct treatment room. 
+You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency (you will need to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)). If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and go to the Receptionist. You can identify them by the flashing blue lights above their heads. The Receptionist sends them to the correct treatment room. 
 Some cures take longer than others so make sure you haven’t overestimated your Hospital’s facilities.
 
 ####Epidemics
 
 ![s45](https://f.cloud.github.com/assets/4965487/2141707/4e4528b0-935c-11e3-9b36-c125afe8a557.png)
 
-Epidemics are revealed when a Patient is diagnosed with a contagious disease. All other Patients the contagious Patient has been in contact with will also be infected. You have a choice:
+Epidemics are revealed when a Patient is diagnosed with a contagious disease. All other Patients the contagious Patient has been in contact with will also be infected. You have a choice (you will have to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)):
 
 **Declare An Epidemic** If you declare an Epidemic then treatment of this disease proceeds as normal. Your Patients are automatically vaccinated, halting the spread of the disease. You are fined and your Reputation suffers.
 
 **Attempt A Cover-Up** A Cover-Up is a race against time. All infected Patients are denoted by a flashing Bug icon above their heads. The Epidemic Watch then starts counting down the time before a suspicious Health Inspector is due to call round. When he arrives at the Reception, he begins looking for infected patients. Each one he finds costs you a fine and a loss of Reputation.  To stop the disease spreading, left-click on the Epidemic Watch to mark Patients with Bug icons above their heads for vaccination. Any spare Nurses then charge through your Hospital, attempting to reach and vaccinate each marked infected Patient. The Patient who
 should be vaccinated next is indicated by an arrow above his or her head. Vaccination prevents Patients spreading the disease further but they still have to be cured. Beating the battle against an Epidemic before the clock count down earns you financial compensation and a Reputation boost.
 
-**Miscellaneous** Several of other, less important Pop Up icons appear from time to time.
+**Miscellaneous** Several of other, less important Pop Up icons appear from time to time, but you have to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message) to see the details.
 
 ![s53](https://f.cloud.github.com/assets/4965487/2141710/4e48f90e-935c-11e3-906d-6bdce878de0e.png)
 
