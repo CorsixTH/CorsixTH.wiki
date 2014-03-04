@@ -1224,15 +1224,15 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 
   **Key** |  **Action** 
 -----------|---------
-![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png) | Bank Manager 
-![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png) | Statement Screen 
-![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png) | Staff Screen 
-![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png) | Town Map 
-![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) | Casebook 
-![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png) | Research Screen (Research Room must be in hospital to view screen) 
-![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png) | Status Screen 
-![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png) | Charts / Graph Screen 
-![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png) | Policy Screen 
+![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png) | [Bank Manager](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank) 
+![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png) | [Statement Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-statement) 
+![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png) | [Staff Management Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) 
+![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png) | [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map)
+![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png) | [Drug Casebook](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook)
+![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png) | [Research Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) (Research Room must be in hospital to view screen) 
+![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png) | [Status Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-status) 
+![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png) | Charts / [Charts Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-charts) 
+![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png) | [Policy Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-policy) 
 ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![f10_key](https://f.cloud.github.com/assets/4965487/2164067/ff6ea644-94e6-11e3-8019-7a0a78e28606.png) | Reloads the game 
 ![computer_key_arrow_left](https://f.cloud.github.com/assets/4965487/2164367/1a6d649a-94eb-11e3-9b1e-3b94cba49853.png)  ![computer_key_arrow_right](https://f.cloud.github.com/assets/4965487/2164368/1a6f580e-94eb-11e3-990e-71905c9d7279.png)  ![computer_key_arrow_up] (https://f.cloud.github.com/assets/4965487/2164369/1a7175b2-94eb-11e3-9e6c-a6c7a4faa862.png)  ![computer_key_arrow_down](https://f.cloud.github.com/assets/4965487/2164365/1a6aa0ac-94eb-11e3-871b-e31058d512d1.png) | Scroll screen 
 ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![computer_key_arrow_left](https://f.cloud.github.com/assets/4965487/2164367/1a6d649a-94eb-11e3-9b1e-3b94cba49853.png)  ![computer_key_arrow_right](https://f.cloud.github.com/assets/4965487/2164368/1a6f580e-94eb-11e3-990e-71905c9d7279.png)  ![computer_key_arrow_up] (https://f.cloud.github.com/assets/4965487/2164369/1a7175b2-94eb-11e3-9e6c-a6c7a4faa862.png)  ![computer_key_arrow_down](https://f.cloud.github.com/assets/4965487/2164365/1a6aa0ac-94eb-11e3-871b-e31058d512d1.png)| Scroll screen faster
@@ -1244,9 +1244,10 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![computer_key_num_row_4](https://f.cloud.github.com/assets/4965487/2164373/1a8c4b9e-94eb-11e3-87ea-29774065b4fd.png) | Set game speed to "max speed" 
 ![computer_key_num_row_5](https://f.cloud.github.com/assets/4965487/2164375/1a924300-94eb-11e3-8ab0-4bd661283dff.png) | Set game speed to "and then some more" 
 ![letter_z](https://f.cloud.github.com/assets/4965487/2164010/8f8ee79e-94e6-11e3-89f5-0c84819fc216.png) | Speeds game to "and then some more" whilst being held down, returning to previous speed on release
-![letter_p](https://f.cloud.github.com/assets/4965487/2164000/8f724fc6-94e6-11e3-8441-c101eb4c0ae2.png) | Pause / Un-pause game 
-![letter_c](https://f.cloud.github.com/assets/4965487/2164013/8f9ffaac-94e6-11e3-964c-3f6213152fd3.png) | Open the Drug Casebook 
-![letter_t](https://f.cloud.github.com/assets/4965487/2164005/8f78892c-94e6-11e3-9f21-d8d073f33f74.png) | Open the Town Map 
+![letter_p](https://f.cloud.github.com/assets/4965487/2164000/8f724fc6-94e6-11e3-8441-c101eb4c0ae2.png) | Pause / Un-pause game
+![letter_r](https://f.cloud.github.com/assets/4965487/2164003/8f76e540-94e6-11e3-93b3-ff345cc78ae0.png) | [Open Research Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) (Research Room must be in hospital to view screen)
+![letter_c](https://f.cloud.github.com/assets/4965487/2164013/8f9ffaac-94e6-11e3-964c-3f6213152fd3.png) | Open the [Drug Casebook](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook) 
+![letter_t](https://f.cloud.github.com/assets/4965487/2164005/8f78892c-94e6-11e3-9f21-d8d073f33f74.png) | Open the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map) 
 ![letter_j](https://f.cloud.github.com/assets/4965487/2164020/8fb78e92-94e6-11e3-99f3-1cc85741c104.png) | Open the [Jukebox Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-jukebox-panel)
 ![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Open first fax message (if any are waiting) 
 ![letter_x](https://f.cloud.github.com/assets/4965487/2164008/8f8b97f6-94e6-11e3-81bd-402a146619a7.png) | Make walls transparent whilst being held down, returning to solid walls on release
@@ -1260,7 +1261,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Toggle the sound effects 
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Toggle the music 
 ![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Takes a screenshot  
-![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | Toggle adviser 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | [Toggle Adviser](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-advisor) 
 ![esc_key](https://f.cloud.github.com/assets/4965487/2164343/bd19365c-94ea-11e3-90f3-9a9be1aec440.png) | Close the topmost window (if any are open) 
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png) | Toggle full screen 
 ![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + Drag Window | Restricts window movement to set increments  
