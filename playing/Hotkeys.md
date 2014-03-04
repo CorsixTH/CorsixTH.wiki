@@ -2,7 +2,7 @@ ATTENTION!
 
 If you are adding documentation about a new keyboard shortcut please list the version number in which it was added in brackets after the description, see the existing content below for examples.
 
-The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a version number in brackets after it may not be available to you if you are running and old version of CorsixTH. Builds all the way back to the first beta can be found on the [CorsixTH forums](http://forums.corsixth.com/index.php/topic,45.0.html).
+The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a version number in brackets after it may not be available to you if you are running an old version of CorsixTH. Builds all the way back to the first beta can be found on the [CorsixTH forums](http://forums.corsixth.com/index.php/topic,45.0.html).
 
 ###General Hotkeys 
 These hotkeys can always be used.
@@ -18,10 +18,12 @@ Shift + \ - | Zoom in / out 5x (DirectX and SDL2)
 3 | Set game speed to "normal" 
 4 | Set game speed to "max speed" 
 5 | Set game speed to "and then some more" 
+Z | Toggle game speed to "and then some more" whilst key is pressed and returning to previous speed on release (r2616)
 P | Pause / Unpause game 
 C | Open the Drug Casebook 
 T | Open the Town Map 
 M | Open first fax message (if any are waiting) 
+X | Toggle transparent walls whilst key is pressed, return to solid walls on release (r2616)
 Shift + S | Open the save game dialog 
 Shift + L | Open the load game dialog 
 Shift + Q | Quit from the game back to the main menu 
@@ -58,7 +60,7 @@ These additional hotkeys are available only if the game is run in debug mode.
 
 **Key** | **Effect** 
 ---|---
-X | Toggle transparent walls (r619)
+X | Toggle transparent walls (r619) Moved from debug menu (r2616)
 Ctrl + D | Dump game log (r715)
 F11 | Show cheat window (r1067, previously: Make adviser talk) 
 F12 | Show lua console (r1044, previously: Show watch) 
