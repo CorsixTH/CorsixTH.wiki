@@ -4,10 +4,6 @@
 
 Where it makes sense, lines should be broken to avoid having more than 80 characters on a line.
 
-### Line breaks
-
-All source code files should have the `svn:eol-style` property set to `native`, and hence use whatever line break is most appropriate for the platform.
-
 ## C/C++ code
 
 ### License (C/C++)
