@@ -506,7 +506,7 @@ Dynamic Info Bar. How the panel works is described in [Using the Control Panel](
 
 The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
 
-####The Advisor
+####The Adviser
 
 ![adviser](https://f.cloud.github.com/assets/4965487/2065952/c402341e-8ce8-11e3-9042-ecbabed5cf0e.png)
 
@@ -1046,6 +1046,10 @@ Our musical score is made up of eight different tunes. You can select tunes you 
  
 Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
 
+####Fax Message
+
+![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
+
 ###Pop Up Icons
 
 Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png).
@@ -1261,7 +1265,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Toggle the sound effects 
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![letter_m](https://f.cloud.github.com/assets/4965487/2164023/8fbf2fb2-94e6-11e3-83fe-9e4576cbd4c5.png) | Toggle the music 
 ![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + ![letter_s](https://f.cloud.github.com/assets/4965487/2164004/8f77f660-94e6-11e3-92c0-df17027b17c7.png) | Takes a screenshot  
-![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | [Toggle Adviser](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-advisor) 
+![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![letter_a](https://f.cloud.github.com/assets/4965487/2164011/8f8fc326-94e6-11e3-8a12-5e2dc992a8c0.png) | Toggle [Adviser](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-adviser) 
 ![esc_key](https://f.cloud.github.com/assets/4965487/2164343/bd19365c-94ea-11e3-90f3-9a9be1aec440.png) | Close the topmost window (if any are open) 
 ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png) | Toggle full screen 
 ![ctrl_key](https://f.cloud.github.com/assets/4965487/2061334/84f548e8-8c4c-11e3-9ee0-775281ea171b.png) + Drag Window | Restricts window movement to set increments  
