@@ -1,4 +1,4 @@
-  ### Welcome to the CorsixTH wiki
+### Welcome to the CorsixTH wiki
 
 -----
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
@@ -14,7 +14,7 @@ Links to other related websites for CorsixTH
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
 
 -----
-  ##### Latest version available is 0.30
+##### Latest version available is 0.30
 
   [Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)
 
