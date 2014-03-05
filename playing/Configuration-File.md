@@ -44,11 +44,13 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | play_intro|Disable or enable the intro movie.|[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|| allow_user_actions_while_paused | Allow or not allow user actions when the game is paused. |Customise menu|
 | scrolling_momentum | Determines the amount of momentum when scrolling the map with the middle mouse button. |N/A|
 | volume_opens_casebook | Use Shift + C to resolve the issue where both C and the keyboard volume down could open the Drug Casebook. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)| enable_avg_contents | The game will remember the extra objects you add to rooms |Customise menu|
-|alien_dna_only_by_emergency|Allows you to decide if you want alien patients other than by an emergency|[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|alien_dna_must_stand|Allows you to decide if you want to allow aliens to sit|N/A|
-|alien_dna_can_knock_on_doors|Allows you to decide of you want aliens to knock on doors||N/A|
-|disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)||check_for_updates|Allow the game to tell you when there is an updated version of CorsixTH available |N/A|
-|zoom_speed |So you can control how fast you zoom in/out (not available with SDL) |N/A |
-|scroll_speed|So you can control how fast you scroll in the game |N/A |
+| alien_dna_only_by_emergency| Allows you to decide if you want alien patients other than by an emergency|[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
+| alien_dna_must_stand | Allows you to decide if you want to allow aliens to sit | N/A |
+| alien_dna_can_knock_on_doors | Allows you to decide of you want aliens to knock on doors| N/A |
+| disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| check_for_updates | Allow the game to tell you when there is an updated version of CorsixTH available | N/A |
+| zoom_speed |So you can control how fast you zoom in/out (not available with SDL) |N/A |
+| scroll_speed|So you can control how fast you scroll in the game |N/A |
 | debug | Controls the presence of various debugging / development options. |N/A|
 | track_fps | Controls the visibility of frames-per-second and other useful values in the dynamic information bar. If enabled, then the FPS limiter will be disabled, resulting in higher CPU utilisation. |N/A|
 | player_name | The name you wish to be referred to as in the game  |[Campaign menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-campaign)|
