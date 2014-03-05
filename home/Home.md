@@ -7,10 +7,12 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Game Guide]]**  
 **[[Testing-Builds]]**  
 **[[Frequently Asked Questions]]**  
-**[[Hotkeys]]**  
+**[[Hotkeys]]**
+Links to other related websites for CorsixTH  
 **[Forum](http://forums.corsixth.com/)**  
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
 
+-----
 ##### Latest version available is 0.30
 
 [Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)
@@ -26,6 +28,9 @@ The link below will take you to our most recent development build of CorsixTH.  
 
 [![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
 
+-----
 ###### Promotional video for 0.11
 
 [![Watch a video at youtube](http://img.youtube.com/vi/ElKXm65W2qg/0.jpg)](http://www.youtube.com/watch?v=ElKXm65W2qg)
+
+-----
