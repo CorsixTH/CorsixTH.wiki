@@ -1,4 +1,4 @@
-#####Welcome to the CorsixTH wiki!
+####Welcome to the CorsixTH wiki!
 
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
 
@@ -9,6 +9,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Frequently Asked Questions]]**  
 **[[Hotkeys]]**  
 **[Forum](http://forums.corsixth.com/)**
+**[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
 
 ##### Latest version available is 0.30
 
