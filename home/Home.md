@@ -7,7 +7,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Game Guide]]**  
 **[[Testing-Builds]]**  
 **[[Frequently Asked Questions]]**  
-**[[Hotkeys]]**
+**[[Hotkeys]]**  
 Links to other related websites for CorsixTH  
 **[Forum](http://forums.corsixth.com/)**  
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
