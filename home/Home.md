@@ -10,8 +10,10 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Hotkeys]]**  
 **[Forum](http://forums.corsixth.com/)**
 
-######Latest version is 0.30
+#####Latest version is 0.30
 
-**[Latest SVN Snapshots](http://th.corsix.org/corsix-th-latest.html)
+[Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)
+
+**[Latest SVN Snapshots](http://th.corsix.org/corsix-th-latest.html)**
 
 [![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
