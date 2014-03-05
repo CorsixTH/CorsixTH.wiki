@@ -8,7 +8,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Testing-Builds]]**  
 **[[Frequently Asked Questions]]**  
 **[[Hotkeys]]**  
-**[Forum](http://forums.corsixth.com/)**
+**[Forum](http://forums.corsixth.com/)**  
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
 
 ##### Latest version available is 0.30
