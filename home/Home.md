@@ -1,4 +1,4 @@
-####Welcome to the CorsixTH wiki!
+  ### Welcome to the CorsixTH wiki
 
 -----
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
@@ -14,9 +14,9 @@ Links to other related websites for CorsixTH
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**
 
 -----
-##### Latest version available is 0.30
+  ##### Latest version available is 0.30
 
-[Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)
+  [Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)
 
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
