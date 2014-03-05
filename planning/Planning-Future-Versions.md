@@ -8,7 +8,7 @@ This page outlines features the community is working on, and that will most like
   no number | Draw graphs for insurance company payouts. | No development yet | 0%
   no number | Draw graphs for patient illness status. | No development yet | 0%
   no number | Create a small tremor prior to bigger earthquakes. | Under development | 10%
-  Issue 1468 | Allow transparent walls in normal play. | Added #94 | 100%
+  Issue 1468 | Allow transparent walls in normal play. | Added issue#94 | 100%
 
 #### Patches
 
@@ -22,12 +22,12 @@ This page outlines features the community is working on, and that will most like
 
   **Issue** | **Summary** 
   ----------|------------
-#173 | Fixed animation glitch where head of bald patients would change to a bloaty one when dying. 
-#152 | Corrected the method for how the bonus is calculated for emergencies where you didn't cure everyone, but enough to get a bonus
-#112 | Added a camera clicking sound effect when taking a screenshot in-game
-#94 | Added new key press (Z) for speeding up the game and moved (X) toggle transparent walls from the debug menu
-#79 |  Key mapping has been made less intimidating.  You can now edit the text file and assign key presses WASD for scrolling
-#97 & #17 | Changed key combinations for quick save / load to shift + Alt + S and shift + Alt + L
+issue#173 | Fixed animation glitch where head of bald patients would change to a bloaty one when dying. 
+issue#152 | Corrected the method for how the bonus is calculated for emergencies where you didn't cure everyone, but enough to get a bonus
+issue#112 | Added a camera clicking sound effect when taking a screenshot in-game
+issue#94 | Added new key press (Z) for speeding up the game and moved (X) toggle transparent walls from the debug menu
+issue#79 |  Key mapping has been made less intimidating.  You can now edit the text file and assign key presses WASD for scrolling
+issue#97 & issue#17 | Changed key combinations for quick save / load to shift + Alt + S and shift + Alt + L
 
 #### Deadlines
 
