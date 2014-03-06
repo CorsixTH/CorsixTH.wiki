@@ -18,7 +18,8 @@ Radiators are sources of heat. They can be purchased from the *Furnish Corridor*
 #### Technical Details
 
 Every map tile has an associated heat value. This value is recalculated several times per second (i.e. several times per ingame day), based on a weighted average of the previous heat value, the heat values of the surrounding tiles, the outside air temperature, and the radiator temperature. The code for doing is is roughly the following:
-
+    
+    s = lua
     heat = heat * 0.75 + neighbour_average_heat * 0.25
     if tile_has_radiator then
       heat = heat * 0.5 + max(radiator_temperature, air_temperature) * 0.5
