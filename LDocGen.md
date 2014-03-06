@@ -25,14 +25,18 @@ Syntax explained by example:
 
     --! Description of func3 (There's no distinction between short/long description)
     --! Continuation of description
-    void func3();
+    function func3();
 
     --! Supports the class construct used in CorsixTH
     class "GameUI" (UI);
 
     //! Describe func4
-    //!param x X coord. When negative
+    //!param x (integer) X coord. When negative
     //!  the function will also peel a banana.
     //!  This is still more info about param x.
-    //!param y Y coord
-    void func4(int x, int y);
+    //!param y (integer) Y coord
+    //!return (integer) A glorious number derived from x, y
+    //!example
+    //! retval = func(1, 3)
+    function func4(x, y);
+
