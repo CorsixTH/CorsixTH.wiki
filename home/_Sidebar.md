@@ -34,7 +34,7 @@
 - [[Cursors]]
 - [[Localization]]
 - [[Lua console]]
-- [[Persistance]]
+- [[Persistence]]
 - [[Development Tools]]
 - [[RNC]]
 - [[Version Numbers]]
