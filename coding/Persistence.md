@@ -39,7 +39,7 @@ For simple values (numbers, strings, etc.), `persist.dump` will just prepend a m
 
 **`  persist.dofile(filename)   `** 
 
-Equivalent to the standard `dofile` function, with the added effect of interpreting `--[[persitable:name]]` on functions. See the [section on persisting functions](https://github.com/CorsixTH/CorsixTH/wiki/Persistance#wiki-persisting-functions) for further information. 
+Equivalent to the standard `dofile` function, with the added effect of interpreting `--[[persitable:name]]` on functions. See the [section on persisting functions](https://github.com/CorsixTH/CorsixTH/wiki/Persistence#wiki-persisting-functions) for further information. 
 
 ## Permanent Objects
 
@@ -126,7 +126,7 @@ Note: This section can be ignored if only writing Lua code, as new types of user
 Userdata which are zero-size (like those created by the standard, though undocumented, `newproxy` function) can persisted, provided that their metatable (if present) does not contain a reference back to the userdata, and that their `__depersist_size` metafield (if present) is set to `0`.
 
 Other userdata **must** have a metatable in order to be persisted, and as previously, this metatable cannot contain a reference back to the userdata. The metatable must contain at least the following fields:
-  - `__depersist_size` - an integer to be passed to `lua_newuserdata` in order to re-create the userdata during depersistance. Given that the size of a userdata is often platform-dependant, userdata metatables are usually permanent objects (which also avoids references from the metatable back to the userdata). The presence of this field is what causes the requirement of the metatable not referencing the userdata, as that would create a circular reference before the userdata could be recreated.
+  - `__depersist_size` - an integer to be passed to `lua_newuserdata` in order to re-create the userdata during depersistence. Given that the size of a userdata is often platform-dependant, userdata metatables are usually permanent objects (which also avoids references from the metatable back to the userdata). The presence of this field is what causes the requirement of the metatable not referencing the userdata, as that would create a circular reference before the userdata could be recreated.
   - `__persist` - a C function which takes two arguments: the userdata being persisted, and a `LuaPersistWriter` userdata. If the userdata needs to persist extra data beyond it's metatable and environment table, then this function must swap the position of its arguments, cast the `LuaPersistWriter` userdata to a pointer, and then call methods on it.  
 
 For example:
@@ -141,7 +141,7 @@ For example:
           return 0;  
       }  
 
-  - `__depersist` - a C function which takes two arguments: the userdata being depersisted, and a `LuaPersistReader` userdata. If this function returns **`true`**, then it will be called again with just a single argument (the userdata being depersisted) after all other non-userdata values have been fully depersisted, which is useful if part of the depersistance process depends on other values which might only be partially depersisted at the time of the first call. This function should, in most cases, call a constructor on the userdata, as the memory contents of the userdata is undefined otherwise. If `__persist` wrote anything, then this function must swap the position of its arguments, cast the `LuaPersistReader` userdata to a pointer, and then call methods on it, being sure that in comparision to `__persist`, it calls the equivalent methods and in the order order. 
+  - `__depersist` - a C function which takes two arguments: the userdata being depersisted, and a `LuaPersistReader` userdata. If this function returns **`true`**, then it will be called again with just a single argument (the userdata being depersisted) after all other non-userdata values have been fully depersisted, which is useful if part of the depersistence process depends on other values which might only be partially depersisted at the time of the first call. This function should, in most cases, call a constructor on the userdata, as the memory contents of the userdata is undefined otherwise. If `__persist` wrote anything, then this function must swap the position of its arguments, cast the `LuaPersistReader` userdata to a pointer, and then call methods on it, being sure that in comparision to `__persist`, it calls the equivalent methods and in the order order. 
 
 For example:
 
@@ -159,11 +159,11 @@ For example:
 
 The metatable may also contain:
 
-  - `__pre_depersist` - a C function which takes the userdata being depersisted as an argument. This function is called before `__depersist`, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistance of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls `LuaPersistReader::readStackObject()` to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used `__pre_depersist` to initialise itself before its environment table was depersisted.
+  - `__pre_depersist` - a C function which takes the userdata being depersisted as an argument. This function is called before `__depersist`, and more importantly, also before the userdata's environment table is depersisted. Most of the time this is not needed, but it can be very useful in cases where the "reference graph" has a cycle containing multiple userdata and the order of depersistence of said userdata is important. When such cycles exist, one of the userdata in the cycle must be depersisted first, and if that first userdata references a second userdata via its environment table, and then the second userdata calls `LuaPersistReader::readStackObject()` to get the first userdata, then the second userdata will be seeing the first in an uninitialised state, unless the first used `__pre_depersist` to initialise itself before its environment table was depersisted.
 
 ## Writing code which is compatible with the save / load system
 
-The most important thing is to ensure that any functions which might get referenced by a game object are persistable, as detailed in the [section on persisting functions](Persistance#Persisting_Functions).
+The most important thing is to ensure that any functions which might get referenced by a game object are persistable, as detailed in the [section on persisting functions](Persistence#Persisting_Functions).
 
 If compatibility of savegames is desired between different versions of the source code (i.e. taking a savegame, then moving to a newer revision of the source, then loading said savegame), then there are other things to consider:
 
