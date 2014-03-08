@@ -553,7 +553,7 @@ From left to right, the Control Panel is split into three sections. On the left 
 
 ![balance](https://f.cloud.github.com/assets/4965487/2052490/d9e5869e-8a97-11e3-8a41-1d49f4482fce.png)
 
-This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See [At the Bank](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank-) for more information on these screens.
+This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See [At the Bank](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank) for more information on these screens.
 
 **Reputation Meter** 
 
@@ -606,7 +606,7 @@ You can use the cursor keys to move from section to section of the Staff Informa
 
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
 
-####Town map 
+####Town map
 ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
 
 ![town_map](https://f.cloud.github.com/assets/4965487/2054297/0669ce80-8ab3-11e3-94f9-d1e6accf9580.png)
@@ -625,7 +625,7 @@ In the bottom left of the screen, you are able to see your current bank balance,
 
 You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
-####Drug casebook 
+####Drug casebook
 ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
 
 ![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
@@ -640,7 +640,7 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
 
-####Research 
+####Research
 ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
 
 ![research](https://f.cloud.github.com/assets/4965487/2054293/f7605a3a-8ab2-11e3-8fca-d8173b930c1c.png)
@@ -661,7 +661,7 @@ The five areas of Research are as follows:
 
 * **Specialization**: This concentrates a percentage of your research on a specific cure that you are able to select in the Casebook screen.
 
-####Status 
+####Status
 ![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** ![status](https://f.cloud.github.com/assets/4965487/2238605/0e36d23e-9bf7-11e3-846b-b66b625239f8.png) 
 (the pie chart and other players are not implemented)
 
@@ -677,7 +677,7 @@ In the top right corner are the names of the Administrators of the four competin
 
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
-####Charts 
+####Charts
 ![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** ![graphs](https://f.cloud.github.com/assets/4965487/2238604/0942d502-9bf7-11e3-9c3a-36c36966df42.png)
 
 ![graphs](https://f.cloud.github.com/assets/4965487/2054290/f12ab1ce-8ab2-11e3-95e1-6a4f7c061b37.png)
@@ -695,7 +695,7 @@ This screen displays your statistics in chart form:
 
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
-####Policy 
+####Policy
 ![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** ![policy](https://f.cloud.github.com/assets/4965487/2238606/0fb4ddc2-9bf7-11e3-9304-f3a4c53a86c2.png)
 
 ![policy](https://f.cloud.github.com/assets/4965487/2054291/f4884caa-8ab2-11e3-8f27-49a31e976d14.png)
@@ -736,7 +736,7 @@ The Inflation Rate affects how much you charge for treatment (not implemented) a
 
 Left-clicking on the Bank Manager takes you to the Statement screen. Here you can watch the Hospital’s cash flow. Accountants love this page. It makes them feel needed.
 
-Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-).
+Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map).
 
 ####Dynamic Info Bar
 
@@ -961,7 +961,7 @@ These buttons show how much attention he gives to each of his three main duties 
 
 ![zones](https://f.cloud.github.com/assets/4965487/2120811/eccbb78a-91c5-11e3-8963-7a78fa844318.png)
 
-You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map-) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
+You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
 
 ####Patient Information Panel
 
@@ -1004,7 +1004,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patient�
 
 ![casebook](https://f.cloud.github.com/assets/4965487/2141285/816c5d30-9357-11e3-8ea5-c271b79c569c.png)
 
-**Casebook** This option is available when a Patient has been diagnosed. Left-clicking on it takes you to the Drug Casebook (see [Using Business Screens](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook-)).
+**Casebook** This option is available when a Patient has been diagnosed. Left-clicking on it takes you to the Drug Casebook (see [Using Business Screens](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-drug-casebook)).
 
 ![send_home](https://f.cloud.github.com/assets/4965487/2141287/85b8f416-9357-11e3-9887-5b6dcde648ba.png)
 
@@ -1018,7 +1018,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patient�
 
 The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. (not implemented) Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter.
 
-You can find out the Strength of a machine by passing the mouse over it and looking at what the Dynamic Info Bar says. Most machines have a Strength of 10 when they are built. This can be increased through research carried out on machine improvements (see [Research](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research-) in Using Business Screens).
+You can find out the Strength of a machine by passing the mouse over it and looking at what the Dynamic Info Bar says. Most machines have a Strength of 10 when they are built. This can be increased through research carried out on machine improvements (see [Research](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) in Using Business Screens).
 
 **To repair a machine**, left-click the mouse button on it. The Machine Maintenance Panel appears. By right-clicking on the machine’s name in the Machine Maintenance Panel, you can cycle through all the machines in your Hospital. Machines that have had Handymen called to attend to them will have brackets around their names.
 
