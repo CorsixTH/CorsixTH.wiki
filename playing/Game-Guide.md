@@ -283,7 +283,7 @@ A Training room with a Consultant can be used to train other Doctors.
 Your Juniors and Doctors can gain valuable extra qualifications by studying in this room. A Consultant with Surgery, Research or Psychiatric skills will pass these on to any Doctors being trained. Doctors who already have these skills will find their ability to use them increases whilst here. 
 
 Note: You cannot build Training rooms until later in the game.
-How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes. Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the Staff Screen and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
+How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes. Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
 
 _The Training Room requires a Consultant_
 
@@ -794,7 +794,7 @@ Training Rooms.
 If the Consultant has a particular Skill-Surgeon Skill, Psychiatric Skill, or Research Skill he
 will train attendee Doctors in these Skills as well. A Consultant with two Skills will pass on both Skills during training.
 How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes.
-Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management-) ![small_f3_key](https://f.cloud.github.com/assets/4965487/2061162/88e669b2-8c44-11e3-8443-d2bfb24d8a72.png) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
+Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) ![small_f3_key](https://f.cloud.github.com/assets/4965487/2061162/88e669b2-8c44-11e3-8443-d2bfb24d8a72.png) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
 
 ####Furnish Corridor Panel
 
