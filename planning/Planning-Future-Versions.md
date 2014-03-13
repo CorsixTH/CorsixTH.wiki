@@ -54,6 +54,6 @@ These deadlines show when things need to be done in order to follow the planned 
 
 #### Other Links
 
-- **[Project Homepage](http://th.corsix.org/)**
+- **[Project Homepage](https://github.com/CorsixTH/CorsixTH/wiki)**
 - **[[FAQ|Frequently Asked Questions]]**
 - **[CorsixTH Steam Group](http://steamcommunity.com/groups/Theme_Hospital_CorsixTH)**
