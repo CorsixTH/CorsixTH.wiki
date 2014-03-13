@@ -1,5 +1,3 @@
-# SDL2 Blockers
-
 If anyone wants to work on any of these, they can edit this page and add their username in brackets beside the issue.
 
 * [#138] Map Editor needs to be ported 
