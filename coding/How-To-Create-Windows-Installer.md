@@ -1,13 +1,11 @@
-## Prerequisites
+#### Prerequisites
 
   Unicode NSIS | This is the software used to package the game into a neat installer executable. Note that you need the Unicode version, otherwise languages like Chinese won't work. [Download](http://code.google.com/p/unsis/downloads/list)
-
   CorsixTH binaries | Compiled binaries (executables and dlls) for both Windows 32-bit and 64-bit.
-
   Checkout of CorsixTH | E.g. trunk needs to be checked out since this is where the directory WindowsInstaller resides.
 
 
-### The Guide
+##### The Guide
 
 1. Put 64-bit binaries (executables and dlls) in {{{<corsix-th-checkout-root>/WindowsInstaller/x64}}} and 32-bit binaries in {{{<corsix-th-checkout-root>/WindowsInstaller/x86}}}.
 
