@@ -12,7 +12,7 @@ Please use the list of page links which can be found on the right hand side of t
 **Links to other related websites for CorsixTH**   
 **[Forum](http://forums.corsixth.com/)**  
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**  
-**[CorsixTH Lua Documentation](http://th.corsix.org/docs/class_hierarchy.html)**   
+**[CorsixTH Lua Documentation](http://www.armedpineapple.co.uk/cth/docs/)**   
 **[Facebook](http://www.facebook.com/pages/CorsixTH/163114513721075)**  
 **[Twitter](https://twitter.com/CorsixTH)**  
 
