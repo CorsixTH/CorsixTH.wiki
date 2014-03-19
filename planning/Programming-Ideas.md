@@ -7,16 +7,16 @@ If you want to ask for more information of what is required, you can do this at 
 
 *Note:* WIP = Work In Progress, which means that there is currently a programmer working on this feature. 
 
-## Bug Fixes
+### Bug Fixes
 
 See the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?page=1&state=open) and also [old issue tracker](http://code.google.com/p/corsix-th/issues/list).
 
 Estimated Difficulty: 1/5 to 5/5, depending on bug.
 
 
-## Gameplay
+### Gameplay
 
-### Drug Casebook price effect
+#### Drug Casebook price effect
 
  
 Started by:  FerretWithASpork, Date verified:  09/08/2013, Target release:  0.30  
@@ -24,7 +24,7 @@ Started by:  FerretWithASpork, Date verified:  09/08/2013, Target release:  0.30
 Right now the patients will never complain about the prices set in your drug casebook. 
 Patients should get angry and complain (or even leave without paying) if the prices are set too high, and you should in the opposite case get more (and happier) patients if you have low prices. see Issue 362 for more details
 
-### Level Configurations
+#### Level Configurations
 
  
 Started by:  ? , Date verified:  ? , Target release:  ?  
@@ -33,7 +33,7 @@ There are still a lot of information in the level configuration files that is no
 
 Estimated Difficulty 2/5
 
-### Epidemics
+#### Epidemics
 
  
 Started by: Sadger, Date verified: Jan 2014, Target release:  0.40 (under testing)  
@@ -42,7 +42,7 @@ Need to decide exactly how these will work, as the original Theme Hospital imple
 
 Estimated Difficulty: 2/5 to 4/5, depending on behaviour.
 
-### Patients dying by going to hell
+#### Patients dying by going to hell
 
  
 Started by: Luís Duarte and completed by Joseph Sheppard, Date verified: Feb 2014, Target release:  0.40 (ready for testing)  
@@ -51,13 +51,13 @@ At the moment, when patients die, they always go to heaven. Sometimes they shoul
 
 Estimated Difficulty: 3/5
 
-### Rats
+#### Rats
 
 Buildup of litter should result in rat holes appearing in walls, and rats running out of them, which the player can shoot.
 
 Estimated Difficulty: 4/5
 
-### Mini Game
+#### Mini Game
 
 There is also a random mini game that would appear sometimes between level changes in the campaign.  It would be a challenge to clean up a messy hospital full of rats and litter.
 
@@ -72,7 +72,7 @@ One of your guns would produce a large explosion similar to a machine exploding.
 Estimated Difficulty: 4/5
 
 
-## Graphs Dialog
+#### Graphs Dialog
 
 The main graphs menu were implemented in version 0.20.
 
@@ -81,28 +81,28 @@ Still to do are for the headings at the end of each line, which were implemented
 Also remaining to do are the graphs for insurance and the patients health; behind which is the room visiting history or diagnosis progress.
 
 
-### Town Map
+#### Town Map
 
 All features of the town map are now implemented. A nice addition would be to have a zoom in feature to enlarge the hospital plan or the ability to left click on the plan so it can double in size: so we can see the detail.
 
 Estimated Difficulty: 2/5
 
-### Progress Report and Status
+#### Progress Report and Status
 
 There should be a pie chart representing the four hospitals and their shares of the total spawn rate. This also requires new rendering primitives, see the Graphs Dialog above.
 
-### Charts
+#### Charts
 
-### Hall of Fame/Shame and trophies
+#### Hall of Fame/Shame and trophies
 
 || Mostly implemented.  Those not yet in are mentioned in the game guide|| 
 
 There are still some awards which have not been implemented.
 
 
-## Other UI
+### Other UI
 
-### Animated Main Menu
+#### Animated Main Menu
 
  
 Started by:  ? , Date verified:  ? , Target release:  ?  
@@ -114,7 +114,7 @@ The animation can be found here:
 
 Estimated Difficulty: 4/5
 
-### Offer Letter
+#### Offer Letter
 
  
 Started by:  Joe.w , Date verified:  07/04/2013, Target release:  T.B.A.  
@@ -125,7 +125,7 @@ In TH once you had achieved all of the goals you would be sent an offer letter a
 
 Estimated Difficulty: 4/5
 
-### Animated level advancement
+#### Animated level advancement
 
  
 Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
@@ -139,7 +139,7 @@ The full animation can be found here:
 
 Estimated Difficulty: 4/5
 
-### Various cut scene videos
+#### Various cut scene videos
 
  
 Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
@@ -153,13 +153,13 @@ In the interim the coding will use the movies from TH if you lose a level or win
 Estimated Difficulty: 4/5
 
 
-### Opening Movie
+#### Opening Movie
 
 As a bonus, the opening movie can now be seen when starting the game (being tested).  You can opt to disable this in the config.txt or by pressing esc, spacebar when the movie starts.
 
 A new movie can be made if someone has this skill and is up for the challenge.
 
-### Attract Movie
+#### Attract Movie
 
 In TH if you did not enter your name, after a short while a short movie would play, showing how the game looks and how the machines worked.  If you still did not enter your name then the opening movie would play again and then one of the lose movies.  
 Do we want the attract movie?
@@ -171,7 +171,7 @@ Estimated Difficulty: 4/5
 How do we integrate the existing background image and menu with a log in screen and animated menu / attract movies etc.? 
 
 
-### Advisor being helpful in more situations
+#### Advisor being helpful in more situations
 
 The Advisor is a lot more helpful now, but there are still places where he could offer some advise: feel free to say where you think he could do this.
 Regular players know these things, but they are very helpful for anyone who has never played this game before - or maybe not played for a long time. If you are a regular player and find him annoying, you can now turn him off with the "Shift" + "A" key or by unchecking this in the in-game Options menu.
@@ -180,7 +180,7 @@ Examples -  objective updates  [issue 1514](http://code.google.com/p/corsix-th/i
 
 Estimated Difficulty: 1/5
 
-### Interface & font scaling
+#### Interface & font scaling
 
 Currently there is no support for scaling the interface and fonts (menus and text).
 This would be very handy for people running on either very small or very big screens.Or who just has bad eyesight.
@@ -188,29 +188,29 @@ This would be very handy for people running on either very small or very big scr
 Estimated Difficulty: 3/5
 
 
-## Rooms
+### Rooms
 
-### DNA Fixer
+#### DNA Fixer
 
 Alien patients can now visit your hospital.
 There are still a few glitches to fix concerning this new disease though.
 
 Estimated Difficulty: 1/5
 
-### Jellyitis and Serious Radiation
+#### Jellyitis and Serious Radiation
 
 Both rooms and their corresponding machines and diseases are implemented, but there is no special rendering for patients yet.
 
 Estimated Difficulty: 3/5
 
-### Scanner
+#### Scanner
 
 This is mostly implemented, however the Doctor should sit at the console before the scanning starts.  
 The Doctors actions with the console should affect the scanner so that when the doctor presses some buttons -> scanner goes down, press buttons -> goes up, pulls handle -> scanner tilts. That is not possible at the moment as we need some new functionality in use_object. see [issue 375](http://code.google.com/p/corsix-th/issues/detail?id=375)
 
 Estimated Difficulty: 2/5
 
-### Operating theatre
+#### Operating theatre
 
 This room is implemented, however there are a couple of small issues.
 
@@ -225,9 +225,9 @@ This room is implemented, however there are a couple of small issues.
 Estimated Difficulty: 2/5
 
 
-## Miscellaneous
+### Miscellaneous
 
-### Machine Damage
+#### Machine Damage
 
 Machines that are over used and not being repaired often enough should start to smoke / smoulder.
 Smoke comes in three phases with there being a little to start with, increasing and then lots when the machine is close to exploding.
@@ -236,13 +236,13 @@ The explosion should also be animated with a large fire plume effect.
 
 Estimated Difficulty: 3/5
 
-### Patients in queues
+#### Patients in queues
 
 When hovering over a patient in the queue dialog the corresponding patient in the world should flash.
 
 Estimated Difficulty: 3/5
 
-### Editing a room
+#### Editing a room
 
 Most of this is implemented, however there are still a couple of things that need adding.  When you click on "edit room" button, the room should flash when you hover the cursor over a room and a blue skeleton effect frame should appear on the room about to be editied and remain once you start to edit the room. (it does disappear once you click on the cross and the room walls become fully blue) - see [issue 271](http://code.google.com/p/corsix-th/issues/detail?id=271)
 
@@ -250,7 +250,7 @@ It should be possible to use the "edit room" button to pick up and move objects 
 
 Estimated Difficulty: 2/5
 
-### Graphical scaling
+#### Graphical scaling
 
 Currently there is no support for scaling the graphics in linux or when using SDL on Windows.
 Currently one can scale (zoom) the graphics on Windows by running OpenGL or DirectX.
@@ -258,14 +258,14 @@ This would be very handy for people running on either very small or big screens.
 
 Estimated Difficulty: 4/5
 
-### Announcement Queue System
+#### Announcement Queue System
 
 There are times when the announcements overlap each other, at times there can be three or more at the same time; which makes it hard to know what has been said.  Advisor messages are now queued (priorities may need tweaking), we need a similar system for announcements so that information accouncements get a higher priority to random funny announcements.
 
 Estimated Difficulty: 4/5
 
 
-### Key bindings
+#### Key bindings
 
 Key bindings are currently configured in various places. There is also a key mapping file to allow the player to choose some for themselves. However, this has already caused a conflict i.e. A was used to turn off and on the Advisor.  In the key mapping file A is offered as an alternative for navigating the map inplace of arrow keys. So we have changed this and we now use Shift + A for the advisor, which is the same as TH!
 
@@ -321,7 +321,7 @@ To dump to the game log*|Not Available|press Ctrl + D !
 
 Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface menu) 
 
-## Multiplayer Support
+#### Multiplayer Support
 
  
 Started by: Darrell Blake , Date verified:  November 2012 , Target release:  2013?  
@@ -333,7 +333,7 @@ Requires some serious thoughts on the implementation before the actual coding ca
 
 Estimated Difficulty: 5/5
 
-## Map Editor
+#### Map Editor
 
 The map editor was added quite a while ago, but for better usability here are some suggestions we have had to improve it.
 
@@ -345,12 +345,12 @@ To have the ability to move any walls you have built see [issue 1303](http://cod
 
 Ability to copy, cut and paste see [issue 1302](http://code.google.com/p/corsix-th/issues/detail?id=1302)
 
-## Easier to make new diseases
+#### Easier to make new diseases
 
 In the future we want it to be really easy to make a new disease, and in order to walk towards that the game needs to be able to read some basic information about a complete disease from one single file. At the moment some parts are in the level files while others are in the specific disease file. We also want to avoid the number id system used for the original diseases to avoid clashes.
 Additionally these new diseases are probably better off together with saves and the config file rather than the installation directory?
 
-## Spawning of Patients
+#### Spawning of Patients
 
 Patients arriving is implemented.  The spawn rates are picked up from the level file and should really also be linked to your current reputation compared to that of your competitors.  So if you all have the same reputation and four patients should spawn you will get one each.  As there are no computer players, at the moment you get a proportion which has been set in the code (more than half).  
 
