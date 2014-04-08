@@ -1,1 +1,1 @@
-32bit Windows Builds are generated for each commit to the CorsixTH master branch, available at: https://travis-ci.org/CorsixTH/CorsixTH/builds
+32bit Windows Builds are generated for each commit to the CorsixTH master branch, the build reports are available at: [here](https://travis-ci.org/CorsixTH/CorsixTH/builds)and the actual build is [here].(http://www.armedpineapple.co.uk/cth/builds/)
