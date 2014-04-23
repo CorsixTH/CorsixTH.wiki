@@ -21,7 +21,7 @@ Please use the list of page links which can be found on the right hand side of t
 
 **[Download 0.30](https://github.com/CorsixTH/CorsixTH/releases)** 
 
-**[Android Port](http://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
+**[CorsixTH for Android](http://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
 
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
