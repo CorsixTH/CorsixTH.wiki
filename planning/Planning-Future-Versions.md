@@ -16,8 +16,6 @@ This page outlines features the community is working on, and that will most like
 
   **Issue** | **Summary** | **Status**
   ----------|-------------|-----------
-  [issue 1534](http://code.google.com/p/corsix-th/issues/detail?id=1534) | Pause when the window loses focus | Not added
-  [issue 1020](http://code.google.com/p/corsix-th/issues/detail?id=1020) | Falling over animations. | Not added
 
 #### Additions since 0.30
 (this may need editing or correcting)
