@@ -57,13 +57,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential
-    sudo apt-get install cmake
-    sudo apt-get install liblua5.1-0-dev
-    sudo apt-get install libsdl1.2-dev
-    sudo apt-get install libsdl-mixer1.2-dev
-    sudo apt-get install timidity
-    sudo apt-get install libfreetype6-dev
+    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl1.2-dev libsdl-mixer1.2-dev timidity libfreetype6-dev libluajit-5.1-dev
 
 If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg).
 
