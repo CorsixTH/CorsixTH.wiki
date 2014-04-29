@@ -26,7 +26,7 @@ Please use the list of page links which can be found on the right hand side of t
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
 
-**[Latest SVN Snapshots](http://th.corsix.org/corsix-th-latest.html)**
+**[Latest builds](http://www.armedpineapple.co.uk/cth/builds/)**
 
 -----
 
