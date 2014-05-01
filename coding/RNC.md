@@ -62,7 +62,7 @@ Then the result would look like:
 
 This seems slightly complex, but it has two advantages:
   - Whole bytes can be copied directly from the byte-stream, as they are aligned to whole-byte boundaries.
-  - It is always safe to read 16 bits at a time from the bit-stream, which is useful, as individual fields in the bit-stream can be up to 16 bits wide.
+  - Except for the last byte it is always safe to read 16 bits at a time from the bit-stream, which is useful, as individual fields in the bit-stream can be up to 16 bits wide.
 
 ### Compressed Chunks
 
