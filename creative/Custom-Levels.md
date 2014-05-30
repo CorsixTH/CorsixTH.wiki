@@ -2,7 +2,7 @@
 
 #### Level Configuration
 
-The original game had a system where one file contained the layout of the map `  *.lX  ` another was a base configuration for all levels in one difficulty setting (e.g. `  easy00.sam  ` and finally one file for each level (easyXX.sam). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
+The original game had a system where one file contained the layout of the map (**.lX) another was a base configuration for all levels in one difficulty setting (e.g. `  easy00.sam  ` and finally one file for each level (easyXX.sam). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
 
 As of beta 5 CorsixTH uses the following system:
 
