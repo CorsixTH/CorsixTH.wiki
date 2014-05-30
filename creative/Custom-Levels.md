@@ -1,6 +1,6 @@
-# How custom levels work
+### How custom levels work
 
-# Level Configuration
+#### Level Configuration
 
 The original game had a system where one file contained the layout of the map ({{{*.lX}}}) another was a base configuration for all levels in one difficulty setting (e.g. {{{easy00.sam}}}) and finally one file for each level ({{{easyXX.sam}}}). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms, and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
 
@@ -16,7 +16,7 @@ Custom maps just load their .level file after the base_config file.
 
 Since we don't want to create things more than once the same syntax is used in the new custom level system as was used in the original.
 
-# Creating Custom Levels
+#### Creating Custom Levels
 
 To create a new custom level the easiest way to start is to copy the file {{{_CorsixTH directory_/Levels/example.level}}} and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
@@ -39,9 +39,9 @@ Note that object 22 in the objects list is *defined* to be the Ultrascan, not vi
 
 The following variables are used in both the original game and CorsixTH.
 
-# Fields
+#### Fields
 
-## awards_trophies
+##### awards_trophies
 
 Properties that define when the player wins trophies or awards, and how much one gets/loses. Currently only two trophies are implemented in CorsixTH, but many more will come in the future.
 
@@ -53,7 +53,7 @@ Reputation | The reputation barrier that must be exceeded throughout the whole y
 TrophyReputationBonus | What is gained from it
 TrophyDeathBonus | If the player didn't kill any patients during the year he/she will get this amount of money.
 
-## computer
+##### computer
 
 Defines all possible AI opponents.
 
@@ -61,7 +61,7 @@ Fields | Effect
 -------|-------
 Playing | Whether this particular opponent is playing or not
 
-## emergency_control
+##### emergency_control
 
 This field defines when emergencies should happen. There are two ways to do it. Either let random emergencies happen in random intervals or specify each emergency.
 ### Random emergencies
@@ -84,7 +84,7 @@ Fields | Effect
   Variance | The variance for a normal distribution.
 
 
-### Controlled emergencies
+##### Controlled emergencies
 
 If you want complete control over your emergencies this is the way to write:
 
@@ -103,7 +103,7 @@ Fields | Effect
 
 Any number of such entries can be given.
 
-## expertise
+#### expertise
 
 This property is a table of all diseases in the game, or more exactly the ones which show up in the drug casebook in-game including diagnoses.
  
@@ -112,7 +112,7 @@ Fields |Effect
  Known | Defines if the treatment should be known from the beginning of the level
 RschReqd | How many research points that are required to improve the effectiveness of the drug - if this is a drug. The original game used this value to determine research required to discover rooms too, so if that information is not present in #objects for the related object this value is used instead. Try to always specify RschReqd for objects that needs to be researched!
 
-## gbv
+#### gbv
 
 This is some kind of general property gatherer where many different things are defined.
 
@@ -130,7 +130,7 @@ StartRating | What effectiveness each new drug has from the beginning
 TrainingRate | How fast being taught in the training room goes
 TrainingValue | A table defining how much each type of object increases the effectiveness of the training room
 
-## objects
+#### objects
 
 This table contains all objects in the game. Have a look in base_config.lua to see which element corresponds to which object.
 
@@ -142,7 +142,7 @@ Fields | Effect
  StartCost | How much the object costs to purchase. Machines get a lower cost when improved by research.
  RschReqd | Specifies how many research points are required to discover the object. Also have a look at expertise.RschReqd for related info. Try to always specify RschReqd for objects that needs to be researched! 
 
-## popn
+#### popn
 
 Handles the spawn rate of patients. Tells the system how many more patients should arrive a given month. The standard values for example:
 
@@ -163,7 +163,7 @@ Fields | Effect
   Change | The new population increase per month
 
 
-## rooms
+#### rooms
 
 All rooms are present here. Indexing starts at 7 for some strange reason. For a list of which room is which index, check out base_config.lua.
 
@@ -171,7 +171,7 @@ Fields|Effect
 -------|-------
  Cost | The only thing possible to specify at the moment is the cost of the room, excluding the required objects in it (the objects_needed list).
 
-## staff
+#### staff
 
 A table where each element is a staff category.
 
@@ -179,7 +179,7 @@ Fields | Effect
 -------|-------
  MinSalary | The minimum salary for each staff type
 
-## staff_levels
+#### staff_levels
 
 Properties which specify the behaviour of the dialog where the player can hire new staff. May contain many elements.
 
@@ -191,7 +191,7 @@ Fields | Effect
  Handymen | Handymen for hire
  Receptionists | Receptionists for hire
 
-## visuals and non-visuals
+#### visuals and non-visuals
 
 Two tables which define which diseases the hospital may come across during the level. Note the difference between these tables and the expertise table even though they both regard diseases.
 
@@ -199,7 +199,7 @@ Fields | Effect
 -------|-------
  Value | Whether the disease is stumbled upon on this level 
 
-## win_criteria and lose_criteria
+#### win_criteria and lose_criteria
 
 Here winning and losing conditions are defined each table element is defined to  specify the following possible crieria:
 
@@ -222,10 +222,10 @@ Fields | Effect
   Value | The value for this criteria to be met
 
 
-# New Variables
+##### New Variables
 
 Furthermore we are as time goes by introducing some new definitions:
-## town
+#### town
 
 
   Fields | Effect
