@@ -2,11 +2,11 @@
 
 #### Level Configuration
 
-The original game had a system where one file contained the layout of the map (**.lX) another was a base configuration for all levels in one difficulty setting (e.g. `  easy00.sam  ` and finally one file for each level (easyXX.sam). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
+The original game had a system where one file contained the layout of the map (*.lX) another was a base configuration for all levels in one difficulty setting (e.g. easy00.sam) and finally one file for each level (easyXX.sam). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
 
 As of beta 5 CorsixTH uses the following system:
 
-For all maps a base configuration is loaded from `  base_config.lua  `. This is done so that there is always *some* value for a given variable.
+For all maps a base configuration is loaded from base_config.lua. This is done so that there is always *some* value for a given variable.
 
 The campaign maps then load e.g. the FULL00.sam file, followed by FULLxx.sam. Finally, if present, an additional originalxx.level file is loaded from the levels folder. 
 
@@ -18,9 +18,9 @@ Since we don't want to create things more than once the same syntax is used in t
 
 #### Creating Custom Levels
 
-To create a new custom level the easiest way to start is to copy the file `  CorsixTH directory/Levels/example.level  ` and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
+To create a new custom level the easiest way to start is to copy the file [CorsixTH directory]/Levels/example.level and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
-Each line beginning with a %-sign are directives to use when loading the game, such as what
+Each line beginning with a % sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
 - Name: What the level should be called (within quotes)
 - LevelFile: The name of the binary map file to load. First the Levels directory of the
@@ -29,7 +29,7 @@ the level is called and where to find the map file. Available commands:
 
 **Note: The LevelBriefing may be long, but must be on one line in the file!**
 
-Every line that starts with a #-sign is a definition. After that comes that variable's name and if it is a table its position in it, e.g. ` [10]  ` Then each consecutive `  .VariableName  ` is a value name in that definition and the numbers following these are the actual values. Example:
+Every line that starts with a # sign is a definition. After that comes that variable's name and if it is a table its position in it, e.g. ` [10]  ` Then each consecutive `  .VariableName  ` is a value name in that definition and the numbers following these are the actual values. Example:
 
 `  #objects[22].StartAvail.StartStrength.AvailableForLevel 1 9 1 Ultrascan  `
 
@@ -43,7 +43,7 @@ The following variables are used in both the original game and CorsixTH.
 
 ##### awards_trophies
 
-Properties that define when the player wins trophies or awards, and how much one gets/loses. Currently only two trophies are implemented in CorsixTH, but many more will come in the future.
+Properties that define when the player wins trophies or awards, and how much one gets/loses. Currently most trophies are implemented in CorsixTH, but more will come in the future.
 
 Fields | Effect
 -------|-------
@@ -97,7 +97,7 @@ Fields | Effect
   EndMonth | See above
   Min | The interval Min-Max is how many patients should be affected by the disease.
   Max | See above
-  Illness | The number of the disease, taken from the `expertise` list.
+  Illness | The number of the disease, taken from the `  expertise  ` list.
   PercWin | Defines how many percent of the patients that need to be cured to get the bonus.
   Bonus | How much you then get for each patient cured.
 
