@@ -2,7 +2,7 @@
 
 #### Level Configuration
 
-The original game had a system where one file contained the layout of the map `  *.lX  ` another was a base configuration for all levels in one difficulty setting (e.g. `  easy00.sam  ` and finally one file for each level `  easyXX.sam  `. Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms, and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
+The original game had a system where one file contained the layout of the map `  *.lX  ` another was a base configuration for all levels in one difficulty setting (e.g. `  easy00.sam  ` and finally one file for each level `  easyXX.sam  `). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
 
 As of beta 5 CorsixTH uses the following system:
 
@@ -18,20 +18,20 @@ Since we don't want to create things more than once the same syntax is used in t
 
 #### Creating Custom Levels
 
-To create a new custom level the easiest way to start is to copy the file `  _CorsixTH directory_/Levels/example.level  ` and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
+To create a new custom level the easiest way to start is to copy the file `  CorsixTH directory/Levels/example.level  ` and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
 Each line beginning with a %-sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
 - Name: What the level should be called (within quotes)
 - LevelFile: The name of the binary map file to load. First the Levels directory of the
-  original game will be searched, and then the Levels directory of CorsixTH.
+  original game will be searched and then the Levels directory of CorsixTH.
 - LevelBriefing: A *one line* introduction text to the level, within quotes.
 
 **Note: The LevelBriefing may be long, but must be on one line in the file!**
 
-Every line that starts with a #-sign is a definition. After that comes that variable's name, and if it is a table its position in it, e.g. {{{[Then each consecutive {{{.VariableName}}} is a value name in that definition, and the numbers following these are the actual values. Example:
+Every line that starts with a #-sign is a definition. After that comes that variable's name and if it is a table its position in it, e.g. ` [10]  ` Then each consecutive `  .VariableName  ` is a value name in that definition and the numbers following these are the actual values. Example:
 
-`  #objects[22](10]..StartAvail.StartStrength.AvailableForLevel 1 9 1 Ultrascan  `
+`  #objects[22].StartAvail.StartStrength.AvailableForLevel 1 9 1 Ultrascan  `
 
 This is an object definition, namely the 22nd element in the objects table. There are three variables that define this object, `  StartAvail  `, `  StartStrength  ` and `  AvailableForLevel  `. `  StartAvail  ` is set to 1 (the first integer after the variables), which means that the object (and consequently the associated room) will be available from the start of the level. It will have strength 9, and it is actually available at all on this particular level. The rest of the row, in this case "Ultrascan" is ignored and can, as in this case, be a comment.
 
@@ -68,11 +68,11 @@ This field defines when emergencies should happen. There are two ways to do it. 
 
 If you just want some random emergencies now and then, write
 
-{{{#emergency_control[0}}}
+`  #emergency_control[0]  `
 
 If a little more control is desired you can instead write 
 
-{{{#emergency_control[0](0].Random).Mean.Variance X Y}}}
+`  #emergency_control[0] [0].Random).Mean.Variance X Y  `
 
 where X and Y are mean and variance for a normal distribution. The amount of days between two consecutive emergencies is then roughly X +- Y days.
 
@@ -88,7 +88,8 @@ Fields | Effect
 
 If you want complete control over your emergencies this is the way to write:
 
-{{{#emergency_control[where i starts at 0.
+`  #emergency_control[i].StartMonth.EndMonth.Min.Max.Illness.PercWin.Bonus  `
+where i starts at 0.
 
 Fields | Effect
 -------|-------
@@ -146,13 +147,13 @@ Fields | Effect
 
 Handles the spawn rate of patients. Tells the system how many more patients should arrive a given month. The standard values for example:
 
-{{{#popn[0](i].StartMonth.EndMonth.Min.Max.Illness.PercWin.Bonus}}}).Month.Change 0 4}}}
+`  #popn[0].Month.Change 0 4  `
 
-{{{#popn[1 1}}}
+`  #popn[1].Month.Change 1 1 `
 
 results in an initial spawn rate of 4 patients per month, and then one more each month, i.e. 5 in February, 6 in March. An additional row
 
-{{{#popn[1](1].Month.Change).Month.Change 6 0}}}
+`  #popn[1].Month.Change 6 0  `
 
 would halt the increase in June so that there would be 9 patients each month thereafter. Note that these values are global. The patients are then divided among the competing hospitals according to the market share.
 
