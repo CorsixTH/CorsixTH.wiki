@@ -2,11 +2,11 @@
 
 #### Level Configuration
 
-The original game had a system where one file contained the layout of the map ({{{*.lX}}}) another was a base configuration for all levels in one difficulty setting (e.g. {{{easy00.sam}}}) and finally one file for each level ({{{easyXX.sam}}}). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms, and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
+The original game had a system where one file contained the layout of the map ({{{*.lX}}}) another was a base configuration for all levels in one difficulty setting (e.g. {{{easy00.sam}}}) and finally one file for each level `  easyXX.sam  `. Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms, and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
 
 As of beta 5 CorsixTH uses the following system:
 
-For all maps a base configuration is loaded from base_config.lua. This is done so that there is always *some* value for a given variable.
+For all maps a base configuration is loaded from `  base_config.lua  `. This is done so that there is always *some* value for a given variable.
 
 The campaign maps then load e.g. the FULL00.sam file, followed by FULLxx.sam. Finally, if present, an additional originalxx.level file is loaded from the levels folder. 
 
@@ -18,7 +18,7 @@ Since we don't want to create things more than once the same syntax is used in t
 
 #### Creating Custom Levels
 
-To create a new custom level the easiest way to start is to copy the file {{{_CorsixTH directory_/Levels/example.level}}} and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
+To create a new custom level the easiest way to start is to copy the file `  _CorsixTH directory_/Levels/example.level  ` and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
 Each line beginning with a %-sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
@@ -31,9 +31,9 @@ the level is called and where to find the map file. Available commands:
 
 Every line that starts with a #-sign is a definition. After that comes that variable's name, and if it is a table its position in it, e.g. {{{[Then each consecutive {{{.VariableName}}} is a value name in that definition, and the numbers following these are the actual values. Example:
 
-{{{#objects[22](10]}}}.).StartAvail.StartStrength.AvailableForLevel 1 9 1 Ultrascan}}}
+`  #objects[22](10]..StartAvail.StartStrength.AvailableForLevel 1 9 1 Ultrascan  `
 
-This is an object definition, namely the 22nd element in the objects table. There are three variables that define this object, `StartAvail`, `StartStrength` and `AvailableForLevel`. `StartAvail` is set to 1 (the first integer after the variables), which means that the object (and consequently the associated room) will be available from the start of the level. It will have strength 9, and it is actually available at all on this particular level. The rest of the row, in this case "Ultrascan" is ignored and can, as in this case, be a comment.
+This is an object definition, namely the 22nd element in the objects table. There are three variables that define this object, `  StartAvail  `, `  StartStrength  ` and `  AvailableForLevel  `. `  StartAvail  ` is set to 1 (the first integer after the variables), which means that the object (and consequently the associated room) will be available from the start of the level. It will have strength 9, and it is actually available at all on this particular level. The rest of the row, in this case "Ultrascan" is ignored and can, as in this case, be a comment.
 
 Note that object 22 in the objects list is *defined* to be the Ultrascan, not vice versa. 
 
