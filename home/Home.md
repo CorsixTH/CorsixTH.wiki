@@ -38,5 +38,5 @@ The link below will take you to our most recent development build of CorsixTH.  
 ###### Promotional video for 0.11
 
 [![Watch a video at youtube](http://img.youtube.com/vi/ElKXm65W2qg/0.jpg)](http://www.youtube.com/watch?v=ElKXm65W2qg)
-
+Thanks for downloading!
 -----
