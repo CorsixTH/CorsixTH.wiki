@@ -14,9 +14,9 @@ Before compiling, the following development libraries need to be installed:
 
 Library | Minimum Version | Windows | Linux / OSX |Notes
 --------|-----------------|---------|-------------|------
- [SDL](http://www.libsdl.org/index.php) | 1.2/2.0 | Required | Required | Required even when using DirectX9 or OpenGL for rendering. As of 0.40 SDL 2.0 is required.
+ [SDL](http://www.libsdl.org/index.php) | 1.2 | Required | Required | Required even when using DirectX9 or OpenGL for rendering.
  [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 1.2/2.0 | Optional | Optional | If not present, then there will be no audio. CorsixTH 0.40 and above requires 2.0 ||
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 1.2 | Optional | Optional | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Furthermore, MapEdit requires version 2.9.2 or later.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.4.0 (?) | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
 Windows Platform SDK | Any | Optional | Not required | Microsoft compilers come with the platform SDK already included. Required for DirectX9 renderer.
