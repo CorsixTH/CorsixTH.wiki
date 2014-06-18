@@ -1,11 +1,11 @@
 This page is dedicated to research that needs to be done on Theme Hospital so that we can, where needed mimic the same behaviour.  If you would like to contribute to the project, but you don't have any experience in coding then maybe you can help here.  You will need to be able to play Theme Hospital, this can either be via Doxbox, Compatibility mode or if you still have access to an older PC that can run the original game.
 
-This could involve hours of game play, making notes, theorising and then testing out those theories to see if they are correct. Then reporting your findings here as a comment.  It is important that it is actual research we use and not memories of how you thought something worked.  We all have different memories of the game and they don't 
+This could involve hours of game play, making notes, theorising and then testing out those theories to see if they are correct. Then reporting your findings [here](http://forums.corsixth.com/index.php/board,9.0.html), either as a comment on and existing thread or creating a new one.  It is important that it is actual research we use and not memories of how you thought something worked.  We all have different memories of the game and they don't 
 always match to someone else’s memory.  If you are thorough enough with your research it should be possible for your findings to be verified by others.
 
 If you are up to this challenge, these are the current things that need to be looked into and it does not matter if more than one person is doing the research; the more opinions we get the better and more subjective and reliable the results should be.
 
-If you are looking to develop a feature for the game and would like to have some more information of what is needed or how something worked, ask here so that it can be added to the research list.
+If you are looking to develop a feature for the game and would like to have some more information of what is needed or how something worked, ask [here](http://forums.corsixth.com/index.php/board,9.0.html) (there is an email feature you can use, just send me a message MarkL) so that it can be added to the research list.
 
 ### Fair Wage
 
