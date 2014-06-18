@@ -5,7 +5,7 @@ always match to someone else’s memory.  If you are thorough enough with your r
 
 If you are up to this challenge, these are the current things that need to be looked into and it does not matter if more than one person is doing the research; the more opinions we get the better and more subjective and reliable the results should be.
 
-If you are looking to develop a feature for the game and would like to have some more information of what is needed or how something worked, ask [here](http://forums.corsixth.com/index.php/board,9.0.html) (-there is an email feature you can use, just send me a message- MarkL) so that it can be added to the research list.
+If you are looking to develop a feature for the game and would like to have some more information of what is needed or how something worked, ask [here](http://forums.corsixth.com/index.php/board,9.0.html) (_there is an email feature you can use, just send me a message_ MarkL) so that it can be added to the research list.
 
 ### Fair Wage
 
