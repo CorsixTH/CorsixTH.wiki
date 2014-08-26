@@ -333,7 +333,7 @@ Doctors with Research skills can discover new drugs and machines in the Research
 New drugs and cures are invented or improved in the Research Room. It's a vital part of your hospital, and will do wonders for your cure percentages.
  
 The Auto-Autopsy Machine is the first machine available and with this you can dispose of troublesome or unwelcome patients, and do research on their remains. *(this means that they have to die first)* 
-Be warned - using this machine is extremely controversial, if you are found out it will cost you dearly in a loss of reputation. Next, once you have researched it will be the Computer, this is a key research component and the last machine you need to research for this room is the Atom Analyser, also known as the Chemical mixer. This machine speeds up the whole research process. (not yet implemented)
+Be warned - using this machine is extremely controversial, if you are found out it will cost you dearly in a loss of reputation. Next, once you have researched it will be the Computer, this is a key research component and the last machine you need to research for this room is the Atom Analyser, also known as the Chemical mixer. These machines speed up the whole research process.
 
 _The Research Room requires a Doctor with Research qualifications_
 
