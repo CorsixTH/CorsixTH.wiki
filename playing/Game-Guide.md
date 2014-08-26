@@ -1169,7 +1169,7 @@ Hospitals sometimes have to deal with disasters and continue to work efficiently
 
 ####Vomit Waves
 
-Vomit isn’t a nice subject but your Patients are in your Hospital because they’re sick and sometimes they will actually be sick. Cleaning up this mess quickly and without fuss is part of a Handyman’s job. However, you know what it’s like. If one person sees another person being sick, the feeling of nausea spreads to both-and you have two people being sick. In a Hospital where people are sick already, if your Handymen are too busy to clean up the mess, your Hospital can suffer from wave of vomiting. Think of the way an avalanche starts with a single snowball... A vomit wave can overwhelm your Handymen and give you a genuinely serious problem to sort out.
+Vomit isn’t a nice subject but your Patients are in your Hospital because they’re sick and sometimes they will actually be sick. Cleaning up this mess quickly and without fuss is part of a Handyman’s job. However, you know what it’s like. If one person sees another person being sick, the feeling of nausea spreads to both-and you have two people being sick. In a Hospital where people are sick already, if your Handymen are too busy to clean up the mess, your Hospital can suffer from wave of vomiting. Think of the way an avalanche starts with a single snowball... A vomit wave can overwhelm your Handymen and give you a genuinely serious problem to sort out. (Note: This is not fully implemented, you can get a lot of vomit, but not a "vomit wave" as such)
 
 ####Boiler Breakdowns
 
@@ -1178,7 +1178,7 @@ If you have a lot of radiators and not many Handymen, there’s a risk that all 
 
 ####Earthquake!
 
-The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore.
+The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore. (Note: This is not fully implemented, there is no warning tremor)
 
 ####Rats 
 (not implemented)
