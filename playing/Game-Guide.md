@@ -1174,6 +1174,7 @@ Vomit isn’t a nice subject but your Patients are in your Hospital because they
 ####Boiler Breakdowns
 
 If you have a lot of radiators and not many Handymen, there’s a risk that all the radiators will breakdown, leading to protracted periods of hot and cold, which won’t do your Patients any good at all. Once a boiler breakdown occurs, there’s nothing you can do about it. You have to wait until it is fixed again automatically.
+(Note: This is not fully implemented, breakdowns are currently random)
 
 ####Earthquake!
 
