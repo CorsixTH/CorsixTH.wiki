@@ -22,7 +22,7 @@ For users of other platforms, only the last option is available. To compile MapE
 
 When you launch the map editor, you should initially see something like the following:
 
-![First screen](http://koala.corsix.org/TH/mapeditor_first_screen.png)
+![first screen](https://cloud.githubusercontent.com/assets/4965487/4362042/d609f514-4289-11e4-8569-97a981b64247.png))
 
 As long as things work, the log window on the right can be ignored, and will hence not be included in any more screenshots. The main pane of the map editor shows the map which you're working on. This map can be scrolled by holding down the middle/3rd mouse button and dragging, or by using the scrollbars adjacent to the map pane. To the left of the map pane is the ribbon, which has three tabs - "Home", "Floors", and "Walls".
 
