@@ -1072,7 +1072,7 @@ Some cures take longer than others so make sure you haven’t overestimated your
 
 ![s45](https://f.cloud.github.com/assets/4965487/2141707/4e4528b0-935c-11e3-9b36-c125afe8a557.png)
 
-Epidemics are revealed when a Patient is diagnosed with a contagious disease. All other Patients the contagious Patient has been in contact with will also be infected. You have a choice (you will have to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)):
+[Epidemics](https://github.com/CorsixTH/CorsixTH/wiki/How-epidemics-work) are revealed when a Patient is diagnosed with a contagious disease. All other Patients the contagious Patient has been in contact with will also be infected. You have a choice (you will have to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)):
 
 **Declare An Epidemic** If you declare an Epidemic then treatment of this disease proceeds as normal. Your Patients are automatically vaccinated, halting the spread of the disease. You are fined and your Reputation suffers.
 
