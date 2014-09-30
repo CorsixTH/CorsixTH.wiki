@@ -19,7 +19,7 @@ Estimated Difficulty: 1/5 to 5/5, depending on bug.
 #### Drug Casebook price effect
 
  
-Started by:  FerretWithASpork, Date verified:  09/08/2013, Target release:  0.30  
+Started by: benckx, Date verified:  30/09/2014, Target release:  0.50  
 
 Right now the patients will never complain about the prices set in your drug casebook. 
 Patients should get angry and complain (or even leave without paying) if the prices are set too high, and you should in the opposite case get more (and happier) patients if you have low prices. see Issue 362 for more details
@@ -36,7 +36,7 @@ Estimated Difficulty 2/5
 #### Epidemics
 
  
-Started by: Sadger, Date verified: Jan 2014, Target release:  0.40 (under testing)  
+Started by: Sadger, Date verified: Sep 2014, Target release:  0.40 
 
 Need to decide exactly how these will work, as the original Theme Hospital implementation seems a little odd.
 
@@ -45,7 +45,7 @@ Estimated Difficulty: 2/5 to 4/5, depending on behaviour.
 #### Patients dying by going to hell
 
  
-Started by: Luís Duarte and completed by Joseph Sheppard, Date verified: Feb 2014, Target release:  0.40 (ready for testing)  
+Started by: Luís Duarte and completed by Joseph Sheppard, Date verified: Sep 2014, Target release:  0.40   
 
 At the moment, when patients die, they always go to heaven. Sometimes they should go to hell instead. Requires investigation of the animations used by the Grim Reaper and the Hell object.
 
@@ -128,7 +128,7 @@ Estimated Difficulty: 4/5
 #### Animated level advancement
 
  
-Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
+Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.50
 
 The coding for this is being tested.
 
@@ -142,7 +142,7 @@ Estimated Difficulty: 4/5
 #### Various cut scene videos
 
  
-Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.40  
+Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.50  
 
 The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways you can lose, but how they actually matchup is still to be agreed.    
 Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
@@ -155,7 +155,7 @@ Estimated Difficulty: 4/5
 
 #### Opening Movie
 
-As a bonus, the opening movie can now be seen when starting the game (being tested).  You can opt to disable this in the config.txt or by pressing esc, spacebar when the movie starts.
+As a bonus, the opening movie can now be seen when starting the game.  You can opt to disable this in the config.txt or by pressing esc, spacebar when the movie starts.
 
 A new movie can be made if someone has this skill and is up for the challenge.
 
@@ -193,7 +193,7 @@ Estimated Difficulty: 3/5
 #### DNA Fixer
 
 Alien patients can now visit your hospital.
-There are still a few glitches to fix concerning this new disease though.
+There are still a few glitches to fix concerning this disease though.
 
 Estimated Difficulty: 1/5
 
@@ -269,7 +269,7 @@ Estimated Difficulty: 4/5
 
 Key bindings are currently configured in various places. There is also a key mapping file to allow the player to choose some for themselves. However, this has already caused a conflict i.e. A was used to turn off and on the Advisor.  In the key mapping file A is offered as an alternative for navigating the map inplace of arrow keys. So we have changed this and we now use Shift + A for the advisor, which is the same as TH!
 
-It would also be better if they were all in the same place (and maybe they should also be the same as TH), maybe in a config file. In addition there could be a user interface menu, so that they could be changed easily and independently by the player. Listed below are the bindings from Theme Hospital and the equivalent from CorsixTH; if there is one. (add a comment if any have been missed)
+It would be better if they were all in the same place (and maybe they should also be the same as TH), maybe in a config file. In addition there could be a user interface menu, so that they could be changed easily and independently by the player. Listed below are the bindings from Theme Hospital and the equivalent from CorsixTH; if there is one.
 
 
   Command References | Theme Hospital | CorsixTH Equivalents
@@ -324,7 +324,7 @@ Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface
 #### Multiplayer Support
 
  
-Started by: Darrell Blake , Date verified:  November 2012 , Target release:  2013?  
+Started by: Darrell Blake , Date verified:  November 2012 , Target release:  2013?  - Is this being worked on?
 
 Work on this has begun, if you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).
 
