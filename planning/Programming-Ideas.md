@@ -323,13 +323,11 @@ Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface
 
 #### Multiplayer Support
 
- 
-Started by: Darrell Blake , Date verified:  November 2012 , Target release:  2013?  - Is this being worked on?
+Work on this did begin, but there has been no activity now for a while. If you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).
 
-Work on this has begun, if you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).
+Requires some serious thoughts on the implementation before the actual coding can be started. We will start introducing multiplayer once all the options from the original Theme Hospital are implemented. 
 
-
-Requires some serious thoughts on the implementation before the actual coding can be started. We will start introducing multiplayer when all the options from the original Theme Hospital are implemented. 
+If you have the skills needed to code this and feel up to challenge, then please let us know.
 
 Estimated Difficulty: 5/5
 
