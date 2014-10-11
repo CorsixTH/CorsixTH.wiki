@@ -18,12 +18,12 @@ Library | Minimum Version | Windows | Linux / OSX |Notes
  [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 1.2 | Optional | Optional | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Furthermore, MapEdit requires version 2.9.2 or later.
- [FreeType2](http://freetype.sourceforge.net/download.html) | 2.4.0 (?) | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
 Windows Platform SDK | Any | Optional | Not required | Microsoft compilers come with the platform SDK already included. Required for DirectX9 renderer.
  [DirectX SDK](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=6812) | August 2004 (DX9) | Optional | Not required | SDL can be used as the rendering engine, even on Windows, making DirectX9 optional.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
 [msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio.
-[FFmpeg](http://ffmpeg.org/) | 0.10.6+ | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
+[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
 
 #### Getting the source code
 
