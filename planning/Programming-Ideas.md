@@ -216,7 +216,7 @@ This room is implemented, however there are a couple of small issues.
 
 1. Surgeons are only using one side of the sink to wash their hands, both sides should be used and if they wash hands at the same time they should stand next to each other - see [issue 694](http://code.google.com/p/corsix-th/issues/detail?id=694).
 
-2. Picking up one of the surgeons in the middle of an operation can cause an error - see [issue 838](http://code.google.com/p/corsix-th/issues/detail?id=838).  Ideally it should not be possible to interupt the operation or if you do the operation should be aborted and the patient should get dressed and re-join the queue.
+2. <strike>Picking up one of the surgeons in the middle of an operation can cause an error - see [issue 838](http://code.google.com/p/corsix-th/issues/detail?id=838).  Ideally it should not be possible to interupt the operation or if you do the operation should be aborted and the patient should get dressed and re-join the queue.</strike> &#8594; Fixed by https://github.com/CorsixTH/CorsixTH/pull/305
 
 3. Surgeons do not pair up, so will instead opt to go to seperate rooms and both wait for a second surgeon to join them.  This did also happen in TH, but I am sure we can do it better - see [issue 776](http://code.google.com/p/corsix-th/issues/detail?id=776). Ideally they should go to a theatre where there is already a surgeon waiting before going to an empty theatre.
 
