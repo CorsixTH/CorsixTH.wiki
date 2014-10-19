@@ -53,6 +53,8 @@ Estimated Difficulty: 3/5
 
 #### Rats
 
+Started by:  benckx , Date verified:  Oct 2014 , Target release:  Next year?  
+
 Buildup of litter should result in rat holes appearing in walls, and rats running out of them, which the player can shoot.
 
 Estimated Difficulty: 4/5
