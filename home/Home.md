@@ -6,7 +6,6 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Getting Started]]**  
 **[[How To compile]]**  
 **[[Game Guide]]**  
-**[[Testing-Builds]]**  
 **[[Frequently Asked Questions]]**  
 **[[Hotkeys]]**  
 **Links to other related websites for CorsixTH**   
@@ -26,7 +25,7 @@ Please use the list of page links which can be found on the right hand side of t
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
 
-**[Latest builds](http://www.armedpineapple.co.uk/cth/builds/)**
+**[Latest builds](https://github.com/CorsixTH/CorsixTH/wiki/Testing-Builds)**
 
 -----
 
