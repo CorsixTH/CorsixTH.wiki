@@ -15,6 +15,8 @@ innoextract setup_theme_hospital_2.0.0.5.exe
 
 then use the `app` folder that gets extracted as the root of my data files in CorsixTH.
 
+An alternative approach is to use wine to run the GOG installer, then point CorsixTH to `~/.wine/drive_c/Program Files/GOG.com/Theme Hospital` (or wherever the game was installed).
+
 4. Optionally copy the CD contents to a good place on your harddrive and point the game there instead so that you don't need to have the CD in the tray all the time.
 
 5. Play the game!
