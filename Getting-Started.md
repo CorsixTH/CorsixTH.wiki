@@ -6,7 +6,14 @@
 
 3. The first time you start the game it may ask for the location of Theme Hospital. If it does not you are done! :-) Happy gaming!
 
-Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital. If you don't have Theme Hospital already you can buy it at [gog.com](http://www.gog.com) or download the demo [here](http://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.
+Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital. If you don't have Theme Hospital already you can buy it at [gog.com](http://www.gog.com) or download the demo [here](http://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise for Linux for example you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
+
+```bash
+sudo apt-get install innoextract
+innoextract setup_theme_hospital_2.0.0.5.exe
+```
+
+then use the `app` folder that gets extracted as the root of my data files in CorsixTH.
 
 4. Optionally copy the CD contents to a good place on your harddrive and point the game there instead so that you don't need to have the CD in the tray all the time.
 
