@@ -1,4 +1,4 @@
-This page lists all options which have been suggested to us as things you would like to see and may one day in the future get into the game. Being listed here does not guarantee that it will be added though, if you see something listed that you would also like to see; then please add a comment so we can see how popular this would be. 
+This page lists all options which have been suggested to us as things you would like to see and may one day in the future get into the game. Being listed here does not guarantee that it will be added though, if you see something listed that you would also like to see; then please add a comment in the forum so we can see how popular this would be. 
 
 ### Possible future feature switches
 
