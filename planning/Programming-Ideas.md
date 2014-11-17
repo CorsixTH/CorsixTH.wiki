@@ -33,24 +33,6 @@ There are still a lot of information in the level configuration files that is no
 
 Estimated Difficulty 2/5
 
-#### Epidemics
-
- 
-Started by: Sadger, Date verified: Sep 2014, Target release:  0.40 
-
-Need to decide exactly how these will work, as the original Theme Hospital implementation seems a little odd.
-
-Estimated Difficulty: 2/5 to 4/5, depending on behaviour.
-
-#### Patients dying by going to hell
-
- 
-Started by: Luís Duarte and completed by Joseph Sheppard, Date verified: Sep 2014, Target release:  0.40   
-
-At the moment, when patients die, they always go to heaven. Sometimes they should go to hell instead. Requires investigation of the animations used by the Grim Reaper and the Hell object.
-
-Estimated Difficulty: 3/5
-
 #### Rats
 
 Started by:  benckx , Date verified:  Oct 2014 , Target release:  Next year?  
@@ -325,7 +307,9 @@ Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface
 
 #### Multiplayer Support
 
-Work on this did begin, but there has been no activity now for a while. If you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).
+Started by:  Joseph Sheppard, Date verified:  Nov 2014, Target release:  TBA
+
+Work on this did begin, but there was no activity for a while.   Joe has now taken this up, so if you want to have any input on this (maybe you played against others with Theme Hospital and know how it worked), then you should head along to the [multiplayer thread](http://groups.google.com/group/corsix-th-dev/browse_thread/thread/8353a7615e0df950#) and have your say, you should also check out the [Forum](http://forums.corsixth.com/index.php/topic,5359.0.html:).  There is also an open [issue](https://github.com/CorsixTH/CorsixTH/issues/386) if you want to see how things are going.
 
 Requires some serious thoughts on the implementation before the actual coding can be started. We will start introducing multiplayer once all the options from the original Theme Hospital are implemented. 
 
