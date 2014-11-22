@@ -1,4 +1,4 @@
-<a name="contents"></a>
+ <a name="contents"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
 2. [Set Up Github Client](#setup_windows_github_client)
@@ -8,7 +8,7 @@
  3. [Configuring CMake](#vse_13_configure_cmake)
  4. [Compiling](#vse_13_compile_corsixth)
 
-<a name="fork"></a>
+ <a name="fork"></a>
 ### Fork The CorsixTH Repository
 <p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button:</p>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
@@ -18,7 +18,7 @@
 2. Its internet repository for your Github account.
 3. The offline repositories you will make for it on your computers.
 
-<a name="setup_windows_github_client"></a>
+ <a name="setup_windows_github_client"></a>
 ### Setting up the Windows Github Client
 1. Download the Windows Github client from: https://windows.github.com/
 2. Install it on the desktop it will be used on and then login to it when it starts.
@@ -31,7 +31,7 @@
 <img align=left src="https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg">
 <br><br><br><br><br><br><br><br><br><b><br><br><br><br><br>
 
-<a name="vse_13_compile_setup"></a>
+ <a name="vse_13_compile_setup"></a>
 ### Setting up VS Express 2013 to compile CorsixTH
 **NOTE: Visual Studio Express 2013 only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems. Also the Express versions don't support compiling 64 bit executables.**
 #### Download and install required software <a name="install_compile_sw"></a>
@@ -40,7 +40,7 @@
 3. Download and use the ["Lua For Windows" installer](https://code.google.com/p/luaforwindows/downloads/list).
 4. If you will require font support beyond the original game for translations you will need: FreeType2
 
-<a name="download_library_files"></a>
+ <a name="download_library_files"></a>
 #### Download required library files
 1. Download the development libraries for SDL: [SDL-devel-1.2.15-VC](https://www.libsdl.org/download-1.2.php)(or newer)
 2. Download: [SDL_mixer-devel-1.2.12-VC](http://www.libsdl.org/projects/SDL_mixer/release-1.2.html)(or newer)
@@ -51,7 +51,7 @@
 <img align=left src="https://www.mediafire.com/convkey/2345/z54l91z5u9xu9un6g.jpg">
 <br><br><br><br><br>
 
-<a name="vse_13_configure_cmake"></a>
+ <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
 _Copy = CTRL+C , Paste = CTRL+V_
 ```
@@ -88,7 +88,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 14. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
-<a name="vse_13_compile_corsixth"></a>
+ <a name="vse_13_compile_corsixth"></a>
 #### Compiling a CorsixTH.exe with VS Express 2013
 1. Open ".../Github/CorsixTH/CorsixTH/CorsixTH.rc" with Notepad.
 2. Delete everything under : #include "resource.h"
