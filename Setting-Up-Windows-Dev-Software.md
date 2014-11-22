@@ -12,7 +12,7 @@
 ***
 <a name="fork"></a>
 ### Fork The CorsixTH Repository
-<p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button:</p>
+<p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):</p>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
 <br><br><br><br><br><br>
 <p> Why “fork”? because a forked repository will be related to:</p>
@@ -36,11 +36,12 @@
 <a name="vse_13_compile_setup"></a>
 ### Setting up VS Express 2013 to compile CorsixTH
 **NOTE: Visual Studio Express 2013 only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems. Also the Express versions don't support compiling 64 bit executables.**
+More instructions about compiling CorsixTH, including Linux instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).
 #### Download and install required software <a name="install_compile_sw"></a>
 1. Download and install [Visual Studio Express 2013](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
 3. Download and use the ["Lua For Windows" installer](https://code.google.com/p/luaforwindows/downloads/list).
-4. If you will require font support beyond the original game for translations you will need: FreeType2
+4. If you will require font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
 
 <a name="download_library_files"></a>
 #### Download required library files
