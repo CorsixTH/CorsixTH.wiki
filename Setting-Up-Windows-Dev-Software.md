@@ -2,7 +2,7 @@
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
 2. [Set Up Github Client](#setup_windows_github_client)
-3. Compiling CorsixTH with Visual Studio Express 2013:
+3. [Setting up VS Express 2013 to compile CorsixTH:](#vse_13_compile_setup)
  1. [Install Compile Software](#install_compile_sw)
  2. [Download Library Files](#download_library_files)
  3. [Configuring CMake](#vse_13_configure_cmake)
