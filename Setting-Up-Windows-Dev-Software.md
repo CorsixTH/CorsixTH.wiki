@@ -1,5 +1,5 @@
 ### Fork The CorsixTH Repository
-<p>To get your own copy of the CorsixTH repository to work with you must first fork it by clicking on its fork button:</p>
+<p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button:</p>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
 <br><br><br><br><br><br>
 <p> Why “fork”? because a forked repository will be related to:</p>
