@@ -36,7 +36,7 @@
 <a name="vse_13_compile_setup"></a>
 ### Setting up VS Express 2013 to compile CorsixTH
 **NOTE: Visual Studio Express 2013 only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems. Also the Express versions don't support compiling 64 bit executables.**
-More instructions about compiling CorsixTH, including Linux instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).
+<p>More instructions about compiling CorsixTH, including Linux instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).</p>
 #### Download and install required software <a name="install_compile_sw"></a>
 1. Download and install [Visual Studio Express 2013](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
