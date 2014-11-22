@@ -30,13 +30,13 @@
 
 ### Setting up VS Express 2013 to compile CorsixTH <a name="vse_13_compile_setup"></a>
 **NOTE: Visual Studio Express 2013 only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems. Also the Express versions don't support compiling 64 bit executables.**
-#### Download and install required software <a name="*install_compile_sw"></a>
+#### Download and install required software <a name="install_compile_sw"></a>
 1. Download and install [Visual Studio Express 2013](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
 3. Download and use the ["Lua For Windows" installer](https://code.google.com/p/luaforwindows/downloads/list).
 4. If you will require font support beyond the original game for translations you will need: FreeType2
 
-#### Download required library files <a name="*download_library_files"></a>
+#### Download required library files <a name="download_library_files"></a>
 1. Download the development libraries for SDL: [SDL-devel-1.2.15-VC](https://www.libsdl.org/download-1.2.php)(or newer)
 2. Download: [SDL_mixer-devel-1.2.12-VC](http://www.libsdl.org/projects/SDL_mixer/release-1.2.html)(or newer)
 3. Create a “Libraries” folder in your Github folder.
