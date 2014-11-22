@@ -12,9 +12,9 @@
 2. Install it on the desktop it will be used on and then login to it when it starts.
 3. When you've completed the startup setup steps click on the + button in this program's window and then click clone:
 <img align=left src="https://www.mediafire.com/convkey/ac0b/0tzxpa0mxo2aglw6g.jpg">
-<br><br><br><br><br><br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br>
 4. Finally use the displayed prompt's list of your forks to select your CosixTH fork and then click on the clone button to create a repository for it on your computer by cloning your fork's internet repository.
-<br><br>
+<br>
 <img align=left src="https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg">
 <br><br><br><br><br><br><br><br><br><b><br><br><br><br><br>
 
