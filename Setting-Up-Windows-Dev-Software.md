@@ -72,7 +72,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 14. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
-#### How to compile a CorsixTH.exe for your repository with VS Express 2013 <a name="vse_13_compile_corsixth"></a>
+#### Compiling a CorsixTH.exe with VS Express 2013 <a name="vse_13_compile_corsixth"></a>
 1. Open ".../Github/CorsixTH/CorsixTH/CorsixTH.rc" with Notepad.
 2. Delete everything under : #include "resource.h"
 3. Save this change but don't this close file.
