@@ -1,4 +1,3 @@
-# Setting Up Windows Dev Software
 ### Fork The CorsixTH Repository
 <p>To get your own copy of the CorsixTH repository to work with you must first fork it by clicking on its fork button:</p>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
