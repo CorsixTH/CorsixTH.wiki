@@ -14,7 +14,7 @@
 - [[Theme Hospital Multiplayer]]
 
 **DEVELOPER TOPICS**
-- [[Tutorials]]
+- [[Setting Up Windows Dev Software]]
 - [[How to Compile]]
 - [[Coding Conventions]]
 - [[Coordinate Systems]]
