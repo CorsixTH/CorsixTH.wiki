@@ -7,6 +7,7 @@
  2. [Download Library Files](#download_library_files)
  3. [Configuring CMake](#vse_13_configure_cmake)
  4. [Compiling](#vse_13_compile_corsixth)
+4. Setting up Eclipse (Will be added)
 
 ***
 <a name="fork"></a>
