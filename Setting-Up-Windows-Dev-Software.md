@@ -12,7 +12,8 @@
 ***
 <a name="fork"></a>
 ### Fork The CorsixTH Repository
-<p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):</p>
+To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):
+<br>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
 <br><br><br><br><br><br>
 <p> Why “fork”? because a forked repository will be related to:</p>
