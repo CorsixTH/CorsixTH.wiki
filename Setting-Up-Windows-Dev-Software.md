@@ -9,7 +9,8 @@
  4. [Compiling](#vse_13_compile_corsixth)
 4. Setting up Eclipse (Will be added)
 
-*** <a name="fork"></a>
+***
+<a name="fork"></a>
 ### Fork The CorsixTH Repository
 <p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button:</p>
 <img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
