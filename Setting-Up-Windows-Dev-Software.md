@@ -8,6 +8,7 @@
  3. [Configuring CMake](#vse_13_configure_cmake)
  4. [Compiling](#vse_13_compile_corsixth)
 
+***
 <a name="fork"></a>
 ### Fork The CorsixTH Repository
 <p>To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button:</p>
