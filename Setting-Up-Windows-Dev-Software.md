@@ -36,7 +36,7 @@
 <img align=left src="https://www.mediafire.com/convkey/2345/z54l91z5u9xu9un6g.jpg">
 <br><br><br><br><br>
 
-#### Configuring CMake & generating a compile configuration file for CorsixTH <a name="vse_13_configure_cmake"></a>
+#### Configuring CMake & generating a compile file for CorsixTH <a name="vse_13_configure_cmake"></a>
 _Copy = CTRL+C , Paste = CTRL+V_
 ```
 1) C:/Users/[user]/Documents/Github/CorsixTH
