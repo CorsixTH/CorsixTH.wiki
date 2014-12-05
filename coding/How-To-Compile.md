@@ -5,7 +5,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 Application | Status | Windows Example | Linux Example | OSX Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OSX Universal](http://www.cmake.org/cmake/resources/software.html) | Version 2.8.3 or later is required.
- C++ compiler | Required | [Visual Studio](http://www.microsoft.com/express/vc/) | g++ | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ templates, which all modern compilers do.
+ C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | g++ | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ templates, which all modern compilers do.
  Git client | Optional | [GitHub for Windows](http://windows.github.com/) | git | git | Whilst technically optional, a git client is highly recommended.
 
 #### Prerequisite Libraries
