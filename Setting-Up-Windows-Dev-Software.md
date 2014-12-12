@@ -75,7 +75,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
  * “Where is the source code”
  * "Where to build the binaries"
 6. Click on the configure button.
-7. “Specifying the generator for this project” = “Visual Studio 2012 2013”
+7. “Specifying the generator for this project” = “Visual Studio 12 2013”
 8. When you've clicked finish there will be an Error message, click OK.
 9. Copy & paste these paths:
  * SDL_INCLUDE_ DIR = Path 2
