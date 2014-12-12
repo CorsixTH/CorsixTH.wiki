@@ -4,6 +4,8 @@ Throughout this guide we're going to be using the Homebrew package manager to in
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
+If you receive any GUI popups, such as one to install xcode-select, please proceed with these.
+
 ## Installing Required Applications
 
 We're now going to install the required applications to build CorsixTH. For an updated list of the required applications look [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications).
