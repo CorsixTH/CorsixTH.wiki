@@ -119,7 +119,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 
 7. At this stage you should be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. (Note: If you performed the 'make install' command during the wxWidgets installation earlier, then you won't get this error as CMake should automatically find wxWidgets).
 
-8. Now you should see only one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where you compiled wxWidgets and go into the build-release directory. Go to the directory **lib** then **wx** then **config** and select the file **osx_cocoa_unicode_static-[version]** (version will be the version number of the wxWidgets you compiled).
+8. Now you should see only one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where you compiled wxWidgets and go into the **build-release** directory. Go to the directory **lib** then **wx** then **config** and select the file **osx_cocoa_unicode_static-[version]** (version will be the version number of the wxWidgets you compiled).
 
 9. Click **Configure** again to apply the changes.
 
