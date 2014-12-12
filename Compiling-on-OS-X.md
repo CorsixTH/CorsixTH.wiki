@@ -128,3 +128,15 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 12. Now you should find you have no red lines in the main window. Click **Generate** to create the Xcode project.
 
 #### Xcode
+
+This stage is relative straight forward. Navigate to the folder you selected in Step 2 above and open the **CorsixTX_Top_Level.xcodeproj** file. Now follow the steps below:
+
+1. In Xcode you will likely find you have an alert showing in the top bar. Click this, it will expand the drop down menu to the left. Click on **Validate Project Settings**. In the pop up window simply click **Perform Changes**. (If you are prompted to enable project snapshots, select **Enable**.)
+
+2. In the menu bar select **Product** and then **Build**. The applications will now compile.
+
+3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5.2.
+
+## Help!
+
+If you're having issues, please post to the corsix-th-dev Google group. I will do my best to help, and if you suspect there is an issue please raise an issue on GitHub.
