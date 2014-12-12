@@ -16,7 +16,7 @@ We need to install Xcode in order to compile CorsixTH. You can install the lates
 
 ### CMake
 
-You can get a copy of CMake from [here](http://www.cmake.org/download/). 
+You can get a copy of CMake from [here](http://www.cmake.org/download/). Make sure you get the Mac OS X 64-bit version.
 
 ### Git
 
