@@ -52,7 +52,7 @@ You can get a copy of the source code from [here](https://www.wxwidgets.org/down
 
 From this point we will be working in Terminal, so ensure you have this open. In Terminal change to the directory where you downloaded the wxWidgets source code. Extract the file with:
 
-    tar jzf wxWidgets-*
+    tar jxf wxWidgets-*
 
 Now change in to the extracted directory with:
 
