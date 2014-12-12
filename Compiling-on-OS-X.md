@@ -32,7 +32,7 @@ A list of the required libraries and the minimum versions required can be found 
 
 ### Installing everything but wxWidgets
 
-Since we're using Homebrew here, it's a simple matter of running the following command to install these libraries:
+Since we're using Homebrew it's a simple matter of running the following command to install these libraries:
 
     brew install luajit sdl sdl_mixer freetype ffmpeg
 
@@ -80,3 +80,51 @@ If you want to install wxWidgets system wide, you can execute:
 However, this is not recommended for most cases and we will assume that you haven't done this for the rest of this guide.
 
 ## Compiling CorsixTH
+
+### Getting the source code
+
+We're going to use Git to get the very latest version of the source code from the main Git repository. In Terminal use the following command to clone to repository:
+
+    git clone https://github.com/CorsixTH/CorsixTH
+
+### Compiling
+
+#### CMake
+
+Now you need to open CMake which you installed earlier. Once you have done this follow the steps below to generate an Xcode project which we will use to compile CorsixTH.
+
+1. From the main window of CMake click **Browse Source...** and navigate to the directory where you cloned the Git repository to.
+
+2. Now click **Browse Build...** and select a directory where you want the project to be generated.
+
+3. Click **Configure** and allow CMake to create any directories if needed. When prompted select **Xcode** as the generator for the project and **Use default native compilers**.
+
+4. The main page will now show a large amount of red lines, this is normal. Check the log at the bottom and you can see a number of red lines stating:
+
+        Building CorsixTH
+        SDL found
+        LuaJIT found
+        SDL_mixer found
+        FFmpeg found
+        FreeType2 found
+
+5. Now we're going to set some CMake options (in the centre Window with the red lines).   
+5.1. Scroll down to the **BUILD_ANIMVIEWER** and **BUILD_MAPEDITOR** options. Select both of these to build AnimView and MapEdit.  
+5.2. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).  
+5.3. Finally, scroll to the bottom to the **WITH_OPENGL** option. Select this option. This is not required but is recommended with OS X.  
+
+6. Now click **Configure** again to apply the changes.
+
+7. At this stage you should be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. (Note: If you performed the 'make install' command during the wxWidgets installation earlier, then you won't get this error as CMake should automatically find wxWidgets).
+
+8. Now you should see only one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where you compiled wxWidgets and go into the build-release directory. Go to the directory **lib** then **wx** then **config** and select the file **osx_cocoa_unicode_static-[version]** (version will be the version number of the wxWidgets you compiled).
+
+9. Click **Configure** again to apply the changes.
+
+10. You should find you now have two red lines. Click in the **Value** box for the **wxWidgets_wxrc_EXECUTABLE** option. Click the **...** and navigate to the wxWidgets directory and go into the build-release directory. Navigate to **utils** then **wxrc** and select **wxrc**.
+
+11. Click **Configure** again to apply the changes.
+
+12. Now you should find you have no red lines in the main window. Click **Generate** to create the Xcode project.
+
+#### Xcode
