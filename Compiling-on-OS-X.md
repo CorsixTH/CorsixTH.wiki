@@ -65,21 +65,19 @@ Create a new directory for the build and change to it:
 
 Now let's configure the wxWidgets code using the command below:
 
-     ../configure --disable-shared --with-macosx-version-min=10.7 --enable-unicode --with-opengl --with-libjpeg=builtin --with-libpng=builtin --with-libtiff=builtin --with-zlib=builtin --with-expat=builtin
+     ../configure --disable-shared --with-macosx-version-min=10.7 --enable-unicode --prefix="$(pwd)/build-install" --with-opengl --with-libjpeg=builtin --with-libpng=builtin --with-libtiff=builtin --with-zlib=builtin --with-expat=builtin
 
 Once this has completed, we're ready to compile using:
 
     make
 
-That's it for now, we'll be using the files in the build-release directory later in the build process.
-
-Extra Step:
-
-If you want to install wxWidgets system wide, you can execute:
+Now we're going to 'install' wxWidgets to a directory named build-install in the current build-release directory. To do this use the command: 
 
     make install
 
-However, this is not recommended for most cases and we will assume that you haven't done this for the rest of this guide.
+Don't worry, this won't install wxWidgets system wide. If you want to install wxWidgets system wise you need to remove the --prefix flag from the configure command. However, this is not recommended and we will assume that you haven't done this for the rest of the guide.
+
+That's it for now, we'll be using the files in the build-install directory later in the build process.
 
 ## Compiling CorsixTH
 
