@@ -75,7 +75,7 @@ Now we're going to 'install' wxWidgets to a directory named build-install in the
 
     make install
 
-Don't worry, this won't install wxWidgets system wide. If you want to install wxWidgets system wise you need to remove the --prefix flag from the configure command. However, this is not recommended and we will assume that you haven't done this for the rest of the guide.
+Don't worry, this won't install wxWidgets system wide. If you want to install wxWidgets system wide you need to remove the --prefix flag from the configure command. However, this is not recommended and we will assume that you haven't done this for the rest of the guide.
 
 That's it for now, we'll be using the files in the build-install directory later in the build process.
 
