@@ -121,7 +121,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 
 9. Click **Configure** again to apply the changes.
 
-10. You should find you now have two red lines. Click in the **Value** box for the **wxWidgets_wxrc_EXECUTABLE** option. Click the **...** and navigate to the wxWidgets directory and go into the **build-release** directory. Navigate to **build-install** then **bin** and this time select **wxrc**.
+10. You should find you now have two red lines. Click in the **Value** box for the **wxWidgets_wxrc_EXECUTABLE** option. Click **...** and navigate to the wxWidgets directory and go into the **build-release** directory. Navigate to **build-install** then **bin** and this time select **wxrc**.
 
 11. Click **Configure** again to apply the changes.
 
