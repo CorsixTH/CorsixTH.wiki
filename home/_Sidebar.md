@@ -16,6 +16,7 @@
 **DEVELOPER TOPICS**
 - [[Setting Up Windows Dev Software]]
 - [[How to Compile]]
+- [[Eclipse Debugger Tutorial]]
 - [[Coding Conventions]]
 - [[Coordinate Systems]]
 - [[Lua and C]]
@@ -36,7 +37,6 @@
 - [[Localization]]
 - [[Lua console]]
 - [[Persistence]]
-- [[Eclipse Debugger Tutorial]]
 - [[Development Tools]]
 - [[RNC]]
 - [[Version Numbers]]
