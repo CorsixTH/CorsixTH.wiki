@@ -36,6 +36,7 @@
 - [[Localization]]
 - [[Lua console]]
 - [[Persistence]]
+- [[Eclipse Debugger Tutorial]]
 - [[Development Tools]]
 - [[RNC]]
 - [[Version Numbers]]
