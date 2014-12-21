@@ -100,7 +100,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 <br><br><br><br><br><br><br><br><br><br><br>
 1. Enter the following command to make Git ignore "CorsixTH/CorsixTH.rc":
 <br>`git update-index --assume-unchanged CorsixTH/CorsixTH.rc`
-1. Now change CorsixTH/CorsixTH.rc by deleting everything below: `#include "resource.h"`
+1. Now change CorsixTH/CorsixTH.rc by deleting everything below: <br>`#include "resource.h"`
 1. Start Visual Studio Express.
 1. Click “Open Project...”:
 <br>
