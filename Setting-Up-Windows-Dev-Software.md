@@ -94,26 +94,30 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 <a name="vse_13_compile_corsixth"></a>
 #### Compiling a CorsixTH.exe with VS Express 2013
-1. Open ".../Github/CorsixTH/CorsixTH/CorsixTH.rc" with Notepad.
-2. Delete everything under : #include "resource.h"
-3. Save this change but don't this close file.
-4. Start Visual Studio Express.
-5. Click “Open Project...”:
+1. Open a git command shell for CorsixTH:
+<br>
+<img align=left src="https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg">
+<br><br><br><br><br><br><br><br><br><br><br>
+1. Enter the following command to make Git ignore "CorsixTH/CorsixTH.rc":
+<br>`git update-index --assume-unchanged CorsixTH/CorsixTH.rc`
+1. Now change CorsixTH/CorsixTH.rc by deleting everything below: `#include "resource.h"`
+1. Start Visual Studio Express.
+1. Click “Open Project...”:
 <br>
 <img align=left src="https://www.mediafire.com/convkey/0d8a/wmgb7sdhfg6d8g36g.jpg">
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-6. In the “Open Project” file browser double click on CorsixTH.sln.
+1. In the “Open Project” file browser double click on CorsixTH.sln.
 </p> If you can't see file extensions then you can identify this file from its different Visual Studio icon or you can type its filename into the filename box and then press enter. </p>
 <br>
 <img align=left src="https://www.mediafire.com/convkey/8455/qonuh1hc1w2d5656g.jpg">
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-7. Now select the CorisxTH solution in the solution explorer and then click on “Configuration Manager” in the build menu.
+1. Now select the CorisxTH solution in the solution explorer and then click on “Configuration Manager” in the build menu.
 <br>
 <img align=left src="https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg">
 <br><br><br><br><br><br><br><br><br><br><br><br>
-8. Use the “Active debug solution” drop down box to select the “Release” option.
-9. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
-10. You must undo the changes you made in: .../Github/CorsixTH/CorsixTH/CorsixTH.rc
-11. Find the files shown below in your Libraries folder and then copy them into the Release folder:
+1. Use the “Active debug solution” drop down box to select the “Release” option.
+1. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
+1. You must undo the changes you made in: .../Github/CorsixTH/CorsixTH/CorsixTH.rc
+1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
 <img align=left src="https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg">
 <br><br><br><br><br>
