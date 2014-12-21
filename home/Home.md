@@ -4,7 +4,7 @@
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
 
 **[[Getting Started]]**
-**[[Setting Up Windows Dev Software]]**
+**[Setting Up Windows Dev Software](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Windows-Dev-Software)**
 **[[How To compile]]**  
 **[[Game Guide]]**  
 **[[Frequently Asked Questions]]**  
