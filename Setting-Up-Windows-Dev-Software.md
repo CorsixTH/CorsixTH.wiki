@@ -117,7 +117,6 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 <br><br><br><br><br><br><br><br><br><br><br><br>
 1. Use the “Active debug solution” drop down box to select the “Release” option.
 1. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
-1. You must undo the changes you made in: .../Github/CorsixTH/CorsixTH/CorsixTH.rc
 1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
 <img align=left src="https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg">
 <br><br><br><br><br>
