@@ -1,13 +1,18 @@
 <a name="contents"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
-2. [Set Up Github Client](#setup_windows_github_client)
-3. [Setting up VS Express 2013 to compile CorsixTH:](#vse_13_compile_setup)
+1. [Set Up Github Client](#setup_windows_github_client)
+1. [Setting up VS Express 2013 to compile CorsixTH:](#vse_13_compile_setup)
  1. [Install Compile Software](#install_compile_sw)
- 2. [Download Library Files](#download_library_files)
- 3. [Configuring CMake](#vse_13_configure_cmake)
- 4. [Compiling](#vse_13_compile_corsixth)
-4. Setting up Eclipse (Will be added)
+ 1. [Download Library Files](#download_library_files)
+ 1. [Configuring CMake](#vse_13_configure_cmake)
+ 1. [Compiling](#vse_13_compile_corsixth)
+1. [Setting up Eclipse](#setting_up_eclipse)
+ 1. [Download The Eclipse CorsixTH Project](#setting_up_eclipse:download_project)
+ 1. [Install Eclipse](#setting_up_eclipse:install_eclipse)
+ 1. [Import The Eclipse CorsixTH Project](#"setting_up_eclipse:install_eclipse")
+ 1. [Install Perspectives](#setting_up_eclipse:install_perspectives)
+ 1. Setting Up Eclipse's Lua Debugger (WIP)
 
 ***
 <a name="fork"></a>
@@ -119,4 +124,56 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
 1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
 <img align=left src="https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg">
-<br><br><br><br><br>
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+<a name="setting_up_eclipse"></a>
+###Setting up Eclipse
+<a name="setting_up_eclipse:download_project"></a>
+####Download The Eclipse CorsixTH Project
+**This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**<br>
+1. Open a Git command shell for your local repository:<br>![screenshot](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)<br>
+1. Your active branch will be named in square brackets: if its not the master branch then make this your active branch with the command: `git checkout master`
+1. Download the Eclipse folder: <br>`git pull https://github.com/J-Shep/CorsixTH issue_342`
+
+<a name="setting_up_eclipse:install_eclipse"></a>
+####Install Eclipse
+1. Eclipse is a Java program so to run it you will need to install the Java Runtime Environment: [JRE Download page](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html)
+1. To install Eclipse you simply have to download it and then extract its directory: ["Eclipse IDE for Java Developers"](it to be located: https://eclipse.org/)
+1. Start Eclipse and choose where your default workspace directory will be.
+1. When Eclipse has loaded you will be presented with a welcoming message in a text editor view tab, close this.
+
+<a name="setting_up_eclipse:install_eclipse"></a>
+####Import The Eclipse CorsixTH Project
+1. Right click in the "Project Explorer" view and then click import:<br>
+![screenshot](https://www.mediafire.com/convkey/71b5/7reatobobazs3u26g.jpg)
+1. Now expand the "general" category, then select "existing projects into workspace" and then click next.
+1. Tell Eclipse where the root directory is for the CorsixTH project: <br>.../Github/CorsixTH/Eclipse/Luna/CorsixTH
+1. Finally click finish.
+
+<a name="setting_up_eclipse:install_perspectives"></a>
+####Install Perspectives
+<a name="setting_up_eclipse:install_perspectives:lua"></a>
+#####The Lua Perspective
+1. Open the help menu and then click on: "Install New Software"
+1. Now copy (CTRL + C) and paste (CTRL + V) the path below into the "Work With:" text box, then press return:
+<br> http://download.eclipse.org/koneki/releases/stable
+1. When its listed expand "Lua Development Tools - Koneki".
+1. Tick "Lua Development Tools"
+1. Finally click next and then install this perspective.
+1. Don't restart Eclipse yet.
+
+<a name="setting_up_eclipse:install_perspectives:source"></a>
+#####The Source Code Perspective
+1. Open the "Install New Software" Window again.
+1. Now copy (CTRL + C) and paste (CTRL + V) the path below into the "Work With:" text box, then press return:
+<br> http://download.eclipse.org/releases/luna
+1. Expand "Programming Languages" and then tick: "C/C++ Development Tools"
+1. Finally click next and then install this perspective.
+
+<a name="setting_up_eclipse:install_perspectives:open"></a>
+#####Open These Perspectives
+1. Now restart Eclipse.
+1. Click on the "Open Perspective" button and then open the Lua perspective:
+![screenshot](https://www.mediafire.com/convkey/d344/r33lp8o1i2m8tw26g.jpg)
+1. Now open the "C/C++" perspective.
+
