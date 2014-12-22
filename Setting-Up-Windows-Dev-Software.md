@@ -14,8 +14,7 @@
 ### Fork The CorsixTH Repository
 To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):
 <br>
-<img align=left src="https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg">
-<br><br><br><br><br><br>
+![fork button screenshot](https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg)
 <p> Why “fork”? because a forked repository will be related to:</p>
 1. The repository it originated from.
 2. Its internet repository for your Github account.
@@ -27,12 +26,10 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 2. Install it on the desktop it will be used on and then login to it when it starts.
 3. When you've completed the startup setup steps click on the + button in this program's window and then click clone:
 <br>
-<img align=left src="https://www.mediafire.com/convkey/ac0b/0tzxpa0mxo2aglw6g.jpg">
-<br><br><br><br><br><br><br><br><br>
+![clone + button](https://www.mediafire.com/convkey/ac0b/0tzxpa0mxo2aglw6g.jpg)
 4. Finally use the displayed prompt's list of your forks to select your CosixTH fork and then click on the clone button to create a repository for it on your computer by cloning your fork's internet repository.
 <br>
-<img align=left src="https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg">
-<br><br><br><br><br><br><br><br><br><b><br><br><br><br><br>
+![clone button](https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg)
 
 <a name="vse_13_compile_setup"></a>
 ### Setting up VS Express 2013 to compile CorsixTH
@@ -52,8 +49,7 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 4. Extract the zips from step 1 and 2 into your Libraries folder.
 5. Now delete these zips.
 <br>
-<img align=left src="https://www.mediafire.com/convkey/2345/z54l91z5u9xu9un6g.jpg">
-<br><br><br><br><br>
+![Extracted library folders](https://www.mediafire.com/convkey/2345/z54l91z5u9xu9un6g.jpg)
 
 <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
@@ -96,27 +92,22 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 #### Compiling a CorsixTH.exe with VS Express 2013
 1. Open a git command shell for CorsixTH:
 <br>
-<img align=left src="https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg">
-<br><br><br><br><br><br><br><br><br><br><br>
+![Opening git command shell](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)
 1. Enter the following command to make Git ignore "CorsixTH/CorsixTH.rc":
 <br>`git update-index --assume-unchanged CorsixTH/CorsixTH.rc`
 1. Now change CorsixTH/CorsixTH.rc by deleting everything below: <br>`#include "resource.h"`
 1. Start Visual Studio Express.
 1. Click “Open Project...”:
 <br>
-<img align=left src="https://www.mediafire.com/convkey/0d8a/wmgb7sdhfg6d8g36g.jpg">
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![Open Project](https://www.mediafire.com/convkey/0d8a/wmgb7sdhfg6d8g36g.jpg)
 1. In the “Open Project” file browser double click on CorsixTH.sln.
 </p> If you can't see file extensions then you can identify this file from its different Visual Studio icon or you can type its filename into the filename box and then press enter. </p>
 <br>
-<img align=left src="https://www.mediafire.com/convkey/8455/qonuh1hc1w2d5656g.jpg">
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![CorsixTH.sln](https://www.mediafire.com/convkey/8455/qonuh1hc1w2d5656g.jpg)
 1. Now select the CorisxTH solution in the solution explorer and then click on “Configuration Manager” in the build menu.
 <br>
-<img align=left src="https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg">
-<br><br><br><br><br><br><br><br><br><br><br><br>
+!["Configuration Manager"](https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg)
 1. Use the “Active debug solution” drop down box to select the “Release” option.
 1. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
 1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
-<img align=left src="https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg">
-<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+![Files to copy into Release folder](https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg)
