@@ -7,7 +7,7 @@
  1. [Download Library Files](#download_library_files)
  1. [Configuring CMake](#vse_13_configure_cmake)
  1. [Compiling](#vse_13_compile_corsixth)
-1. [Setting up Eclipse](#setting_up_eclipse)
+1. [Setting up Eclipse (WIP Tutorial)](#setting_up_eclipse)
  1. [Download The Eclipse CorsixTH Project](#setting_up_eclipse:download_project)
  1. [Install Eclipse](#setting_up_eclipse:install_eclipse)
  1. [Import The Eclipse CorsixTH Project](#"setting_up_eclipse:install_eclipse")
