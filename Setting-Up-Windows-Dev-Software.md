@@ -8,7 +8,7 @@
  1. [Configuring CMake](#vse_13_configure_cmake)
  1. [Compiling](#vse_13_compile_corsixth)
 1. [Setting up Eclipse (WIP)](#setting_up_eclipse)
- 1. [Make Git Ignore The Eclipse CorsixTH Project](#setting_up_eclipse-ignore)
+ 1. [Make Git Ignore The Eclipse CorsixTH Project](#setting_up_eclipse-setup_ignore)
  1. [Download The Eclipse CorsixTH Project](#setting_up_eclipse-download_project)
  1. Install Eclipse
  1. Import The Eclipse CorsixTH Project
