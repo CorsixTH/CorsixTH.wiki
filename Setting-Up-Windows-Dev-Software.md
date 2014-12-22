@@ -13,7 +13,7 @@
  1. [Install Eclipse](#setting_up_eclipse-install_eclipse)
  1. [Import The Eclipse CorsixTH Project](#setting_up_eclipse-import_project)
  1. [Install Perspectives](#setting_up_eclipse-install_perspectives)
- 1. Setting Up Eclipse's Lua Debugger
+ 1. Setup Eclipse's Lua Debugger
 
 ***
 <a name="fork"></a>
