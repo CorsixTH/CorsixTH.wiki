@@ -8,6 +8,7 @@
  1. [Configuring CMake](#vse_13_configure_cmake)
  1. [Compiling](#vse_13_compile_corsixth)
 1. [Setting up Eclipse (WIP)](#setting_up_eclipse)
+ 1. [Make Git Ignore The Eclipse CorsixTH Project](#setting_up_eclipse-setup_ignore)
  1. [Download The Eclipse CorsixTH Project](#setting_up_eclipse-download_project)
  1. [Install Eclipse](#setting_up_eclipse-install_eclipse)
  1. [Import The Eclipse CorsixTH Project](#setting_up_eclipse-import_project)
@@ -128,6 +129,12 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 <a name="setting_up_eclipse"></a>
 ###Setting up Eclipse
+<a name="setting_up_eclipse-setup_ignore"></a>
+####Make Git Ignore The Eclipse CorsixTH Project
+1. Edit the following text file (.git is a hidden folder):
+<br>`.../Github/CorsixTH/.git/info/exclude`
+2. Add this to a new line: Eclipse
+
 <a name="setting_up_eclipse-download_project"></a>
 ####Download The Eclipse CorsixTH Project
 **This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**
