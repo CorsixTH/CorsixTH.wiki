@@ -131,6 +131,8 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 ###Setting up Eclipse
 <a name="setting_up_eclipse-setup_ignore"></a>
 ####Make Git Ignore The Eclipse CorsixTH Project
+**This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**
+
 1. Edit the following text file (.git is a hidden folder):
 <br>`.../Github/CorsixTH/.git/info/exclude`
 2. Add this to a new line: Eclipse
