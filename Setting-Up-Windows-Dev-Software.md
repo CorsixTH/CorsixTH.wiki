@@ -142,7 +142,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Eclipse is a Java program so to run it you will need to install the Java Runtime Environment: [JRE Download page](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html)
 1. To install Eclipse you simply have to download it and then extract its directory: ["Eclipse IDE for Java Developers"](it to be located: https://eclipse.org/)
 1. Start Eclipse and choose where your default workspace directory will be.
-1. When Eclipse has loaded you will be presented with a welcoming message in a text editor view tab, close this.
+1. When Eclipse has loaded you will be presented with a welcome message in a text editor view tab, close this.
 
 <a name="setting_up_eclipse-import_project"></a>
 ####Import The Eclipse CorsixTH Project
