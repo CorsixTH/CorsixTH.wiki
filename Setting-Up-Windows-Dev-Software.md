@@ -132,7 +132,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 ####Download The Eclipse CorsixTH Project
 **This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**<br>
 1. Open a Git command shell for your local repository:
-<br>![screenshot](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)
+<br>![screenshot](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)<br>
 1. Your active branch will be named in square brackets: if its not the master branch then make this your active branch with the command: git checkout master
 1. Download the Eclipse folder: git pull https://github.com/J-Shep/CorsixTH issue_342
 
