@@ -7,13 +7,7 @@
  1. [Download Library Files](#download_library_files)
  1. [Configuring CMake](#vse_13_configure_cmake)
  1. [Compiling](#vse_13_compile_corsixth)
-1. [Setting up Eclipse (WIP)](#setting_up_eclipse)
- 1. [Make Git Ignore The Eclipse CorsixTH Project](#setting_up_eclipse-setup_ignore)
- 1. [Download The Eclipse CorsixTH Project](#setting_up_eclipse-download_project)
- 1. Install Eclipse
- 1. Import The Eclipse CorsixTH Project
- 1. Install Perspectives
- 1. Setup Eclipse's Lua Debugger
+1. Setting up Eclipse (WIP)
 
 ***
 <a name="fork"></a>
@@ -126,22 +120,3 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
 <img align=left src="https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg">
 <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-
-<a name="setting_up_eclipse"></a>
-###Setting up Eclipse
-<a name="setting_up_eclipse-setup_ignore"></a>
-####Make Git Ignore The Eclipse CorsixTH Project
-**This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**
-
-1. Edit the following text file (.git is a hidden folder):
-<br>`.../Github/CorsixTH/.git/info/exclude`
-2. Add this to a new line: Eclipse
-
-<a name="setting_up_eclipse-download_project"></a>
-####Download The Eclipse CorsixTH Project
-**This setup section's steps won't be required after the Eclipse directory has been added to the trunk.**
-
-1. Open a Git command shell for your local repository:
-<br>![screenshot](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)<br>
-1. Your active branch will be named in square brackets if its not the master branch then make this your active branch with the command: `git checkout master`
-1. Download the Eclipse folder: `git pull https://github.com/J-Shep/CorsixTH issue_342`
