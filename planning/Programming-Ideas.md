@@ -9,7 +9,7 @@ If you want to ask for more information of what is required, you can do this at 
 
 ### Bug Fixes
 
-See the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?page=1&state=open) and also [old issue tracker](http://code.google.com/p/corsix-th/issues/list).
+See the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?page=1&state=open).
 
 Estimated Difficulty: 1/5 to 5/5, depending on bug.
 
