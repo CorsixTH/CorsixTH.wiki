@@ -74,7 +74,7 @@ The second is where we provide you a little assistance. Providing the text in a 
 
 ### Finding Translatable Strings
 
-To see what strings can be translated, consult the existing language files [http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Lua/languages/](http://forums.corsixth.com/index.php/topic,5288.0.html])) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
+To see what strings can be translated, consult the existing language files [https://github.com/CorsixTH/CorsixTH/tree/master/CorsixTH/Lua/languages](http://forums.corsixth.com/index.php/topic,5288.0.html])) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
 This should create several text files in the directory your config file and your savegames are also located in.
   - debug-strings-orig.txt: Contains strings of the legacy system
   - debug-strings-new-lines.txt: Contains strings of the new string system line-by-line
