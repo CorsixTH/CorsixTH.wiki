@@ -17,7 +17,7 @@ If you have not played in a while or never played this game before, then you may
 
 ###Opening screen
 
-![opening screen menu](https://f.cloud.github.com/assets/4965487/2129820/d111d6fc-928b-11e3-90ef-7e70e62d8081.png)
+![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/5582590/ded9ed84-9063-11e4-879f-0157e2184c3a.png)
 
 We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
 
@@ -35,15 +35,17 @@ Then we have the Tutorial button, this is off by default and once turned on you 
 
 There are three difficulty settings with the campaign, easy, medium and hard.  The campaign are the twelve original levels from Theme Hospital.
 
-######Custom Game
+######Single Scenario
 
 ![custom game](https://f.cloud.github.com/assets/4965487/2129824/dd98cb4c-928b-11e3-84c0-a63112cdc52f.png)
 
-The next button on that first menu is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, at the moment these are single levels, but in the future we hope to add some campaigns of our own.
+The next button on that first menu "Scenario" is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, at the moment these are single levels, but in the future we hope to add some campaigns of our own.
 
 ![freebuild mode](https://f.cloud.github.com/assets/4965487/2129827/dfff057c-928b-11e3-82a1-42d31bdfdefd.png)
 
 On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lose.  This is nice if you want to practice your building skills or test out your own map creations.
+
+Under this is "Continue Game", pressing this will load the last game that was played.
 
 Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
