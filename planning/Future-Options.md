@@ -164,7 +164,7 @@ To have a menu similar to the one for Calls that lists all the machines you have
 
 #### Multiple Timers
 
-To provide support for scenarios with more than one timer i.e. emergencies at the same time as an epidemic see issue #590 
+To provide support for scenarios with more than one timer i.e. emergencies at the same time as an epidemic see [issue #590](https://github.com/CorsixTH/CorsixTH/issues/590#issuecomment-68455266)
 
 #### Miscellaneous
 
