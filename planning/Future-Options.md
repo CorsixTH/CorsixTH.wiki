@@ -162,6 +162,10 @@ As part of the same suggestion there is the idea of a thank you page or list of 
 
 To have a menu similar to the one for Calls that lists all the machines you have along with their current strength/uses that shows the weakest ones at the top.  It could also perhaps highlight those that are close to being destroyed. Clicking on the button could take you to the machine location and also call for repair at the same time. see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
 
+#### Multiple Timers
+
+To provide support for scenarios with more than one timer i.e. emergencies at the same time as an epidemic see issue #590 
+
 #### Miscellaneous
 
 The ability to bribe the local authority or a charity for a reputation boost.  There should of course be a chance that you can get caught out (bad headlines in the paper) and then a reputation loss. see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
