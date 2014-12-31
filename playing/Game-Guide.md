@@ -1100,7 +1100,7 @@ Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Gam
 
 ![s49](https://f.cloud.github.com/assets/4965487/2141708/4e45c842-935c-11e3-98b4-e8be490bb851.png)
 
-**VIP** When this icon appears, it means a VIP wants to pay your Hospital a visit. You can either grant his desire or make excuses. VIPs are actually quite important to your Hospital. If they like it, you receive a cash bonus and a reputation boost. If they don’t, your reputation can take a sudden turn for the worse. Refusing visits is an easy dodge-but do it too often and the VIP will make a surprise visit anyway. (not implemented surprise visits)
+**VIP** When this icon appears, it means a VIP wants to pay your Hospital a visit. You can either grant his desire or make excuses. VIPs are actually quite important to your Hospital. If they like it, you receive a cash bonus and a reputation boost. If they don’t, your reputation can take a sudden turn for the worse. Refusing visits is an easy dodge-but do it too often and the VIP will make a surprise visit anyway.
 
  ![s55](https://f.cloud.github.com/assets/4965487/2141706/4e3bf60a-935c-11e3-8e20-c4437bccc093.png)
 
