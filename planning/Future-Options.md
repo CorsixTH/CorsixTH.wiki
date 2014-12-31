@@ -110,12 +110,6 @@ To have an option to start a new campaign or resume existing campaign and then b
 
 To be able to filter on the speicalisms of your doctors and see how many doctors you have for each of the specialisations, see [issue 1418](http://code.google.com/p/corsix-th/issues/detail?id=1418) and [issue 1633](http://code.google.com/p/corsix-th/issues/detail?id=1633).
 
-#### CorsixTH (auto) updater
-
-An updater which checks automaticly by startup of CorsixTH if there's a new version available. It could also show a changelog and some news about CorsixTH. See [issue 1419](http://code.google.com/p/corsix-th/issues/detail?id=1419) for more information about this idea.
-
-There's a (experimental) patch available to add an automatic updater at [issue 1547](http://code.google.com/p/corsix-th/issues/detail?id=1547).
-
 #### Aspect ratio/Multi-Display Support
 
 For the game to allow none standard resolutions and preserve the aspect ratio if the player opts to split the display over more than one monitor - see [issue 681](http://code.google.com/p/corsix-th/issues/detail?id=681) for more details  To be able to play on a second/additional monitor - see [issue 684](http://code.google.com/p/corsix-th/issues/detail?id=684), see [issue 1488](http://code.google.com/p/corsix-th/issues/detail?id=1488), see [issue 1069](http://code.google.com/p/corsix-th/issues/detail?id=1069)
