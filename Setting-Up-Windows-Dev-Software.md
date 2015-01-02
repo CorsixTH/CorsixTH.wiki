@@ -45,9 +45,11 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 #### Download required library files
 1. Download the development libraries for SDL: [SDL-devel-1.2.15-VC](https://www.libsdl.org/download-1.2.php)(or newer)
 2. Download: [SDL_mixer-devel-1.2.12-VC](http://www.libsdl.org/projects/SDL_mixer/release-1.2.html)(or newer)
-3. Create a “Libraries” folder in your Github folder.
-4. Extract the zips from step 1 and 2 into your Libraries folder.
-5. Now delete these zips.
+3. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
+4. Download the Lua 5.1 development libraries: [lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
+4. Create a “Libraries” folder in your Github folder.
+5. Extract the zips from step 1,2,3 and 4 into your Libraries folder.
+6. Now delete those zips.
 <br>
 ![Extracted library folders](https://www.mediafire.com/convkey/2345/z54l91z5u9xu9un6g.jpg)
 
@@ -60,6 +62,8 @@ _Copy = CTRL+C , Paste = CTRL+V_
 3) C:/Users/[user]/Documents/Github/Libraries/SDL-devel-1.2.15-VC/SDL-1.2.15/lib/x86/SDL.lib
 4) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-devel-1.2.12-VC/SDL_mixer-1.2.12/include
 5) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-devel-1.2.12-VC/SDL_mixer-1.2.12/lib/x86/SDL_mixer.lib
+6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/include
+7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/lua5.1.lib
 ```
 To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
@@ -84,8 +88,11 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 12. Copy & paste these paths:
  * SDL_MIXER_INCLUDE_DIR = Path 4
  * SDL_MIXER_LIBRARY = Path 5
-13. Then click configure again: the configuring process should succeed now.
-14. Finally click “Generate” and then close CMake.
+13. Copy & paste these paths:
+ * LUA_INCLUDE_DIR = Path 6
+ * LUA_LIBRARY = Path 7
+14. Then click configure again: the configuring process should succeed now.
+15. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
 <a name="vse_13_compile_corsixth"></a>
