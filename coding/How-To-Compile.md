@@ -59,7 +59,18 @@ The following commands may be suitable for installing the prerequisites; consult
 
     sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl1.2-dev libsdl-mixer1.2-dev timidity libfreetype6-dev libluajit-5.1-dev
 
-If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg).
+If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
+
+    sudo add-apt-repository ppa:jon-severinsson/ffmpeg
+    sudo apt-get update
+    sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
+
+cmake .
+cd CorsixTH
+make
+
+# Try to fix bug in luasocket 3.0-rc1
+sudo sed -i 's/ PROXY/ _M.PROXY/g' /usr/share/lua/5.1/socket/http.lua
 
 **For Arch Linux:**
 
