@@ -63,7 +63,7 @@ If you would like in game movies you should also get ffmpeg from [Jon Severinsso
 
     sudo add-apt-repository ppa:jon-severinsson/ffmpeg
     sudo apt-get update
-    sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
+    sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample-dev libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
 
 **For Arch Linux:**
 
