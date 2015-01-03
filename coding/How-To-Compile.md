@@ -65,13 +65,6 @@ If you would like in game movies you should also get ffmpeg from [Jon Severinsso
     sudo apt-get update
     sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
 
-cmake .
-cd CorsixTH
-make
-
-# Try to fix bug in luasocket 3.0-rc1
-sudo sed -i 's/ PROXY/ _M.PROXY/g' /usr/share/lua/5.1/socket/http.lua
-
 **For Arch Linux:**
 
     sudo pacman -Sy base-devel cmake lua51 sdl sdl_mixer timidity++ ffmpeg
