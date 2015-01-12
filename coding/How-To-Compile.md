@@ -1,3 +1,5 @@
+_Note: This page outlines how to compile the very latest version of CorsixTH._
+
 #### Prerequisite Applications
 
 In order to compile CorsixTH, the following applications need to be installed:
@@ -14,13 +16,11 @@ Before compiling, the following development libraries need to be installed:
 
 Library | Minimum Version | Windows | Linux / OSX |Notes
 --------|-----------------|---------|-------------|------
- [SDL](http://www.libsdl.org/index.php) | 1.2 | Required | Required | Required even when using DirectX9 or OpenGL for rendering.
+ [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | 
  [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 1.2 | Optional | Optional | If not present, then there will be no audio. ||
- [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Furthermore, MapEdit requires version 2.9.2 or later.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | If not present, then there will be no audio. ||
+ [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Note that MapEdit cannot be compiled using SDL2 at the moment.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
-Windows Platform SDK | Any | Optional | Not required | Microsoft compilers come with the platform SDK already included. Required for DirectX9 renderer.
- [DirectX SDK](http://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=6812) | August 2004 (DX9) | Optional | Not required | SDL can be used as the rendering engine, even on Windows, making DirectX9 optional.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
 [msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio.
 [FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
@@ -57,7 +57,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl1.2-dev libsdl-mixer1.2-dev timidity libfreetype6-dev libluajit-5.1-dev
+    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev libluajit-5.1-dev
 
 If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
 
@@ -106,11 +106,10 @@ In order to continue, CMake needs to be told where certain libraries are:
 - `SDLMIXER_INCLUDE_DIR` - If you have the SDL_Mixer library, browse to the top-level SDL_Mixer directory.
 - `SDLMIXER_LIBRARY` - If you have the SDL_Mixer library, browse to the `SDL_Mixer.lib` file created by compiling SDL_Mixer.
 - `SDL_INCLUDE_DIR` - Browse to the `include` directory of the SDL source code.
-- `SDL_LIBRARY_TEMP` / `SDL_LIBRARY` - Browse to the `SDL.lib` file created by compiling SDL.
+- `SDL_LIBRARY_TEMP` / `SDL_LIBRARY` - Browse to the `SDL2.lib` file created by compiling SDL.
 - `WITH_AUDIO` - If you do not have the SDL_Mixer library, then untick this box.
-- `WITH_DIRECTX` - If you have the DirectX SDK, then tick this box and untick `WITH_SDL`.
 
-Note that if the Lua settings do not appear, but you want to set them regardless, then changing the CMake dropdown from *Simple View* to *Grouped View* should reveal them. This will also make the SDL_Mixer settings appear again when they dissapear.
+Note that if the Lua settings do not appear, but you want to set them regardless, then changing the CMake dropdown from *Simple View* to *Grouped View* should reveal them. This will also make the SDL_Mixer settings appear again when they disappear.
 
 Pressing *Configure* again should cause most of the red lines to become white, and the `SDL_LIBRARY_TEMP` line to become `SDL_LIBRARY`. Pressing *Configure* a second time should cause all lines to become white, and the *Generate* button to become enabled. Hence press the *Generate* button. If all went well, CMake should now be looking something similar to the following:
 
