@@ -43,8 +43,8 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 
 <a name="download_library_files"></a>
 #### Download required library files
-1. Download the development libraries for SDL: [SDL-devel-1.2.15-VC](https://www.libsdl.org/download-1.2.php)(or newer)
-2. Download: [SDL_mixer-devel-1.2.12-VC](http://www.libsdl.org/projects/SDL_mixer/release-1.2.html)(or newer)
+1. Download the development libraries for SDL: [SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
+2. Download: [ SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
 3. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
 4. Download the Lua 5.1 development libraries: [lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
 4. Create a “Libraries” folder in your Github folder.
@@ -58,10 +58,10 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 _Copy = CTRL+C , Paste = CTRL+V_
 ```
 1) C:/Users/[user]/Documents/Github/CorsixTH
-2) C:/Users/[user]/Documents/Github/Libraries/SDL-devel-1.2.15-VC/SDL-1.2.15/include
-3) C:/Users/[user]/Documents/Github/Libraries/SDL-devel-1.2.15-VC/SDL-1.2.15/lib/x86/SDL.lib
-4) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-devel-1.2.12-VC/SDL_mixer-1.2.12/include
-5) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-devel-1.2.12-VC/SDL_mixer-1.2.12/lib/x86/SDL_mixer.lib
+2) C:/Users/[user]/Documents/Github/Libraries/SDL2-devel-2.0.3-VC/SDL-2.0.3/include
+3) C:/Users/[user]/Documents/Github/Libraries/SDL-devel-2.0.3-VC/SDL-2.0.3/lib/x86/SDL.lib
+4) C:/Users/[user]/Documents/Github/Libraries/ SDL2_mixer-devel-2.0.0-VC/SDL_mixer-2.0.0/include
+5) C:/Users/[user]/Documents/Github/Libraries/ SDL2_mixer-devel-2.0.0-VC/SDL_mixer-2.0.0/lib/x86/SDL_mixer.lib
 6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/include
 7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/lua5.1.lib
 ```
