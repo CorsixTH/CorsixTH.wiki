@@ -68,31 +68,32 @@ _Copy = CTRL+C , Paste = CTRL+V_
 To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 1. Select the paths above then copy & paste them into Notepad.
-2. Replace the instances of [user] using the “Replace” tool (CTRL+H).
-3. Make sure the paths to your "Libraries" folder are correct.
-4. Start CMake.
-5. Copy and paste path 1 for:
+1. Replace the instances of [user] using the “Replace” tool (CTRL+H).
+1. Make sure the paths to your "Libraries" folder are correct.
+1. Start CMake.
+1. Copy and paste path 1 for:
  * “Where is the source code”
  * "Where to build the binaries"
-6. Click on the configure button.
-7. “Specifying the generator for this project” = “Visual Studio 12 2013”
-8. When you've clicked finish there will be an Error message, click OK.
-9. Copy & paste these paths:
+1. For "Where to build the binaries" append `\build` to the path.
+1. Click on the configure button.
+1. “Specifying the generator for this project” = “Visual Studio 12 2013”
+1. When you've clicked finish there will be an Error message, click OK.
+1. Copy & paste these paths:
  * SDL_INCLUDE_ DIR = Path 2
  * SDL_LIBRARY_TEMP = Path 3
-10. Disable: 
+1. Disable: 
  * WITH_LUAJIT
  * WITH_MOVIES
  * WITH_FREETYPE_2 (If you don't need it).
-11. Now click configure again.
-12. Copy & paste these paths:
+1. Now click configure again.
+1. Copy & paste these paths:
  * SDL_MIXER_INCLUDE_DIR = Path 4
  * SDL_MIXER_LIBRARY = Path 5
-13. Copy & paste these paths:
+1. Copy & paste these paths:
  * LUA_INCLUDE_DIR = Path 6
  * LUA_LIBRARY = Path 7
-14. Then click configure again: the configuring process should succeed now.
-15. Finally click “Generate” and then close CMake.
+1. Then click configure again: the configuring process should succeed now.
+1. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
 <a name="vse_13_compile_corsixth"></a>
@@ -100,10 +101,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Open a git command shell for CorsixTH:
 <br>
 ![Opening git command shell](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)
-1. Enter the following command to make Git ignore "CorsixTH/CorsixTH.rc":
-<br>`git update-index --assume-unchanged CorsixTH/CorsixTH.rc`
-1. Now change CorsixTH/CorsixTH.rc by deleting everything below: <br>`#include "resource.h"`
-1. Start Visual Studio Express.
+1. Start Visual Studio 2013 Community Edition.
 1. Click “Open Project...”:
 <br>
 ![Open Project](https://www.mediafire.com/convkey/0d8a/wmgb7sdhfg6d8g36g.jpg)
