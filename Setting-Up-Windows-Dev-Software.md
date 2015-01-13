@@ -2,7 +2,7 @@
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
 1. [Set Up Github Client](#setup_windows_github_client)
-1. [Setting up VS Express 2013 to compile CorsixTH:](#vse_13_compile_setup)
+1. [Setting up VS 2013 Community Edition to compile CorsixTH:](#vse_13_compile_setup)
  1. [Install Compile Software](#install_compile_sw)
  1. [Download Library Files](#download_library_files)
  1. [Configuring CMake](#vse_13_configure_cmake)
@@ -32,11 +32,11 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 ![clone button](https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg)
 
 <a name="vse_13_compile_setup"></a>
-### Setting up VS Express 2013 to compile CorsixTH
-**NOTE: Visual Studio Express 2013 only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems. Also the Express versions don't support compiling 64 bit executables.**
+### Setting up VS 2013 Community Edition to compile CorsixTH
+**NOTE: Visual Studio 2013 Community Edition only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems.**
 <br>More instructions about compiling CorsixTH, including Linux instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).
 #### Download and install required software <a name="install_compile_sw"></a>
-1. Download and install [Visual Studio Express 2013](http://www.visualstudio.com/downloads/download-visual-studio-vs#d-express-windows-desktop).
+1. Download and install [Visual Studio 2013 Community Edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
 3. Download and use the ["Lua For Windows" installer](https://code.google.com/p/luaforwindows/downloads/list).
 4. If you will require font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
@@ -96,7 +96,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
 <a name="vse_13_compile_corsixth"></a>
-#### Compiling a CorsixTH.exe with VS Express 2013
+#### Compiling a CorsixTH.exe with VS 2013 Community Edition
 1. Open a git command shell for CorsixTH:
 <br>
 ![Opening git command shell](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)
