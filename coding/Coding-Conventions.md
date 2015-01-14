@@ -9,6 +9,7 @@ Where it makes sense, lines should be broken to avoid having more than 80 charac
 #### License (C/C++)
 
 Each source file must be MIT licensed, and should have a header along the lines of:
+
     /*
     Copyright (c) <year> <forename> "<nickname>" <surname>
     
