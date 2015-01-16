@@ -94,21 +94,16 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 <a name="vse_13_compile_corsixth"></a>
 #### Compiling a CorsixTH.exe with VS 2013 Community Edition
-1. Open a git command shell for CorsixTH:
-<br>
-![Opening git command shell](https://www.mediafire.com/convkey/c107/g1ov5dqh2gcc52p6g.jpg)
 1. Start Visual Studio 2013 Community Edition.
 1. Click “Open Project...”:
 <br>
 ![Open Project](https://www.mediafire.com/convkey/0d8a/wmgb7sdhfg6d8g36g.jpg)
-1. In the “Open Project” file browser double click on CorsixTH.sln.
-</p> If you can't see file extensions then you can identify this file from its different Visual Studio icon or you can type its filename into the filename box and then press enter. </p>
-<br>
-![CorsixTH.sln](https://www.mediafire.com/convkey/8455/qonuh1hc1w2d5656g.jpg)
+1. In the “Open Project” file browser double click on: .../Github/CorsixTH/build/CorsixTH/CorsixTH.sln
 1. Now select the CorisxTH solution in the solution explorer and then click on “Configuration Manager” in the build menu.
 <br>
 !["Configuration Manager"](https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg)
-1. Use the “Active debug solution” drop down box to select the “Release” option.
-1. Compile a CorsixTH executable by clicking on the “Build Solution” option shown above or by pressing F7.
-1. Find the files shown below in your Libraries folder and then copy them into the Release folder:
-![Files to copy into Release folder](https://www.mediafire.com/convkey/e7da/wibag16a4l24gd06g.jpg)
+1. Use the “Active solution configuration” drop down box to select the “Release” option.
+1. Compile a CorsixTH executable by clicking on the “Build Solution” option in the "Build" menu.
+1. Copies the following files from your libraries folder into: .../Github/CorsixTH/build/CorsixTH/Release:
+* SDL2_mixer.dll (lib/x86)
+* SDL2.dll (lib/x86)
