@@ -89,7 +89,6 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Copy & paste these paths:
  * SDL_MIXER_INCLUDE_DIR = Path 4
  * SDL_MIXER_LIBRARY = Path 5
-1. Copy & paste these paths:
  * LUA_INCLUDE_DIR = Path 6
  * LUA_LIBRARY = Path 7
 1. Then click configure again: the configuring process should succeed now.
