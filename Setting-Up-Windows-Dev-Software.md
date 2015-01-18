@@ -55,10 +55,10 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 _Copy = CTRL+C , Paste = CTRL+V_
 ```
 1) C:/Users/[user]/Documents/Github/CorsixTH
-2) C:/Users/[user]/Documents/Github/Libraries/SDL-2.0.3/include
-3) C:/Users/[user]/Documents/Github/Libraries/SDL-2.0.3/lib/x86/SDL.lib
-4) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-2.0.0/include
-5) C:/Users/[user]/Documents/Github/Libraries/SDL_mixer-2.0.0/lib/x86/SDL_mixer.lib
+2) C:/Users/[user]/Documents/Github/Libraries/SDL2-2.0.3/include
+3) C:/Users/[user]/Documents/Github/Libraries/SDL2-2.0.3/lib/x86/SDL.lib
+4) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/include
+5) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL_mixer.lib
 6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/include
 7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/lua5.1.lib
 ```
