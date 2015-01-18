@@ -48,7 +48,7 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 3. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
 4. Download the Lua 5.1 development libraries: [lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
 4. Create a “Libraries” folder in your Github folder.
-5. Extract the zips from step 1,2,3 and 4 into your Libraries folder.
+5. Extract the zips from step 1,2,3 and 4 into your Libraries folder: the top level folder created by extracting these zips should be the folder which each zip contained:
 
 <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
