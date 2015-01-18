@@ -44,6 +44,7 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 <a name="download_library_files"></a>
 #### Download required library files
 Create a “Libraries” folder in your Github folder and then extract the following libraries into it:
+
 1. Download the SDL 2 development libraries zip & extract its contained folder: [SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
 1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [ SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
 1. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
