@@ -48,7 +48,7 @@ Create a “Libraries” folder in your Github folder and then extract the follo
 1. Download the SDL 2 development libraries zip & extract its contained folder: [Download SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
 1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [Download SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
 1. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
-1. Download the Lua 5.1 development libraries zip & extract its contents into a folder called "lua-5.1.5-Win32": [Download  lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
+1. Download the Lua 5.1 development libraries zip & extract its contents into a folder called "lua-5.1.5-Win32": [Download  lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)(or newer)
 
 <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
