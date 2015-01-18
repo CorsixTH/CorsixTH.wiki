@@ -43,12 +43,11 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 
 <a name="download_library_files"></a>
 #### Download required library files
-1. Download the development libraries for SDL: [SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
-2. Download: [ SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
-3. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
-4. Download the Lua 5.1 development libraries: [lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
-4. Create a “Libraries” folder in your Github folder.
-5. Extract the zips from step 1,2,3 and 4 into your Libraries folder: the top level folder created by extracting these zips should be the folder which each zip contained:
+1. Create a “Libraries” folder in your Github folder and then extract the following libraries into it:
+1. Download the SDL 2 development libraries zip & extract its contained folder: [SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
+1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [ SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
+1. Download: [msinttypes-r26.zip](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip)(or newer)
+1. Download the Lua 5.1 development libraries zip & extract its contents into a folder called "lua-5.1.5-Win32": [lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)
 
 <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
@@ -59,8 +58,8 @@ _Copy = CTRL+C , Paste = CTRL+V_
 3) C:/Users/[user]/Documents/Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.lib
 4) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/include
 5) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.lib
-6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/include
-7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5_Win32_dll12_lib/lua5.1.lib
+6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5-Win32/include
+7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5-Win32/lua5.1.lib
 ```
 To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
