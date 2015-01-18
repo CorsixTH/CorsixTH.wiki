@@ -65,7 +65,7 @@ _Copy = CTRL+C , Paste = CTRL+V_
 ```
 To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
-1. Select the paths above then copy & paste them into Notepad, these will be referenced below as path 1, path 2 etc.
+1. Select the paths above then copy & paste them into Notepad. These paths will be referred to below as: path 1, path 2 etc.
 1. Replace the instances of [user] using the “Replace” tool (CTRL+H).
 1. Make sure the paths to your "Libraries" folder are correct.
 1. Start CMake.
