@@ -43,7 +43,7 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 
 <a name="download_library_files"></a>
 #### Download required library files
-Visual Studio 2012 & earlier versions require [the ms_int_types](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip) compatibility library to compile CorsixTH.
+Visual Studio 2012 & earlier versions require the [msinttypes](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip) compatibility library to compile CorsixTH.
 
 Create a “Libraries” folder in your Github folder and then extract the following libraries into it:
 
