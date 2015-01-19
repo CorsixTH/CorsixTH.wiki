@@ -47,8 +47,8 @@ Visual Studio 2012 & earlier versions require this compatiblity library to compi
 
 Create a “Libraries” folder in your Github folder and then extract the following libraries into it:
 
-1. Download the SDL 2 development libraries zip & extract its contained folder: [Download SDL2-devel-2.0.3-VC](https://www.libsdl.org/download-2.0.php)(or newer)
-1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [Download SDL2_mixer-devel-2.0.0-VC](http://www.libsdl.org/projects/SDL_mixer)(or newer)
+1. Download the SDL 2 development libraries zip & extract its contained folder: [Download SDL2-devel-2.0.3-VC.zip](https://www.libsdl.org/download-2.0.php)(or newer)
+1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [Download SDL2_mixer-devel-2.0.0-VC.zip](http://www.libsdl.org/projects/SDL_mixer)(or newer)
 1. Download the Lua 5.1 development libraries zip & extract its contents into a folder called "lua-5.1.5-Win32": [Download  lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)(or newer)
 ![Screenshot of libraries directory containing CorsixTH library folders](https://www.mediafire.com/convkey/386d/t964bqwxs64ak4l6g.jpg)
 
