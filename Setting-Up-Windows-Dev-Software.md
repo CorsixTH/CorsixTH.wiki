@@ -38,8 +38,7 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 #### Download and install required software <a name="install_compile_sw"></a>
 1. Download and install [Visual Studio 2013 Community Edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
-3. Download and use the ["Lua For Windows" installer](https://code.google.com/p/luaforwindows/downloads/list).
-4. If you will require font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
+3. If you will require font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
 
 <a name="download_library_files"></a>
 #### Download required library files
