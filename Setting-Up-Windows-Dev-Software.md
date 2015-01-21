@@ -95,6 +95,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 <a name="vse_13_compile_corsixth"></a>
 #### Compiling a CorsixTH.exe with VS 2013 Community Edition
+[How to make Windows 7 & 8 show file extensions.](http://www.pcadvisor.co.uk/how-to/software/3341794/how-show-or-hide-file-extensions/)
 1. Start Visual Studio 2013 Community Edition.
 1. Click on: “Open Project”
 1. In the “Open Project” file browser double click on: .../Github/CorsixTH/build/CorsixTH/CorsixTH.sln
