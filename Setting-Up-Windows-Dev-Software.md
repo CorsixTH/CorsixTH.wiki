@@ -100,7 +100,7 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Start Visual Studio 2013 Community Edition.
 1. Click on: “Open Project”
 1. In the “Open Project” file browser double click on: .../Github/CorsixTH/build/CorsixTH/CorsixTH.sln
-1. Compile a CorsixTH executable by selecting the CorsixTH solution and then clicking on the “Build Solution” option in the "Build" menu (shortcut: CTRL+SHIFT+B)
+1. Compile a CorsixTH executable by selecting the CorsixTH solution and then clicking on the “Build Solution” option in the "Build" menu. The warnings don't matter and are to be expected.
 !["Configuration Manager"](https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg)
 1. Copy the following files into: .../Github/CorsixTH/build/CorsixTH/Debug:
  * .../Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.dll
