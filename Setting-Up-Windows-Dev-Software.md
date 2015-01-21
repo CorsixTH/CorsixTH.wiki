@@ -102,6 +102,6 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. In the “Open Project” file browser double click on: .../Github/CorsixTH/build/CorsixTH/CorsixTH.sln
 1. Compile a CorsixTH executable by selecting the CorsixTH solution and then clicking on the “Build Solution” option in the "Build" menu (shortcut: CTRL+SHIFT+B)
 !["Configuration Manager"](https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg)
-1. Copy the following files from your libraries folder into: .../Github/CorsixTH/build/CorsixTH/Debug:
- * SDL2_mixer.dll (lib/x86)
- * SDL2.dll (lib/x86)
+1. Copy the following files into: .../Github/CorsixTH/build/CorsixTH/Debug:
+ * .../Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.dll
+ * .../Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.dll
