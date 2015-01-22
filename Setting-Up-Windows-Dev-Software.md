@@ -106,3 +106,5 @@ The warnings don't matter and are to be expected.
 1. Copy the following files into: .../Github/CorsixTH/build/CorsixTH/Debug:
  * .../Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.dll
  * .../Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.dll
+ * .../Github/Libraries/lua-5.1.5-Win32/lua5.1.dll
+ * .../Github/Libraries/lua-5.1.5-Win32/lua51.dll
