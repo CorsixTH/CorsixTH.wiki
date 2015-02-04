@@ -9,7 +9,7 @@
 
 <a name="install_jre"></a>
 ### Install A Java Runtime Environment
-Eclipse is a Java program so whatever operating system your using you will need to install the [Java Runtime Enviroment](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html) to run it with. 
+Eclipse is a Java program so whatever operating system your using you will need to install the [Java Runtime Enviroment](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html) to run it. 
 
 If your using a Linux distribution such as Ubuntu you should ideally download and install the JRE from a repository using your distribution's package manager.
 
