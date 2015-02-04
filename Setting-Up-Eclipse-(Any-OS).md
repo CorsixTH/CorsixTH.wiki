@@ -40,7 +40,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. In Eclipse's "File" drop down menu click on: "Import"
 1. In the Important window's General category click on "Existing Projects Into Workspace"
 1. Click on the "Browse" button for the root directory's path and then choose: .../Github/CorsixTH/Eclipse/Luna/CorsixTH
-1. After this path has been set click on the Finish button:
+1. After this path has been set click on the "Finish" button:
 ![.../Github/CorsixTH/Eclipse/Luna/CorsixTH](https://www.mediafire.com/convkey/0638/q4cd1286dqcgqji6g.jpg)
 
 <a name="setup_lua_debugging"></a>
@@ -50,6 +50,6 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. Name this debug configuration.
 1. Set the "Timeout(s)" time to 600 seconds.
 1. Click on the Apply button.
-1. Click on the blue "Lua Debugger Client" link in the "Debug Configurations" window and then choose your: CorsixTH/Lua folder.
+1. Click on the blue "Lua Debugger Client" link and then choose your: CorsixTH/Lua folder.
 
 ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
