@@ -1,0 +1,55 @@
+<a name="setting_up_eclipse_contents"></a>
+### Page Contents
+1. [Install A JRE](#install_jre)
+1. [Install Eclipse](#install_eclipse)
+1. [Install The Lua & C++ Plugins](#install_plugins)
+1. [Import A Preconfigured CorsixTH Eclipse Project](#import_project)
+1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
+
+<a name="install_jre"></a>
+### Install A Java Runtime Environment
+Eclipse is a Java program so whatever operating system your using you will need to install the [Java Runtime Enviroment](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html) to run it with. 
+
+If your using a Linux distribution such as Ubuntu you should ideally download and install the JRE from a repository using your distribution's package manager.
+
+<a name="install_eclipse"></a>
+### Install Eclipse
+Eclipse can be downloaded from [here](https://www.eclipse.org/downloads/). You will see there's multiple release to choose from each coming with a different set of pre-installed plugins.
+
+If you choose the Eclipse release for C++ developers you won't have to install the "C/C++ development" plugin later (a very quick & easy process) for working with CorsixTH's Source code.
+
+To install Eclipse simply extract it to the directory where you want Eclipse to be installed.
+
+<a name="install_plugins"></a>
+#### Install The Lua & C++ Plugins
+1. Start Eclipse.
+1. When your asked to select a workspace to load I recommend you create a workspace for just storing your CorsixTH project so that your tabbed views of CorsixTH files your editing will be re-opened whenever you switch back to this CorsixTH workspace:
+![Workspace launcher screenshot](https://www.mediafire.com/convkey/d941/cf2de02g6ccjeh36g.jpg)
+1. In Eclipse's "Help" drop down menu click on "Install New Software".
+1. In the "Install New Software" window use the "Work With" drop down box to select the plugins repository for your Eclipse version and then open the "Programming Tools" category.
+1. In this plugin category tick these two plugins:
+ * Lua Developments Tools
+ * C/C++ Development Tools
+1. Now install these plugins by clicking on the "Next" button and then doing their install steps.
+1. When Eclipse has been restarted click on the "Open Perspective" toolbar button and then open the Lua perspective:
+!["Open Perspective button" screenshot](https://camo.githubusercontent.com/088bee50bae954e43e2370f2111f6cc862395467/68747470733a2f2f7777772e6d65646961666972652e636f6d2f636f6e766b65792f643334342f7233336c70386f3169326d3874773236672e6a7067)
+1. Finally do this for the C++ perspective as well.
+
+<a name="import_project"></a>
+#### Import A Preconfigured CorsixTH Eclipse Project
+1. In Eclipse's "File" drop down menu click on: "Import"
+1. In the Important window's General category click on "Existing Projects Into Workspace"
+1. Click on the "Browse" button for the root directory's path and then choose: .../Github/CorsixTH/Eclipse/Luna/CorsixTH
+1. After this path has been set click on the Finish button:
+![.../Github/CorsixTH/Eclipse/Luna/CorsixTH](https://www.mediafire.com/convkey/0638/q4cd1286dqcgqji6g.jpg)
+
+<a name="setup_lua_debugging"></a>
+#### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
+1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
+1. Now double click on "Lua attach to application".
+1. Name this debug configuration.
+1. Set the "Timeout(s)" time to 600 seconds.
+1. Click on the Apply button.
+1. Click on the blue "Lua Debugger Client" link in the "Debug Configurations" window and then choose your: CorsixTH/Lua folder.
+
+![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
