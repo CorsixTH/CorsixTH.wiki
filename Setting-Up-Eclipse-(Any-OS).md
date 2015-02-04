@@ -5,6 +5,7 @@
 1. [Install The Lua & C++ Plugins](#install_plugins)
 1. [Import A Preconfigured CorsixTH Eclipse Project](#import_project)
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
+1. [Customizing A Perspective](customizing_interface)
 
 <a name="install_jre"></a>
 ### Install A Java Runtime Environment
@@ -53,3 +54,11 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. Click on the blue "Lua Debugger Client" link and then choose your: CorsixTH/Lua folder.
 
 ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
+
+<a name="customizing_interface"></a>
+### Customizing A Perspective
+Eclipse allows it users to full customize a perspective's interface by moving, opening and closing views.
+
+So in the Lua perspective you may prefer your "Outline" view and "Script Explorer" view to not split their interface panel between them. To change this simply drag the tab for the "Outline" view next to the tab for the "Script Explorer" view.
+
+I find the "Bookmarks" view helpful, to add this view to a interface panel click on:![Screenshot showing what to click on for adding the Bookmarks view](https://www.mediafire.com/convkey/5661/55uiaq9u3yxy95z6g.jpg)
