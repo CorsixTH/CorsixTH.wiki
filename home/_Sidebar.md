@@ -15,6 +15,7 @@
 
 **DEVELOPER TOPICS**
 - [[Setting Up Windows Dev Software]]
+- [[Setting Up Eclipse (Any OS)]]
 - [[How to Compile]]
 - [[Debugger Tutorials]]
 - [[Coding Conventions]]
