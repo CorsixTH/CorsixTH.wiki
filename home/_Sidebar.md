@@ -16,7 +16,7 @@
 **DEVELOPER TOPICS**
 - [[Setting Up Windows Dev Software]]
 - [[How to Compile]]
-- [[Eclipse Debugger Tutorial]]
+- [[Debugger Tutorials]]
 - [[Coding Conventions]]
 - [[Coordinate Systems]]
 - [[Lua and C]]
