@@ -22,8 +22,9 @@ Library | Minimum Version | Windows | Linux / OSX |Notes
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Note that MapEdit cannot be compiled using SDL2 at the moment.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
-[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Beginning with r1811 and version 0.20. Msinttypes is required when compiling using Visual Studio 2012 & earlier .
-[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Beginning with r1811 and version 0.20. FFmpeg is required for movie support.
+[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier .
+[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
+[LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
 
 #### Getting the source code
 
@@ -57,9 +58,11 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev libluajit-5.1-dev
+    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev libluajit-5.1-dev luarocks
+    luarocks install lpeg
+    luarocks install luafilesystem
 
-If you would like in game movies you should also get ffmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
+If you would like in game movies you can either use LibAV, or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
 
     sudo add-apt-repository ppa:jon-severinsson/ffmpeg
     sudo apt-get update
@@ -93,7 +96,7 @@ In a similar vein, if you want to use the OpenGL renderer rather than the SDL re
 
 Note: This section assumes usage of Visual Studio 2008 or Visual C++ Express 2008. Other versions of Visual Studio will be similar, and other compilers will be similar for CMake part.
 
-After obtaining the prerequisites and source code, run the CMake (cmake-gui) application. For both the source code and binary directories, browse to the top-level directory of the CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.). Next, press the *Configure* button, and choose the version of Visual Studio which you have installed (if you want a 64 bit build of CorsixTH, then choose the 64 bit version here), and then press *Finish*. You will get an error message like the one below - this is normal, so do not be alarmed.
+After obtaining the prerequisites and source code, run the CMake (cmake-gui) application. For both the source code and binary directories, browse to the top-level directory of the CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, etc.). Next, press the *Configure* button, and choose the version of Visual Studio which you have installed (if you want a 64 bit build of CorsixTH, then choose the 64 bit version here), and then press *Finish*. You will get an error message like the one below - this is normal, so do not be alarmed.
 
 Note: The express editions of Visual Studio do not include 64 bit compilers, even on 64 bit platforms. Hence if using an express edition, do not choose the 64 bit version of Visual Studio in CMake (If using an express edition, you'll also need to trim the `CorsixTH.rc` file to [avoid error RC1015](http://www.graphicscode.com/Articles/VCExpressGotchas.html#RC1015)). The free community editions of Visual Studio do not have these limitations and are recommended instead.
 
