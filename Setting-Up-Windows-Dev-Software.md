@@ -8,7 +8,7 @@
  1. [Configuring CMake](#vse_13_configure_cmake)
  1. [Getting additional libraries](#vse_13_get_luafilesystem_and_lpeg)
  1. [Compiling](#vse_13_compile_corsixth)
-1. [Setting up Eclipse (Separate Page)](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-For-CorsixTH-Programming-(Any-OS))
+1. [Setting up Eclipse (Separate Page)](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS))
 
 ***
 <a name="fork"></a>
@@ -236,4 +236,4 @@ The warnings don't matter and are to be expected.
  * .../Github/Libraries/lua-5.1.5-Win32/lua5.1.dll
  * .../Github/Libraries/lua-5.1.5-Win32/lua51.dll
 
-[Setting Up Eclipse](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-For-CorsixTH-Programming-(Any-OS))
+[Setting Up Eclipse](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS))
