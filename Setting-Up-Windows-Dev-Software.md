@@ -38,7 +38,8 @@ To get your own copy of the CorsixTH repository to work with you must fork it by
 #### Download and install required software <a name="install_compile_sw"></a>
 1. Download and install [Visual Studio 2013 Community Edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx).
 2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
-3. If you will require font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
+3. Download and install Luarocks, where you will later on get luafilesystem and lpeg: http://luarocks.org/en/Download.
+3. If you need font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
 
 <a name="download_library_files"></a>
 #### Download required library files
@@ -94,6 +95,12 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
 <a name="vse_13_compile_corsixth"></a>
+#### Getting luafilesystem and lpeg
+CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. In order to be able to download and compile you need to open a Visual Studio Command prompt. There are many command prompt available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. Open one of them and run
+1. luarocks install lpeg
+2. luarocks install luafilesystem
+If you get a "luarocks is not recognized as an internal or external command operable program or batch file." error you need to add the luarocks path to your environment variables first. On Windows 7 or 8, write "environment" in your start menu. You will get an option called "Edit the system environment variables". Choose "Environment Variables..." at the lower right corner and edit the system variable "Path". Add ";<luarocks_path>" to the end of the string, where <luarocks_path> is something like "C:\Program Files (x86)\LuaRocks\2.2". Now restart the command prompt and try the commands once more.
+
 #### Compiling a CorsixTH.exe with VS 2013 Community Edition
 [How to make Windows 7 & 8 show file extensions.](http://www.pcadvisor.co.uk/how-to/software/3341794/how-show-or-hide-file-extensions/)
 
@@ -108,3 +115,5 @@ The warnings don't matter and are to be expected.
  * .../Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.dll
  * .../Github/Libraries/lua-5.1.5-Win32/lua5.1.dll
  * .../Github/Libraries/lua-5.1.5-Win32/lua51.dll
+ * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lfs.dll
+ * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lpeg.dll
