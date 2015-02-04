@@ -6,6 +6,7 @@
  1. [Install Compile Software](#install_compile_sw)
  1. [Download Library Files](#download_library_files)
  1. [Configuring CMake](#vse_13_configure_cmake)
+ 1. [Getting additional libraries](#vse_13_get_luafilesystem_and_lpeg)
  1. [Compiling](#vse_13_compile_corsixth)
 1. Setting up Eclipse (WIP)
 
@@ -94,13 +95,14 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
 
-<a name="vse_13_compile_corsixth"></a>
+<a name="vse_13_get_luafilesystem_and_lpeg"></a>
 #### Getting luafilesystem and lpeg
 CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. In order to be able to download and compile you need to open a Visual Studio Command prompt. There are many command prompt available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. Open one of them and run
 1. luarocks install lpeg
 2. luarocks install luafilesystem
 If you get a "luarocks is not recognized as an internal or external command operable program or batch file." error you need to add the luarocks path to your environment variables first. On Windows 7 or 8, write "environment" in your start menu. You will get an option called "Edit the system environment variables". Choose "Environment Variables..." at the lower right corner and edit the system variable "Path". Add ";<luarocks_path>" to the end of the string, where <luarocks_path> is something like "C:\Program Files (x86)\LuaRocks\2.2". Now restart the command prompt and try the commands once more.
 
+<a name="vse_13_compile_corsixth"></a>
 #### Compiling a CorsixTH.exe with VS 2013 Community Edition
 [How to make Windows 7 & 8 show file extensions.](http://www.pcadvisor.co.uk/how-to/software/3341794/how-show-or-hide-file-extensions/)
 
