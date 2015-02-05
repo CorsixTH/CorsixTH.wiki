@@ -77,7 +77,7 @@ Then you can use it in the sub branch to debug a problem without creating this t
 
 ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-<a name="#customizing_interface"></a>
+<a name="customizing_interface"></a>
 ### Customizing A Perspective
 Eclipse allows it users to fully customize a perspective's interface by moving, opening and closing views.
 
@@ -87,7 +87,7 @@ I find the "Bookmarks" view helpful: to add this view to a interface panel click
 
 To bookmark a statement right click on the grey space left of it and then click on "Add Bookmark". To jump your script editing view to a bookmarked statement double click on its name in the Bookmark view.
 
-<a name="#two_space_indentations"></a>
+<a name="two_space_indentations"></a>
 ### Making Eclipse Use Two Space Indentations
 With the CorsixTH coding standard being two space indentations for Lua code and four space indentations for its source code changing this setting is useful because it will allow you to insert two spaces in a single key press for a single line or multiple selected lines using your tab/indentation key and by holding shift you will be able to remove two space indentations for one or more lines.
 
@@ -101,7 +101,7 @@ With the CorsixTH coding standard being two space indentations for Lua code and 
 1. You may want to enable the display of line numbers as well.
 1. When you've changed the settings you want to change click on the "OK" button.
 
-<a name="#tips"></a>
+<a name="tips"></a>
 ### Eclipse Programming Tips
 * CTRL + L: Will move your script editing view to the statement which has the line number you provide.
 * CTRL + F: Will open the find & replace tool for a file your editing.
