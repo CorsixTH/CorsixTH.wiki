@@ -1,4 +1,4 @@
-<a name="setting_up_eclipse_contents"></a>
+<a name="top"></a>
 ### Page Contents
 1. [Install A JRE](#install_jre)
 1. [Install Eclipse](#install_eclipse)
@@ -40,7 +40,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 !["Open Perspective button" screenshot](https://camo.githubusercontent.com/088bee50bae954e43e2370f2111f6cc862395467/68747470733a2f2f7777772e6d65646961666972652e636f6d2f636f6e766b65792f643334342f7233336c70386f3169326d3874773236672e6a7067)
 1. Finally do this for the C++ perspective as well.
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 <a name="import_project"></a>
 #### Import A Preconfigured CorsixTH Eclipse Project
@@ -50,7 +50,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. After this path has been set click on the "Finish" button:
 ![.../Github/CorsixTH/Eclipse/Luna/CorsixTH](https://www.mediafire.com/convkey/0638/q4cd1286dqcgqji6g.jpg)
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
@@ -71,7 +71,7 @@ Then you can use it in the sub branch to debug a problem without creating this t
  git branch -d branch_in_your_repo_new_sub_branch
 ```
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 ##### Configure Eclipse
 1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
@@ -83,7 +83,7 @@ Then you can use it in the sub branch to debug a problem without creating this t
  
  ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 <a name="customizing_interface"></a>
 ### Customizing A Perspective
@@ -95,7 +95,7 @@ I find the "Bookmarks" view helpful: to add this view to a interface panel click
 
 To bookmark a statement right click on the grey space left of it and then click on "Add Bookmark". To jump your script editing view to a bookmarked statement double click on its name in the Bookmark view.
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 <a name="two_space_indentations"></a>
 ### Making Eclipse Use Two Space Indentations
@@ -108,7 +108,7 @@ With the CorsixTH coding standard being two space indentations for Lua code and 
 
 These settings can't be project specific.
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
 
 <a name="tips"></a>
 ### Eclipse Programming Tips
@@ -128,4 +128,4 @@ These settings can't be project specific.
 
  1. Then you can use the displayed window's settings to change the scope of what problems are listed.
 
-[▴Back to top](#setting_up_eclipse_contents)
+[▴Back to top](#top)
