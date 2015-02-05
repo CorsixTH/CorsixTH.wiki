@@ -7,7 +7,7 @@
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
 1. [Customizing A Perspective](#customizing_interface)
 
-[Debugger Use Tutorial](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
+[Debugger Tutorials](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
 
 <a name="install_jre"></a>
 ### Install A Java Runtime Environment
