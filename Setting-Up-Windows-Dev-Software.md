@@ -5,8 +5,8 @@
 1. [Setting up VS 2013 Community Edition to compile CorsixTH:](#vse_13_compile_setup)
  1. [Install Compile Software](#install_compile_sw)
  1. [Download Library Files](#download_library_files)
+ 1. [Getting Luafilesystem And LPEG](#vse_13_get_luafilesystem_and_lpeg)
  1. [Configuring CMake](#vse_13_configure_cmake)
- 1. [Getting additional libraries](#vse_13_get_luafilesystem_and_lpeg)
  1. [Compiling](#vse_13_compile_corsixth)
 1. [Setting up Eclipse (Separate Page)](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS))
 
@@ -61,6 +61,39 @@ Create a “Libraries” folder in your Github folder and then extract the follo
 
 [▴Back to contents](#top)
 
+<a name="vse_13_get_luafilesystem_and_lpeg"></a>
+#### Getting Luafilesystem And Lpeg
+CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. 
+
+In order to be able to download and compile you need to open a Visual Studio Command prompt. 
+
+There are many command prompts available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. 
+
+Open one of them and run:
+```
+luarocks install lpeg
+luarocks install luafilesystem
+```
+
+ If you get this error:
+ >> "luarocks is not recognized as an internal or external command operable program or batch file"
+
+ You need to add the luarocks path to your environment variables first:
+
+1. On Windows 7 or 8, write "environment" in your start menu. 
+
+ You will get an option called "Edit the system environment variables". 
+
+1. Choose: "Environment Variables..." at the lower right corner.
+1. Edit the system variable: "Path". 
+1. Add ";<luarocks_path>" to the end of the string, where <luarocks_path> its something like: 
+
+ >> "C:\Program Files (x86)\LuaRocks\2.2". 
+
+1. Now restart the command prompt and try the commands once more.
+
+[▴Back to contents](#top)
+
 <a name="vse_13_configure_cmake"></a>
 #### Configuring CMake & generating a compile file for CorsixTH
 _Copy = CTRL+C , Paste = CTRL+V_
@@ -102,39 +135,6 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 1. Then click configure again: the configuring process should succeed now.
 1. Finally click “Generate” and then close CMake.
 <p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
-
-[▴Back to contents](#top)
-
-<a name="vse_13_get_luafilesystem_and_lpeg"></a>
-#### Getting luafilesystem and lpeg
-CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. 
-
-In order to be able to download and compile you need to open a Visual Studio Command prompt. 
-
-There are many command prompts available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. 
-
-Open one of them and run:
-```
-luarocks install lpeg
-luarocks install luafilesystem
-```
-
- If you get this error:
- >> "luarocks is not recognized as an internal or external command operable program or batch file"
-
- You need to add the luarocks path to your environment variables first:
-
-1. On Windows 7 or 8, write "environment" in your start menu. 
-
- You will get an option called "Edit the system environment variables". 
-
-1. Choose: "Environment Variables..." at the lower right corner.
-1. Edit the system variable: "Path". 
-1. Add ";<luarocks_path>" to the end of the string, where <luarocks_path> its something like: 
-
- >> "C:\Program Files (x86)\LuaRocks\2.2". 
-
-1. Now restart the command prompt and try the commands once more.
 
 [▴Back to contents](#top)
 
