@@ -67,7 +67,9 @@ CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. Th
 
 In order to be able to download and compile you need to open a Visual Studio Command prompt. 
 
-There are many command prompts available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. 
+There are many command prompts available through Visual Studio, but one of these should be available at this point: 
+* "Developer Command Prompt for VS2013"
+* "VS2012 x86 Native Tools Command Prompt"
 
 Open one of them and run:
 ```
