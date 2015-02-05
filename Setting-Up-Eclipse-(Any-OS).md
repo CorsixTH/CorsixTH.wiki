@@ -47,7 +47,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
 ##### Pull the DBGp Support commit into your repository
-To open a Git command window in the Windows Bithub client right click on "CorsixTH" in the list of your local repositories and then click on "Open in Git Shell".
+To open a Git command window in the Windows Github client right click on "CorsixTH" in the list of your local repositories and then click on "Open in Git Shell".
 
 Until my pull request for this commit has been merged with the trunk CorsixTH devs who want to use this commit could pull it from my repository as follows:
 ```
