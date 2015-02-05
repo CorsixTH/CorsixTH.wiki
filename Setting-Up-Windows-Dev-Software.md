@@ -107,10 +107,34 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
 
 <a name="vse_13_get_luafilesystem_and_lpeg"></a>
 #### Getting luafilesystem and lpeg
-CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. In order to be able to download and compile you need to open a Visual Studio Command prompt. There are many command prompt available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. Open one of them and run
-1. luarocks install lpeg
-2. luarocks install luafilesystem
-If you get a "luarocks is not recognized as an internal or external command operable program or batch file." error you need to add the luarocks path to your environment variables first. On Windows 7 or 8, write "environment" in your start menu. You will get an option called "Edit the system environment variables". Choose "Environment Variables..." at the lower right corner and edit the system variable "Path". Add ";<luarocks_path>" to the end of the string, where <luarocks_path> is something like "C:\Program Files (x86)\LuaRocks\2.2". Now restart the command prompt and try the commands once more.
+CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. 
+
+In order to be able to download and compile you need to open a Visual Studio Command prompt. 
+
+There are many command prompts available through Visual Studio, but one called "Developer Command Prompt for VS2013" or "VS2012 x86 Native Tools Command Prompt" should be available in your start menu at this point. 
+
+Open one of them and run:
+```
+luarocks install lpeg
+luarocks install luafilesystem
+```
+
+ If you get this error:
+ >> "luarocks is not recognized as an internal or external command operable program or batch file"
+
+ You need to add the luarocks path to your environment variables first:
+
+1. On Windows 7 or 8, write "environment" in your start menu. 
+
+ You will get an option called "Edit the system environment variables". 
+
+1. Choose: "Environment Variables..." at the lower right corner.
+1. Edit the system variable: "Path". 
+1. Add ";<luarocks_path>" to the end of the string, where <luarocks_path> its something like: 
+
+ >> "C:\Program Files (x86)\LuaRocks\2.2". 
+
+1. Now restart the command prompt and try the commands once more.
 
 [▴Back to contents](#top)
 
