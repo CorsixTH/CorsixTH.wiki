@@ -7,6 +7,8 @@
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
 1. [Customizing A Perspective](#customizing_interface)
 
+[Debugger Use Tutorial](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
+
 <a name="install_jre"></a>
 ### Install A Java Runtime Environment
 Eclipse is a Java program so whatever operating system your using you will need to install the [Java Runtime Enviroment](http://www.oracle.com/technetwork/java/javase/downloads/java-se-jre-7-download-432155.html) to run it. 
