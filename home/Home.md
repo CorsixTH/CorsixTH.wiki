@@ -7,7 +7,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Setting Up Windows Dev Software]]**  
 **[[Setting Up Eclipse (Any OS)]]**  
 **[[Debugger Tutorials]]**  
-**[[How To compile]]**  
+**[[How To Compile]]**  
 **[[Game Guide]]**  
 **[[Frequently Asked Questions]]**  
 **[[Hotkeys]]**  
