@@ -92,14 +92,11 @@ To bookmark a statement right click on the grey space left of it and then click 
 With the CorsixTH coding standard being two space indentations for Lua code and four space indentations for its source code changing this setting is useful because it will allow you to insert two spaces in a single key press for a single line or multiple selected lines using your tab/indentation key and by holding shift you will be able to remove two space indentations for one or more lines.
 
 1. In the "Window" drop down menu click on "Preferences".
-1. Then open the settings for: General > Editor > Text Editors:
+1. Then open the settings for: General > Editors > Text Editors:
 
  ![Screenshot of "Preferences" window with the text editor settings"](https://www.mediafire.com/convkey/70d9/pwg07l68anv0w4f6g.jpg)
 
  These settings can't be project specific.
-
-1. You may want to enable the display of line numbers as well.
-1. When you've changed the settings you want to change click on the "OK" button.
 
 <a name="tips"></a>
 ### Eclipse Programming Tips
