@@ -40,6 +40,8 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 !["Open Perspective button" screenshot](https://camo.githubusercontent.com/088bee50bae954e43e2370f2111f6cc862395467/68747470733a2f2f7777772e6d65646961666972652e636f6d2f636f6e766b65792f643334342f7233336c70386f3169326d3874773236672e6a7067)
 1. Finally do this for the C++ perspective as well.
 
+[▴Back to top](#setting_up_eclipse_contents)
+
 <a name="import_project"></a>
 #### Import A Preconfigured CorsixTH Eclipse Project
 1. In Eclipse's "File" drop down menu click on: "Import"
@@ -47,6 +49,8 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. Click on the "Browse" button for the root directory's path and then choose: .../Github/CorsixTH/Eclipse/Luna/CorsixTH
 1. After this path has been set click on the "Finish" button:
 ![.../Github/CorsixTH/Eclipse/Luna/CorsixTH](https://www.mediafire.com/convkey/0638/q4cd1286dqcgqji6g.jpg)
+
+[▴Back to top](#setting_up_eclipse_contents)
 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
@@ -67,6 +71,8 @@ Then you can use it in the sub branch to debug a problem without creating this t
  git branch -d branch_in_your_repo_new_sub_branch
 ```
 
+[▴Back to top](#setting_up_eclipse_contents)
+
 ##### Configure Eclipse
 1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
 1. Now double click on "Lua attach to application".
@@ -74,8 +80,10 @@ Then you can use it in the sub branch to debug a problem without creating this t
 1. Set the "Timeout(s)" time to 600 seconds.
 1. Click on the Apply button.
 1. Click on the blue "Lua Debugger Client" link and then choose your: CorsixTH/Lua folder.
+ 
+ ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
+[▴Back to top](#setting_up_eclipse_contents)
 
 <a name="customizing_interface"></a>
 ### Customizing A Perspective
@@ -87,6 +95,8 @@ I find the "Bookmarks" view helpful: to add this view to a interface panel click
 
 To bookmark a statement right click on the grey space left of it and then click on "Add Bookmark". To jump your script editing view to a bookmarked statement double click on its name in the Bookmark view.
 
+[▴Back to top](#setting_up_eclipse_contents)
+
 <a name="two_space_indentations"></a>
 ### Making Eclipse Use Two Space Indentations
 With the CorsixTH coding standard being two space indentations for Lua code and four space indentations for its source code changing this setting is useful because it will allow you to insert two spaces in a single key press for a single line or multiple selected lines using your tab/indentation key and by holding shift you will be able to remove two space indentations for one or more lines.
@@ -96,7 +106,9 @@ With the CorsixTH coding standard being two space indentations for Lua code and 
 
  ![Screenshot of "Preferences" window with the text editor settings"](https://www.mediafire.com/convkey/70d9/pwg07l68anv0w4f6g.jpg)
 
- These settings can't be project specific.
+These settings can't be project specific.
+
+[▴Back to top](#setting_up_eclipse_contents)
 
 <a name="tips"></a>
 ### Eclipse Programming Tips
@@ -115,3 +127,5 @@ With the CorsixTH coding standard being two space indentations for Lua code and 
  ![Screenshot of the "Configure Contents" option](https://www.mediafire.com/convkey/c6bf/64z2iixtd2z8sqo6g.jpg)
 
  1. Then you can use the displayed window's settings to change the scope of what problems are listed.
+
+[▴Back to top](#setting_up_eclipse_contents)
