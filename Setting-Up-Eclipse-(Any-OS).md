@@ -54,7 +54,7 @@ Until my pull request for this commit has been merged with the trunk CorsixTH de
   git remote add joe https://github.com/J-Shep/CorsixTH.git
 
   git checkout branch_in_your_repo
-  git checkout -b branch_in_your_repo_new_sub_branch
+  git checkout -b branch_in_your_repo_debug_branch
   git pull joe DBGp_Support
 ```
 
