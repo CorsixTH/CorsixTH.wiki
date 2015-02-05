@@ -8,6 +8,7 @@ You must have LuaSocket installed: to install it using [LuaRocks](http://luarock
 luarocks install luasocket
 ```
 
+Using this Lua debugger:
 1. Copy & paste these statements into debug_script.lua (any CorsixTH Lua script can be debugged):
 
  ```
