@@ -5,7 +5,8 @@ Please use the list of page links which can be found on the right hand side of t
 
 **[[Getting Started]]**  
 **[[Setting Up Windows Dev Software]]**  
-**[[Setting Up Eclipse (Any OS)]]**  
+**[[Setting Up Eclipse (Any OS)]]** 
+**[[Debugger Tutorials]]** 
 **[[How To compile]]**  
 **[[Game Guide]]**  
 **[[Frequently Asked Questions]]**  
