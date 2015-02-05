@@ -103,3 +103,15 @@ With the CorsixTH coding standard being two space indentations for Lua code and 
 * CTRL + L: Will move your script editing view to the statement which has the line number you provide.
 * CTRL + F: Will open the find & replace tool for a file your editing.
 * CTRL + H: Will open Eclipse's multiple file search tool.
+* You can jump your script editing view to a function/variable's declaration by clicking on its name in the "Outline" view:
+
+ ![Screenshot of the Outline view being used](https://www.mediafire.com/convkey/f9e7/4ef2pc2ngw79nw56g.jpg)
+
+* All the problems Eclipse detects will be listed in the "Problems" view and you can go to a problem's statement by double clicking on it in this list.
+
+ You can change the scope of what problems are listed at once:
+ 1. Click on:
+
+ ![Screenshot of the "Configure Contents" option](https://www.mediafire.com/convkey/c6bf/64z2iixtd2z8sqo6g.jpg)
+
+ 1. Then you can use the displayed window's setting to change the scope of what problems are listed.
