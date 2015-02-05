@@ -51,7 +51,7 @@ To open a Git command window in the Windows Github client right click on "Corsix
 
 Until my pull request for this commit has been merged with the trunk CorsixTH devs who want to use this commit could pull it from my repository as follows:
 ```
-  git remote add joe https://github.com/J-Shep/CorsixTH/ DBGp_Support
+  git remote add joe https://github.com/J-Shep/CorsixTH.git
 
   git checkout branch_in_your_repo
   git checkout -b branch_in_your_repo_new_sub_branch
