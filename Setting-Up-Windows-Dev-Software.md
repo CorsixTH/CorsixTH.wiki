@@ -62,7 +62,7 @@ Create a “Libraries” folder in your Github folder and then extract the follo
 [▴Back to contents](#top)
 
 <a name="vse_13_get_luafilesystem_and_lpeg"></a>
-#### Getting Luafilesystem And Lpeg
+#### Getting Luafilesystem And LPEG
 CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. 
 
 In order to be able to download and compile you need to open a Visual Studio Command prompt. 
