@@ -6,6 +6,8 @@
 1. [Import A Preconfigured CorsixTH Eclipse Project](#import_project)
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
 1. [Customizing A Perspective](#customizing_interface)
+1. [Making Eclipse Use Two Space Indentations](#two_space_indentations)
+1. [Eclipse Programming Tips](#tips)
 
 [Debugger Tutorials](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
 
@@ -75,7 +77,7 @@ Then you can use it in the sub branch to debug a problem without creating this t
 
 ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-<a name="customizing_interface"></a>
+<a name="#customizing_interface"></a>
 ### Customizing A Perspective
 Eclipse allows it users to fully customize a perspective's interface by moving, opening and closing views.
 
@@ -84,3 +86,23 @@ So in the Lua perspective you may prefer your "Outline" view and "Script Explore
 I find the "Bookmarks" view helpful: to add this view to a interface panel click on:![Screenshot showing what to click on for adding the Bookmarks view](https://www.mediafire.com/convkey/5661/55uiaq9u3yxy95z6g.jpg) . 
 
 To bookmark a statement right click on the grey space left of it and then click on "Add Bookmark". To jump your script editing view to a bookmarked statement double click on its name in the Bookmark view.
+
+<a name="#two_space_indentations"></a>
+### Making Eclipse Use Two Space Indentations
+With the CorsixTH coding standard being two space indentations for Lua code and four space indentations for its source code changing this setting is useful because it will allow you to insert two spaces in a single key press for a single line or multiple selected lines using your tab/indentation key and by holding shift you will be able to remove two space indentations for one or more lines.
+
+1. In the "Window" drop down menu click on "Preferences".
+1. Then open the settings for: General > Editor > Text Editors:
+
+ ![Screenshot of "Preferences" window with the text editor settings"](https://www.mediafire.com/convkey/70d9/pwg07l68anv0w4f6g.jpg)
+
+ These settings can't be project specific.
+
+1. You may want to enable the display of line numbers as well.
+1. When you've changed the settings you want to change click on the "OK" button.
+
+<a name="#tips"></a>
+### Eclipse Programming Tips
+* CTRL + L: Will move your script editing view to the statement which has the line number you provide.
+* CTRL + F: Will open the find & replace tool for a file your editing.
+* CTRL + H: Will open Eclipse's multiple file search tool.
