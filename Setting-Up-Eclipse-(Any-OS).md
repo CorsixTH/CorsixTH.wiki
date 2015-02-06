@@ -122,10 +122,7 @@ These settings can't be project specific.
 * In the "Problems" view you can go to a detected problem's statement by double clicking on it.
 
  You can also change the scope of what problems are listed at once:
- 1. Click on:
 
  ![Screenshot of the "Configure Contents" option](https://www.mediafire.com/convkey/c6bf/64z2iixtd2z8sqo6g.jpg)
-
- 1. Then you can use the displayed window's settings to change the scope of what problems are listed.
 
 [▴Back to contents](#top)
