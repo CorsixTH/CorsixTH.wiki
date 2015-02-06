@@ -119,9 +119,9 @@ These settings can't be project specific.
 
  ![Screenshot of the Outline view being used](https://www.mediafire.com/convkey/f9e7/4ef2pc2ngw79nw56g.jpg)
 
-* All the problems Eclipse detects will be listed in the "Problems" view and you can go to a problem's statement by double clicking on it in this list.
+* In the "Problems" view you can go to a detected problem's statement by double clicking on it.
 
- You can change the scope of what problems are listed at once:
+ You can also change the scope of what problems are listed at once:
  1. Click on:
 
  ![Screenshot of the "Configure Contents" option](https://www.mediafire.com/convkey/c6bf/64z2iixtd2z8sqo6g.jpg)
