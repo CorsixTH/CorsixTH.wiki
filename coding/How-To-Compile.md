@@ -71,7 +71,7 @@ If you would like in game movies you can either use LibAV, or use FFmpeg from [J
 
 **For Arch Linux:**
 
-    sudo pacman -Sy base-devel cmake lua51 sdl sdl_mixer timidity++ ffmpeg
+    sudo pacman -Sy base-devel cmake lua51 lua51-filesystem lua51-lpeg sdl sdl_mixer timidity++ ffmpeg
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
