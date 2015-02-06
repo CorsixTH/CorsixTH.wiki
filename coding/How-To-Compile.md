@@ -25,6 +25,9 @@ Library | Minimum Version | Windows | Linux / OSX |Notes
 [msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier .
 [FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
 [LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
+[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required at runtime. Can be obtained through luarocks
+[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required at runtime. Can be obtained through luarocks
+[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), 6d5e40c32 (windows) | Optional | Optional | Used for version check and debugging
 
 #### Getting the source code
 
@@ -42,13 +45,11 @@ If you do not have a Git client, then the source code of the most recent release
 
   Option | Default | Description
   -------|---------|------------
-  WITH_OPENGL | OFF | Activate the OpenGL Renderer
-  WITH_DIRECTX | OFF | Activate the DirectX renderer
-  WITH_SDL | ON | Activate the SDL renderer
   WITH_LUAJIT | ON | Use LuaJIT rather than Lua
   WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
   WITH_FREETYPE2 | ON | Enhanced font support
+  WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
   BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.  Requires WITH_OPENGL
   BUILD_MAPEDITOR | OFF | Build the map editor as part of the build process.  Requires WITH_OPENGL
 
