@@ -116,8 +116,6 @@ These settings can't be project specific.
 * CTRL + F: Will open the find & replace tool for a file your editing.
 * CTRL + H: Will open Eclipse's multiple file search tool.
 * CTRL + Q: Last edit location (My Logitech mouse has thumb back & forward buttons)
-* If you use a mouse with backwards and forwards buttons on it you could use these button in Eclipse
- to movie between script locations you've edited. Keys: 
 * You can jump your script editing view to a function/variable's declaration by clicking on its name in the "Outline" view:
 
  ![Screenshot of the Outline view being used](https://www.mediafire.com/convkey/f9e7/4ef2pc2ngw79nw56g.jpg)
