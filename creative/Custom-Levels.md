@@ -68,11 +68,11 @@ This field defines when emergencies should happen. There are two ways to do it. 
 
 If you just want some random emergencies now and then, write
 
-`  #emergency_control[0]  `
+`#emergency_control[0].Random 0`
 
 If a little more control is desired you can instead write 
 
-`  #emergency_control[0] [0].Random).Mean.Variance X Y  `
+`#emergency_control[0].Mean.Variance X Y`
 
 where X and Y are mean and variance for a normal distribution. The amount of days between two consecutive emergencies is then roughly X +- Y days.
 
