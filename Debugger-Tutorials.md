@@ -1,5 +1,6 @@
 ## Lua Debuggers
-### Using The Eclipse LDT plugin's Lua Debugger
+### Using The Eclipse LDT plugin's Lua Debugger (Currently unusable)
+
 Instructions for setting up Eclipse to debug CorsixTH's Lua scripts can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS)#setup_lua_debugging) (New instructions have been added).
 
 You must have LuaSocket installed: to install it using [LuaRocks](http://luarocks.org/en/Download) use this command:
@@ -9,6 +10,8 @@ luarocks install luasocket
 ```
 
 Using this Lua debugger:
+
+# This debugger currently isn't usable because of problems with the DBGp_Support commit.
 
 1. Copy & paste these statements into debug_script.lua (any CorsixTH Lua script can be debugged):
 
