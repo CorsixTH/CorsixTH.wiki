@@ -112,3 +112,9 @@ Using this Lua debugger:
  As you can see the perspective now mentions that the server has been terminated.
 
  You can relaunch this server by right clicking on "Debugging Engine (idekey = ..." and then clicking on "Relaunch".
+
+**Breakpoints Can Be Conditional** 
+To set the condition for enabling a break point right click on it and then click "Breakpoint Properties": a window will then be displayed allowing you to set a condition. 
+
+A breakpoint inside the debug script's loop could be enabled when this loop's counter variable equals two by either having a break hit count condition or this "Use Condition":
+>> counter_one == 2
