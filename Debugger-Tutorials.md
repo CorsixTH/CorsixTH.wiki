@@ -42,13 +42,18 @@ Using this Lua debugger:
  ![Screenshot of the debugging perspective when the interpreter is running normally.](http://www.mediafire.com/convkey/2677/3cyum66biy62w8c6g.jpg)
 
 6. If the breakpoint statement isn't visible in your script view make it visible along with the statements below it, you can resize views.
-7. Now in CorsixTH's main menu click on the "Connect Lua Debugger" button. 
+7. Start a new hospital.
+8. In the "Debug" drop down menu click on: "Connect Lua Debugger"
 
- There's also now an option for doing this at the top of the in game "Debug" drop down menu and you can connect CorsixTH to a Eclipse DBGp server before the main menu and App class have been loaded by starting CorsixTH with the -debugger startup command.
+ To connect CorsixTH's Lua DBGp Client to a running DBGp server before CorsixTH is started you can use this start up argument:
+
+  >> --connect-lua-dbgp
+
+  To make a Windows CorsixTH shortcut launch it using this startup argument open its properties and then insert this argument into the "Target" text box.
 
  Now that CorsixTH has connected its DBG protocol client to the DBG protocol server your running in Eclipse, its Lua interpreter is ready to be controlled by Eclipse's debugger.
 
-8. Start a new hospital and then press SHIFT + D to run the code in your debug script.
+8. Press SHIFT + D to run the code in your debug script.
 
  CorsixTH will freeze because its Lua interpreter is now waiting for you to tell it to continue executing lua statements from the statement you inserted the breakpoint at in your debug script.
 
