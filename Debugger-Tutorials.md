@@ -43,7 +43,7 @@ Using this Lua debugger:
 
 6. If the breakpoint statement isn't visible in your script view make it visible along with the statements below it, you can resize views.
 7. Start a new hospital.
-8. In the "Debug" drop down menu click on: "CONNECT TO LUA DBGp SERVER"
+8. In the "Debug" drop down menu click on: "Connect Lua DBGp server"
 
  To connect CorsixTH's Lua DBGp Client to a running DBGp server before CorsixTH is started you can use this start up argument:
 
