@@ -11,8 +11,6 @@ luarocks install luasocket
 
 #### Tutorial
 
-Using this Lua debugger:
-
 1. Copy & paste these statements into debug_script.lua (any CorsixTH Lua script can be debugged):
 
  ```
