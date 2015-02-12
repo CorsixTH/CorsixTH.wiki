@@ -123,7 +123,7 @@ A breakpoint inside the debug script's loop could be enabled when this loop's co
 counter_one == 2
 ```
 
-#### The "Watch Expressions" View
+#### The "Expressions" View
 
 This view will be available in the "Debug" perspective: its purpose is to allow you to define expressions to be re-evaluated as you step through code:
 
