@@ -37,7 +37,7 @@ luarocks install luasocket
 
 1. In the Eclipse toolbar there's a debug button with a bug icon, click on the triangle next to it and then in the displayed menu click on "Debug Configurations".
 4. Select your CorsixTH debugging configuration and then click on the "Debug" button to start the LDT plugin's Eclipse DBGp server.
-5. Now switch your perspective to the "Debugging" perspective:
+5. Now switch your perspective to the "Debug" perspective:
 
  ![Screenshot of the debugging perspective when the interpreter is running normally.](http://www.mediafire.com/convkey/2677/3cyum66biy62w8c6g.jpg)
 
