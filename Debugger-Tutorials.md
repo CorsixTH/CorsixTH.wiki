@@ -127,4 +127,4 @@ counter_one == 2
 
 This view will be available in the "Debug" perspective: its purpose is to allow you to define expressions to be re-evaluated as you step through code:
 
-![Screenshot of "Expressions" view](https://www.mediafire.com/convkey/494d/h5jl4lwpkkh0j666g.jpg)
+!["Expressions" View Screenshot](https://www.mediafire.com/convkey/6f37/3p9anqxulxargam6g.jpg)
