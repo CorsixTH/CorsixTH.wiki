@@ -9,6 +9,8 @@ You must have LuaSocket installed: to install it using [LuaRocks](http://luarock
 luarocks install luasocket
 ```
 
+#### Tutorial
+
 Using this Lua debugger:
 
 1. Copy & paste these statements into debug_script.lua (any CorsixTH Lua script can be debugged):
@@ -113,9 +115,18 @@ Using this Lua debugger:
 
  You can relaunch this server by right clicking on "Debugging Engine (idekey = ..." and then clicking on "Relaunch".
 
-**Breakpoints Can Be Conditional**
+#### Breakpoint Conditions
 
 To set the condition for enabling a break point right click on it and then click "Breakpoint Properties": a window will then be displayed which will allow you to input a condition. 
 
 A breakpoint inside the debug script's loop could be enabled when this loop's counter variable equals two by either using a hit count condition or by using this "Use Condition":
->> counter_one == 2
+
+```
+counter_one == 2
+```
+
+#### The "Watch Expressions" View
+
+This view will be available in the "Debug" perspective: its purpose is to allow you to define expressions to be re-evaluated as you step through code:
+
+![Screenshot of "Expressions" view](https://www.mediafire.com/convkey/494d/h5jl4lwpkkh0j666g.jpg)
