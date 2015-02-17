@@ -36,24 +36,20 @@ luarocks install luasocket
  ![Screenshot of the debug script with the practice statements & breakpoint](http://www.mediafire.com/convkey/4303/kjjim64qqhgqyil6g.jpg)
 
 1. In the Eclipse toolbar there's a debug button with a bug icon, click on the triangle next to it and then in the displayed menu click on "Debug Configurations".
-4. Select your CorsixTH debugging configuration and then click on the "Debug" button to start the LDT plugin's Eclipse DBGp server.
-5. Now switch your perspective to the "Debug" perspective:
+1. Select your CorsixTH debugging configuration and then click on the "Debug" button to start the LDT plugin's Eclipse DBGp server.
+1. Now switch your perspective to the "Debug" perspective:
 
  ![Screenshot of the debugging perspective when the interpreter is running normally.](http://www.mediafire.com/convkey/2677/3cyum66biy62w8c6g.jpg)
 
-6. If the breakpoint statement isn't visible in your script view make it visible along with the statements below it, you can resize views.
-7. Start a new hospital.
-8. In the "Debug" drop down menu click on: "Connect Lua DBGp server"
+1. If the breakpoint statement isn't visible in your script view make it visible along with the statements below it, you can resize views.
+1. In CorsixTH press "CTRL + C" to connect CorsixTH to the Eclipse's running DBGp server.
 
- To connect CorsixTH's Lua DBGp Client to a running DBGp server before CorsixTH is started you can use this start up argument:
-
-  >> --connect-lua-dbgp
-
-  To make a Windows CorsixTH shortcut launch it using this startup argument open its properties and then insert this argument into the "Target" text box.
+ CorsixTH can be connected to a running DBGp server before the App class & main menu are loaded by starting it
+with this startup argument:
+ >> --connect-lua-dbgp
 
  Now that CorsixTH has connected its DBG protocol client to the DBG protocol server your running in Eclipse, its Lua interpreter is ready to be controlled by Eclipse's debugger.
-
-8. Press SHIFT + D to run the code in your debug script.
+1. Start a new hospital and then press SHIFT + D to run the code in your debug script.
 
  CorsixTH will freeze because its Lua interpreter is now waiting for you to tell it to continue executing lua statements from the statement you inserted the breakpoint at in your debug script.
 
