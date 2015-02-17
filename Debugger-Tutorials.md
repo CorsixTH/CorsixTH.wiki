@@ -111,7 +111,7 @@ with this startup argument:
 
 #### Breakpoint Conditions
 
-To set a condition for enabling a break point right click on it and then click "Breakpoint Properties": a window will then be displayed which will allow you to input a condition. 
+To set a condition for enabling a break point right click on it and then click "Breakpoint Properties": a window will then be displayed which will allow you to set a condition. 
 
 A breakpoint inside the debug script's loop could be enabled when this loop's counter variable equals two by either using a hit count condition or by using this "Use Condition":
 
