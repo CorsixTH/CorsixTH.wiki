@@ -19,7 +19,7 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
 
   * All "modern" versions of **Windows** (i.e. 8, 7, Vista, XP) are fully supported, and testing takes place on them regularly. Older versions of Windows (going back to Windows 95) are supported, though testing on them happens much less frequently.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu.
-  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6
+  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6 and 10.9
   * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ compiler, CMake, and SDL are available.
 
 ####Why is a copy of the original game required? 
@@ -67,7 +67,7 @@ The save game folder is by default located in the same directory as the configur
 
 Information about the configuration file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File). You can find gamelog.txt at the same location as the config file.
 
-####How do I use CorsixTH with the Mac version of Theme Hospital from gog.com? 
+####How do I use CorsixTH with the Mac OSX version of Theme Hospital from gog.com? 
 
 In order for CorsixTH to recognize the game assets of the Mac version of Theme Hospital, please unpack a certain folder using your favourite extractor:
 
@@ -75,6 +75,15 @@ In order for CorsixTH to recognize the game assets of the Mac version of Theme H
 2. Walk down the folder hierarchy by double clicking the largest of the presented files six times (The first one is called 4.hfs).
 3. Extract the folder called C.harddisk to any place on your harddrive.
 4. Point CorsixTH to that folder.
+
+Alternatively you can:
+
+1. Install the game from the .dmg by double clicking it and dragging the game into the Applications folder.
+2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
+3. Inside it find the folder ``/Contents/Resources`` and locate file named ``Theme Hospital.boxer``
+4. Right click it and select "Show package contents" again.
+5. You should see the ``C.harddisk`` folder now, copy it somewhere outside of the package and point CorsixTH to it.
+(6.) You can delete the installed Theme Hospital from ``/Applications`` folder.
 
 ###Gameplay
 
