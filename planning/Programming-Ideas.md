@@ -111,21 +111,15 @@ Estimated Difficulty: 4/5
 
 #### Animated level advancement
 
- 
-Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.50
+At this point no further programming is needed, but assets are required.
 
-The coding for this is being tested.
-
-The new animation video will have to be cut up, so that it matches the level progress correctly (changes between levels) and sound /music added.  The new coding will use the movies from TH until the above changes have been made and it may be an option that you can opt for which one you see in game.
+The new animation video will have to be cut up, so that it matches the level progress correctly (changes between levels) and sound /music added.
 
 The full animation can be found here:
 [Forums: Level board game](http://forums.corsixth.com/index.php/topic,227.60.html)
 
-Estimated Difficulty: 4/5
-
 #### Various cut scene videos
 
- 
 Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.50  
 
 The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways you can lose, but how they actually matchup is still to be agreed.    
@@ -139,7 +133,7 @@ Estimated Difficulty: 4/5
 
 #### Opening Movie
 
-As a bonus, the opening movie can now be seen when starting the game.  You can opt to disable this in the config.txt or by pressing esc, spacebar when the movie starts.
+As a bonus, the opening movie can now be seen when starting the game.  You can opt to disable this in the config.txt or by pressing the spacebar when the movie starts.
 
 A new movie can be made if someone has this skill and is up for the challenge.
 
