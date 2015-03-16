@@ -18,7 +18,7 @@ Like [OpenTTD](http://en.wikipedia.org/wiki/OpenTTD) (up until 2010), we have ta
 
 ####How do I play the game in my own language?
 
-If you want to play the game in a language not present in the original game, check out [Fonts this page].
+If you want to play the game in a language not present in the original game, check out [this page] (http://forums.corsixth.com/index.php/board,11.0.html).
 
 ####Isn't it a waste of time to recreate something which works fine in DOSBox? 
 
