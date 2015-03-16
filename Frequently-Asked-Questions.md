@@ -68,12 +68,12 @@ In order for CorsixTH to recognize the game assets of the Mac version of Theme H
 
 Alternatively you can:
 
-1. Install the game from the .dmg by double clicking it and dragging the game into the Applications folder.
+1. Install the game from the .dmg by double clicking it and dragging the game into the ``/Applications`` folder.
 2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
 3. Inside it find the folder ``/Contents/Resources`` and locate file named ``Theme Hospital.boxer``
 4. Right click it and select "Show package contents" again.
 5. You should see the ``C.harddisk`` folder now, copy it somewhere outside of the package and point CorsixTH to it.
-(6.) You can delete the installed Theme Hospital from ``/Applications`` folder.
+6. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
 
 ###Gameplay
 
