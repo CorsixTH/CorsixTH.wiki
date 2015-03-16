@@ -1,14 +1,3 @@
-###Frequent issue 2013 
-
-####The game crashes on startup or after clicking start game
-
-_The game worked just fine prior to CorsixTH 0.20, but now it crashes before I get a chance to play or I can't read the text!_
-
-Most often this is due to corrupt Theme Hospital data files. Please try copying them from your source once again, such as the game CD. Note that pirated versions from the Internet are known to crash CorsixTH, please acquire Theme Hospital from a legal source (like GOG.com.) You can usually tell by the size of the Theme Hospital folder. If it is around 16 MB it won't work. The correct size is over 150 MB.
-
-There are other issues caused by using these pirated versions i.e. odd looking fonts.  If you got your copy in this way, please do not ask us to try and fix any problems that you get with it or ask us for the missing files, as the answer will always be no we cannot help.  Theme Hospital is not abandonware, as it is still on sale and it is not very expensive either! 
-
-
 ###General
 
 ####Why is the project called _CorsixTH_? 
@@ -190,3 +179,13 @@ SubSection "extmod"
 Option "omit xfree86-dga"
 EndSubSection`
 EndSection
+
+###Frequent issue 2013 
+
+####The game crashes on startup or after clicking start game
+
+_The game worked just fine prior to CorsixTH 0.20, but now it crashes before I get a chance to play or I can't read the text!_
+
+Most often this is due to corrupt Theme Hospital data files. Please try copying them from your source once again, such as the game CD. Note that pirated versions from the Internet are known to crash CorsixTH, please acquire Theme Hospital from a legal source (like GOG.com.) You can usually tell by the size of the Theme Hospital folder. If it is around 16 MB it won't work. The correct size is over 150 MB.
+
+There are other issues caused by using these pirated versions i.e. odd looking fonts.  If you got your copy in this way, please do not ask us to try and fix any problems that you get with it or ask us for the missing files, as the answer will always be no we cannot help.  Theme Hospital is not abandonware, as it is still on sale and it is not very expensive either! 
