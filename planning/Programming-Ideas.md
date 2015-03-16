@@ -319,15 +319,7 @@ Estimated Difficulty: 5/5
 
 #### Map Editor
 
-The map editor was added quite a while ago, but for better usability here are some suggestions we have had to improve it.
-
-To be able to have more than one object share an edge (at the moment the placement of a second object sharing an edge can delete the first one)
-
-To be able to use the mouse wheel to scroll around the map
-
-To have the ability to move any walls you have built see [issue 1303](http://code.google.com/p/corsix-th/issues/detail?id=1303)
-
-Ability to copy, cut and paste see [issue 1302](http://code.google.com/p/corsix-th/issues/detail?id=1302)
+Since the switch to SDL2 the existing map editor doesn't run. The map editor (and level editor) should be made directly in CorsixTH.
 
 #### Easier to make new diseases
 
