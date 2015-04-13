@@ -1,3 +1,5 @@
+#Lua 5.1 Is No Longer Supported: 5.3 Instructions Will Be Added 
+
 <a name="top"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
