@@ -4,7 +4,7 @@
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
 1. [Set Up Github Client](#setup_windows_github_client)
-1. [Setting up VS 2013 Community Edition to compile CorsixTH:](#vse_13_compile_setup)
+1. [Setting up VS 2013 Community Edition to compile CorsixTH: (Obsolete Instructions)](#vse_13_compile_setup)
  1. [Install Compile Software](#install_compile_sw)
  1. [Download Library Files](#download_library_files)
  1. [Getting Luafilesystem And LPEG](#vse_13_get_luafilesystem_and_lpeg)
