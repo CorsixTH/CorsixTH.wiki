@@ -1,5 +1,3 @@
-**Lua 5.3 is now supported: setup instructions will be added to this wiki page.**
-
 <a name="top"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
