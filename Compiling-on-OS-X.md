@@ -4,7 +4,7 @@ Throughout this guide we're going to be using the Homebrew package manager to in
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-If you receive any GUI popups, such as one to install xcode-select, please proceed with these.
+If you receive any GUI popups, such as one to install xcode-select, proceed with these.
 
 ## Installing Required Applications
 
