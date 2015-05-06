@@ -36,7 +36,7 @@ A list of the required libraries and the minimum versions required can be found 
 
 Since we're using Homebrew it's a simple matter of running the following command to install these libraries:
 
-    brew install luajit sdl sdl_mixer freetype ffmpeg
+    brew install luajit sdl2 sdl2_mixer freetype libav
 
 That's it for this stage. Note that we are using LuaJIT here as this is recommended over standard Lua. You are free to use the standard Lua package if you wish.
 
