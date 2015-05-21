@@ -54,6 +54,8 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
+**NOTE: The 2012 debugging client script downloaded here only supports Lua 5.1.**
+
 1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
 1. Now double click on "Lua attach to application".
 1. Name this debug configuration.
