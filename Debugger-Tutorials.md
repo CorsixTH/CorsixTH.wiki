@@ -1,6 +1,8 @@
 ## Lua Debuggers
 ### Using The Eclipse LDT plugin's Lua Debugger
 
+**NOTE: The DBGp client script downloaded in the debugger setup tutorial only supports Lua 5.1.**
+
 Instructions for setting up Eclipse to debug CorsixTH's Lua scripts can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS)#setup_lua_debugging)
 
 You must have LuaSocket installed: to install it using [LuaRocks](http://luarocks.org/en/Download) use this command:
