@@ -1,3 +1,4 @@
+**NOTE: This tutorial currently only has setup instructions for Lua 5.1, instructions for 5.3 will be added soon.**
 <a name="top"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
