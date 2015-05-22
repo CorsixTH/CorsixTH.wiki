@@ -1,5 +1,4 @@
 <a name="top"></a>
-**NOTE: Instructions for setting up Lua 5.3 will be added soon, instructions for making debugger.lua support it have been added.**
 ### Page Contents
 1. [Install A JRE](#install_jre)
 1. [Install Eclipse](#install_eclipse)
