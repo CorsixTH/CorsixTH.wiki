@@ -1,4 +1,5 @@
 <a name="top"></a>
+**NOTE: Instructions for setting up Lua 5.3 will be added soon, instructions for making debugger.lua support it have been added.**
 ### Page Contents
 1. [Install A JRE](#install_jre)
 1. [Install Eclipse](#install_eclipse)
@@ -54,8 +55,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
-**NOTE: The 2012 DBGp client script downloaded here only supports Lua 5.1.**
-
+##### Download The DBGp Client Script
 1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
 1. Now double click on "Lua attach to application".
 1. Name this debug configuration.
@@ -64,6 +64,17 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. Click on the blue "Lua Debugger Client" link and then choose your: CorsixTH/Lua folder.
  
  ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
+
+#### Modify debugger.lua To Make It Lua 5.3
+```
+--FIXME: remove this hack as soon as luasocket officially support 5.2
+if _VERSION == "Lua 5.2" then
+  table.getn = function(t) return t and #t end
+end
+```
+1. Remove the above statements at line 167.
+2. Use the text finding tool in the program your editing this script with (CTRL + F) to find all the Lua 5.2 compatibility IF statements and make them support Lua 5.3 by adding this condition: <br>
+`or _VERSION == "Lua 5.3`
 
 [▴Back to contents](#top)
 
