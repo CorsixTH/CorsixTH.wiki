@@ -5,6 +5,7 @@
 1. [Install The Lua & C++ Plugins](#install_plugins)
 1. [Import A Preconfigured CorsixTH Eclipse Project](#import_project)
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
+1. [Modify Debugger.lua To Make It Support Lua 5.3](#setup_lua_debugging)
 1. [Customizing A Perspective](#customizing_interface)
 1. [Making Eclipse Use Two Space Indentations](#two_space_indentations)
 1. [Eclipse Programming Tips](#tips)
@@ -54,7 +55,6 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 
 <a name="setup_lua_debugging"></a>
 #### Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime
-##### Download The DBGp Client Script
 1. In Eclipse's "Run" drop down menu click on: "Debug Configurations"
 1. Now double click on "Lua attach to application".
 1. Name this debug configuration.
@@ -64,7 +64,10 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
  
  ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-##### Modify debugger.lua To Make It Lua 5.3
+[▴Back to contents](#top)
+
+<a name="modify_debugger_lua"></a>
+#### Modify Debugger.lua To Make It Support Lua 5.3
 ```
 --FIXME: remove this hack as soon as luasocket officially support 5.2
 if _VERSION == "Lua 5.2" then
