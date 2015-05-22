@@ -5,7 +5,7 @@
 1. [Install The Lua & C++ Plugins](#install_plugins)
 1. [Import A Preconfigured CorsixTH Eclipse Project](#import_project)
 1. [Setup Eclipse For Debugging CorsixTH's Lua Scripts At Runtime](#setup_lua_debugging)
-1. [Modify Debugger.lua To Make It Support Lua 5.3](#setup_lua_debugging)
+1. [Modify Debugger.lua To Make It Support Lua 5.3](#modify_debugger_lua)
 1. [Customizing A Perspective](#customizing_interface)
 1. [Making Eclipse Use Two Space Indentations](#two_space_indentations)
 1. [Eclipse Programming Tips](#tips)
