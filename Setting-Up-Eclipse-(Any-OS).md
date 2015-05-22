@@ -64,7 +64,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
  
  ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
-#### Modify debugger.lua To Make It Lua 5.3
+##### Modify debugger.lua To Make It Lua 5.3
 ```
 --FIXME: remove this hack as soon as luasocket officially support 5.2
 if _VERSION == "Lua 5.2" then
