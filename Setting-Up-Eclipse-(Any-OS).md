@@ -68,6 +68,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 
 <a name="modify_debugger_lua"></a>
 #### Modify Debugger.lua To Make It Support Lua 5.3
+**NOTE: Breakpoint use conditions don't work with Lua 5.3 but hit count use conditions do work.**
 ```
 --FIXME: remove this hack as soon as luasocket officially support 5.2
 if _VERSION == "Lua 5.2" then
