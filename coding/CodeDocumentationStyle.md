@@ -10,10 +10,9 @@ You can either use a block comment or line comments. With a block comment:
 
 
 
-    --[\[ One line description for the function f.
+    --[[ One line description for the function f.
 
     ! Other description lines can be added here, wrapping multiple lines
-
     against the left border.
 
     !param name (type) The description of the parameter. Also mention special values with their meaning.
@@ -23,14 +22,7 @@ You can either use a block comment or line comments. With a block comment:
     !return (type if possible) Description of the return value.
 
     ]]
-
     function f(name)
-
-
-
-(remove the \ character in the opening comment bracket, it's needed to make the wiki happy)
-
-
 
 Or with line comments:
 
@@ -59,20 +51,13 @@ Or with line comments:
 
 
 <pre>
-
     //! One line description of the function f.
-
     /*!
-
         @param name Description of the parameter. Note that type of the parameter
-
           is not needed. Also mention special values with their meaning.
 
         ...
 
         @return Description of the return value.
-
     */
-
     int f(int name)
-
