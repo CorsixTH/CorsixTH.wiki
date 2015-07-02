@@ -83,7 +83,7 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
 
 If you also have lua 5.2 installed, you may have to use the following command for CMake instead of the above:
 
-    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.1 .  # if using lua51
+    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.1 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.1.so .  # if using lua51
     cmake -D LUA_INCLUDE_DIR=/usr/include/luajit-2.0 .  # if using luajit
     # Note that if you had already run cmake you should rm CMakeCache.txt first
 
