@@ -17,7 +17,7 @@ Before compiling, the following development libraries need to be installed:
 Library | Minimum Version | Windows | Linux / OSX |Notes
 --------|-----------------|---------|-------------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | 
- [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | LuaJIT 2 is the preferred choice. Lua 5.2 is not officially supported at the moment. LuaJIT 1 only supports x86.
+ [Lua](http://www.lua.org/download.html) / [LuaJIT](http://luajit.org/download.html) | 5.1 / 1.1 | Required | Required | Lua is the preferred choice. LuaJIT 1 only supports x86.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Note that MapEdit cannot be compiled using SDL2 at the moment.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
@@ -45,11 +45,11 @@ If you do not have a Git client, then the source code of the most recent release
 
   Option | Default | Description
   -------|---------|------------
-  WITH_LUAJIT | ON | Use LuaJIT rather than Lua
   WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
   WITH_FREETYPE2 | ON | Enhanced font support
   WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
+  WITH_LUAJIT | OFF | Use LuaJIT rather than Lua
   BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.  Requires WITH_OPENGL
   BUILD_MAPEDITOR | OFF | Build the map editor as part of the build process.  Requires WITH_OPENGL
 
@@ -59,11 +59,13 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev libluajit-5.1-dev luarocks
-    luarocks install lpeg
-    luarocks install luafilesystem
+    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev libluajit-5.1-dev lua-filesystem lua-lpeg
 
-If you would like in game movies you can either use LibAV, or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
+If you would like in game movies you can either use LibAV
+
+    sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev
+
+or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
 
     sudo add-apt-repository ppa:jon-severinsson/ffmpeg
     sudo apt-get update
@@ -84,7 +86,7 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
 If you also have lua 5.2 installed, you may have to use the following command for CMake instead of the above:
 
     cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.1 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.1.so .  # if using lua51
-    cmake -D LUA_INCLUDE_DIR=/usr/include/luajit-2.0 .  # if using luajit
+    cmake -D LUA_INCLUDE_DIR=/usr/include/luajit-2.0 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/libluajit-5.1.so .  # if using luajit
     # Note that if you had already run cmake you should rm CMakeCache.txt first
 
 If you do not have SDL_Mixer installed, then use the following command for CMake instead of the above:
