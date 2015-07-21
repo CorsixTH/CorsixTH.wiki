@@ -6,7 +6,7 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
 
 ####What operating systems are supported?
 
-  * All "modern" versions of **Windows** (i.e. 8.1 8, 7, Vista) are fully supported, and testing takes place on them regularly.
+  * All "modern" versions of **Windows** (i.e. 8.1, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu, Arch Linux, and Fedora.
   * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6 and 10.9
   * **Android** has a port of CorsixTH available [here] (https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth)
