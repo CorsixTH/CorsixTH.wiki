@@ -83,7 +83,15 @@ If the main menu is in German and a lot of other strings in the game are in Engl
 
 ##Technical problems 
 
-####Windows 
+###All Operating Systems
+####The game crashes on startup or after clicking start game
+
+_The game worked just fine prior to CorsixTH 0.20, but now it crashes before I get a chance to play or I can't read the text!_
+
+Most often this is due to corrupt Theme Hospital data files. Please try copying them from your source once again, such as the game CD. Note that pirated versions from the Internet are known to crash CorsixTH, please acquire Theme Hospital from a legal source (like GOG.com.) You can usually tell by the size of the Theme Hospital folder. If it is around 16 MB it won't work. The correct size is over 150 MB.
+
+There are other issues caused by using these pirated versions i.e. odd looking fonts.  If you got your copy in this way, please do not ask us to try and fix any problems that you get with it or ask us for the missing files, as the answer will always be no we cannot help.  Theme Hospital is not abandonware, as it is still on sale and it is not very expensive either! 
+###Windows 
 
 ####The game won't start at all or hangs when playing
 
@@ -142,7 +150,7 @@ If CorsixTH can't find the intro' movie in the installation folder of Theme Hosp
 ####Some hotkeys don't work (anymore)
 Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on Mac OSX.*
 
-####Mac OSX
+###Mac OSX
 For Mac OSX User's it has been reported that sometimes you cannot get CorsixTH to run: 
 Mac OSX gives downloaded files meta tags such as "quarantined" if they are not from an authorized author, such files can't be started ... if you have this problem with corsix TH just open the Terminal.app and type: 
 'xattr -d -r com.apple.quarantine /Users/xxxx/Applications/CorsixTH/CorsixTH.app' The "xxxx" is your user Accountname, the exact path will depend on where you have saved your files though!
@@ -163,6 +171,8 @@ In french the original strings differ from the other languages, and this was not
 
 This means the that game compiled and was launched successfully, but the configuration file couldn't be found, or was incorrect (generally due to not having `theme_hospital_install` set correctly). Launch CorsixTH from a terminal to see what the problem was.
 
+###Linux
+
 ####The mouse is out of control (Ubuntu) 
 
 Some games have problems with the mouse pointer jumping around if using Ubuntu, SDL and the X server.
@@ -181,12 +191,5 @@ Option "omit xfree86-dga"
 EndSubSection`
 EndSection
 
-###Frequent issue 2013 
-
-####The game crashes on startup or after clicking start game
-
-_The game worked just fine prior to CorsixTH 0.20, but now it crashes before I get a chance to play or I can't read the text!_
-
-Most often this is due to corrupt Theme Hospital data files. Please try copying them from your source once again, such as the game CD. Note that pirated versions from the Internet are known to crash CorsixTH, please acquire Theme Hospital from a legal source (like GOG.com.) You can usually tell by the size of the Theme Hospital folder. If it is around 16 MB it won't work. The correct size is over 150 MB.
-
-There are other issues caused by using these pirated versions i.e. odd looking fonts.  If you got your copy in this way, please do not ask us to try and fix any problems that you get with it or ask us for the missing files, as the answer will always be no we cannot help.  Theme Hospital is not abandonware, as it is still on sale and it is not very expensive either! 
+####No background music is playing
+Ensure that timdity and timidity-freepats are installed.
