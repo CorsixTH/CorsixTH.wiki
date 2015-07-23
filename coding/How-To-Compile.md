@@ -63,7 +63,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 If you would like in game movies you can either use LibAV
 
-    sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev
+    sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev libavdevice-dev libswscale-dev libpostproc-dev libswresample-dev libavfilter-dev
 
 or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
 
