@@ -84,50 +84,24 @@ All variables, with the exception of local variables, should have a prefix on th
   -------------------|-----------
   Global | `g*`
   Local | (none)
-  Member | `m_`
-  Static Member | `ms_`
+  Class Member | `m_`
+  Class Static Member | `ms_`
+  Struct Member | (none)
 
+*Note: In the past variable names would start with a type indicator prefix. This is no longer recommended and should be excluded from any new variables. Old variables will be left alone unless they otherwise need to be refactored*
 
-After the scope prefix, all variables (including local variables) should have a prefix giving their type:
+After the prefixes, variable names should use CamelCase, with the first character being lower-case:
 
-
-  **Simple types** | **Prefix**
-  -----------------|-----------
-  Integer (of any type) | `i`
-  Unsigned integer (of any type) | `i` or `u`
-  Floating point (`float`, `double`, etc.) | `f`
-  Boolean (`bool`, or `int` when used as a boolean) | `b`
-  Enumerations | `e`
-  **Pointer types** | **Prefix**
-  Fixed-length array | `a` (optionally followed by the element type)
-  Pointer to pointer | `p` or `pp`
-  String (`char*`) | `s`
-  Function pointer | `fn`
-  `lua_State` pointer | None if the variable name is `L`
-  Other pointer | `p`
-  **Object types** | **Prefix**
-  Rectangle | `rc`
-  Stack (`std::stack`, or similar) | `stk`
-  Map (`std::map`, or similar) | `map`
-  Vector (`std::vector`, or similar) | `v`
-  Other objects (classes, structures, etc.) | `o`
-  **Miscellaneous types** | **Prefix**
-  `typename` (template variables) | `T`
-
-After the prefixes, variable names should use CamelCase, with the first character after the type prefix being upper-case:
-
-    int64_t g_iSomeGlobal64BitInteger;
+    int64_t g_someGlobal64BitInteger;
     class SomeClass
     {
-        std::vector<int> m_vSomeIntegers;
+        std::vector<int> m_someIntegers;
         void method()
         {
-            double fSomeLocalFloatingPointVariable;
+            double someLocalFloatingPointVariable;
         }
-        static bool ms_bSomeStaticBoolean;
+        static bool ms_someStaticBoolean;
     };
-
-The major exception in variable naming is the naming of member variables of plain old data structures. Provided that all the members of a POD structure follow the exception, then all of the member variables can be lower-case, underscore separated, and have no prefixes.
 
 #### Function naming (C/C++)
 
