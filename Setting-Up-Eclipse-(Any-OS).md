@@ -60,7 +60,7 @@ To install Eclipse simply extract it to the directory where you want Eclipse to 
 1. Name this debug configuration.
 1. Set the "Timeout(s)" time to 600 seconds.
 1. Click on the Apply button.
-1. [Download debugger.lua](https://drive.google.com/open?id=0B4Dqo44FM648YVFUTkpzUlhvWE0) and then put it into your CorsixTH/Lua folder. The version downloaded with the link in Eclipse Mars doesn't work so the version I've provided a link to here is the Luna version which does work.
+1. [Download debugger.lua](https://drive.google.com/open?id=0B4Dqo44FM648YVFUTkpzUlhvWE0) and then put it into your CorsixTH/Lua folder. The version downloaded with the link in Eclipse Mars doesn't work so the version I've provided a link to here is the Luna version which does work. **I reported this problem and its now been fixed in Eclipse's master branch.**
  
  ![Debug Configurations Window Screenshot](https://www.mediafire.com/convkey/1ef7/axnjx17415294cv6g.jpg)
 
