@@ -19,9 +19,9 @@ Please use the list of page links which can be found on the right hand side of t
 **[Twitter](https://twitter.com/CorsixTH)**  
 
 -----
-##### Latest version available is 0.40
+##### Downloads
 
-**[Download 0.40](https://github.com/CorsixTH/CorsixTH/releases)** 
+**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)** 
 
 **[CorsixTH for Android](http://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
 
