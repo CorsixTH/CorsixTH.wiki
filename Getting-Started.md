@@ -28,7 +28,7 @@ If the above is too short, or it does not work, this is the somewhat longer vers
 ####1. Operating Systems
 
 To start, it is worthwhile to quickly ensure that your operating system is supported:
-  * **Windows** (8, 7, Vista, XP) - Supported. Note that for Windows 8 you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page]  (http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
+  * **Windows** (8, 7, Vista, XP) - Supported. Note that for Windows 8 you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page]  (https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
   * **Linux** - Supported.
   * **Mac OS X** - Supported.
   * **Others** - As long as you've got a C/C++ compiler and the SDL library available, then things should work.
