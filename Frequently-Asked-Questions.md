@@ -6,9 +6,9 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
 
 ####What operating systems are supported?
 
-  * All "modern" versions of **Windows** (i.e. 8.1, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
+  * All "modern" versions of **Windows** (i.e. 10, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu, Arch Linux, and Fedora.
-  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6 and 10.9
+  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6 to 10.10
   * **Android** has a port of CorsixTH available [here] (https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth)
   * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ 11 compiler, CMake, and SDL 2 are available.
 
@@ -151,25 +151,7 @@ If CorsixTH can't find the intro' movie in the installation folder of Theme Hosp
 Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on Mac OSX.*
 
 ###Mac OSX
-For Mac OSX User's it has been reported that sometimes you cannot get CorsixTH to run: 
-Mac OSX gives downloaded files meta tags such as "quarantined" if they are not from an authorized author, such files can't be started ... if you have this problem with corsix TH just open the Terminal.app and type: 
-'xattr -d -r com.apple.quarantine /Users/xxxx/Applications/CorsixTH/CorsixTH.app' The "xxxx" is your user Accountname, the exact path will depend on where you have saved your files though!
-
-####Beta3 
-
-  * "dyld: Library not loaded ... SDL ..." (OS X)
-
-The pre-compiled version of beta3 on the downloads page requires that you have [http://www.macports.org/ MacPorts] installed, and have used the following line in a terminal to install SDL and SDL_Mixer:
-
-`port install libsdl_mixer`
-
-  * (French only) The game freezes at the end of the month
-
-In french the original strings differ from the other languages, and this was not handled. It has been fixed in the trunk. Either update to that version (compiling may be required) or comment  line 686 in Lua/world.lua by putting "--" at the start of the row.
-
-####Error / exit-status 255 (OS X) 
-
-This means the that game compiled and was launched successfully, but the configuration file couldn't be found, or was incorrect (generally due to not having `theme_hospital_install` set correctly). Launch CorsixTH from a terminal to see what the problem was.
+Mac OSX by default quarantines most files from the internet. To open CorsixTH you may need to right click and choose open (for the first time only) or unquarantine the file from the command line app Terminal by typing 'xattr -d -r com.apple.quarantine ~/Applications/CorsixTH/CorsixTH.app' (adjusting the path to where you have the app).
 
 ###Linux
 
