@@ -4,32 +4,24 @@ This page outlines features the community is working on, and that will most like
 
   **Issue** | **Summary** | **Status** | **Completeness**
   ----------|-------------|------------|-----------------
-  no number | Epidemics | Under development | Being tested/some changes may be needed
   no number | Grim Reaper | Under development | Being tested
   no number | Level Board Clips| Movies complete! code changes needed to use them! | 50%
   no number | Draw graphs for insurance company payouts. | No development yet | 0%
   no number | Draw graphs for patient illness status. | No development yet | 0%
   no number | Create a small tremor prior to bigger earthquakes. | Under development | 10%
-  Issue 1468 | Allow transparent walls in normal play. | Added [issue 94](https://github.com/CorsixTH/CorsixTH/issues/94) | 100%
 
 #### Patches
 
   **Issue** | **Summary** | **Status**
   ----------|-------------|-----------
-  [issue 1534](http://code.google.com/p/corsix-th/issues/detail?id=1534) | Pause when the window loses focus | Not added
-  [issue 1020](http://code.google.com/p/corsix-th/issues/detail?id=1020) | Falling over animations. | Not added
+  [issue 476](https://github.com/CorsixTH/CorsixTH/issues/476) | Falling over animations. | Not added
 
 #### Additions since 0.30
 (this may need editing or correcting)
 
   **Issue** | **Summary** 
   ----------|------------
-[Issue 173](https://github.com/CorsixTH/CorsixTH/issues/173) | Fixed animation glitch where head of bald patients would change to a bloaty one when dying. 
 [Issue 152](https://github.com/CorsixTH/CorsixTH/issues/152) | Corrected the method for how the bonus is calculated for emergencies where you didn't cure everyone, but enough to get a bonus
-[Issue 112](https://github.com/CorsixTH/CorsixTH/issues/112) | Added a camera clicking sound effect when taking a screenshot in-game
-[Issue 94](https://github.com/CorsixTH/CorsixTH/issues/94) | Added new key press (Z) for speeding up the game and moved (X) toggle transparent walls from the debug menu
-[Issue 79](https://github.com/CorsixTH/CorsixTH/issues/79) |  Key mapping has been made less intimidating.  You can now edit the text file and assign key presses WASD for scrolling
-[Issue 97](https://github.com/CorsixTH/CorsixTH/issues/97) & [Issue 17](https://github.com/CorsixTH/CorsixTH/issues/17) | Changed key combinations for quick save / load to shift + Alt + S and shift + Alt + L
 
 #### Deadlines
 
