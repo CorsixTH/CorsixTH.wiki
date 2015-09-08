@@ -4,7 +4,7 @@ Throughout this guide we're going to be using the Homebrew package manager to in
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-If you receive any GUI popups, such as one to install xcode-select, proceed with these.
+If you receive any GUI popups, such as one to install xcode-select, proceed with these. Homebrew depends on Xcode Command Line Tools which includes Git and more useful programs.
 
 ## Installing Required Applications
 
@@ -18,66 +18,16 @@ We need to install Xcode in order to compile CorsixTH. You can install the lates
 
 You can get a copy of CMake from [here](http://www.cmake.org/download/). Make sure you get the Mac OS X 64-bit version.
 
-### Git
-
-We need Git to clone the source code from the main Git repository. To install this we're going to use Homebrew by opening Terminal and running the command:
-
-    brew install git
-
-Once these applications are installed, you are ready to move on to the next stage, installing the required libraries.
-
 ## Installing Required Libraries
 
-Most of the libraries can be installed using Homebrew and this is what we will be using to install them. However, wxWidgets must be statically compiled for it to work correctly, therefore we will need to compile this by hand as explained below.
-
+Most of the libraries can be installed using Homebrew and this is what we will be using to install them. 
 A list of the required libraries and the minimum versions required can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
-
-### Installing everything but wxWidgets
 
 Since we're using Homebrew it's a simple matter of running the following command to install these libraries:
 
-    brew install luajit sdl2 sdl2_mixer freetype libav
+    brew install lua51 sdl2 sdl2_mixer freetype ffmpeg
 
-That's it for this stage. Note that we are using LuaJIT here as this is recommended over standard Lua. You are free to use the standard Lua package if you wish.
-
-### Installing wxWidgets
-
-We're going to compile wxWidgets from source so that we can link it as a static library later in the build process. Note that you don't have to 'install' wxWidgets, and in this guide we won't be doing this. We will simply be compiling the source code to create the required libraries. 
-
-#### Getting the source code
-
-You can get a copy of the source code from [here](https://www.wxwidgets.org/downloads/). Get the latest stable copy of wxWidgets (minimum 3.0+).
-
-#### Compiling wxWidgets
-
-From this point we will be working in Terminal, so ensure you have this open. In Terminal change to the directory where you downloaded the wxWidgets source code. Extract the file with:
-
-    tar jxf wxWidgets-*
-
-Now change in to the extracted directory with:
-
-    cd wxWidgets-*
-
-Create a new directory for the build and change to it:
-
-    mkdir build-release
-    cd build-release
-
-Now let's configure the wxWidgets code using the command below:
-
-     ../configure --disable-shared --with-macosx-version-min=10.7 --enable-unicode --prefix="$(pwd)/build-install" --with-opengl --with-libjpeg=builtin --with-libpng=builtin --with-libtiff=builtin --with-zlib=builtin --with-expat=builtin
-
-Once this has completed, we're ready to compile using:
-
-    make
-
-Now we're going to 'install' wxWidgets to a directory named build-install in the current build-release directory. To do this use the command: 
-
-    make install
-
-Don't worry, this won't install wxWidgets system wide. If you want to install wxWidgets system wide you need to remove the --prefix flag from the configure command. However, this is not recommended and we will assume that you haven't done this for the rest of the guide.
-
-That's it for now, we'll be using the files in the build-install directory later in the build process.
+That's it for this stage. You are free to use the packages for lua 5.2 (lua) or lua 5.3 (homebrew/versions/lua53) if you wish.
 
 ## Compiling CorsixTH
 
@@ -103,29 +53,22 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 
         Building CorsixTH
         SDL found
-        LuaJIT found
+        Lua found
         SDL_mixer found
         FFmpeg found
         FreeType2 found
 
 5. Now we're going to set some CMake options (in the centre Window with the red lines).   
-5.1. Scroll down to the **BUILD_ANIMVIEWER** and **BUILD_MAPEDITOR** options. Select both of these to build AnimView and MapEdit.  
-5.2. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).  
-5.3. Finally, scroll to the bottom to the **WITH_OPENGL** option. Select this option. This is not required but is recommended with OS X.  
+5.1. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).  
+5.2. Finally, scroll to the bottom to the **WITH_OPENGL** option. Select this option. This is not required but is recommended with OS X.  
 
 6. Now click **Configure** again to apply the changes.
 
-7. At this stage you should be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. (Note: If you installed wxWidgets system wide then you won't get this error as CMake should automatically find wxWidgets).
+7. At this stage you may be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. 
 
-8. Now you should see only one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where you compiled wxWidgets and go into the **build-release** directory. Go to the directory **build-install** then **bin** then and select **wx-config**.
+8. Click **Configure** again to apply the changes.
 
-9. Click **Configure** again to apply the changes.
-
-10. You should find you now have two red lines. Click in the **Value** box for the **wxWidgets_wxrc_EXECUTABLE** option. Click **...** and navigate to the wxWidgets directory and go into the **build-release** directory. Navigate to **build-install** then **bin** and this time select **wxrc**.
-
-11. Click **Configure** again to apply the changes.
-
-12. Now you should find you have no red lines in the main window. Click **Generate** to create the Xcode project.
+9. Now you should find you have no red lines in the main window. Click **Generate** to create the Xcode project.
 
 #### Xcode
 
@@ -139,4 +82,4 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 ## Help!
 
-If you're having issues, please post to the corsix-th-dev Google group. I will do my best to help, and if you suspect there is an issue please raise an issue on GitHub.
+If you're having issues please come to the [[IRC-%28Chat%29]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
