@@ -10,7 +10,7 @@ CorsixTH is coded in a mixture of [Lua 5.1](http://www.lua.org/) and C++, along 
 
 When the CorsixTH executable is launched, execution starts in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)'s `main`. This creates a Lua state with standard libraries loaded, transfers control to the Lua C function `l_main`, and catches any errors.
 
-`l_main` (still in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)) adds various libraries to `package.preload` for <a href="http://www.lua.org/manual/5.1/manual.html#pdf-require">`require`</a> to find, and starts the JIT optimiser if LuaJIT is being used. Finally, it loads and transfers control to [CorsixTH.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/CorsixTH.lua), passing the command line arguments as parameters.
+`l_main` (still in [main.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/main.cpp)) adds various libraries to `package.preload` for <a href="http://www.lua.org/manual/5.1/manual.html#pdf-require">`require`</a> to find. Finally, it loads and transfers control to [CorsixTH.lua](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/CorsixTH.lua), passing the command line arguments as parameters.
 
 This is the end of the hardcoded initialisation; all further initialisation is performed by Lua code. Execution continues in Lua mode until the application finishes (except for when Lua calls back into C/C++).
 
@@ -20,7 +20,7 @@ This is the end of the hardcoded initialisation; all further initialisation is p
 
 #### Lua 5.1 Standard Libraries
 
-All of the [Lua 5.1 standard libraries](http://www.lua.org/manual/5.1/manual.html#5) (basic library, `coroutine`, `string`, `table`, `math`, `io`, `os`, and `debug`) are available to Lua scripts. If LuaJIT is being used rather than standard Lua, then the `jit` library is also available.
+All of the [Lua 5.1 standard libraries](http://www.lua.org/manual/5.1/manual.html#5) (basic library, `coroutine`, `string`, `table`, `math`, `io`, `os`, and `debug`) are available to Lua scripts.
 
 #### Lua File System
 
