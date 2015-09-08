@@ -103,7 +103,7 @@ She works tirelessly, never complains, does not take breaks; she just keeps goin
 
 ![vip](https://f.cloud.github.com/assets/4965487/2067099/322e8bdc-8cf7-11e3-962b-6e01ad0b2d46.png)
 
-Apart from all the patients that will visit your hospital, from time to time you will get an important visitor, these are VIP's that will walk around your hospital and check to see how well things are being run.
+Apart from all the patients that will visit your hospital, from time to time you will get an important visitor, these are VIPs that will walk around your hospital and check to see how well things are being run. The Health Inspector is also a VIP.
 
 ![reaper](https://f.cloud.github.com/assets/4965487/2067108/3edeb21c-8cf7-11e3-8d6c-63fbf67e0f59.png)
 
