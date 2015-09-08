@@ -82,4 +82,4 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 ## Help!
 
-If you're having issues please come to the [[IRC-%28Chat%29]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
+If you're having issues please come to the [[IRC-(Chat)]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
