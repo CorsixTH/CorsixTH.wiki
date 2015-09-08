@@ -28,7 +28,7 @@ If the above is too short, or it does not work, this is the somewhat longer vers
 ####1. Operating Systems
 
 To start, it is worthwhile to quickly ensure that your operating system is supported:
-  * **Windows** (8, 7, Vista, XP) - Supported. Note that for Windows 8 you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page]  (https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
+  * **Windows** (10, 8, 7 and Vista) - Supported. Note that for Windows 8 and later you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page]  (https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
   * **Linux** - Supported.
   * **Mac OS X** - Supported.
   * **Others** - As long as you've got a C/C++ compiler and the SDL library available, then things should work.
@@ -44,7 +44,7 @@ If you are unable to acquire the full game data files, then [the demo](http://th
 There are four ways to obtain a copy of CorsixTH:
   * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
   * The **source code** of the latest stable release can be downloaded as a tarball from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
-  * Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a> (use the _prebuilt win32 version_ link). **Beware** that this version can be quite unstable at times.
+  * Windows only: A ready-to-use executable of the latest development version can be downloaded via <a href="http://www.armedpineapple.co.uk/cth/builds/">HTTP</a> (use the last link). **Beware** that this version can be quite unstable at times.
   * The very latest development source code can be checked-out from **GitHub**</a>, or downloaded via <a href="http://th.corsix.org/corsix-th-latest.html">HTTP</a>.
 
 If you've gone with option 2 or 4, then you will now need to compile CorsixTH. See [[How To Compile]] for a guide on doing so.
