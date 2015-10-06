@@ -58,9 +58,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
         FFmpeg found
         FreeType2 found
 
-5. Now we're going to set some CMake options (in the centre Window with the red lines).   
-5.1. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).  
-5.2. Finally, scroll to the bottom to the **WITH_OPENGL** option. Select this option. This is not required but is recommended with OS X.  
+5. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).   
 
 6. Now click **Configure** again to apply the changes.
 
@@ -78,7 +76,7 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 2. In the menu bar select **Product** and then **Build**. The applications will now compile. During this process you will likely see many yellow alerts appear, these are nothing to worry about and the applications will still compile.
 
-3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5.2.
+3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5
 
 ## Help!
 
