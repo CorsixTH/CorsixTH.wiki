@@ -77,6 +77,7 @@ Open one of them and run:
 ```
 luarocks install lpeg
 luarocks install luafilesystem
+luarocks install luasocket (optional, for the internal updater)
 ```
 
  If you get this error:
@@ -127,9 +128,8 @@ To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
  * SDL_INCLUDE_ DIR = Path 2
  * SDL_LIBRARY_TEMP = Path 3
 1. Disable: 
- * WITH_LUAJIT
- * WITH_MOVIES
- * WITH_FREETYPE_2 (If you don't need it).
+ * WITH_MOVIES (If you do not want to see the original clips)
+ * WITH_FREETYPE_2 (If you will only be using languages in Unicode).
 1. Now click configure again.
 1. Copy & paste these paths:
  * SDL_MIXER_INCLUDE_DIR = Path 4
@@ -159,5 +159,6 @@ The warnings don't matter and are to be expected.
  * .../Github/Libraries/lua-5.1.5-Win32/lua51.dll
  * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lfs.dll
  * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lpeg.dll
+ * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/socket/core.dll
 
 [▴Back to contents](#top)
