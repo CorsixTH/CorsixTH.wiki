@@ -25,9 +25,9 @@ A list of the required libraries and the minimum versions required can be found 
 
 Since we're using Homebrew it's a simple matter of running the following command to install these libraries:
 
-    brew install lua51 sdl2 sdl2_mixer freetype ffmpeg
+    brew install lua53 sdl2 sdl2_mixer freetype ffmpeg
 
-That's it for this stage. You are free to use the packages for lua 5.2 (lua) or lua 5.3 (homebrew/versions/lua53) if you wish.
+That's it for this stage.
 
 ## Compiling CorsixTH
 
