@@ -9,9 +9,9 @@ For most cheats you first must obtain a fax and then enter a fax number. You get
 There are basically 2 ways to speed this up:
 
 * Set the simulation speed to maximum
-* Set the “GUESS AT CURE” slider in the hospital policy menu to a minimum value, so you are more likely to receiv patient-related faxes
+* Set the “GUESS AT CURE” slider in the hospital policy menu to a minimum value, so you are more likely to receive patient-related faxes
 
-To activate a cheat, you have to enter a fax number by clicking on the numbers on the displayed fax machine and then confirming with the green button. Do *not* use the numbers on your keyboard, those are used to set the simulation speed.
+To activate a cheat, you have to enter a fax number by clicking on the numbers on the displayed fax machine in the correct order, and then confirming with the green button. Do *not* use the numbers on your keyboard, those are used to set the simulation speed.
 
 ## Cheat window
 You can open a window in which you can activate several cheats. Just enter the fax number 24328.
