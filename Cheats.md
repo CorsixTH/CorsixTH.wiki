@@ -13,12 +13,8 @@ There are basically 2 ways to speed this up:
 
 To activate a cheat, you have to enter a fax number by clicking on the numbers on the displayed fax machine and then confirming with the green button. Do *not* use the numbers on your keyboard, those are used to set the simulation speed.
 
-## Cheat menu
-You can open a menu with several cheats by entering the fax number 24328.
-
-If you started the game in debug mode, you can access the cheat menu more easily from the debug menu or by pressing F11.
-
-To enable the debug mode, edit the [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/) and add the line `debug = true` (unless it already existed). Remove this line to disable debug mode.
+## Cheat window
+You can open a window in which you can activate several cheats. Just enter the fax number 24328.
 
 With the cheat menu you can:
 
@@ -35,6 +31,10 @@ With the cheat menu you can:
 * Lose the level
 
 If you used any cheat from the cheat menu, you won't get any money bonus for the current level after winning. You also lose any bragging rights as well, obviously. ;-)
+
+If you started the game in debug mode, you can also access the cheat menu more easily from the debug menu or by pressing F11.
+
+To enable the debug mode, edit the [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/) and add the line `debug = true` (unless it already existed). Remove this line to disable debug mode.
 
 ## Funny announcement
 Enter the fax number 112. You hear the telephone ring. You also hear a funny announcement if you have an announcer.
