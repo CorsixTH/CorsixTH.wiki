@@ -13,6 +13,14 @@ There are basically 2 ways to speed this up:
 
 To activate a cheat, you have to enter a fax number by clicking on the numbers on the displayed fax machine in the correct order, and then confirming with the green button. Do *not* use the numbers on your keyboard, those are used to set the simulation speed.
 
+## Fax numbers overview
+
+In brief, these are the accepted fax numbers:
+
+* Open cheat window: 24328
+* Funny announcement: 112
+* Roujin's challenge: 768546
+
 ## Cheat window
 You can open a window in which you can activate several cheats. Just enter the fax number 24328.
 
