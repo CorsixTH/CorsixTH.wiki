@@ -1,7 +1,7 @@
 # Cheats and easter-eggs
 CorsixTH has some built-in cheats and easter-eggs which we reveal here.
 
-*Note*: The information on this page holds true for CorsixTH version 0.50.
+**Note**: The information on this page holds true for CorsixTH version 0.50.
 
 ## Entering fax numbers
 For most cheats you first must obtain a fax and then enter a fax number. You get these faxes from time to time, but sometimes it can be tedious to wait.
