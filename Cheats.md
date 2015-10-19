@@ -24,7 +24,7 @@ In brief, these are the accepted fax numbers:
 ## Cheat window
 You can open a window in which you can activate several cheats. Just enter the fax number 24328.
 
-With the cheat menu you can:
+With the cheat window you can:
 
 * Get $10,000
 * Finish your research (get all available buildings and treatments)
@@ -38,7 +38,7 @@ With the cheat menu you can:
 * Win the level
 * Lose the level
 
-If you used any cheat from the cheat menu, you won't get any money bonus for the current level after winning. You also lose any bragging rights as well, obviously. ;-)
+If you used any cheat from the cheat window, you won't get any money bonus for the current level after winning. You also lose any bragging rights as well, obviously. ;-)
 
 If you started the game in debug mode, you can also access the cheat menu more easily from the debug menu or by pressing F11.
 
