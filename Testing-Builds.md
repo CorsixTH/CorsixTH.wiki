@@ -1,5 +1,5 @@
-# AppVeyor Windows Builds (MSVC 2013)
+### AppVeyor Windows Builds (MSVC 2013)
 64bit Windows Builds are generated for each commit and pull request to CorsixTH. To download the build click the desired build, click on the *Artifacts* tab and download CorsixTH\CorsixTH.zip. These builds are shipped with everything necessary to run except the Microsoft Visual C 2013 Runtime. [AppVeyor Build History](https://ci.appveyor.com/project/TheCycoONE/corsixth/history)
 
-# Travis CI Windows Builds (Mingw-w64)
+### Travis CI Windows Builds (Mingw-w64)
 32bit Mingw-w64 Windows Builds are generated for each commit to the CorsixTH master branch, the build reports are available [here](https://travis-ci.org/CorsixTH/CorsixTH/builds) and the actual build is [here](http://www.armedpineapple.co.uk/cth/builds/). NOTE: look for the commit number in the report e.g. a7da0b7 as this will form part of the zip file name.
