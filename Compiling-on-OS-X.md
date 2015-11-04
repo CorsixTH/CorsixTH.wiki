@@ -58,7 +58,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
         FFmpeg found
         FreeType2 found
 
-5. Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).   
+5. (Optional) Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).   
 
 6. Now click **Configure** again to apply the changes.
 
@@ -74,14 +74,16 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 1. In Xcode you will likely find you have an alert showing in the top bar. Click this, it will expand the drop down menu to the left. Click on **Validate Project Settings**. In the pop up window simply click **Perform Changes**. (If you are prompted to enable project snapshots, select **Enable**.) If you get a popup to install additional components allow these to install by selecting **Install**.
 
-2. Click the CorsixTH_Top_Level project, go to Build Settings and scroll down to the **Apple LLVM - Language - C++** section. Set **C++ Language Dialect** to `C++11` and **C++ Standard Library** to `libc++`. Otherwise you might encounter errors about a missing `cstdint` file.
-
 2. In the menu bar select **Product** and then **Build**. The applications will now compile. During this process you will likely see many yellow alerts appear, these are nothing to worry about and the applications will still compile.
 
-3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5
+3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5. If you did not set one it will be inside the Release or Debug folder.
 
 ## Help!
 
 If you're having issues please come to the [[IRC-(Chat)]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
 
-1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. In many cases this is caused by `/Library/Frameworks/Mono.framework`.
+1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. This is expected to be necessary if you have the Mono framework.
+
+2. If Xcode reports errors about a missing `cstdint` file. Click the CorsixTH_Top_Level project, go to Build Settings and scroll down to the **Apple LLVM - Language - C++** section. Set **C++ Language Dialect** to `C++11` and **C++ Standard Library** to `libc++`. You may also need to clear the Other C Flags section if it says "-std=c++11 -stdlib=libc++". This is expected to be necessary for 10.7-8
+
+3. If Xcode reports errors about the bootstrap.cpp file apply the patch at http://pastebin.com/x8mYrJGh, which reverts some of a recent commit that depends on c11. This is expected to be necessary for 10.7. 
