@@ -12,7 +12,7 @@ Application | Status | Windows Example | Linux Example | OSX Example | Notes
 
 #### Prerequisite Libraries
 
-Before compiling, the following development libraries need to be installed:
+Before compiling, the following development libraries need to be installed. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
 
 Library | Minimum Version | Windows | Linux / OSX |Notes
 --------|-----------------|---------|-------------|------
