@@ -22,7 +22,7 @@ Estimated Difficulty: 1/5 to 5/5, depending on bug.
 Started by: benckx, Date verified:  30/09/2014, Target release:  0.50  
 
 Right now the patients will never complain about the prices set in your drug casebook. 
-Patients should get angry and complain (or even leave without paying) if the prices are set too high, and you should in the opposite case get more (and happier) patients if you have low prices. see Issue 362 for more details
+Patients should get angry and complain (or even leave without paying) if the prices are set too high, and you should in the opposite case get more (and happier) patients if you have low prices. see [Issue 362](https://code.google.com/p/corsix-th/issues/detail?id=362) for more details
 
 #### Level Configurations
 
