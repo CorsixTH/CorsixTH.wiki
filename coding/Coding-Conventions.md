@@ -135,9 +135,24 @@ Each source file must be MIT licensed, and should have a header along the lines 
     OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
     SOFTWARE. --]]
 
-#### Indentation (Lua)
+#### Indentation, line length, and splitting lines
 
-Code should be indented using 2 spaces, not tabs.
+Code should be indented using 2 spaces, not tabs. Line length is about 80 characters, a little longer is allowed if it looks better.
+
+When a line must be split, end the previous line with an operator. Also, the second and all next lines get 2 x 2 spaces indent to make clear they are continuations of the first line. (1 x 2 spaces indent would not work with an if condition). Some examples
+
+    local x = 28 + value +
+        3 + 4 * self.length
+
+    if x > 28 and x < 102 and
+        y > 17 then
+      z = 1
+    end
+
+The colon operator goes at the start of the line however
+
+    local newx = self:ui.world
+        :getHospital(self)
 
 #### Globals
 
@@ -180,14 +195,7 @@ The following Lua idioms are noted as being useful in certain situations and bei
 
 #### Continue Statements
 
-If a particular `for`/`while`/`repeat` loop does not need to use the `break` statement, and could be simplified by the (non-existent) `continue` statement, then the loop body can be wrapped in `repeat ... until true` in order to transform `break` into `continue`:
-
-    for i = 1, 10 do repeat
-      if i == 2 or i == 3 or i == 5 or i == 7 then
-        break -- continue
-      end
-      print(i, "is not prime")
-    until true end
+Lua has no continue statement, using a repeat-until loop is not allowed (though a few exist in the code base). Rewrite the code to eliminate the need for continue (usually by negating the condition).
 
 #### pairs and ipairs
 
@@ -196,21 +204,36 @@ When iterating over tables, `pairs` or `ipairs` should be used in the generic fo
 #### Inline if
 
 If it is convenient to place an if-statement inside an expression, then the following idiom can be used, provided that `value_if_true` is neither nil nor false:
+
     condition and value_if_true or value_if_false
+
+for example
+
+    y = (x > 3) and 3 or 0
+
+which is equivalent to
+
+    if x > 3 then
+      y = 3
+    else
+      y = 0
+    end
 
 #### Bracketless function calls
 
-When a function call contains a single argument, and that argument is a literal string or table, then the parentheses can be dropped from the function call. For example:
+While Lua allows function calls without using parenthesis in some cases, for clarity and consistency CorsixTH always uses parentheses with function calls. Some examples are
 
-    print "Hello World"
-    table.concat {"a", "b", "c"}
-
-Instead of:
-
+    print "Hello World"          -- Wrong
     print("Hello World")
+
+    table.concat {"a", "b", "c"} -- Wrong
     table.concat({"a", "b", "c"})
 
-In some situations, this increases code readability (although in others it does not).
+
+There are a few exceptions, declaration-like short statements that are normally at the top of the file
+
+    require "TH"
+    dofile "hospital"
 
 ### Automatic Document Generation
 
