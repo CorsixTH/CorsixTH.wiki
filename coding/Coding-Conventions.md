@@ -69,7 +69,7 @@ public:
     SomeComplexClass();
     virtual ~SomeComplexClass();
     void method();
-protected:
+private:
     /* members, etc. */
 };
 
