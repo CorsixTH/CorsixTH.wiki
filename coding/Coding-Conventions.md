@@ -1,8 +1,6 @@
-[C++](#cc-code)
-
-[Lua](#lua-code)
-
-[LDocGen](#ldocgen-syntax)
+[C++](#cc-code)<br>
+[Lua](#lua-code)<br>
+[LDocGen](#ldocgen-syntax)<br>
 
 ### All code
 
