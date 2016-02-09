@@ -1,3 +1,7 @@
+[C++](#cc-code)
+[Lua](#lua-code)
+[LDocGen](#ldocgen-syntax)
+
 ### All code
 
 #### Line widths
