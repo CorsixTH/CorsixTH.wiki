@@ -280,14 +280,14 @@ function func3();
 --! Supports the class construct used in CorsixTH
 class "GameUI" (UI);
 
-//! Describe func4
-//!param x (integer) X coord. When negative
-//!  the function will also peel a banana.
-//!  This is still more info about param x.
-//!param y (integer) Y coord
-//!return (integer) A glorious number derived from x, y
-//!example
-//! retval = func(1, 3)
+--! Describe func4
+--!param x (integer) X coord. When negative
+--!  the function will also peel a banana.
+--!  This is still more info about param x.
+--!param y (integer) Y coord
+--!return (integer) A glorious number derived from x, y
+--!example
+--! retval = func(1, 3)
 function func4(x, y);
 ```
 
