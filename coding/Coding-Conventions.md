@@ -2,12 +2,6 @@
 [Lua](#lua-code)<br>
 [LDocGen](#ldocgen-syntax)<br>
 
-### All code
-
-#### Line widths
-
-Where it makes sense, lines should be broken to avoid having more than 80 characters on a line.
-
 ### C/C++ code
 
 #### License (C/C++)
@@ -37,6 +31,10 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 */
 ```
+
+#### Line widths
+
+Where it makes sense, lines should be broken to avoid having more than 80 characters on a line.
 
 #### Indentation (C/C++)
 
