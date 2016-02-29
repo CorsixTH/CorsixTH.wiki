@@ -59,8 +59,6 @@ Perhaps the placement of bins should affect how much litter is being dropped by 
 
 #### Map Editor
 
-Some pre-built tile sets i.e. helipad, see [issue 1300](http://code.google.com/p/corsix-th/issues/detail?id=1300).
-
 Some automatic random garden items and road and path edge placements, see [issue 1301](http://code.google.com/p/corsix-th/issues/detail?id=1301) and [issue 1304](http://code.google.com/p/corsix-th/issues/detail?id=1304).
 
 #### Custom Maps
@@ -74,9 +72,6 @@ Participate in windows error reporting, see [issue 1313](http://code.google.com/
 Have signed executables, see [issue 1299](http://code.google.com/p/corsix-th/issues/detail?id=1299).
 
 Give every executable and dll files a version number. This is easier for testing. Everyone can see then which version of CorsixTH or a dll file we are using and if that file needs an update to resolve an issue. 
-
-PowerPC Mac Support  see [issue 1289](http://code.google.com/p/corsix-th/issues/detail?id=1289)
-SDL (in linux) shortcuts such as alt-tab won't work. See [issue 1176](http://code.google.com/p/corsix-th/issues/detail?id=1176).
 
 Provide support for other operating systems i.e. for gcc2 and the Haiku operating system, see [issue 1316](http://code.google.com/p/corsix-th/issues/detail?id=1316).
 
