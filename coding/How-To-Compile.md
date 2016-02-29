@@ -1,12 +1,12 @@
-_Note: This page outlines how to compile the very latest version of CorsixTH._
+_Note: This page outlines how to compile the very latest version of CorsixTH. _
 
 #### Prerequisite Applications
 
 In order to compile CorsixTH, the following applications need to be installed:
 
-Application | Status | Windows Example | Linux Example | OSX Example | Notes 
+Application | Status | Windows Example | Linux Example | OS X Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
- CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OSX Universal](http://www.cmake.org/cmake/resources/software.html) | Version 2.8.3 or later is required.
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 2.8.3 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++x11 features.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
 
@@ -19,8 +19,8 @@ Library | Minimum Version | Windows | Linux / OSX |Notes
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | 
  [Lua](http://www.lua.org/download.html) | 5.1-3 | Required | Required | LuaJIT is no longer recommended.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | If not present, then there will be no audio. ||
- [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView and MapEdit tools, but not the game itself. Note that MapEdit cannot be compiled using SDL2 at the moment.
- [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap fonts. Hence required for translations like Russian and Chinese.
+ [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView tool, but not the game itself.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
 [msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier .
 [FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
@@ -31,7 +31,7 @@ Library | Minimum Version | Windows | Linux / OSX |Notes
 
 #### Getting the source code
 
-The very latest source code can be cloned from the main Git repository. With a command line Git client, the required command is:
+The latest source code can be cloned from the main Git repository. With a command line Git client, the required command is:
 
     git clone https://github.com/CorsixTH/CorsixTH
 If using a graphical Git client (for example, GitHub for Windows), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
@@ -42,15 +42,13 @@ If you do not have a Git client, then the source code of the most recent release
 
 ### Basic CorsixTH CMake Options
 
-
   Option | Default | Description
   -------|---------|------------
   WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
   WITH_FREETYPE2 | ON | Enhanced font support
   WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
-  BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.  Requires WITH_OPENGL
-  BUILD_MAPEDITOR | OFF | Build the map editor as part of the build process.  Requires WITH_OPENGL
+  BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.
 
 ### Compiling on Linux
 
@@ -58,7 +56,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.1-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg
+    sudo apt-get install build-essential cmake liblua5.2-0 liblua5.2-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg
 
 If you would like in game movies you can either use LibAV
 
@@ -72,7 +70,7 @@ or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsso
 
 **For Arch Linux:**
 
-    sudo pacman -Sy base-devel cmake lua51 lua51-filesystem lua51-lpeg sdl sdl_mixer timidity++ ffmpeg
+    sudo pacman -Sy base-devel cmake lua52 lua52-filesystem lua52-lpeg sdl sdl_mixer timidity++ ffmpeg
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
@@ -82,22 +80,20 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
     make
     ./CorsixTH
 
-If you also have lua 5.2 installed, you may have to use the following command for CMake instead of the above:
+If you also have Lua 5.3 installed, you may have to use the following command for CMake instead of the above:
 
-    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.1 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.1.so .  # if using lua51. Change to 5.2 or 5.3 for those lua versions.
-    # Note that if you had already run cmake you should rm CMakeCache.txt first
+    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.3 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so
+    # Note that if you had already run CMake you should rm CMakeCache.txt first
 
-If you do not have SDL_Mixer installed, then use the following command for CMake instead of the above:
+If you do not have SDL_Mixer installed, then use the following switch for CMake:
 
-    cmake -D WITH_AUDIO=OFF .
-
-In a similar vein, if you want to use the OpenGL renderer rather than the SDL renderer, then add `-D WITH_OPENGL=ON` to the `cmake` command line.
+    -D WITH_AUDIO=OFF
 
 ### Compiling on Windows
 
 Note: This section assumes usage of Visual Studio 2008 or Visual C++ Express 2008. Other versions of Visual Studio will be similar, and other compilers will be similar for CMake part.
 
-After obtaining the prerequisites and source code, run the CMake (cmake-gui) application. For both the source code and binary directories, browse to the top-level directory of the CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, etc.). Next, press the *Configure* button, and choose the version of Visual Studio which you have installed (if you want a 64 bit build of CorsixTH, then choose the 64 bit version here), and then press *Finish*. You will get an error message like the one below - this is normal, so do not be alarmed.
+After obtaining the prerequisites and source code, run the CMake (cmake-gui) application. For both the source code and binary directories, browse to the top-level directory of the CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`). Next, press the *Configure* button, and choose the version of Visual Studio which you have installed (if you want a 64 bit build of CorsixTH, then choose the 64 bit version here), and then press *Finish*. You will get an error message like the one below - this is normal, so do not be alarmed.
 
 Note: The express editions of Visual Studio do not include 64 bit compilers, even on 64 bit platforms. Hence if using an express edition, do not choose the 64 bit version of Visual Studio in CMake (If using an express edition, you'll also need to trim the `CorsixTH.rc` file to [avoid error RC1015](http://www.graphicscode.com/Articles/VCExpressGotchas.html#RC1015)). The free community editions of Visual Studio do not have these limitations and are recommended instead.
 
@@ -105,7 +101,7 @@ Note: The express editions of Visual Studio do not include 64 bit compilers, eve
 
 In order to continue, CMake needs to be told where certain libraries are:
 - `LUA_INCLUDE_DIR` - Browse to the `src` folder of the Lua source code.
-- `LUA_LIBRARIES` / `LUA_LIBRARY` - Browse to the `lua5.X.lib` or similar created by compiling Lua, where X is the minor version of your chosen lua version.
+- `LUA_LIBRARIES` / `LUA_LIBRARY` - Browse to the `lua5.X.lib` or similar created by compiling Lua, where X is the minor version of your chosen Lua version.
 - `SDLMAIN_LIBRARY` - This can be left as `SDLMAIN_LIBRARY-NOTFOUND`.
 - `SDLMIXER_INCLUDE_DIR` - If you have the SDL_Mixer library, browse to the top-level SDL_Mixer directory.
 - `SDLMIXER_LIBRARY` - If you have the SDL_Mixer library, browse to the `SDL_Mixer.lib` file created by compiling SDL_Mixer.
