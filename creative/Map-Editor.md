@@ -1,13 +1,6 @@
 # Getting the Map Editor
 
-For Windows users, there are three ways to get the map editor:
-- Run the MapEdit.exe program included in the latest CorsixTH version.
-- Download [the latest](http://th.corsix.org/corsix-th-latest.html) pre-built win32 *OpenGL game and MapEdit* package, and run the included MapEdit.exe application.
-- Download a source code version of CorsixTH, and compile MapEdit from source.
-
-For users of other platforms, only the last option is available. To compile MapEdit, follow the HowToCompile page, noting that:
-* **WITH_OPENGL** and **BUILD_MAPEDITOR** should be specified to CMake
-* The very latest version of wxWidgets is required. This means at least wxWidgets 2.8 or 2.9.2.
+The new Map Editor is now included in the game and can be found on the main menu. Pre 0.60 or 6ad4cad (3/2/2016) information is at the bottom of this page.
 
 # Controls Summary
 
@@ -112,3 +105,14 @@ When a map is loaded, either in-game or in the editor, the camera will be set to
 One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of hospital, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible by using the "Parcels" toggle button on the "View" panel of the "Home" tab. Once visible, parcels are painted in a similar way to floor tiles.
 
 ![Parcels](http://koala.corsix.org/TH/mapeditor_parcels.png)
+
+# HISTORICAL - Getting the Map Editor
+
+For Windows users, there are three ways to get the map editor:
+- Run the MapEdit.exe program included in the latest CorsixTH version.
+- Download [the latest](http://th.corsix.org/corsix-th-latest.html) pre-built win32 *OpenGL game and MapEdit* package, and run the included MapEdit.exe application.
+- Download a source code version of CorsixTH, and compile MapEdit from source.
+
+For users of other platforms, only the last option is available. To compile MapEdit, follow the HowToCompile page, noting that:
+* **WITH_OPENGL** and **BUILD_MAPEDITOR** should be specified to CMake
+* The very latest version of wxWidgets is required. This means at least wxWidgets 2.8 or 2.9.2.
