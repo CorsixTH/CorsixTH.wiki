@@ -1,8 +1,8 @@
-This page lists all options which have been suggested to us as things you would like to see and may one day in the future get into the game. Being listed here does not guarantee that it will be added though, if you see something listed that you would also like to see; then please add a comment in the forum so we can see how popular this would be. 
+This page lists all options which have been suggested to us as things players would like to see and may one day in the future be added into the game. Being listed here does not guarantee that it will be added though, if you see something listed that you would also like to see; then please add a comment in the forum so we can see how popular this would be. 
 
 ### Possible future feature switches
 
-These options might get implemented once the core features of the game are there. To allow players to change the game mechanics to their likings a little more.
+This list will become the maybe-TODO list once the cloning of TH'97 is complete. Anyone is welcome to make them at any time. These options allow players to change the game mechanics to their preferences.
 
 #### VIPs block doors
 
@@ -10,163 +10,127 @@ Instead of creating graphical "glitches" the VIP could block a door when he is l
 
 #### Consultants can learn new skills
 
-A consultant could for example study by himself in the training room to get proficient in the skills he didn't master before he became a consultant.
+A consultant could study by himself in the training room to become proficient in the skills they didn't master before they became a consultant. This could just be specialities they started but did not finish, or all.
 
-It has also been suggested that there be a cheat to upskill any Dr of your choosing - see [issue 689](http://code.google.com/p/corsix-th/issues/detail?id=689)
-
-#### Nurses
-
-Allowing nurses to work in other rooms i.e. blood machine room.
-For more details, see [issue 1100](http://code.google.com/p/corsix-th/issues/detail?id=1100) and [issue 1110](http://code.google.com/p/corsix-th/issues/detail?id=1110)
+It has also been suggested that there be a cheat to specialise a chosen doctor - see [google code issue 689](http://web.archive.org/web/20120416051901/http://code.google.com/p/corsix-th/issues/detail?id=689)
 
 #### Staff Placement
 
-To have different options for utilising staff. The current one is that staff will stay in the room you place them until they are called elsewhere.
+Different options for utilising staff including:
   
-Other choices could include:
+Making specialist staff only work in the room of their specialism and a local staff room i.e.  
 
-Making specialst staff only work in the room of their specialism i.e.  
+Surgeons only working in the Operating Theatre, and only in pairs not alone.
 
-Surgeons only working in the Operating Theatre .
+Doctors can only work in clinics.
 
-Doctor's can only work in clinics.
+Allowing nurses to work in other rooms i.e. blood machine room.
 
-Consultants are the only ones that can diagnose, see [issue 1248](http://code.google.com/p/corsix-th/issues/detail?id=1248).
+Consultants are the only ones that can diagnose.
 
-To have the ability to place the desired receptionist against the preferred desk of the player. see [issue 1201](http://code.google.com/p/corsix-th/issues/detail?id=1201)
+Placing the desired receptionist against the preferred desk of the player.
 
-To have staff notice queues are building up and go to spare rooms sooner. see [issue 1069](http://code.google.com/p/corsix-th/issues/detail?id=1069)
+Staff notice queues are building up and go to spare rooms from their empty queue patient-serving room or the staff room sooner.
 
-For trainees to return to the same room they were in before (Consultant too) so that they continue to learn the skills you want first. see [issue 1069](http://code.google.com/p/corsix-th/issues/detail?id=1069)
+For trainees to return to the same room they were in before (Consultant too) so that they continue to learn the (chosen) skills first.
 
-When staff are called to a room that the nearest one takes the call in preference to someone at the other end of the hospital  see [issue 1069](http://code.google.com/p/corsix-th/issues/detail?id=1069)
+When staff are called to a room that the nearest one takes the call in preference to someone at the other end of the hospital.
 
 #### Rooms
 
-To have different shaped rooms, with corners etc that would fit into some of the spaces you can be left with. See [issue 1180](http://code.google.com/p/corsix-th/issues/detail?id=1180).
+Different shaped rooms, with more than four walls, which would fit into some of the spaces left after common room choices or (sometimes deliberate) awkward outer wall shapes.
 
-Have an option to chose the wall and floor colour of the rooms you build, see [issue 1267](http://code.google.com/p/corsix-th/issues/detail?id=1267).
+Option to choose the wall and floor colour during room build.
 
-To be able to have some rooms with more than one door - [see forum](http://forums.corsixth.com/index.php/topic,5279.msg6775.html?PHPSESSID=c88b4ba6c1dc47495f9de16f57701fb8#new:)
+Multiple room doors with path finding consideration, forum post.](http://forums.corsixth.com/index.php/topic,5279.msg6775.html)
 
-Make some rooms smaller or add more objects so that you really feel that the size is necessary - see [issue 1458](http://code.google.com/p/corsix-th/issues/detail?id=1458)
+Make some rooms smaller or add more objects so that the player can feel the size is necessary.
+
+Move a made-and-editing room. Discussion, but not coding, started in [issue 398.](https://github.com/CorsixTH/CorsixTH/issues/398)
 
 #### Objects
 
-To have an option to place the bins in corridors - see [issue 1677](http://code.google.com/p/corsix-th/issues/detail?id=1677)
+Place the bins in corridors. The placement of bins should affect how much litter is being dropped by the patients i.e. if a patient walks past a bin within x tiles of the vending machine there is no litter dropped. This could include code for new animations as they become avaliable.
 
-Perhaps the placement of bins should affect how much litter is being dropped by the patients i.e. if a patient walks past a bin within x tiles of the vending machine there is no litter dropped.
+Place objects and rooms that can make areas of the hospital unreachable. Consider what would happen to trapped patients, staff and VIPs and unreachable plants, vomit and rooms. [google code issue 785.](http://web.archive.org/web/20120416061244/http://code.google.com/p/corsix-th/issues/detail?id=785)
 
 #### Map Editor
 
-Some automatic random garden items and road and path edge placements, see [issue 1301](http://code.google.com/p/corsix-th/issues/detail?id=1301) and [issue 1304](http://code.google.com/p/corsix-th/issues/detail?id=1304).
+Some automatic random garden items and road and path edge placements, e.g. Hedge-edged beds which spell words, hedge lines paths.
 
-#### Custom Maps
+#### Custom Campaigns
 
-It would be nice to make the level briefing of any custom levels we include in a release translateble - see [issue 1501](http://code.google.com/p/corsix-th/issues/detail?id=1501)
+Translatable level briefings for custom maps and campaigns.
+
+Option to start a new campaign or resume existing campaign and then be taken to a second menu that shows which levels are completed, with the option to resume or restart the latest level.
 
 #### Operating system specific/Installer
 
-Participate in windows error reporting, see [issue 1313](http://code.google.com/p/corsix-th/issues/detail?id=1313).
+Participate in windows error reporting.
 
-Have signed executables, see [issue 1299](http://code.google.com/p/corsix-th/issues/detail?id=1299).
+Have signed executables, apps and packages.
 
-Give every executable and dll files a version number. This is easier for testing. Everyone can see then which version of CorsixTH or a dll file we are using and if that file needs an update to resolve an issue. 
+Give every executable and dll files a version number. This is easier for testing. It is then possible to see which version of CorsixTH or a dll file is used and if that file needs an update to resolve an issue. 
 
-Provide support for other operating systems i.e. for gcc2 and the Haiku operating system, see [issue 1316](http://code.google.com/p/corsix-th/issues/detail?id=1316).
-
-#### Music
-
-To package our own none copyrighted music, see [issue 1377](http://code.google.com/p/corsix-th/issues/detail?id=1377).
+Provide support for other operating systems where it makes sense to be in the same project. Forks to support considerably different platforms and interfaces, e.g. Android, are listed [in a forum thread.](http://forums.corsixth.com/index.php/topic,1941.msg2557.html#msg2557) 
 
 #### Save game dialog
 
-Add blinking cursor to where you type save name.
-
-Produce more autosaves and the possibility of knowing which level/map it is from the save name! - see [issue 1591](http://code.google.com/p/corsix-th/issues/detail?id=1591)
-
-#### Replay function
-
-To ease debugging and let others see how you play a replay function would be useful. See [issue 105](http://code.google.com/p/corsix-th/issues/detail?id=105).
+Add to the save game format so that it can be known which level, map and campaign it is from the save headers.
 
 #### Different Options for Pausing Game
 
-To allow the user to build whilst the game is paused (this is possible now, but would probably need to be removed or altered when we have multiplayer).
+Option to allow the user to have each new level remain paused until the build timer is closed.
 
-To allow the user to have each new level remain paused until the build timer is closed. See [issue 1375](http://code.google.com/p/corsix-th/issues/detail?id=1375).
+Display the game speed over the main screen area for a few seconds and always whilst on pause, see [google code issue 164](http://web.archive.org/web/20120416041712/http://code.google.com/p/corsix-th/issues/detail?id=164).
 
-To have the game speed displayed over the main screen area for a few seconds and always whilst on pause, see [issue 164](http://code.google.com/p/corsix-th/issues/detail?id=164).
+#### Filter option in staff management screen
 
-#### Game Play Usability
-
-To have an option to start a new campaign or resume existing campaign and then be taken to a second menu that shows which levels you have completed. (You then have the option to replay this level.) See [issue 1438](http://code.google.com/p/corsix-th/issues/detail?id=1438) for details.
-
-#### Filter Option in staff management screen
-
-To be able to filter on the speicalisms of your doctors and see how many doctors you have for each of the specialisations, see [issue 1418](http://code.google.com/p/corsix-th/issues/detail?id=1418) and [issue 1633](http://code.google.com/p/corsix-th/issues/detail?id=1633).
-
-#### Aspect ratio/Multi-Display Support
-
-For the game to allow none standard resolutions and preserve the aspect ratio if the player opts to split the display over more than one monitor - see [issue 681](http://code.google.com/p/corsix-th/issues/detail?id=681) for more details  To be able to play on a second/additional monitor - see [issue 684](http://code.google.com/p/corsix-th/issues/detail?id=684), see [issue 1488](http://code.google.com/p/corsix-th/issues/detail?id=1488), see [issue 1069](http://code.google.com/p/corsix-th/issues/detail?id=1069)
+Ability to filter on the specialisms of your doctors and see how many doctors you have for each of the specialisations.
 
 #### Bottom Menu Bar
 
-To have an option to auto-hide this menu or pin it as you can in windows with the task bar - see [issue 1372](http://code.google.com/p/corsix-th/issues/detail?id=1372) for more details 
-
-#### Allow game to use libAV instead of libswresample
-
-If libswrresample in ffmpeg is unavailable the game should handle to use libAV instead (e.g. on Ubuntu)
-
-More info: http://code.google.com/p/corsix-th/issues/detail?id=1545
+Option to auto-hide this menu or pin it - like the OS dock.
 
 #### Support for right-to-left languages
 
-CorsixTH lacks support for Right-to-Left languages like Arabic and Hebrew etc, see [issue 836](http://code.google.com/p/corsix-th/issues/detail?id=836).
+CorsixTH lacks support for Right-to-Left languages like Arabic and Hebrew etc, see [PR 910](https://github.com/CorsixTH/CorsixTH/pull/910). A different implementation may be made.
 
 #### Mouse pointer should be locked in window boundaries when playing CorsixTH in windowed mode
 
-Nothing stops you from moving mouse pointer outside the game window now. This makes scrolling difficult and makes it possible to click on stuff at your desktop or other windows by accident, see [issue 657](http://code.google.com/p/corsix-th/issues/detail?id=657).
-
-#### Zoom
-
-It would be nice if at all possible to have a zoom function in the SDL version see [issue 1577](http://code.google.com/p/corsix-th/issues/detail?id=1577)
-Also requested is the means to hit a key and return to the default view position. see [issue 1649](http://code.google.com/p/corsix-th/issues/detail?id=1649)
-
-#### Object  Placement
-
-To have the ability to place objects that can then section off part of the hospital and make it unreachable see [issue 785](http://code.google.com/p/corsix-th/issues/detail?id=785)
+Nothing stops the player from moving mouse pointer outside the game window now. This makes scrolling difficult and it is possible to click outside the window, see [issue 723](https://github.com/CorsixTH/CorsixTH/issues/723).
 
 #### Animation Viewer
 
-It would be nice if this would remember the location of your files between uses. see [issue 1021](http://code.google.com/p/corsix-th/issues/detail?id=1021)
+Remember location of files between uses.
+
+Remove Wxwidgets dependancy, possibly move into the game like Map Editor.
 
 #### Easter Eggs and Other Surprises
 
-There was a quirk in TH where you could get handymen to become hairy.  It would be nice to have a similar hidden feature in CTH some day, although to say what here would defeat the purpose.  Perhaps we could have some special cheats, we have some of them now - have you found them yet?  see [issue 1381](http://code.google.com/p/corsix-th/issues/detail?id=1381)
-
+There is a quirk in TH where handymen grow a Hairy-itus appearance. This and all other easter eggs are desired, although to list them here would defeat the purpose.
 #### Screenshots
 
-As we have an option to take screenshots and also an option of where to save them it would be nice if we could choose the format.  The existing one produces largish files, so perhaps png?  see [issue 1477](http://code.google.com/p/corsix-th/issues/detail?id=1477) 
+Screenshots are created in the bmp format. This is considerably larger than modern formats, e.g. PNG. Discussed in [PR 137.](https://github.com/CorsixTH/CorsixTH/pull/137)
 
 #### Help and About
 
-One suggestion is to have an in-game drop down menu (help) that includes an about menu.  The sort of thing that tells you what the current version is and some information about CorsixTH, website links etc. see [issue 1687](http://code.google.com/p/corsix-th/issues/detail?id=1687)
-As part of the same suggestion there is the idea of a thank you page or list of all those that have contributed to the development of the game so far.  This could also be a page on the website or wiki. 
+An in game about menu with information such as current version (and tag or git shot ref), a link to the homepage, forums, Github contributors list, change log, licences.
 
 #### Machines Menu
 
-To have a menu similar to the one for Calls that lists all the machines you have along with their current strength/uses that shows the weakest ones at the top.  It could also perhaps highlight those that are close to being destroyed. Clicking on the button could take you to the machine location and also call for repair at the same time. see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
+A menu similar to the one for Calls that lists all the machines in the hospital have along with their current strength and number of uses, showing the weakest ones at the top. It could also highlight those that are close to being destroyed. Clicking on the button could take the player to the machine location and also call for repair at the same time.
 
 #### Multiple Timers
 
-To provide support for scenarios with more than one timer i.e. emergencies at the same time as an epidemic see [issue #590](https://github.com/CorsixTH/CorsixTH/issues/590#issuecomment-68455266)
+Provide support for scenarios with more than one timer i.e. emergencies at the same time as an epidemic see [issue #590](https://github.com/CorsixTH/CorsixTH/issues/590#issuecomment-68455266)
 
 #### Miscellaneous
 
-The ability to bribe the local authority or a charity for a reputation boost.  There should of course be a chance that you can get caught out (bad headlines in the paper) and then a reputation loss. see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
+Ability to bribe the local authority or a charity for a reputation boost.  There should of course be a chance that the player be caught out (bad headlines in the paper or a letter from an anti corruption unit) and then a reputation loss.
 
-To have the ability to spend more on research see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
+Ability to spend more on research.
 
-To click on a patient as read his or her thoughts about your hospital see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
+Within the patient dialog, read their thoughts about the player's hospital. Could include the thoughts about competitors.
 
-Seasonal Illness peaks i.e. more broken bones in winter months see [issue 1667](http://code.google.com/p/corsix-th/issues/detail?id=1667)
+Seasonal illness variations e.g. more broken bones in winter months, more Elvis impersonators in the month after his death.
