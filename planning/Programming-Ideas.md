@@ -8,7 +8,7 @@ When you are considering starting work on a missing feature or on finishing off 
 
 ### Bug Fixes
 
-See the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?page=1&state=open).
+See the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues).
 
 Estimated Difficulty: 1/5 to 5/5, depending on bug.
 
@@ -26,21 +26,13 @@ Estimated Difficulty 2/5
 
 Started by:  benckx , Date verified:  Oct 2014 , Target release:  0.70?  
 
-Buildup of litter should result in rat holes appearing in walls, and rats running out of them, which the player can shoot.
+Buildup of litter should result in rat holes appearing in walls, and rats running out of them, which the player can shoot. [PR 328.](https://github.com/CorsixTH/CorsixTH/pull/328)
 
 Estimated Difficulty: 4/5
 
 #### Mini Game
 
-There is also a random mini game that would appear sometimes between level changes in the campaign.  It would be a challenge to clean up a messy hospital full of rats and litter.
-
-The menus are different, the handymen cannot be picked up and there is a timer.
-
-The aim was to kill as many rats as the player could before the timer ran out or before the litter had been cleaned up by the handymen.
-
-Players had four different types of gun to use that would change (based on what?). The count of the killed rats would be carried forward into the next level, this could be seen in the awards at the end of the first year for the rat killing trophy (or was this a bug?).
-
-One of the guns would produce a large explosion similar to a machine exploding.
+There is also a random mini game that would appear sometimes between level changes in the campaign.  It is a challenge to clean up a messy hospital full of rats and litter. The menus are different, the handymen cannot be picked up and there is a timer. The aim was to kill as many rats as the player could before the timer ran out or before the litter had been cleaned up by the handymen. Players had four different types of gun to use that would change (based on what?). The count of the killed rats would be carried forward into the next level, this could be seen in the awards at the end of the first year for the rat killing trophy (or was this a bug?). One of the guns would produce a large explosion similar to a machine exploding.
 
 Estimated Difficulty: 4/5
 
@@ -48,15 +40,13 @@ Estimated Difficulty: 4/5
 
 The main graphs menu were implemented in version 0.20.
 
-Still to do are for the headings at the end of each line, which were implemented in black for technical reasons, but which should really be a different colour for each line. See [issue 659](http://code.google.com/p/corsix-th/issues/detail?id=659) (comment 52)
+Still to do are for the headings at the end of each line, which were implemented in black for technical reasons, but which should be a different colour for each line to match the original. See [google code issue 659.](http://web.archive.org/web/20120421044033/http://code.google.com/p/corsix-th/issues/detail?id=659)
 
 Also remaining to do are the graphs for insurance and the patient's health; behind which is the room visiting history or diagnosis progress.
 
 #### Progress Report and Status
 
 There should be a pie chart representing the four hospitals and their share of the total spawn rate. This also requires new rendering primitives, see the Graphs Dialog above.
-
-#### Charts
 
 #### Hall of Fame/Shame and trophies
 
@@ -79,36 +69,26 @@ Estimated Difficulty: 4/5
 
 #### Offer Letter
 
-Started by:  Joe.w , Date verified:  07/04/2013, Target release:  T.B.A.  
+Started by:  Joe.w , Date verified:  07/04/2013, Target release:  ?  
 
-[Here](https://dl.dropbox.com/s/xlci1p6t5fsuek2/WINLEVEL.MP4) and also here on the [Forum](http://forums.corsixth.com/index.php/topic,5375.30.html) you can see what Joe has produced so far. 
+[Here](https://dl.dropbox.com/s/xlci1p6t5fsuek2/WINLEVEL.MP4) and also here on the [Forum](http://forums.corsixth.com/index.php/topic,5375.30.html) there is what Joe has produced so far. 
 
-In TH once you had achieved all of the goals you would be sent an offer letter and be given the chance to take on your next challenge or stay where you are.  This letter is a movie file and there is also an overlay of text.  The text comes from the language files and is already being used, as we are presently using the fax machine.  To replicate TH we need the movie to stop on the last frame whist the text appears to be typed onto the letter.  There is also an overlay of two buttons (accept or decline).  We could use the existing movie or create our own or give players the choice.
+In TH once you had achieved all of the goals you would be sent an offer letter and be given the chance to take on your next challenge or stay where you are.  This letter is a movie file and there is also an overlay of text. The text comes from the language files and is already being used, as we are presently using the fax machine. To replicate TH we need the movie to stop on the last frame whist the text appears to be typed onto the letter. There is also an overlay of two buttons (accept or decline).  We could use the existing movie or create our own or give players the choice.
 
 Estimated Difficulty: 4/5
 
-#### Animated level advancement
-
-At this point no further programming is needed, but assets are required.
-
-The new animation video will have to be cut up, so that it matches the level progress correctly (changes between levels) and sound /music added.
-
-The full animation can be found here:
-[Forums: Level board game](http://forums.corsixth.com/index.php/topic,227.60.html)
-
 #### Various cut scene videos
 
-Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  version 0.50  
+Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  0.70?  
 
-The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways the player can lose, but how they actually matchup is still to be agreed.    
-Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
+The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways the player can lose, but how they actually matchup is still to be agreed. Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
 
 Estimated Difficulty: 4/5
 
 #### Advisor being helpful in more situations
 
 The Advisor is a lot more helpful now, but there are still places where he could offer some advice: feel free to say where you think he could do this.
-Regular players know these things, but they are very helpful for anyone who has never played this game before - or maybe not played for a long time. If you are a regular player and find him annoying, you can now turn him off with the "Shift" + "A" key or by unchecking this in the in-game Options menu.
+Regular players know these things, but they are very helpful for anyone who has never played this game before - or maybe not played for a long time. If a player finds him annoying, they can now turn him off with the "Shift" + "A" key or by unchecking this in the in-game Options menu.
 
 Examples - objective updates  [issue 1514](http://code.google.com/p/corsix-th/issues/detail?id=1514)
 
@@ -117,7 +97,7 @@ Estimated Difficulty: 1/5
 #### Interface & font scaling
 
 Currently there is no support for scaling the interface and fonts (menus and text).
-This would be very handy for people running on either very small or very big screens. Or who just has poor eyesight. A nice addition would be to have a zoom in feature to enlarge the hospital plan or the ability to left click on the plan so it can double in size: so we can see the detail.
+This would be very handy for people running on either very small or very big screens. Or who just has poor eyesight. A zoom in feature to enlarge the hospital plan or the ability to left click on the plan so it can double in size - so we can see the detail.
 
 Estimated Difficulty: 3/5
 
@@ -141,15 +121,19 @@ Estimated Difficulty: 2/5
 
 1. Surgeons are only using one side of the sink to wash their hands, both sides should be used and if they wash hands at the same time they should stand next to each other - see [issue 694](http://code.google.com/p/corsix-th/issues/detail?id=694).
 
-2. <strike>Picking up one of the surgeons in the middle of an operation can cause an error - see [issue 838](http://code.google.com/p/corsix-th/issues/detail?id=838).  Ideally it should not be possible to interupt the operation or if you do the operation should be aborted and the patient should get dressed and re-join the queue.</strike> &#8594; Fixed by https://github.com/CorsixTH/CorsixTH/pull/305
+2. Surgeons do not pair up, so will instead opt to go to separate rooms and both wait for a second surgeon to join them.  This did also happen in TH, but I am sure we can do it better - see [issue 776](http://code.google.com/p/corsix-th/issues/detail?id=776). Ideally they should go to a theatre where there is already a surgeon waiting before going to an empty theatre.
 
-3. Surgeons do not pair up, so will instead opt to go to seperate rooms and both wait for a second surgeon to join them.  This did also happen in TH, but I am sure we can do it better - see [issue 776](http://code.google.com/p/corsix-th/issues/detail?id=776). Ideally they should go to a theatre where there is already a surgeon waiting before going to an empty theatre.
-
-4. The placement of the xray viewer has caused problems if there was an object that blocked its path to the door. This has been fixed (sort of), but it would be better if small objects were passable (see notes on radiators)
+3. The placement of the x-ray viewer has caused problems if there was an object that blocked its path to the door. This has been somewhat fixed, but it would be better if small objects were passable (see notes on radiators)
 
 Estimated Difficulty: 2/5
 
 ### Miscellaneous
+
+#### Passable objects
+
+Objects in rooms or corridors such as radiators should be passable. A bench will block a one wide path but a bin will not.
+
+Estimated Difficulty: 1/5
 
 #### Patients in queues
 
@@ -167,13 +151,13 @@ Estimated Difficulty: 2/5
 
 #### Graphical scaling
 
-Currently there is no support for scaling the graphics. This would be very handy for people running on either very small or big screens. Or who just has bad eyesight.
+Currently there is no support for scaling the graphics and a quick reset to 100%. This would be very handy for people running on either very small or big screens. Or who just has bad eyesight.
 
 Estimated Difficulty: 4?/5
 
 #### Announcement Queue System
 
-There are times when the announcements overlap each other, at times there can be three or more at the same time; which makes it hard to know what has been said.  Advisor messages are now queued (priorities may need tweaking), we need a similar system for announcements so that information announcements get a higher priority to random funny announcements.
+There are times when the announcements overlap each other, at times there can be three or more at the same time; which makes it hard to know what has been said.  Advisor messages are now queued (priorities may need tweaking), we need a similar system for announcements so that information announcements have a higher priority to random funny announcements.
 
 Estimated Difficulty: 4/5
 
@@ -204,7 +188,7 @@ To Zoom in |Not Available | + (DirectX only)
 To Zoom out|Not Available | - (DirectX only)
 To Zoom in or out more|Not Available| Press Shift +/- (DirectX only)
 To Zoom in or out|Not Available| Mouse wheel (Not SDL)
-To Pause/Unpause the game| press P|Same
+To Pause/Un-pause the game| press P|Same
 To Quit the game and return to your operating system|Not available|Alt + F4
 To Quit the game and return to first menu|Shift + Q|Same
 To change the speed of the game to slowest,slower, normal, max, or ‘and then some more’|press 1, 2, 3, 4 or 5. |Same
@@ -221,7 +205,7 @@ To open Charts / Graphs Screen|F5|F8
 To open Hospital Policy Screen|F3|F9
 To Restart game|Not Used|Shift + F10
 To open the cheat menu (Debug mode only)|Not Available|F11
-To open the lua console window (Debug mode only)|Not Available|F12
+To open the Lua console window (Debug mode only)|Not Available|F12
 Turn off the Advisor|Shift + A|Same
 Take a screenshot|Not Available|press Ctrl + S
 Toggle Full Screen/Window mode|Not Available|press Alt + Enter
@@ -235,7 +219,7 @@ Estimated Difficulty: from 1/5 (add them separately) to 3/5 (adding an interface
 
 #### Multiplayer Support
 
-Requires some serious thoughts and group discussion on the implementation before the actual coding can be started. We will start introducing multiplayer once all the options from the original Theme Hospital are implemented. 
+Requires some serious thoughts and group discussion on the implementation before the actual coding can be started. We will start introducing multiplayer once all the options from the original Theme Hospital are implemented. Consider the user's ability to pause or use cheats. This could start with something small, such as competing to finish a level but not influencing each other's spawn rates via relative reputation. It could also start with replays (which also helps with bug finding), [google code issue 105.](http://web.archive.org/web/20120421080932/http://code.google.com/p/corsix-th/issues/detail?id=105)
 
 If you have the skills needed to plan or code this and feel up to the challenge, then please let us know.
 
@@ -248,7 +232,7 @@ Additionally these new diseases are probably better off together with saves and 
 
 #### Spawning of Patients
 
-Patients arriving is implemented.  The spawn rates are picked up from the level file and should really also be linked to player's current reputation compared to that of your competitors.  So if all human players have the same reputation and four patients spawn, they will get one each.  As there are no computer players, at the moment the player gets a proportion which has been set in the code (more than half).  
+Patients arriving is implemented.  The spawn rates are picked up from the level file and should also be linked to player's current reputation compared to that of the competitors.  So if all human players have the same reputation and four patients spawn, they will receive one each.  As there are no computer players, at the moment the player gets a proportion which has been set in the code (more than half).  
 
 We might need to wait until we have the AIs before this can be changed.
 
