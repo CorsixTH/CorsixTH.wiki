@@ -201,6 +201,22 @@ Local variables which need to exist in order to discard parts of a multiple-retu
 
 Function names should use CamelCase. Global function names should begin with an upper-case character, whereas locals and method names should begin with a lower-case character.
 
+#### Nested Functions
+
+Nested functions are a useful language feature for constructing closures, avoiding code redundancy within a limited scope, for simple callbacks, and for passing specializations to generalized algorithms. However nested functions can detract from the locality and readability of the overall function if they are too large or there are too many of them. Because of this trade off, nested functions should be short (there is no fixed limit, but 10 lines is probably far too long), and used sparingly. They should be defined near to the point of use rather than the top of the function.
+
+Larger nested functions should instead be converted to top level local functions. If closure functionality is needed then a small nested function establishing the closure can be used to call a larger top level local function consisting of the logic.
+
+One notable exception to the above guidelines is the popular Lua design pattern where a file consists of a single large function that returns a table of members. In this case the functions in the table can be considered top level functions.
+
+#### Scope
+
+Variables or functions which do not need to be accessed outside of a given chunk (file) should be declared local in that chunk.
+
+#### Local variables
+
+Local variables within a function should be declared at or as close as possible to their first use.
+
 #### Idioms
 
 The following Lua idioms are noted as being useful in certain situations and being not immediately obvious to those beginning Lua programming.
