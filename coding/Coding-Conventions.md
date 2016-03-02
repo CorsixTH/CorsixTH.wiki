@@ -207,8 +207,6 @@ Nested functions are a useful language feature for constructing closures, avoidi
 
 Larger nested functions should instead be converted to top level local functions. If closure functionality is needed then a small nested function establishing the closure can be used to call a larger top level local function consisting of the logic.
 
-One notable exception to the above guidelines is the popular Lua design pattern where a file consists of a single large function that returns a table of members. In this case the functions in the table can be considered top level functions.
-
 #### Scope
 
 Variables or functions which do not need to be accessed outside of a given chunk (file) should be declared local in that chunk.
