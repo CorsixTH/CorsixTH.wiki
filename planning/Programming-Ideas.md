@@ -243,3 +243,17 @@ One suggestion is that when the player first open the hospital that one patient 
 New cheats, such as disabling earthquakes or epidemics
 
 Estimated Difficulty: 1/5
+
+#### TODOs in code comments
+
+Some comments in the code start with "TODO" followed by something not done at the time. This includes researching the original game, discuss with other developers, make graphics, code new or better functions. Some of the list above is noted in such way. These comments are usually up to date, but it is worth checking that they are.
+
+#### Internal documentation and testing
+Update the documentation whether possible, including drafts for new features by you or others.
+
+##### Doxygen
+Doxygen outputs many errors, these may relate to outdated configuration or parts of the program.
+##### Luatest
+Increase to 100% coverage.
+##### LDocgen
+Enable, improve and extend.
