@@ -17,6 +17,7 @@ Before compiling, the following development libraries need to be installed. For 
 Library | Minimum Version | Windows | Linux / OSX |Notes
 --------|-----------------|---------|-------------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | 
+ [doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Not sure | Required | Linux needed it, unable to test windows
  [Lua](http://www.lua.org/download.html) | 5.1-3 | Required | Required | LuaJIT is no longer recommended.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView tool, but not the game itself.
@@ -56,7 +57,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.2-0 liblua5.2-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg
+    sudo apt-get install build-essential cmake liblua5.2-0 liblua5.2-0-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen
 
 If you would like in game movies you can either use LibAV
 
