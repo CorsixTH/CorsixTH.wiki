@@ -2,13 +2,9 @@
 
 To unify the comments that describe the functions, the following style is suggested.
 
-
-
 ## Style for documenting Lua code
 
 You can either use a block comment or line comments. With a block comment:
-
-
 
     --[[ One line description for the function f.
 
@@ -26,8 +22,6 @@ You can either use a block comment or line comments. With a block comment:
 
 Or with line comments:
 
-
-
     --! One line description for the function f.
 
     --! A longer description can be added here, wrapping multiple lines against the left border.
@@ -42,13 +36,7 @@ Or with line comments:
 
     function f(name)
 
-
-
-
-
 ## Style for documenting C++ code
-
-
 
 <pre>
     //! One line description of the function f.
@@ -60,4 +48,14 @@ Or with line comments:
 
         @return Description of the return value.
     */
-    int f(int name)
+    int f(int name) </pre>
+
+### Reference documentation
+
+First, install ''DoxyGen'' and ''LDocGen'' for C/C++ and Lua documentation respectively. Reference documentation can be generated with:
+
+    cd $repo_root
+    cmake .
+    make doc
+
+Generated documentation can be found in `$repo_root/doc`
