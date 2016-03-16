@@ -10,19 +10,14 @@ Higher-level constructs like fonts, maps, and animations are all built on top of
 
 A rendering engine must provide two APIs; one for C++ code, and one for Lua code.
 
-### Built-in rendering engines
-
-At the moment, CorsixTH has a number of rendering engines. The engine is chosen at compile time by defining the appropriate flag in ` config.h `.
-
+### Built-in rendering engine
+CorsixTH uses the SDL rendering engine. Formerly DirectX and OpenGL could be used in place of SDL. Formerly Map Editor was in a separate app using one of these rendering engines.
 
   **Name** | **Notes** | **Define** | **Header** | **C++ API** | **Lua API**
   ---|---|---|---|---|---
   SDL | The "standard" rendering engine, which should work everywhere. | ` CORSIX_TH_USE_SDL_RENDERER ` | [th_gfx_sdl.h](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_sdl.h) | [th_gfx_sdl.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_sdl.cpp) | [sdl_video.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/sdl_video.cpp)
-  DirectX 9 | Windows only, capable of using video hardware for faster rendering than SDL. | ` CORSIX_TH_USE_DX9_RENDERER ` | [th_gfx_dx9.h](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_dx9.h) | [th_gfx_dx9.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_dx9.cpp) | [dx9_video.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/dx9_video.cpp)
-  OpenGL | Finished, but there are many [graphical glitches](http://code.google.com/p/corsix-th/issues/detail?id=1445&q=opengl). | ` CORSIX_TH_USE_OGL_RENDERER ` | [th_gfx_ogl.h](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_ogl.h) | [th_gfx_ogl.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/th_gfx_ogl.cpp) | [ogl_video.cpp](http://code.google.com/p/corsix-th/source/browse/trunk/CorsixTH/Src/ogl_video.cpp)
 
-
-The AnimView tool uses its own rendering engine rather than one of the above. The AnimView rendering engine is used for research purposes, and renders onto a ` wxImage `. It has a different C++ API to the above engines, and no Lua API.
+The AnimView tool uses wxWidgets. The AnimView rendering engine is used for research purposes, and renders onto a ` wxImage `. It has a different C++ API to SDL, and no Lua API.
 
 ### C++ API
 
