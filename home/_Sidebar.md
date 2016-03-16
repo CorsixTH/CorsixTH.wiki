@@ -38,11 +38,13 @@
 - [[Localization]]
 - [[Lua console]]
 - [[Persistence]]
-- [[Development Tools]]
 - [[RNC]]
 - [[Version Numbers]]
 - [[How to Create Windows installer]]
 - [[How to Create Debian Package]]
+
+**PLANNED RELEASES**
+- [[Planning Future Versions]]
 
 **RELEASES**
 - [[CorsixTH 0.21 - 2013-05-05|CorsixTH 0.21]]
@@ -58,9 +60,6 @@
 - [[About Beta 3 - 2010-06-24|About Beta3]]
 - [[About Beta 2 - 2010-03-24|About Beta2]]
 - [[About Beta 1 - 2009-12-24|About Beta1]]
-
-**PLANNED RELEASES**
-- [[Planning Future Versions]]
 
 **PLANNING HISTORY**
 - [[Planning Version 0.30]]
