@@ -2,15 +2,15 @@
 
 ####Why is the project called _CorsixTH_? 
 
-The obvious name of OpenTH was already taken by an existing project. All of the initial code ([r2](http://code.google.com/p/corsix-th/source/detail?r=2) in SVN) was written by someone going by the alias [Corsix](http://www.corsix.org), and so by shortening _Corsix's Theme Hospital_, the name _CorsixTH_ was obtained.
+The obvious name of OpenTH was already taken by an existing project. All of the initial code ([6def3b3, was r2 in SVN](https://github.com/CorsixTH/CorsixTH/commit/6def3b5ae32998eb21415010f52d57fcbef9edb0)) was written by someone going by the alias [Corsix](http://www.corsix.org), and so by shortening _Corsix's Theme Hospital_, the name _CorsixTH_ was obtained.
 
 ####What operating systems are supported?
 
   * All "modern" versions of **Windows** (i.e. 10, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu, Arch Linux, and Fedora.
-  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.6 to 10.10
+  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.8 to 10.11
   * **Android** has a port of CorsixTH available [here] (https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth)
-  * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ 11 compiler, CMake, and SDL 2 are available.
+  * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ 14 compiler, CMake, and SDL 2 are available.
 
 ####Why is a copy of the original game required? 
 
@@ -57,13 +57,13 @@ The save game folder is by default located in the same directory as the configur
 
 Information about the configuration file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File). You can find gamelog.txt at the same location as the config file.
 
-####How do I use CorsixTH with the Mac OSX version of Theme Hospital from gog.com? 
+####How do I use CorsixTH with the Mac OS X version of Theme Hospital from gog.com? 
 
 In order for CorsixTH to recognize the game assets of the Mac version of Theme Hospital, please unpack a certain folder using your favourite extractor:
 
 1. Open the .dmg file in your extractor program.
 2. Walk down the folder hierarchy by double clicking the largest of the presented files six times (The first one is called 4.hfs).
-3. Extract the folder called C.harddisk to any place on your harddrive.
+3. Extract the folder called C.harddisk to any place on your drive.
 4. Point CorsixTH to that folder.
 
 Alternatively you can:
@@ -97,39 +97,12 @@ There are other issues caused by using these pirated versions i.e. odd looking f
 
 If you find that windows is blocking you from opening CorsixTH you can right click on the .exe then select properties and then against security select/click on unblock.
 
-It could also be that your antivirus/firewall software is blocking CorsixTH and will let it freeze during playing it (it sees CorsixTH as a virus.) This is a false positive. Temporarily disable your antivirus/firewall software or set the CorsixTH executable as an exception. AVG is an example of antivirussoftware that sometimes does this.
+It could also be that a antivirus/firewall software is blocking CorsixTH and will let it freeze during playing it (it sees CorsixTH as a virus.) This is a false positive. Temporarily disable the antivirus/firewall software or set the CorsixTH executable as an exception. AVG is an example of anti-virus software that has been known to do this.
 
 **CorsixTH is perfectly safe and will not damage your computer.**
 
 ####Cannot run after compiling using Visual Studio 
 If the game cannot start because it can't find a function entry point in some file, try this: Switch to advanced mode in cmake and remove all references to "INCREMENTAL".
-####An error message pops up with the message that a file like d3dx9_43.dll is missing when I start CorsixTH
-You could get a message about one of the following files are missing on your computer:
-
-  * D3DX9_24.DLL through D3DX9_43.DLL
-  * D3DX10.DLL through D3DX10_43.DLL
-  * D3DCompiler_33.DLL through D3DCompiler_43.DLL
-  * D3DX11_42.DLL
-  * D3DX11_43.DLL
-  * D3DCSX_42.DLL
-  * D3DCSX_43.DLL
-  * XACTENGINE2_0.DLL through XACTENGINE2_9.DLL
-  * XACTENGINE3_0.DLL through XACTENGINE3_7.DLL
-  * XAUDIO2_0.DLL
-  * XAUDIO2_1.DLL
-  * XAUDIO2_2.DLL
-  * XAUDIO2_3.DLL
-  * XAUDIO2_4.DLL
-  * XAUDIO2_5.DLL
-  * XAUDIO2_6.DLL
-  * XAUDIO2_7.DLL
-  * XAPOFX1_0.DLL through XAPOFX1_5.DLL
-  * X3DAUDIO1_0.DLL through X3DAUDIO1_7.DLL
-  * XINPUT1_1.DLL
-  * XINPUT1_2.DLL
-  * XINPUT1_3.DLL
-
-Please install the DirectX Runtime from here to solve this issue: http://www.microsoft.com/en-ca/download/details.aspx?id=35.
 
 ####Cannot hire staff or/and no patients enter the hospital or the message ''There are no diseases on this level! Please add some to your level!'' is displayed.
 
@@ -140,18 +113,15 @@ Check to see if the [build timer](https://github.com/CorsixTH/CorsixTH/wiki/Game
 
 When this doesn't solve your issue, you probably using corrupt .sam files (original level files from TH.) You can solve this issue by directly copy the HOSP folder from the Theme Hospital CD and use these files.
  
-####Black screen and mouse cursor when playing movies using the DirectX version
-There's a workaround for this issue: Press ALT+F4 (or CTRL+ALT+DEL,)  open the game again, it is now opened in a window mode and working like it should. This only affects with DirectX, not with the other modes. We're investigating this issue.
-
 ####CorsixTH skips the intro' movie!
 
 If CorsixTH can't find the intro' movie in the installation folder of Theme Hospital it will skip playing it, this can be resolved easily. Copy the INTRO folder from the original Theme Hospital CD to the folder where you've installed Theme Hospital on your computer.
 
 ####Some hotkeys don't work (anymore)
-Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on Mac OSX.*
+Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on Mac OS X.*
 
-###Mac OSX
-Mac OSX by default quarantines most files from the internet. To open CorsixTH you may need to right click and choose open (for the first time only) or unquarantine the file from the command line app Terminal by typing 'xattr -d -r com.apple.quarantine ~/Applications/CorsixTH/CorsixTH.app' (adjusting the path to where you have the app).
+###Mac OS X
+Mac OS X by default quarantines most files from the internet. To open CorsixTH you may need to right click and choose open (for the first time only) or unquarantine the file from the command line app Terminal by typing 'xattr -d -r com.apple.quarantine ~/Applications/CorsixTH/CorsixTH.app' (adjusting the path to where you have the app).
 
 ###Linux
 
@@ -174,4 +144,4 @@ EndSubSection`
 EndSection
 
 ####No background music is playing
-Ensure that timdity and timidity-freepats are installed.
+Ensure that timdity and timidity-freepats are installed. Audio may be turned off in the cmake flag WITH-AUDIO or the configuration file.
