@@ -1,4 +1,4 @@
-_Note: This page outlines how to compile the very latest version of CorsixTH. _
+_Note: This page outlines how to compile the very latest version of CorsixTH._
 
 #### Prerequisite Applications
 
@@ -7,28 +7,28 @@ In order to compile CorsixTH, the following applications need to be installed:
 Application | Status | Windows Example | Linux Example | OS X Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 2.8.3 or later is required.
- C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++x11 features.
+ C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++x14 features.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
 
 #### Prerequisite Libraries
 
 Before compiling, the following development libraries need to be installed. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
 
-Library | Minimum Version | Windows | Linux / OSX |Notes
---------|-----------------|---------|-------------|------
- [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | 
- [doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Not sure | Required | Linux needed it, unable to test windows
- [Lua](http://www.lua.org/download.html) | 5.1-3 | Required | Required | LuaJIT is no longer recommended.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | If not present, then there will be no audio. ||
- [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Required to build the AnimView tool, but not the game itself.
- [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
-[Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | If not present on Linux, then background MIDIs may not be played.
-[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional |Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier .
-[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
-[LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
-[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required at runtime. Can be obtained through luarocks
-[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required at runtime. Can be obtained through luarocks
-[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), 6d5e40c32 (windows) | Optional | Optional | Used for version check and debugging
+Library | Minimum Version | Windows | Linux | OS X |Notes
+--------|-----------------|---------|-------|------|------
+ [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
+ [Lua](http://www.lua.org/download.html) | 5.1-3 | Required | Required | Required | LuaJIT is no longer recommended.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional | If not present, then there will be no audio. ||
+ [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
+[Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | Not required | If not present on Linux, then background MIDIs may not be played.
+[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional | Not required | Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier .
+[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
+[LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
+[Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation
+[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), 6d5e40c32 (windows) | Optional | Optional | Optional | Used for version check and debugging
 
 #### Getting the source code
 
@@ -120,4 +120,68 @@ By pressing *Generate*, CMake will have produced a file called `CorsixTH.sln` wi
 
 This will create the file `CorsixTH\Release\CorsixTH.exe`. Note that if DLL versions of Lua, SDL, and/or SDL_mixer were used for compilation, then said DLLs will need to be copied to be alongside `CorsixTH.exe`.
 
-### [Compiling on OS X](https://github.com/CorsixTH/CorsixTH/wiki/Compiling-on-OS-X)
+### Compiling on OS X
+
+#### Installing Required Libraries
+
+Most of the libraries can be installed using Homebrew and this is what we will be using to install them, so if you don't have Homebrew (or an alternative) installed then install it now by opening Terminal and using the following command:
+
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+If you receive any GUI popups, such as one to install xcode-select, proceed with these. Homebrew depends on Xcode Command Line Tools which includes Git and more useful programs.
+A list of the required libraries and the minimum versions required can be found [at the top of this page](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
+
+Since we're using Homebrew it's a simple matter of running the following command to install these libraries:
+
+    brew install lua53 sdl2 sdl2_mixer freetype ffmpeg
+
+#### Compiling CorsixTH
+
+##### CMake
+
+Now you need to open CMake which you installed earlier. Once you have done this follow the steps below to generate an Xcode project which we will use to compile CorsixTH.
+
+1. From the main window of CMake click **Browse Source...** and navigate to the directory where you cloned the Git repository to.
+
+2. Now click **Browse Build...** and select a directory where you want the project to be generated.
+
+3. Click **Configure** and allow CMake to create any directories if needed. When prompted select **Xcode** as the generator for the project and **Use default native compilers**.
+
+4. The main page will now show a large amount of red lines, this is normal. Check the log at the bottom and you can see a number of red lines stating:
+
+        Building CorsixTH
+        SDL found
+        Lua found
+        SDL_mixer found
+        FFmpeg found
+        FreeType2 found
+
+5. (Optional) Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).   
+
+6. Now click **Configure** again to apply the changes.
+
+7. At this stage you may be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. 
+
+8. Click **Configure** again to apply the changes.
+
+9. Now you should find you have no red lines in the main window. Click **Generate** to create the Xcode project.
+
+##### Xcode
+
+This stage is relatively straight forward. Navigate to the folder you selected in Step 2 above and open the **CorsixTX_Top_Level.xcodeproj** file. Now follow the steps below:
+
+1. In Xcode you will likely find you have an alert showing in the top bar. Click this, it will expand the drop down menu to the left. Click on **Validate Project Settings**. In the pop up window simply click **Perform Changes**. (If you are prompted to enable project snapshots, select **Enable**.) If you get a popup to install additional components allow these to install by selecting **Install**.
+
+2. In the menu bar select **Product** and then **Build**. The applications will now compile. During this process you will likely see many yellow alerts appear, these are nothing to worry about and the applications will still compile.
+
+3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5. If you did not set one it will be inside the Release or Debug folder.
+
+#### Help!
+
+If you're having issues please come to the [[IRC-(Chat)]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
+
+1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. This is expected to be necessary if you have the Mono framework.
+
+2. If Xcode reports errors about a missing `cstdint` file. Click the CorsixTH_Top_Level project, go to Build Settings and scroll down to the **Apple LLVM - Language - C++** section. Set **C++ Language Dialect** to `C++11` and **C++ Standard Library** to `libc++`. You may also need to clear the Other C Flags section if it says "-std=c++11 -stdlib=libc++". This is expected to be necessary for 10.7-8
+
+3. If Xcode reports errors about the bootstrap.cpp file apply the patch at http://pastebin.com/x8mYrJGh, which reverts some of a recent commit that depends on c11. This is expected to be necessary for 10.7. 
