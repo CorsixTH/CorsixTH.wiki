@@ -28,7 +28,10 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation
 [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), 6d5e40c32 (windows) | Optional | Optional | Optional | Used for version check and debugging
+[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), 6d5e40c32/PR 69 (Windows/OS X) | Optional | Optional | Optional | Used for version check and debugging
+Luasocket 2.0.2 and 3.0rc1 do not work with Lua 5.2 or above on Windows and OS X. The fix is from [Luasocket PR 69](https://github.com/diegonehab/luasocket/pull/69) and can be applied to the latest (2.0.2) release with the following, adjust for luasocket installation path.
+
+    curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN --verbose /usr/local/share/lua/5.3/socket/http.lua
 
 #### Getting the source code
 
