@@ -1,8 +1,6 @@
-ATTENTION!
-
 If you are adding documentation about a new keyboard shortcut please list the version number in which it was added in brackets after the description, see the existing content below for examples.
 
-The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a version number in brackets after it may not be available to you if you are running an old version of CorsixTH. Builds all the way back to the first beta can be found on the [CorsixTH forums](http://forums.corsixth.com/index.php/topic,45.0.html).
+The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a git commit or tag in brackets after it may not be available to you if you are running an old version of CorsixTH, e.g. the latest beta that was released a few months ago.
 
 ###General Hotkeys 
 These hotkeys can always be used.
@@ -11,8 +9,8 @@ These hotkeys can always be used.
 ---|---
 Arrow keys | Scroll screen 
 Shift + Arrow keys | Scroll screen faster
-+ / - | Zoom in / out (DirectX only) 
-Shift + \ - | Zoom in / out 5x (DirectX and SDL2) 
++ / - | Zoom in / out 
+Shift + \ - | Zoom in / out 5x
 1 | Set game speed to "slowest" 
 2 | Set game speed to "slower" 
 3 | Set game speed to "normal" 
@@ -22,6 +20,8 @@ Z | Toggle game speed to "and then some more" whilst key is pressed and returnin
 P | Pause / Unpause game 
 C | Open the Drug Casebook 
 T | Open the Town Map 
+J | Open the Jukebox
+R | Open the Research screen if the Research room is built
 M | Open first fax message (if any are waiting) 
 X | Toggle transparent walls whilst key is pressed, return to solid walls on release (r2616)
 Shift + S | Open the save game dialog 
@@ -35,12 +35,12 @@ Shift + A | Toggle adviser
 Esc | Close the topmost window (if any are open) 
 Alt + Enter | Toggle fullscreen 
 Ctrl + Drag Window | Restricts window movement to set increments 
-Ctrl + T | Dump all strings in the current language (Ctrl + Shift + D in versions 0.10-0.11) 
-Spacebar/Esc | Skip in-game movies from the original Theme Hospital (0.20) 
+Ctrl + T | Dump all strings in the current language
+Spacebar/Esc | Skip in-game movies from the original Theme Hospital 
 
 ###Function Keys 
 
-These are in the same order as the buttons on the bottom tool bar; which will make it easier to remember.  From version 0.20 these buttons and the function keys are "toggle".  This means one click opens and  one more click closes the screen.
+These are in the same order as the buttons on the bottom tool bar; which will make it easier to remember. These buttons and the function keys are "toggle".  This means one click opens and  one more click closes the screen.
 
 **Function Keys** | **Action**
 ---|--- 
@@ -60,10 +60,10 @@ These additional hotkeys are available only if the game is run in debug mode.
 
 **Key** | **Effect** 
 ---|---
-X | Toggle transparent walls (r619) Moved from debug menu (r2616)
-Ctrl + D | Dump game log (r715)
-F11 | Show cheat window (r1067, previously: Make adviser talk) 
-F12 | Show lua console (r1044, previously: Show watch) 
+X | Toggle transparent walls
+Ctrl + D | Dump game log
+F11 | Show cheat window
+F12 | Show Lua console
 
 ##Window Specific Hotkeys 
 These hotkeys can be used if a specific window is currently opened.
