@@ -147,6 +147,10 @@ As features are added which were not in the original game, or things are impleme
 In this case, new translatable strings should be added. Rather than just writing `"New text"` in the Lua code, `_S.section.whatever.new_text` should be written, and then `section.whatever.new_text = "New text"` should be added to the English language file, along with any other language files which the author is familiar with.
 Note that new strings should always be provided in at least English, as all other languages (directly or indirectly) inherit from it for strings which are not yet translated into that other language.
 
+## Update other areas of the game
+
+The files CorsixTH/Lua/config_finder.lua and WindowsInstaller/config_template.txt generate a config.txt file if it does not exist. New languages should be added to these files, ideally at the same time that the language is first complete.
+
 ### FAQ
 
   Q: I want to help but I'm quite new to the game
