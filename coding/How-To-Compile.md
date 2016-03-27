@@ -28,7 +28,7 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
 [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows/OS X) | Optional | Optional | Optional | Used for version check and debugging
+[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and OS X) | Optional | Optional | Optional | Used for version check and debugging
 
 * Note A - Homebrew installs SDL2_mixer without smpeg by default. For mp3 ability install instead with 'brew install sdl2_mixer --with-smpeg2'.
 * Note B - Even if you do not intend to build documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
