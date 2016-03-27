@@ -32,6 +32,7 @@ With the cheat window you can:
 * Create an infected patient who might cause an epidemic
 * Toggle infection symbols (meaning is unclear; it does not seem to have an effect)
 * Create a VIP (actually this creates only a VIP fax)
+* Create an earthquake
 * Create a patient
 * Jump to the end of the month
 * Jump to the end of the year
