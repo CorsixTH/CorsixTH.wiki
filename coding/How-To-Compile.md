@@ -137,16 +137,16 @@ A list of the required libraries and the minimum versions required can be found 
 
 Since we're using Homebrew it's a simple matter of running the following commands to install these libraries:
 
-    brew install lua53 sdl2 freetype ffmpeg
+    brew install lua sdl2 freetype ffmpeg
     brew install sdl2_mixer --with-smpeg2
 
-Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
+For Lua version 5.3 rather than 5.2 use `homebrew/versions/lua53`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.2.
 
-    luarocks-5.3 install lpeg
-    luarocks-5.3 install luafilesystem
-    luarocks-5.3 install luasocket 
+    luarocks-5.2 install lpeg
+    luarocks-5.2 install luafilesystem
+    luarocks-5.2 install luasocket 
     curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN
-	--verbose /usr/local/share/lua/5.3/socket/http.lua
+	--verbose /usr/local/share/lua/5.2/socket/http.lua
 
 #### Compiling CorsixTH
 
