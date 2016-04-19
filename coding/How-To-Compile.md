@@ -95,7 +95,6 @@ If you do not have SDL_Mixer installed, then use the following switch for CMake:
     -D WITH_AUDIO=OFF
 
 ### Compiling on Windows
-*This section is currently WIP*
 
 ***Note:*** *This section assumes usage of Visual Studio 2013 or 2015 however other  compilers will be similar for CMake part. This guide assumes the user is using the prebuilt libraries provided in the dependencies repository.*
 
@@ -166,8 +165,13 @@ Finally navigate to the CorsixTH folder containing the source code. Open the fol
 
 The game is now ready to run. 
 
-#### Error RC1015
-[To do](http://graphicscode.com/Articles/VCExpressGotchas.html/#RC1015)
+#### Error - Cannot open 'afxres.h'
+
+Whilst compiling CorsixTH an error with the message "Could not open include file 'afxres.h' " may appear. In previous version of Visual Studio Express these files were not included. In Visual Studio 2012 onwards these files are packaged as part of the Microsoft Foundation Classes for C++ which is available in community editions.
+
+If disk space is a concern or you are using Visual Studio express edition to compile edit the CorsixTH.rc file using the instructions [here.](http://graphicscode.com/Articles/VCExpressGotchas.html/#RC1015)
+
+The easiest way to solve this problem is to install the missing package. Open Programs and Features in control panel, select Visual Studio then run the installer. In the installer choose the option to modify the installation then select "*Microsoft Foundation Classes for C++*" under *Programming Languages* - *Visual C++*. The program should now compile correctly.
 
 ### Compiling on OS X
 
