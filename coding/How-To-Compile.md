@@ -110,7 +110,7 @@ Navigate to the directory where you would like to build CorsixTH and create an e
 
 The directory should now contain three subdirectories: build, CorsixTH and deps.
 
-*SS top level structure*
+![Build Directory](http://i.imgur.com/XHMMrud.png)
 
 #### CMake Flags
 The flags for the CMake command depends on the compiler and architecture you want to target. The flags targeting various compilers are listed below.
@@ -133,7 +133,7 @@ The dependencies repository also contains various libraries for these different 
 
 #### CMake
 
-Open a command prompt *Note: (bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
+Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
 
 <pre>
 cmake.exe –G “<b><i>Your generator name</b></i>” –DCMAKE_LIBRARY_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>/lib” –DCMAKE_INCLUDE_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>” ../CorsixTH
@@ -144,15 +144,13 @@ For example if you wanted to compile a X64 binary using Visual Studio 2015 and t
 <pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DCMAKE_LIBRARY_PATH="C:/corsixTH_compile/deps/win_x64_msvc14/lib" -DCMAKE_INCLUDE_PATH="C:/corsixTH_compile/deps/win_x64_msvc14" ../CorsixTH
 </pre>
 
-*SS successful build*
-
 #### Compiling
 
 If this command ran successfully the build folder will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
 
-*SS release type*
+![Visual Studio - Selecting build type](http://i.imgur.com/kt5GWct.png)
 
-*SS pressing build*
+![Build Solution Button](http://i.imgur.com/k94FDqS.png)
 
 When the build completes a new folder called "CorsixTH" will be created in build. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
 
@@ -160,11 +158,11 @@ When the build completes a new folder called "CorsixTH" will be created in build
 
 Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy the full contents of this folder into the folder containing the executable.
 
-*SS libs copy*
+![Copying in Libs](http://i.imgur.com/vDnKxdp.png)
 
 Finally navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
 
-*SS folder copy*
+![Copy from Src](http://i.imgur.com/tm7iYSi.png)
 
 The game is now ready to run. 
 
