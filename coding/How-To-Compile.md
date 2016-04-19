@@ -95,34 +95,81 @@ If you do not have SDL_Mixer installed, then use the following switch for CMake:
     -D WITH_AUDIO=OFF
 
 ### Compiling on Windows
+*This section is currently WIP*
 
-Note: This section assumes usage of Visual Studio 2008 or Visual C++ Express 2008. Other versions of Visual Studio will be similar, and other compilers will be similar for CMake part.
+***Note:*** *This section assumes usage of Visual Studio 2013 or 2015 however other  compilers will be similar for CMake part. This guide assumes the user is using the prebuilt libraries provided in the dependencies repository.*
 
-After obtaining the prerequisites and source code, run the CMake (cmake-gui) application. For both the source code and binary directories, browse to the top-level directory of the CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`). Next, press the *Configure* button, and choose the version of Visual Studio which you have installed (if you want a 64 bit build of CorsixTH, then choose the 64 bit version here), and then press *Finish*. You will get an error message like the one below - this is normal, so do not be alarmed.
+Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
 
-Note: The express editions of Visual Studio do not include 64 bit compilers, even on 64 bit platforms. Hence if using an express edition, do not choose the 64 bit version of Visual Studio in CMake (If using an express edition, you'll also need to trim the `CorsixTH.rc` file to [avoid error RC1015](http://www.graphicscode.com/Articles/VCExpressGotchas.html#RC1015)). The free community editions of Visual Studio do not have these limitations and are recommended instead.
+#### Setting up
+Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone the CorsixTH and deps repos using the following Git Commands:
 
-![cmake_build_1](https://f.cloud.github.com/assets/4965487/2261749/872b1882-9e52-11e3-97a2-0afe3115b05b.png)
+`git clone https://github.com/CorsixTH/CorsixTH.git --depth=1`
 
-In order to continue, CMake needs to be told where certain libraries are:
-- `LUA_INCLUDE_DIR` - Browse to the `src` folder of the Lua source code.
-- `LUA_LIBRARIES` / `LUA_LIBRARY` - Browse to the `lua5.X.lib` or similar created by compiling Lua, where X is the minor version of your chosen Lua version.
-- `SDLMAIN_LIBRARY` - This can be left as `SDLMAIN_LIBRARY-NOTFOUND`.
-- `SDLMIXER_INCLUDE_DIR` - If you have the SDL_Mixer library, browse to the top-level SDL_Mixer directory.
-- `SDLMIXER_LIBRARY` - If you have the SDL_Mixer library, browse to the `SDL_Mixer.lib` file created by compiling SDL_Mixer.
-- `SDL_INCLUDE_DIR` - Browse to the `include` directory of the SDL source code.
-- `SDL_LIBRARY_TEMP` / `SDL_LIBRARY` - Browse to the `SDL2.lib` file created by compiling SDL.
-- `WITH_AUDIO` - If you do not have the SDL_Mixer library, then untick this box.
+`git clone https://github.com/CorsixTH/deps.git --depth=1`
 
-Note that if the Lua settings do not appear, but you want to set them regardless, then changing the CMake dropdown from *Simple View* to *Grouped View* should reveal them. This will also make the SDL_Mixer settings appear again when they disappear.
+The directory should now contain three subdirectories: build, CorsixTH and deps.
 
-Pressing *Configure* again should cause most of the red lines to become white, and the `SDL_LIBRARY_TEMP` line to become `SDL_LIBRARY`. Pressing *Configure* a second time should cause all lines to become white, and the *Generate* button to become enabled. Hence press the *Generate* button. If all went well, CMake should now be looking something similar to the following:
+*SS top level structure*
 
-![cmake_build_2](https://f.cloud.github.com/assets/4965487/2261752/8d3a80f0-9e52-11e3-91fb-636d625b3798.png)
+#### CMake Flags
+The flags for the CMake command depends on the compiler and architecture you want to target. The flags targeting various compilers are listed below.
 
-By pressing *Generate*, CMake will have produced a file called `CorsixTH.sln` within the `CorsixTH` subdirectory. Open this file with Visual Studio. Change the active configuration from `Debug` to `Release` in the normal way (the dropdown box on the toolbar), and then build the solution in the normal way (<u>B</u>uild -> <u>B</u>uild Solution (F7)).
+|Compiler|Architecture|Generator Name|
+|-------|:----------:|--------------|
+|Visual Studio 2013| X86 | *Visual Studio 12 2013*|
+|Visual Studio 2013| X64 | *Visual Studio 12 2013 Win64*|
+|Visual Studio 2015| X86 | *Visual Studio 14 2015*|
+|Visual Studio 2015| X64 | *Visual Studio 14 2015 Win64*|
 
-This will create the file `CorsixTH\Release\CorsixTH.exe`. Note that if DLL versions of Lua, SDL, and/or SDL_mixer were used for compilation, then said DLLs will need to be copied to be alongside `CorsixTH.exe`.
+The dependencies repository also contains various libraries for these different compilers and architectures. These are sorted by folder name as listed below.
+
+|Compiler|Architecture|Folder Name|
+|-------|:----------:|--------------|
+|Visual Studio 2013| X86 | *win_x86_msvc12*|
+|Visual Studio 2013| X64 | *win_x64_msvc12*|
+|Visual Studio 2015| X86 | *win_x86_msvc14*|
+|Visual Studio 2015| X64 | *win_x64_msvc14*|
+
+#### CMake
+
+Open a command prompt *Note: (bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
+
+<pre>
+cmake.exe –G “<b><i>Your generator name</b></i>” –DCMAKE_LIBRARY_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>/lib” –DCMAKE_INCLUDE_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>” ../CorsixTH
+</pre><br>
+
+For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding all repositories was located at C:\corsixTH_compile\ the command would be:
+
+<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DCMAKE_LIBRARY_PATH="C:/corsixTH_compile/deps/win_x64_msvc14/lib" -DCMAKE_INCLUDE_PATH="C:/corsixTH_compile/deps/win_x64_msvc14" ../CorsixTH
+</pre>
+
+*SS successful build*
+
+#### Compiling
+
+If this command ran successfully the build folder will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
+
+*SS release type*
+
+*SS pressing build*
+
+When the build completes a new folder called "CorsixTH" will be created in build. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
+
+#### Bringing it all together
+
+Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy the full contents of this folder into the folder containing the executable.
+
+*SS libs copy*
+
+Finally navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
+
+*SS folder copy*
+
+The game is now ready to run. 
+
+#### Error RC1015
+[To do](http://graphicscode.com/Articles/VCExpressGotchas.html/#RC1015)
 
 ### Compiling on OS X
 
