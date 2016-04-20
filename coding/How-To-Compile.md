@@ -155,7 +155,7 @@ When the build completes a new folder called "CorsixTH" will be created in build
 
 #### Bringing it all together
 
-Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy the full contents of this folder into the folder containing the executable.
+Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy all of the ```.dll``` files and folders from this folder into the folder containing the executable. *```.lib``` files do not need to be copied*.
 
 ![Copying in Libs](http://i.imgur.com/vDnKxdp.png)
 
