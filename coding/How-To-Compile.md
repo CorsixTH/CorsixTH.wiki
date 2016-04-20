@@ -103,7 +103,7 @@ Ensure you have the [prerequisite applications](https://github.com/CorsixTH/Cors
 #### Setting up
 Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone the CorsixTH and deps repos using the following Git Commands:
 
-`git clone https://github.com/CorsixTH/CorsixTH.git --depth=1`
+`git clone https://github.com/CorsixTH/CorsixTH.git`
 
 `git clone https://github.com/CorsixTH/deps.git --depth=1`
 
