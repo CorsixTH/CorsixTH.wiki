@@ -112,7 +112,8 @@ The directory should now contain three subdirectories: build, CorsixTH and deps.
 ![Build Directory](http://i.imgur.com/XHMMrud.png)
 
 #### CMake Flags
-The flags for the CMake command depends on the compiler and architecture you want to target. The flags targeting various compilers are listed below.
+Cmake generates build files to allowing compilers to find project dependencies. As it is a cross platform generator we must manually specify the compiler and architecture we will building CorsixTH with using the generator name flag.
+The flags for supported compiler combinations on windows are listed below.
 
 |Compiler|Architecture|Generator Name|
 |-------|:----------:|--------------|
@@ -121,7 +122,7 @@ The flags for the CMake command depends on the compiler and architecture you wan
 |Visual Studio 2015| X86 | *Visual Studio 14 2015*|
 |Visual Studio 2015| X64 | *Visual Studio 14 2015 Win64*|
 
-The dependencies repository also contains various libraries for these different compilers and architectures. These are sorted by folder name as listed below.
+The dependencies repository also contains libraries for each compiler and architecture combination. These are sorted by folder as listed in the table below.
 
 |Compiler|Architecture|Folder Name|
 |-------|:----------:|--------------|
@@ -157,11 +158,9 @@ When the build completes a new folder called "CorsixTH" will be created in build
 
 Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy all of the ```.dll``` files and folders from this folder into the folder containing the executable. *```.lib``` files do not need to be copied*.
 
-![Copying in Libs](http://i.imgur.com/vDnKxdp.png)
-
 Finally navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
 
-![Copy from Src](http://i.imgur.com/tm7iYSi.png)
+![Files copied in](http://i.imgur.com/yCcceGQ.png)
 
 The game is now ready to run. 
 
