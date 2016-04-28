@@ -136,12 +136,12 @@ The dependencies repository also contains libraries for each compiler and archit
 Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
 
 <pre>
-cmake.exe –G “<b><i>Your generator name</b></i>” –DCMAKE_LIBRARY_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>/lib” –DCMAKE_INCLUDE_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>” ../CorsixTH
+cmake.exe –G “<b><i>Your generator name</b></i>” –DCMAKE_LIBRARY_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>/lib” –DCMAKE_INCLUDE_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>” ./CorsixTH
 </pre><br>
 
 For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding all repositories was located at C:\corsixTH_compile\ the command would be:
 
-<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DCMAKE_LIBRARY_PATH="C:/corsixTH_compile/deps/win_x64_msvc14/lib" -DCMAKE_INCLUDE_PATH="C:/corsixTH_compile/deps/win_x64_msvc14" ../CorsixTH
+<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DCMAKE_LIBRARY_PATH="C:/corsixTH_compile/deps/win_x64_msvc14/lib" -DCMAKE_INCLUDE_PATH="C:/corsixTH_compile/deps/win_x64_msvc14" ./CorsixTH
 </pre>
 
 #### Compiling
