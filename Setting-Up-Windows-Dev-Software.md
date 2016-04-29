@@ -1,164 +1,73 @@
-**NOTE: This out of date page will be updated and significantly improved later on today until then I strongly recommend you don't use it.**
-<a name="top"></a>
-### Page Contents
+### Page contents
 1. [Fork The CorsixTH Repository](#fork)
-1. [Set Up Github Client](#setup_windows_github_client)
-1. [Setting up VS 2013 Community Edition to compile CorsixTH:](#vse_13_compile_setup)
- 1. [Install Compile Software](#install_compile_sw)
- 1. [Download Library Files](#download_library_files)
- 1. [Getting Luafilesystem And LPEG](#vse_13_get_luafilesystem_and_lpeg)
- 1. [Configuring CMake](#vse_13_configure_cmake)
- 1. [Compiling](#vse_13_compile_corsixth)
-1. [Setting up Eclipse (Separate Page)](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS))
+2. [Installing Software](#InstallingSoftware)
+3. [Compiling  CorsixTH](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows)
 
 ***
 <a name="fork"></a>
-### Fork The CorsixTH Repository
-To get your own copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):
-<br>
+### Forking the CorsixTH repository
+To get your own online copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):
+
 ![fork button screenshot](https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg)
-<p> Why “fork”? because a forked repository will be related to:</p>
-1. The repository it originated from.
-2. Its internet repository for your Github account.
-3. The offline repositories you will make for it on your computers.
 
-[▴Back to contents](#top)
+<a name="InstallingSoftware"></a>
+### Installing software
+#### Installing some programs
+Download and install:
+* [The Github client](https://windows.github.com/): then run it and clone your online CorsixTH repository.
+* [Visual Studio Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
+* [CMake](http://www.cmake.org/download/)	
+* [Git](https://git-scm.com/)
+* [The Rapid Environment Editor](http://www.rapidee.com/en/about)
 
-<a name="setup_windows_github_client"></a>
-### Setting up the Windows Github Client
-1. Download the Windows Github client from: https://windows.github.com/
-2. Install it on the desktop it will be used on and then login to it when it starts.
-3. When you've completed the startup setup steps click on the + button in this program's window and then click clone:
-<br>
-![clone + button](https://www.mediafire.com/convkey/ac0b/0tzxpa0mxo2aglw6g.jpg)
-4. Finally use the displayed prompt's list of your forks to select your CosixTH fork and then click on the clone button to create a repository for it on your computer by cloning your fork's internet repository.
-<br>
-![clone button](https://www.mediafire.com/convkey/063a/iwvc1avx91d24fg6g.jpg)
+#### Installing Lua 5.3
+1. Download the Win64 or Win32 interpreter binaries from [here](https://sourceforge.net/projects/luabinaries/files/5.3.2/Tools%20Executables/).
+2. Download the  Win64_vc10 or Wind32_vc10 static library from [here](https://sourceforge.net/projects/luabinaries/files/5.3.2/Windows%20Libraries/Static/).
+3. Extract your the contents of the Lua interpreters zip to a Lua folder in your program files directory.
+4. Extract the contents of this static libarry's zip to this Lua folder as well.
+5. After entering your .../Lua/bin directory  left click in the Windows Explorer box which shows the path to this directory.
+6. Then with this path selected press CTRL + C to copy it.
+3. Now run the "Rapid Environment Editor" with Windows administrator user privileges.
+4. In this program's list of your Windows "system environment" variables you will see your PATH variable, right click on this then click "add value". 
+5. Finally press CTRL + V to paste your Lua directory's path into the input box.
 
-[▴Back to contents](#top)
+#### Installing Lua Rocks
+1. Download its [Win32 binaries zip](https://github.com/keplerproject/luarocks/wiki/Download).
+2. Extract the folder in this zip to your desktop.
+3. Open a command prompt and then change the prompt's directory to the  LuaRocks install directory you've extracted (you can use your tab key to auto complete names):
+<br>`C:\Users\X> cd Desktop\luarocks-X.X.X-win32`
+4. Now you can install LuaRocks by executing its "install.bat" batch file telling it to use Lua 5.3 with the /LV parameter:
+<br>`install.bat /LV 5.3`
+4. When its finished installing you will see a list of paths, right click in the command prompt and then click select all.
+5. Now with everything selected press enter to copy all of the command prompt's text and then paste it into notepad editing this new text file to only contain the paths.
+6. Run the "Rapid Environment Editor" as an administrator.
+7. Create a "LUA_PATH" system variable for the "LUA_PATH" paths in your paths text file, adding these paths as this new system variable's values. Multiple paths can be provided at once by separating them with a semi-colon.
+8. Then do this for the "LUA_CPATH" paths.
+9. Finally update your system PATH variable by adding its new paths listed in your paths text file.
+10. With LuaRocks installed and Windows knowing where to find everything for it the `luarocks.bat` command should now be recognised.
 
-<a name="vse_13_compile_setup"></a>
-### Setting up VS 2013 Community Edition to compile CorsixTH
-**NOTE: Visual Studio 2013 Community Edition only supports: Windows 7 SP1, Windows 8, Windows 8.1 and some Windows Server operating systems.**
-<br>More instructions about compiling CorsixTH, including Linux instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).
-#### Download and install required software <a name="install_compile_sw"></a>
-1. Download and install [Visual Studio 2013 Community Edition](http://www.visualstudio.com/en-us/news/vs2013-community-vs.aspx).
-2. Download and use CMake's [Win32 Installer](http://www.cmake.org/download/).
-3. Download and install Luarocks, where you will later on get luafilesystem and lpeg: http://luarocks.org/en/Download.
-3. If you need font support beyond the original game for translations you will need: [FreeType2](http://freetype.sourceforge.net/download.html)
+#### Installing required LuaRocks modules
+To be able to compile the Lua modules it downloads LuaRocks must be run in either the "VS2015 x64 Native Tools" or the "VS2015 x86 Native Tools" command prompt because when Windows starts one of these command prompts it will setup the prompt to then be ready to use either Visual Studio's 64 bit build tools or its 32 bit build tools.
 
-[▴Back to contents](#top)
+The `--local` parameter can optionally be used to only install LuaRocks modules  just for your user account instead of doing a system wide install, removing the need for you to enter a password in order to elevate to Windows admin user privileges.
 
-<a name="download_library_files"></a>
-#### Download required library files
-Visual Studio 2012 & earlier versions require the [msinttypes](https://code.google.com/p/msinttypes/downloads/detail?name=msinttypes-r26.zip) compatibility library to compile CorsixTH.
-
-Create a “Libraries” folder in your Github folder and then extract the following libraries into it:
-
-1. Download the SDL 2 development libraries zip & extract its contained folder: [Download SDL2-devel-2.0.3-VC.zip](https://www.libsdl.org/download-2.0.php)(or newer)
-1. Download the SDL 2 mixer development libraries zip & extract its contained folder: [Download SDL2_mixer-devel-2.0.0-VC.zip](http://www.libsdl.org/projects/SDL_mixer)(or newer)
-1. Download the Lua 5.1 development libraries zip & extract its contents into a folder called "lua-5.1.5-Win32": [Download  lua-5.1.5_Win32_dll12_lib.zip](http://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/lua-5.1.5_Win32_dll12_lib.zip/download)(or newer)
-![Screenshot of libraries directory containing CorsixTH library folders](https://www.mediafire.com/convkey/386d/t964bqwxs64ak4l6g.jpg)
-
-[▴Back to contents](#top)
-
-<a name="vse_13_get_luafilesystem_and_lpeg"></a>
-#### Getting Luafilesystem And LPEG
-CorsixTH requires two small Lua help libraries called luafilesystem and lpeg. They are most easily fetched using Luarocks, as installed earlier in this tutorial. 
-
-In order to be able to download and compile you need to open a Visual Studio Command prompt. 
-
-There are many command prompts available through Visual Studio, but one of these should be available at this point: 
-* >> Developer Command Prompt for VS2013
-
-* >> VS2012 x86 Native Tools Command Prompt
-
-Open one of them and run:
+If you have a 64 bit Windows OS you should use the "VS2015 x64 Native Tools" command prompt to run the module install commands so that their libraries will be compiled as 64 bit binaries making them usable with the 64 bit CorsixTH executable you can then compile later:
 ```
-luarocks install lpeg
-luarocks install luafilesystem
-luarocks install luasocket (optional, for the internal updater)
+luarocks.bat install --local lpeg
+luarocks.bat install --local luafilesystem
+luarocks.bat install --local luasocket
 ```
 
- If you get this error:
- >> "luarocks is not recognized as an internal or external command operable program or batch file"
-
- You need to add the luarocks path to your environment variables first:
-
-1. On Windows 7 or 8, write "environment" in your start menu. 
-
- You will get an option called "Edit the system environment variables". 
-
-1. Choose: "Environment Variables..." at the lower right corner.
-1. Edit the system variable: "Path". 
-1. Add ";<luarocks_path>" to the end of the string, where <luarocks_path> its something like: 
-
- >> "C:\Program Files (x86)\LuaRocks\2.2". 
-
-1. Now restart the command prompt and try the commands once more.
-
-[▴Back to contents](#top)
-
-<a name="vse_13_configure_cmake"></a>
-#### Configuring CMake & generating a compile file for CorsixTH
-_Copy = CTRL+C , Paste = CTRL+V_
+To makesure that Lua can find and use your installed LuaRocks Lua modules you could start your Lua interpreter in a command prompt with the "lua53" command and then try making it load these modules:
 ```
-1) C:/Users/[user]/Documents/Github/CorsixTH
-2) C:/Users/[user]/Documents/Github/Libraries/SDL2-2.0.3/include
-3) C:/Users/[user]/Documents/Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.lib
-4) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/include
-5) C:/Users/[user]/Documents/Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.lib
-6) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5-Win32/include
-7) C:/Users/[user]/Documents/Github/Libraries/lua-5.1.5-Win32/lua5.1.lib
+> require "lpeg"
+> require "lfs"
+> require "socket"
 ```
-To reset CMake's configuration for compiling CorsixTH use: "File>Delete Cache".
+You can use CTRL + C to exit the interpreter when your finished.
 
-1. Select the paths above then copy & paste them into Notepad. These paths will be referred to below as: path 1, path 2 etc.
-1. Replace the instances of [user] using the “Replace” tool (CTRL+H).
-1. Make sure the paths to your "Libraries" folder are correct.
-1. Start CMake.
-1. Copy and paste path 1 for:
- * “Where is the source code”
- * "Where to build the binaries"
-1. For "Where to build the binaries" append `\build` to the path.
-1. Click on the configure button.
-1. “Specifying the generator for this project” = “Visual Studio 12 2013”
-1. When you've clicked finish there will be an Error message, click OK.
-1. Copy & paste these paths:
- * SDL_INCLUDE_ DIR = Path 2
- * SDL_LIBRARY_TEMP = Path 3
-1. Disable: 
- * WITH_MOVIES (If you do not want to see the original clips)
- * WITH_FREETYPE_2 (If you will only be using languages in Unicode).
-1. Now click configure again.
-1. Copy & paste these paths:
- * SDL_MIXER_INCLUDE_DIR = Path 4
- * SDL_MIXER_LIBRARY = Path 5
- * LUA_INCLUDE_DIR = Path 6
- * LUA_LIBRARY = Path 7
-1. Then click configure again: the configuring process should succeed now.
-1. Finally click “Generate” and then close CMake.
-<p> You will only need to use Cmake before compiling CorsixTH.exe again when you want to change the compile settings which will be used. </p>
+If the Lua interpreter fails to find one or more of these modules then this is because you made a mistake adding the LuaRocks paths to your system environment variables after you had installed it.
 
-[▴Back to contents](#top)
-
-<a name="vse_13_compile_corsixth"></a>
-#### Compiling a CorsixTH.exe with VS 2013 Community Edition
-[How to make Windows 7 & 8 show file extensions.](http://www.pcadvisor.co.uk/how-to/software/3341794/how-show-or-hide-file-extensions/)
-
-1. Start Visual Studio 2013 Community Edition.
-1. Click on: “Open Project”
-1. In the “Open Project” file browser double click on: .../Github/CorsixTH/build/CorsixTH/CorsixTH.sln
-1. Compile a CorsixTH executable by selecting the CorsixTH solution and then clicking on the “Build Solution” option in the "Build" menu:
-!["Configuration Manager"](https://www.mediafire.com/convkey/d136/j0pd9p5sh91odig6g.jpg)
-The warnings don't matter and are to be expected.
-1. Copy the following files into: .../Github/CorsixTH/build/CorsixTH/Debug:
- * .../Github/Libraries/SDL2_mixer-2.0.0/lib/x86/SDL2_mixer.dll
- * .../Github/Libraries/SDL2-2.0.3/lib/x86/SDL2.dll
- * .../Github/Libraries/lua-5.1.5-Win32/lua5.1.dll
- * .../Github/Libraries/lua-5.1.5-Win32/lua51.dll
- * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lfs.dll
- * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/lpeg.dll
- * C:/Program Files (x86)/LuaRocks/systree/lib/lua/5.1/socket/core.dll
-
-[▴Back to contents](#top)
+<a name="CompilingCorsixTH"></a>
+### Compiling CorsixTH
+See ["Compiling on Windows"](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows) on the "How To Compile" wiki page.
