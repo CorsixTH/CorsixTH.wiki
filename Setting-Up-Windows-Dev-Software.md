@@ -16,7 +16,7 @@ Download and install:
 * [Visual Studio Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 * [CMake](http://www.cmake.org/download/)	
 * [The Rapid Environment Editor](http://www.rapidee.com/en/about)
-* [Git](https://git-scm.com/): Choose to install it with support for using Git from a command prompt.
+* [Git](https://git-scm.com/): Choose to install it with support for using Git from the Windows command prompt.
 
 #### Installing Lua 5.3
 1. Download the Win64 or Win32 interpreter binaries from [here](https://sourceforge.net/projects/luabinaries/files/5.3.2/Tools%20Executables/).
