@@ -1,4 +1,4 @@
-**NOTE: This out of date page will be updated and significantly improved later today until then I strongly recommend you don't use it.**
+**NOTE: This out of date page will be updated and significantly improved later on today until then I strongly recommend you don't use it.**
 <a name="top"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
