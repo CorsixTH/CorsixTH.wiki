@@ -1,4 +1,4 @@
-**NOTE: This wiki page needs to be updated & only has setup instructions for Lua 5.1.**
+**NOTE: This out of date page will be updated and significantly improved later today until then I strongly recommend you don't use it.**
 <a name="top"></a>
 ### Page Contents
 1. [Fork The CorsixTH Repository](#fork)
