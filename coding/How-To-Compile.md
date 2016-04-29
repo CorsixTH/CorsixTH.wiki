@@ -94,6 +94,7 @@ If you do not have SDL_Mixer installed, then use the following switch for CMake:
 
     -D WITH_AUDIO=OFF
 
+<a name="compilingOnWindows"></a>
 ### Compiling on Windows
 
 ***Note:*** *This section assumes usage of Visual Studio 2013 or 2015 however other  compilers will be similar for CMake part. This guide assumes the user is using the prebuilt libraries provided in the dependencies repository.*
