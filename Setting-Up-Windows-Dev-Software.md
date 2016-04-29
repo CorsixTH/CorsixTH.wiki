@@ -2,6 +2,7 @@
 1. [Fork The CorsixTH Repository](#fork)
 2. [Installing Software](#InstallingSoftware)
 3. [Compiling  CorsixTH](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows)
+4. [Installing a version of LuaSocket which will work with CorsixTH & Lua >= 5.2](#InstallingLuaSocket)
 
 ***
 <a name="fork"></a>
@@ -70,7 +71,8 @@ If the Lua interpreter fails to find one or more of these modules then this is b
 ### Compiling CorsixTH
 See ["Compiling on Windows"](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows) on the "How To Compile" wiki page.
 
-### Installing a version of LuaSocket which will work with CorsixTH and Lua >= 5.2
+<a name="InstallingLuaSocket"></a>
+### Installing a version of LuaSocket which will work with CorsixTH & Lua >= 5.2
 This guide will assume you've compiled CorsixTH in Windows using the "Compiling on Windows" guide linked to above so you will have downloaded the CorsixTH "deps" directory containing the files for a version of LuaSocket which will work.
 
 1. Enter the "deps" sub directory where you obtained the Dlls for the CorsixTH executable from.
