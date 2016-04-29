@@ -55,7 +55,7 @@ luarocks.bat install --local lpeg
 luarocks.bat install --local luafilesystem
 ```
 
-LuaSocket is required for CorsixTH to download updates but I think the LuaRocks version: 3.0-rc1-2 is broken like 3.0-rc1 was since its not working for me.
+LuaSocket is required for CorsixTH to download updates but I think the current LuaRocks version (3.0-rc1-2) is broken.
 
 To make sure that Lua can find and use your installed LuaRocks Lua modules you could start your Lua interpreter in a command prompt with the "lua53" command and then try making it load these modules:
 ```
