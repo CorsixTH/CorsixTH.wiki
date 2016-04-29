@@ -39,8 +39,8 @@ Download and install:
 4. When its finished installing you will see a list of paths, right click in the command prompt and then click select all.
 5. Now with everything selected press enter to copy all of the command prompt's text and then paste it into Notepad editing this new text file to only contain the paths.
 6. Run the "Rapid Environment Editor" as an administrator.
-7. Create a "LUA_PATH" system variable for the "LUA_PATH" paths in your paths text file, adding these paths as this new system variable's values. Multiple paths can be provided at once by separating them with a semi-colon.
-8. Then do this for the "LUA_CPATH" paths.
+7. Create a "LUA_PATH" system variable for the "LUA_PATH" paths in your paths text file, adding these paths as this new system variable's values. Multiple paths can be provided at once by separating them with a semi-colon.  This program will make this variable red thinking there's a problem when there isn't.
+8. Then do this for the "LUA_CPATH" paths. This program will also wrongly make this variable red.
 9. Finally update your system PATH variable by adding its new paths listed in your paths text file.
 10. With LuaRocks installed and Windows knowing where to find everything for it the `luarocks.bat` command should now be recognised by command prompts.
 
