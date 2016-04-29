@@ -6,9 +6,7 @@
 ***
 <a name="fork"></a>
 ### Forking the CorsixTH repository
-To get your own online copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH):
-
-![fork button screenshot](https://www.mediafire.com/convkey/6982/hfyjdtbztusgxqm6g.jpg)
+To get your own online copy of the CorsixTH repository to work with you must fork it by clicking on its fork button which can be found [here](https://github.com/CorsixTH/CorsixTH).
 
 <a name="InstallingSoftware"></a>
 ### Installing software
