@@ -15,9 +15,8 @@ Download and install:
 * [The Github client](https://windows.github.com/): then run it and clone your online CorsixTH repository.
 * [Visual Studio Community Edition](https://www.visualstudio.com/en-us/products/visual-studio-community-vs.aspx)
 * [CMake](http://www.cmake.org/download/)	
-* [Git](https://git-scm.com/)
 * [The Rapid Environment Editor](http://www.rapidee.com/en/about)
-
+* [Git](https://git-scm.com/): Choose to install it with support for using Git from a command prompt.
 #### Installing Lua 5.3
 1. Download the Win64 or Win32 interpreter binaries from [here](https://sourceforge.net/projects/luabinaries/files/5.3.2/Tools%20Executables/).
 2. Download the  Win64_vc10 or Wind32_vc10 static library from [here](https://sourceforge.net/projects/luabinaries/files/5.3.2/Windows%20Libraries/Static/).
