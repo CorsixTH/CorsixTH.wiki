@@ -79,4 +79,4 @@ This guide will assume you've compiled CorsixTH in Windows using the "Compiling 
 2. Open a second instance of Windows Explorer then left click in its box for the current directory's path.
 3. Replace the current path with the following and then press enter: `%APPDATA%\luarocks`.
 4. Copy the "socket" and "mime" directories from <br>`.../deps/<sub directory your using>/lib` into `...luarocks/lib/lua/5.3`.
-5. Finally copy everything (except "re.lua") in <br>`.../deps/<sub directory your using>/lua` into `...luarocks/share/lua/5.3`
+5. Finally copy everything (except "re.lua") from <br>`.../deps/<sub directory your using>/lua` into `...luarocks/share/lua/5.3`
