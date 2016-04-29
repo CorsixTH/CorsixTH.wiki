@@ -55,7 +55,7 @@ luarocks.bat install --local lpeg
 luarocks.bat install --local luafilesystem
 ```
 
-The release of LuaSocket LuaRocks has in its repository (3.0-rc1-2) won't work with CorsixTH because its broken. There are instructions for installing this module at the end of the ["Compiling on Windows"](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows) section of the "How To Compile" wiki page.
+The release of LuaSocket LuaRocks has in its repository (3.0-rc1-2) won't work with CorsixTH and Lua 5.2 or above because its broken. Instructions for installing this module are in the last section of this wiki page for you to follow after you've followed the instructions for making CorsixTH compile.
 
 To make sure that Lua can find and use your installed LuaRocks Lua modules you could start your Lua interpreter in a command prompt with the "lua53" command and then try making it load these modules:
 ```
@@ -69,3 +69,12 @@ If the Lua interpreter fails to find one or more of these modules then this is b
 <a name="CompilingCorsixTH"></a>
 ### Compiling CorsixTH
 See ["Compiling on Windows"](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#compilingOnWindows) on the "How To Compile" wiki page.
+
+### Installing a version of LuaSocket which will work with CorsixTH and Lua >= 5.2
+This guide will assume you've compiled CorsixTH in Windows using the "Compiling on Windows" guide linked to above so you will have downloaded the CorsixTH "deps" directory containing the files for a version of LuaSocket which will work.
+
+1. Enter the "deps" sub directory where you obtained the Dlls for the CorsixTH executable from.
+2. Open a second instance of Windows Explorer then left click in its box for the current directory's path.
+3. Replace the current path with the following and then press enter: `%APPDATA%\luarocks`.
+4. Copy the "socket" and "mime" directories from <br>`.../deps/<sub directory your using>/lib` into `...luarocks/lib/lua/5.3".
+5. Finally copy everything (except "re.lua") in <br>`.../deps/<sub directory your using>/lua` into `...luarocks/share/lua/5.3`
