@@ -73,7 +73,7 @@ See ["Compiling on Windows"](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Co
 
 <a name="InstallingLuaSocket"></a>
 ### Installing LuaSocket
-This guide will assume you've compiled CorsixTH in Windows using the "Compiling on Windows" guide linked to above so you will have downloaded the CorsixTH "deps" directory containing the files for a version of LuaSocket which will work.
+This guide will assume you've compiled CorsixTH in Windows using the "Compiling on Windows" guide linked to above so you will have downloaded the CorsixTH "deps" directory containing the files for a version of LuaSocket which will work with CorsixTH and Lua 5.2 or above.
 
 1. Enter the "deps" sub directory where you obtained the Dlls for the CorsixTH executable from.
 2. Open a second instance of Windows Explorer then left click in its box for the current directory's path.
