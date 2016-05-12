@@ -99,7 +99,7 @@ If you do not have SDL_Mixer installed, then use the following switch for CMake:
 
 ***Note:*** *This section assumes usage of Visual Studio 2013 or 2015 however other  compilers will be similar for CMake part. This guide assumes the user is using the prebuilt libraries provided in the dependencies repository.*
 
-Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
+Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
 
 #### Setting up
 Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone the CorsixTH and deps repos using the following Git Commands:
