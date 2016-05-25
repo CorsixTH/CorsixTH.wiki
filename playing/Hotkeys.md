@@ -60,7 +60,7 @@ These additional hotkeys are available only if the game is run in debug mode.
 
 **Key** | **Effect** 
 ---|---
-X | Toggle transparent walls
+X | Toggle transparent walls (from (r2616) debug mode not required)
 Ctrl + D | Dump game log
 F11 | Show cheat window
 F12 | Show Lua console
