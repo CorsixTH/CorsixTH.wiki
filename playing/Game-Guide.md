@@ -79,7 +79,7 @@ Custom Settings allow you to alter the game a little, hover over the button or l
 
 ######Map Editor
 
-Just above the exit button is "Map Editor", this is where you can create you own maps.
+Just above the exit button is "[Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor)", this is where you can create you own maps.
 
 ###The Staff
 
