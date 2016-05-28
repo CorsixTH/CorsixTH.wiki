@@ -39,7 +39,7 @@ There are three difficulty settings with the campaign, easy, medium and hard.  T
 
 ![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
 
-This is where you load campaigns other than the one in Theme Hospital.
+The next button on the first menu is "Custom Campaign", this is where you load campaigns other than the one in Theme Hospital.  Two are available with the game and others will soon be available on our forum.
 
 To the right is the briefing from the map selected.
 
@@ -76,6 +76,10 @@ Folder Locations can be changed from the default to wherever you want, although 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
 Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+
+######Map Editor
+
+Just above the exit button is "Map Editor", this is where you can create you own maps.
 
 ###The Staff
 
