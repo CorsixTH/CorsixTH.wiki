@@ -17,7 +17,7 @@ If you have not played in a while or never played this game before, then you may
 
 ###Opening screen
 
-![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/5582590/ded9ed84-9063-11e4-879f-0157e2184c3a.png)
+![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/15629342/9f0f5680-250e-11e6-93e7-a63c98e25b88.png)
 
 We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
 
@@ -34,6 +34,12 @@ Then we have the Tutorial button, this is off by default and once turned on you 
 ![difficulty](https://f.cloud.github.com/assets/4965487/2129841/fe7842f2-928b-11e3-820e-a360395bed07.png)
 
 There are three difficulty settings with the campaign, easy, medium and hard.  The campaign are the twelve original levels from Theme Hospital.
+
+######Custom Campaign
+
+![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
+
+This is where you load campaigns other than the one in Theme Hospital.
 
 ######Single Scenario
 
