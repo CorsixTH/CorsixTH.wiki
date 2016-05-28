@@ -41,15 +41,17 @@ There are three difficulty settings with the campaign, easy, medium and hard.  T
 
 This is where you load campaigns other than the one in Theme Hospital.
 
+To the right is the briefing from the map selected.
+
 ######Single Scenario
 
-![custom game](https://f.cloud.github.com/assets/4965487/2129824/dd98cb4c-928b-11e3-84c0-a63112cdc52f.png)
+![custom game](https://cloud.githubusercontent.com/assets/4965487/15629361/0363710c-250f-11e6-80cd-3f11d11b7cb8.png)
 
 The next button on that first menu "Scenario" is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, at the moment these are single levels, but in the future we hope to add some campaigns of our own.
 
-![freebuild mode](https://f.cloud.github.com/assets/4965487/2129827/dfff057c-928b-11e3-82a1-42d31bdfdefd.png)
-
 On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lose.  This is nice if you want to practice your building skills or test out your own map creations.
+
+To the right is the briefing from the map selected.
 
 Under this is "Continue Game", pressing this will load the last game that was played.
 
