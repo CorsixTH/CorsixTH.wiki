@@ -47,13 +47,17 @@ To the right is the briefing from the map selected.
 
 ![custom game](https://cloud.githubusercontent.com/assets/4965487/15629361/0363710c-250f-11e6-80cd-3f11d11b7cb8.png)
 
-The next button on that first menu "Scenario" is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, at the moment these are single levels, but in the future we hope to add some campaigns of our own.
+The next button on that first menu "Single Scenario" is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, these are single levels, use the button above for multi level campaigns of our own.
 
 On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lose.  This is nice if you want to practice your building skills or test out your own map creations.
 
 To the right is the briefing from the map selected.
 
-Under this is "Continue Game", pressing this will load the last game that was played.
+######Continue Game
+
+Back to the first menu and the next button is "Continue Game", pressing this will load the last game that was played.
+
+######Load Game
 
 Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
