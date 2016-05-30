@@ -31,7 +31,10 @@ The link below will take you to our most recent development build of CorsixTH.  
 **[Latest builds](https://github.com/CorsixTH/CorsixTH/wiki/Testing-Builds)**
 
 -----
+###### Promotional video for 0.60
+[![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](https://www.youtube.com/watch?v=rSN1p247J74)
 
+-----
 ###### Promotional video for 0.20
 
 [![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
