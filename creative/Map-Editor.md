@@ -2,6 +2,9 @@
 
 The new Map Editor is now included in the game and can be found on the main menu. Pre 0.60 or 6ad4cad (3/2/2016) information is at the bottom of this page.
 
+# Caveats
+- Place parcels before placing floor tiles. See [#1044](https://github.com/CorsixTH/CorsixTH/issues/1044)
+
 # Controls Summary
 
 - **Left Mouse Button**: Click or drag to paint tiles on to the map using the current brush.
