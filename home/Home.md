@@ -23,7 +23,7 @@ Please use the list of page links which can be found on the right hand side of t
 
 **[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)** 
 
-**[CorsixTH for Android](http://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
+**[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
 
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
@@ -32,16 +32,16 @@ The link below will take you to our most recent development build of CorsixTH.  
 
 -----
 ###### Promotional video for 0.60
-[![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](https://www.youtube.com/watch?v=rSN1p247J74)
+[![Watch a video at youtube](https://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](https://www.youtube.com/watch?v=rSN1p247J74)
 
 -----
 ###### Promotional video for 0.20
 
-[![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
+[![Watch a video at youtube](https://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](https://www.youtube.com/watch?v=6-oZjCtyeko)
 
 -----
 ###### Promotional video for 0.11
 
-[![Watch a video at youtube](http://img.youtube.com/vi/ElKXm65W2qg/0.jpg)](http://www.youtube.com/watch?v=ElKXm65W2qg)
+[![Watch a video at youtube](https://img.youtube.com/vi/ElKXm65W2qg/0.jpg)](https://www.youtube.com/watch?v=ElKXm65W2qg)
 Thanks for downloading!
 -----
