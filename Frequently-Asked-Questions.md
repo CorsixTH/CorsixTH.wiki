@@ -101,6 +101,10 @@ It could also be that a antivirus/firewall software is blocking CorsixTH and wil
 
 **CorsixTH is perfectly safe and will not damage your computer.**
 
+####Midi Music is too loud and/or volume setting is ignored ingame
+
+Microsoft changed a lot to GeneralMidi Output beginning with Windows Vista. Depending on your Hardware and Drivers, changing the volume might not work (systemwide). You can try the freeware [VirtualMIDISynth](http://coolsoft.altervista.org/en/virtualmidisynth) to get around this problem. It has a Mixer with a Master Volume Controller usable from the systray every time a Midi Song is played, not restricted to CorsixTH. Also, the last volume setting will be saved. If you have VirtualMIDISynth installed, you can profit even more by using one of the various free SoundFonts (also available on the same site), which will deliver a much better instrument quality for MIDI songs in general. 
+
 ####Cannot run after compiling using Visual Studio 
 If the game cannot start because it can't find a function entry point in some file, try this: Switch to advanced mode in cmake and remove all references to "INCREMENTAL".
 
