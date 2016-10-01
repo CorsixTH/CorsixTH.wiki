@@ -81,8 +81,8 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
 
     cd <checkout-path>
     cmake .
-    cd CorsixTH
     make
+    cd CorsixTH
     ./CorsixTH
 
 If you also have Lua 5.3 installed, you may have to use the following command for CMake instead of the above:
