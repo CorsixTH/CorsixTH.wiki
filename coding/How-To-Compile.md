@@ -1,8 +1,12 @@
 This page outlines how to compile the very latest version of CorsixTH.
 The following steps should be done
+
 1. [Prerequisite applications](#prerequisiteapplications)
+
 2. [Prerequisite libraries](#prerequisitelibraries)
+
 3. [Getting the source code](#gettingthesourcecode)
+
 4. [Compiling](#compiling)
 
 <a name="prerequisiteapplications"></a>
