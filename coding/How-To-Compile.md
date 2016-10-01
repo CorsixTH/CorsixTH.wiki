@@ -97,7 +97,7 @@ or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsso
 
     sudo pacman -Sy base-devel cmake lua52 lua52-filesystem lua52-lpeg sdl2 sdl2_mixer timidity++ ffmpeg
 
-### Building the program
+### Building the program (configuring)
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
@@ -114,9 +114,9 @@ If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable bui
     cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF .  # <-- Note the dot at the end!
 
 
-### Building the program
+### Building the program (compiling)
 
-If running CMake did not give any error, the program can be build:
+If running CMake did not give any error, the program can be build with a simple:
 
     make
 
