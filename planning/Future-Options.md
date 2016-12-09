@@ -46,11 +46,9 @@ Multiple room doors with path finding consideration, forum post.](http://forums.
 
 Make some rooms smaller or add more objects so that the player can feel the size is necessary.
 
-Move a made-and-editing room. Discussion, but not coding, started in [issue 398.](https://github.com/CorsixTH/CorsixTH/issues/398)
+Move a made-and-edited room. Discussion, but not coding, started in [issue 398.](https://github.com/CorsixTH/CorsixTH/issues/398)
 
 #### Objects
-
-Place the bins in corridors. The placement of bins should affect how much litter is being dropped by the patients i.e. if a patient walks past a bin within x tiles of the vending machine there is no litter dropped. This could include code for new animations as they become avaliable.
 
 Place objects and rooms that can make areas of the hospital unreachable. Consider what would happen to trapped patients, staff and VIPs and unreachable plants, vomit and rooms. [google code issue 785.](http://web.archive.org/web/20120416061244/http://code.google.com/p/corsix-th/issues/detail?id=785)
 
