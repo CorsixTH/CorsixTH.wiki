@@ -42,7 +42,7 @@ The main graphs menu were implemented in version 0.20.
 
 Still to do are for the headings at the end of each line, which were implemented in black for technical reasons, but which should be a different colour for each line to match the original. See [google code issue 659.](http://web.archive.org/web/20120421044033/http://code.google.com/p/corsix-th/issues/detail?id=659)
 
-Also remaining to do are the graphs for insurance and the patient's health; behind which is the room visiting history or diagnosis progress.
+Also remaining to do are the graphs for insurance.
 
 #### Progress Report and Status
 
@@ -129,12 +129,6 @@ Estimated Difficulty: 2/5
 
 ### Miscellaneous
 
-#### Passable objects
-
-Objects in rooms or corridors such as radiators should be passable. A bench will block a one wide path but a bin will not.
-
-Estimated Difficulty: 1/5
-
 #### Patients in queues
 
 When hovering over a patient in the queue dialog the corresponding patient in the world should flash.
@@ -145,7 +139,7 @@ Estimated Difficulty: 3/5
 
 When the player click on "edit room" button, the room should flash on hover over a room and a blue skeleton effect frame should appear on the room during the first stage of room editing (Re-arrangement rather than room size changing). See [issue 271](http://code.google.com/p/corsix-th/issues/detail?id=271)
 
-It should be possible to use the "edit room" button to pick up and move objects in the corridors. During hover over the object it should flash or flicker much the same a room will.
+It should be possible to use the "edit room" button to pick up and move objects in the corridors. During hover over the object it should flash or flicker much the same as a room will.
 
 Estimated Difficulty: 2/5
 
