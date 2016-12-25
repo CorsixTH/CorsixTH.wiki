@@ -71,7 +71,7 @@ If you do not have a Git client, then the source code of the most recent release
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
 - [Compiling on Windows](#compilingonwindows)
-- [Compiling on Linux](#compilingonosx)
+- [Compiling on OS X](#compilingonosx)
 
 
 <a name="compilingonlinux"></a>
