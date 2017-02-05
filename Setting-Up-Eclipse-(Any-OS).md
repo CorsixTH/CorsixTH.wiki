@@ -1,4 +1,7 @@
 <a name="top"></a>
+
+**Update: The _Preconfigured CorsixTH Eclipse Project_ has been removed from the repository. Please make your own project instead.**
+
 ### Page Contents
 1. [Install A JRE](#install_jre)
 1. [Install Eclipse](#install_eclipse)
