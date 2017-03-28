@@ -1,7 +1,7 @@
 If you have not played in a while or never played this game before, then you may have forgotten how things work or wonder what all the rooms are for and what do the other objects do etc. 
 
-[Opening Screen] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-opening-screen)  
-[The Staff] (https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)  
+[Opening Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-opening-screen)  
+[The Staff](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)  
 [The Rooms](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-rooms)  
 [Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-corridor-objects)  
 [Main Screen Area](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-main-screen-area)  
@@ -15,13 +15,13 @@ If you have not played in a while or never played this game before, then you may
 [Mood Icons](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-and-patient-mood-icons)  
 [Keyboard Commands](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-keyboard-commands)
 
-###Opening screen
+# Opening screen
 
 ![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/15629342/9f0f5680-250e-11e6-93e7-a63c98e25b88.png)
 
 We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
 
-######Campaign
+## Campaign
 
 ![campaign menu](https://f.cloud.github.com/assets/4965487/2129821/d52e35a0-928b-11e3-8a71-b6a511da7c79.png)
 
@@ -35,7 +35,7 @@ Then we have the Tutorial button, this is off by default and once turned on you 
 
 There are three difficulty settings with the campaign, easy, medium and hard.  The campaign are the twelve original levels from Theme Hospital.
 
-######Custom Campaign
+## Custom Campaign
 
 ![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
 
@@ -43,7 +43,7 @@ The next button on the first menu is "Custom Campaign", this is where you load c
 
 To the right is the briefing from the map selected.
 
-######Single Scenario
+## Single Scenario
 
 ![custom game](https://cloud.githubusercontent.com/assets/4965487/15629361/0363710c-250f-11e6-80cd-3f11d11b7cb8.png)
 
@@ -53,15 +53,15 @@ On the custom game menu there is an option to turn on Free Build.  In this mode 
 
 To the right is the briefing from the map selected.
 
-######Continue Game
+## Continue Game
 
 Back to the first menu and the next button is "Continue Game", pressing this will load the last game that was played.
 
-######Load Game
+## Load Game
 
 Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
-######Settings
+## Settings
 
 ![settings](https://f.cloud.github.com/assets/4965487/2129842/079147d0-928c-11e3-8ae1-3c62ed8859ec.png)
 
@@ -69,31 +69,31 @@ Then there is the Settings button,  here you can change from Full screen to Wind
 
 There are also two further menus that can be accessed from the Settings Menu, the first one is Customise and then Folders.
 
-######Folder Locations
+## Folder Locations
 
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
 Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-######Customise
+## Customise
 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
 Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-######Map Editor
+## Map Editor
 
 Just above the exit button is "[Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor)", this is where you can create you own maps.
 
-###The Staff
+# The Staff
 
-####Nurse
+## Nurse
 
 ![nurse](https://f.cloud.github.com/assets/4965487/2067152/94e2dfee-8cf7-11e3-8e5e-fce7cd464600.png)
 
 These ladies will work in the ward, pharmacy or fracture clinic. They can get very busy, so be prepared to hire more than one.
 
-####Doctor
+## Doctor
 
 ![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
 
@@ -101,7 +101,7 @@ There are three specialists and then a General Practitioner(GP) with no special 
 
 Juniors are trainees and are cheap to hire, but they are learning and will make mistakes.  You had better get them trained in the training room quickly so that they can gain more skills.  Consultants are at the top of their game and will diagnose patients more quickly and are less likely to make mistakes.  You do have to pay them more, otherwise they will walk out.
 
-####Handyman
+## Handyman
 
 ![handyman](https://f.cloud.github.com/assets/4965487/2067134/6a5022b4-8cf7-11e3-943b-9b7b37f59701.png)
 
@@ -109,13 +109,13 @@ These guys work really hard, they repair your expensive machines so that they do
 
 In bigger hospitals they can be run off their feet, so make sure you employ enough of them.
 
-####Receptionist
+## Receptionist
 
 ![receptionist](https://f.cloud.github.com/assets/4965487/2067101/341bbeb0-8cf7-11e3-9c9d-76f3fa3dc0be.png)
 
 She works tirelessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
 
-####Others
+## Others
 
 ![vip](https://f.cloud.github.com/assets/4965487/2067099/322e8bdc-8cf7-11e3-962b-6e01ad0b2d46.png)
 
@@ -125,9 +125,9 @@ Apart from all the patients that will visit your hospital, from time to time you
 
 You might also see the Grim Reaper wandering the corridors, this will happen if you get a treatment wrong, have wrongly guessed the cure or your drugs just weren't up to the job.  You won't want to see him often, as this means you are making a mess of things and will soon be getting the push.  Not all dead patients are dispatched this way, the good ones get a better send off!
 
-###The Rooms
+# The Rooms
 
-####GP's Office
+## GP's Office
 
 ![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
@@ -138,7 +138,7 @@ You might want to build another GP's Office if this one gets too busy. The bigge
 
 _The GP's Office requires any Doctor_
 
-####General Diagnosis
+## General Diagnosis
 
 ![gen_diag](https://f.cloud.github.com/assets/4965487/2066087/7297ef9a-8cea-11e3-8863-76df7a4e2c1f.png)
 
@@ -147,7 +147,7 @@ Patients who require further diagnosis are sent to be checked here. If a GP's Of
 
 _The General Diagnosis Room requires any Doctor_
 
-####Psychiatric
+## Psychiatric
 
 ![couch](https://f.cloud.github.com/assets/4965487/2066170/4ccccdde-8ceb-11e3-8443-1c276e86ca3f.png)
 
@@ -157,7 +157,7 @@ Patients diagnosed with psychiatric illnesses must visit the Psychiatry Dept. to
 
 _The Psychiatry Dept. requires a Psychiatrically-trained Doctor_
 
-####Ward
+## Ward
 
 ![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
 
@@ -166,7 +166,7 @@ Patients are kept here for observation by a Nurse during diagnosis. They remain 
 
 _The Ward requires one Nurse_
 
-####Operating Theatre
+## Operating Theatre
 
 ![op_table](https://f.cloud.github.com/assets/4965487/2067112/421f38ca-8cf7-11e3-8e6f-c0bfb6b8e430.png)
 
@@ -175,7 +175,7 @@ This important installation is where a variety of conditions are treated. The Th
 _The Operating Theatre requires two Doctors with Surgeon qualifications.
 It also requires maintenance_
 
-####Pharmacy
+## Pharmacy
 
 ![pharmacy](https://f.cloud.github.com/assets/4965487/2066071/5d7b4dd2-8cea-11e3-8ba5-6ec9c07e1bbe.png)
 
@@ -184,7 +184,7 @@ Patients who have been diagnosed and whose treatment is a drug must visit the Ph
 
 _This room needs a nurse_
 
-####Cardiogram
+## Cardiogram
 
 ![cardio](https://f.cloud.github.com/assets/4965487/2066083/6dc59300-8cea-11e3-970f-04d195ad7026.png)
 
@@ -195,7 +195,7 @@ Patients are diagnosed and checked in here, before going back to a GP's Office t
 _The Cardio requires any Doctor. 
 It also requires maintenance_ 
 
-####Scanner
+## Scanner
 
 ![scanner](https://f.cloud.github.com/assets/4965487/2066110/bbbe05e2-8cea-11e3-9e8f-d04fba7b5ecf.png)
 
@@ -206,7 +206,7 @@ Patients are accurately diagnosed using the sophisticated Scanner. They then go 
 _The Scanner requires any Doctor. 
 It also requires maintenance_
 
-####Ultrascan
+## Ultrascan
 
 ![ultra_scanner](https://f.cloud.github.com/assets/4965487/2066069/5a79779e-8cea-11e3-83bc-5fb2af7b253f.png)
 
@@ -216,7 +216,7 @@ The Ultrascan is virtually the ultimate in diagnostic equipment. It costs a lot 
 _The Ultrascan requires any Doctor.
 It also requires maintenance_
 
-####Blood Machine Room
+## Blood Machine Room
 
 ![blood_machine](https://f.cloud.github.com/assets/4965487/2067126/56204bc0-8cf7-11e3-92ca-0fbe29a375b8.png)
 
@@ -227,7 +227,7 @@ The Blood Machine is a piece of diagnosis equipment which checks the cells in a 
 _The Blood Machine Room requires any Doctor.
 It also requires maintenance_
 
-####X-ray
+## X-ray
 
 ![xray](https://f.cloud.github.com/assets/4965487/2066068/55e543f2-8cea-11e3-9cd4-bd24239a3821.png)
 
@@ -238,7 +238,7 @@ The X-Ray machine photographs people's insides using special radiation to provid
 _The x-ray requires any Doctor.
 It also requires maintenance_
 
-####Inflation
+## Inflation
 
 ![inflator](https://f.cloud.github.com/assets/4965487/2066078/672edf10-8cea-11e3-94e6-ee0704fc1407.png)
 
@@ -249,7 +249,7 @@ Patients with the painful-yet-humorous condition of Bloaty Head must come to the
 _The Inflation Clinic requires any Doctor.  
 It also requires on-going maintenance by a Handyman_ 
 
-####DNA Clinic
+## DNA Clinic
 
 ![dna](https://f.cloud.github.com/assets/4965487/2066084/6ff57f46-8cea-11e3-9339-4ace1c9d634b.png)
 
@@ -259,7 +259,7 @@ Patients who have been meddled with by aliens from another world must have their
 
 _It requires a Doctor with Research qualifications to work it_
 
-####Hair Restoration
+## Hair Restoration
 
 ![hair_restorer](https://f.cloud.github.com/assets/4965487/2066074/635330da-8cea-11e3-8729-0f5b4c228e0e.png)
 
@@ -270,7 +270,7 @@ Patients suffering from the extreme condition of Baldness will be directed towar
 _The Hair Restoration Clinic requires any Doctor.  
 It also requires periodic maintenance_
 
-####Slack Tongue Clinic
+## Slack Tongue Clinic
 
 ![tongue_trimmer](https://f.cloud.github.com/assets/4965487/2066066/52257282-8cea-11e3-8e2d-d9e38cc23ab6.png)
 
@@ -281,7 +281,7 @@ Patients diagnosed in the GP's Office with Slack Tongue will be sent to this cli
 _The Slack Tongue Clinic requires any Doctor.  
 It also needs maintenance every so often_
 
-####Fracture Clinic
+## Fracture Clinic
 
 ![cast_remover](https://f.cloud.github.com/assets/4965487/2066080/6a37f0a2-8cea-11e3-98f0-9d053018c3fa.png)
 
@@ -292,7 +292,7 @@ Those patients unlucky enough to have Broken Bones will go here. The Cast Remova
 _The Fracture Clinic requires a Nurse. 
 It also needs maintenance every so often_
 
-####Training
+## Training
 
 ![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
 
@@ -305,7 +305,7 @@ How long it takes to train a Doctor depends on how many Doctors you send for tra
 
 _The Training Room requires a Consultant_
 
-####Electrolysis Clinic
+## Electrolysis Clinic
 
 ![hair_remover](https://f.cloud.github.com/assets/4965487/2066114/c5fc4910-8cea-11e3-81c5-642476df9cd7.png)
 
@@ -316,7 +316,7 @@ Patients with Hairyitis are directed to this room, where a special machine calle
 _The Electrolysis Room requires any Doctor. 
 It also needs maintenance by a Handyman_
 
-####Jelly Vat
+## Jelly Vat
 
 A Doctor uses the Jelly-vat to cure Jellyitis.
 
@@ -327,7 +327,7 @@ Patients cursed with the risible illness Jellyitis must wobble their way to the 
 _The Jelly Vat Clinic requires any Doctor. 
 It also needs a Handyman for maintenance_
 
-####Decontamination
+## Decontamination
 
 ![deconam](https://f.cloud.github.com/assets/4965487/2066201/b39ab940-8ceb-11e3-93da-6b78995d16f5.png)
 
@@ -338,13 +338,13 @@ Patients who have been exposed to Radiation are quickly shown to the Decontamina
 _The Decontamination Shower requires any Doctor. 
 It also needs maintaining by a Handyman_
 
-####Staff Room
+## Staff Room
 
 Doctors, handymen and Nurses relax in the staff room and become less tired.
 
 Your staff get tired as they carry out their jobs. They require this room to relax and refresh themselves.  Tired staff slow down, demand more money and will eventually quit. They also make more mistakes. Building a staff room with plenty for them to do is very worthwhile. Make sure there is room for several staff members at one time. 
 
-####Research Dept.
+## Research Dept.
 
 Doctors with Research skills can discover new drugs and machines in the Research Room.
 
@@ -365,7 +365,7 @@ Next, once you have researched it will be the Computer, this is a key research c
 
 _The Research Room requires a Doctor with Research qualifications_
 
-####Toilets
+## Toilets
 
 ![loo](https://f.cloud.github.com/assets/4965487/2066218/d7ad3eca-8ceb-11e3-83fb-fed611552a3f.png)
 
@@ -373,27 +373,27 @@ Build Toilets to stop Patients making a mess in your hospital!
 
 Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities.  You can build extra stalls and wash-basins if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
 
-###Corridor Objects 
+# Corridor Objects 
 
-**Reception desk**
+## Reception desk
 
 ![reception_desk](https://f.cloud.github.com/assets/4965487/2065985/32c174aa-8ce9-11e3-9e84-bc6a8e1f3dd1.png)
 
 Requires a Receptionist who directs patients to Doctors. You need to place at least one of these near each entrance of your hospital to enable your Receptionist  to process patients and assign them to Diagnosis Rooms. Right-clicking will rotate the desk before placement.
 
-**Bench**
+## Bench
 
 ![bench](https://f.cloud.github.com/assets/4965487/2065988/38f37382-8ce9-11e3-98a0-964398a68f22.png)
 
 Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placement  with the left button.
 
-**Drinks machine** 
+## Drinks machine
 
 ![vending](https://f.cloud.github.com/assets/4965487/2066000/5af6fa1c-8ce9-11e3-845c-1584f35794e0.png)
 
 Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
 
-**Litter Bomb** 
+## Litter Bomb
 
 ![bomb](https://f.cloud.github.com/assets/4965487/2067122/52b6a48e-8cf7-11e3-8c97-86f387e95d97.png)
 
@@ -401,63 +401,71 @@ So you can sabotage opponents' hospitals (neither are implemented.)
 
 - the following can also be purchased to go into rooms.
 
-**Fire extinguisher**  VIP's like to see these and they minimise danger from malfunctioning machinery.
+## Fire extinguisher
+
+VIP's like to see these and they minimise danger from malfunctioning machinery.
 
 ![fire](https://f.cloud.github.com/assets/4965487/2065990/3eff5200-8ce9-11e3-8ec9-052368cb6511.png)
 
 Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning. When placed in corridors, they make the building overall safer. 
 
-**Radiator** keeps your hospital from getting cold.
+## Radiator
+
+keeps your hospital from getting cold.
 
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
 These moderate the [temperatures](https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned. 
 
-**Plant** keeps patients happy and purifies the air.
+## Plant
+
+keeps patients happy and purifies the air.
 
 ![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
 
 These cheer up your patients and purify the air, making it more healthy. Handymen will water the plants automatically, but you can adjust their priorities to make sure the plants stay healthy. 
 
-**Bin** In theory patients put their rubbish here. You never actually see them being used though!
+## Bin
+
+In theory patients put their rubbish here. You never actually see them being used though!
 
 ![bin](https://f.cloud.github.com/assets/4965487/2067128/59c3d346-8cf7-11e3-9f35-a54e23c5c644.png)
 
-####Staff Room Objects
+# Staff Room Objects
 
-**Sofa** 
+## Sofa
 
 ![sofa](https://f.cloud.github.com/assets/4965487/2066047/0b1146f0-8cea-11e3-88d7-d35dd0f483b0.png)
 
 Employees resting in the Staff Room will sit quietly on a sofa unless there's a better way of relaxing.
 
-**Pool table** 
+## Pool table
 
 ![pool_table](https://f.cloud.github.com/assets/4965487/2066050/102869de-8cea-11e3-9368-2bd9f864851d.png)
 
 Helps your male staff relax, nurses prefer the TV or video game.
 
-**TV** 
+## TV
 
 ![tv](https://f.cloud.github.com/assets/4965487/2067107/3ab40142-8cf7-11e3-9245-3f05bff7147f.png)
 
 Make sure your staff don't miss their favourite programmes.
 
-**Video Game** 
+## Video Game
 
 ![video_game](https://f.cloud.github.com/assets/4965487/2066054/1497cda2-8cea-11e3-8a5e-1403a41ec362.png)
 
 Let your staff relax with Hi-Octane playing space invaders.
 
-####Training Room Objects
+# Training Room Objects
 
-**Projector** 
+## Projector
 
 ![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
 
 The Consultant will use this when he is teaching 
 
-**Lecture chair** 
+## Lecture chair
 
 ![chair](https://f.cloud.github.com/assets/4965487/2067120/518f48c2-8cf7-11e3-8e6f-a5765ac3cad3.png)
 
@@ -465,62 +473,62 @@ Your learning Doctors sit here to take notes, get bored and doodle idly. The mor
 
 - The next two can also be purchased to go into the Psychiatric Room
 
-**Bookcase** 
+## Bookcase
 
 ![book_shelf](https://f.cloud.github.com/assets/4965487/2067232/5cf28c50-8cf8-11e3-81eb-8d7fca194730.png)
 
 Reference material for Doctors.
 
-**Skeleton**
+## Skeleton
 
 ![skeleton](https://f.cloud.github.com/assets/4965487/2067238/6a8d73ca-8cf8-11e3-8cfc-4a852a31eea3.png)
 
 Used for training purposes and the Halloween party.
 
-####Toilet
+# Toilet
 
-**Sink** 
+## Sink
 
 ![sink](https://f.cloud.github.com/assets/4965487/2067103/3706504a-8cf7-11e3-98bd-7cf56729ad7e.png)
 
 Your more hygiene-conscious patients may wash their soiled hands in this. If there aren't enough sinks, patients become unhappy.
 
-**Loo** 
+## Loo
 
 ![loo](https://f.cloud.github.com/assets/4965487/2066218/d7ad3eca-8ceb-11e3-83fb-fed611552a3f.png)
 
 Do you really need me to tell you what these are used for?!  You should place more than one if you don't want it messy or queues to build up!
 
-####Room Objects 
+# Room Objects 
 
 - These are common for a lot of the rooms
 
-**Desk** 
+## Desk
 
 ![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
 Essential for a Doctor or Nurse to put to their PC on.
 
-**Filing cabinet** 
+## Filing cabinet
 
 ![filing](https://f.cloud.github.com/assets/4965487/2067135/6f4043a8-8cf7-11e3-83ec-6e557eeeec9c.png)
 
 Contains patient files, notes and research documents.
 
-**Chair** 
+## Chair
 Patients sit here and discuss their illnesses.
 
 and then there are:
 
-**Beds** 
+## Beds
 
 ![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
 
 Really sick people lie around on these.
 
-###Main Screen Area
+# Main Screen Area
 
-####The Control Panel
+## The Control Panel
 
 ![bottom_bar](https://f.cloud.github.com/assets/4965487/2052529/5efc2522-8a98-11e3-8c87-f3d82a420cf3.png)
 
@@ -528,19 +536,19 @@ The Control Panel is the technical name we’ve given to the area beneath the Ho
 The Control Panel is split into four main sections: Finance, Build/Hire, Business, and
 Dynamic Info Bar. How the panel works is described in [Using the Control Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-the-control-panel) , below.
 
-####The Build Timer
+## The Build Timer
 
 ![build_watch](https://f.cloud.github.com/assets/4965487/2065953/c5d032b4-8ce8-11e3-820b-d6ef661053e6.png)
 
 The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
 
-####The Adviser
+## The Adviser
 
 ![adviser](https://f.cloud.github.com/assets/4965487/2065952/c402341e-8ce8-11e3-9042-ecbabed5cf0e.png)
 
 The little chap who lurks in the bottom-right corner of the screen, just above the Control Panel, happens to be very well informed about all aspects of Hospital Management. He’s agreed to keep an eye on you every time you play and give you his good advice for free. Isn’t that nice?
 
-####Menu Bar
+## Menu Bar
 ![main_menu](https://f.cloud.github.com/assets/4965487/2058477/fcccf53a-8b72-11e3-99bd-069372779259.png)
 
 Hidden, until you move the pointer to the top edge of the screen, is the Menu Bar. From here, you can save your game, load saved games, alter different aspects of the game, such as game speed, for example, or find out information about your game. There are three menus on the Menu bar and a clock on the right so you don't miss your tea!
@@ -571,60 +579,60 @@ There is only one quick save slot, so once you create another one the previous o
 
 ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_q](https://f.cloud.github.com/assets/4965487/2061207/15abe230-8c47-11e3-838d-85b21cafc7fb.png) if you want to quit back to the opening menu screen.
 
-###Using the Control Panel
+# Using the Control Panel
 
 From left to right, the Control Panel is split into three sections. On the left is the Finance section. In the middle is the Build/Hire section you’ll be using most. The right-hand third of the panel has two functions. If your mouse is pointing at it, the Business controls pop up from the base of the screen. If the mouse pointer is anywhere else, this section becomes the Dynamic Info Bar. The following paragraphs describe what each section does.
 
-####Finance Controls
+## Finance Controls
 
-**Bank Balance** 
+### Bank Balance
 
 ![balance](https://f.cloud.github.com/assets/4965487/2052490/d9e5869e-8a97-11e3-8a41-1d49f4482fce.png)
 
 This displays how much money you have. Left-click the ‘$’ indicator to see your bank manager. The bank manager can arrange loans for you. Right click the ‘$’ sign to see your Bank Statement and compare what you’re spending with what you’re making. See [At the Bank](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-at-the-bank) for more information on these screens.
 
-**Reputation Meter** 
+### Reputation Meter
 
 ![reputation](https://f.cloud.github.com/assets/4965487/2052503/0754eae8-8a98-11e3-9ad0-23db6fdefa06.png)
 
 This indicates how your reputation in Theme World is doing. To begin with, it is average. Whether it rises or falls depends on how good you are overall–including curing Patients, coping with emergencies, and keeping your Hospital clean. Your reputation influences the flow of Patients who visit your Hospital, so keep it clean!
 
-**The Date** 
+### The Date
 
 ![date](https://f.cloud.github.com/assets/4965487/2052509/1950d4f0-8a98-11e3-9a41-d05b4fbc6191.png)
 
 A reminder of how long you have before your performance is judged. Running a Hospital keeps you very busy: sometimes it’s  difficult to remember what day it is! See Yearly Appraisal for more details.
 
-###Build/Hire Controls
+## Build/Hire Controls
 
-####Build Rooms 
+### Build Rooms 
 
 ![build](https://f.cloud.github.com/assets/4965487/2052516/2762558c-8a98-11e3-8b3a-f4661d29e884.png)
 
 Begin building any kind of room by left-clicking this control to make the Build Rooms Panel appear. See Build Rooms in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
-####Place Corridor Items 
+### Place Corridor Items 
 ![corridor](https://f.cloud.github.com/assets/4965487/2052539/8133468e-8a98-11e3-9519-134a48837c89.png)
 
 Provide important fixtures by left-clicking this control to make the Furnish Corridors Panel appear. See Furnish Corridors in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
-####Edit Rooms/Items
+### Edit Rooms/Items
 ![edit_room](https://f.cloud.github.com/assets/4965487/2052553/973d8980-8a98-11e3-9d88-dc707d12d53e.png)
 
 Approve the blueprint for a new room and alter the layout of objects in rooms or corridors by left-clicking this control, to bring up the [Edit Rooms/Items Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel). This panel is also automatically selected when you choose a room from the Build Rooms Panel. See [Edit Rooms/Items](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel) in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
-####Hire Staff 
+### Hire Staff 
 ![hire](https://f.cloud.github.com/assets/4965487/2052559/afe4809c-8a98-11e3-9d3c-b7faf2f54e30.png)
 
 Employ your Hospital’s Staff by left-clicking this control to bring up the Hire Staff Panel. See [Hire Staff](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-hire-staff-panel) in [Using Pop-up Panels](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-using-pop-up-panels) to learn how this panel works.
 
-###The Business Screen Buttons
+## The Business Screen Buttons
 
 ![fullscreenmenus](https://f.cloud.github.com/assets/4965487/2238591/c1383f54-9bf6-11e3-936d-a65b4b6343b2.png)
 
 The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
 
-####Staff management 
+### Staff management 
 ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or**  ![staff](https://f.cloud.github.com/assets/4965487/2238594/d1db9842-9bf6-11e3-869c-d1d716a3b12b.png)
 
 ![staff_list](https://f.cloud.github.com/assets/4965487/2054294/fc1d975e-8ab2-11e3-95e5-dabc0dde6bde.png)
@@ -634,7 +642,7 @@ You can use the cursor keys to move from section to section of the Staff Informa
 
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
 
-####Town map
+### Town map
 ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
 
 ![town_map](https://f.cloud.github.com/assets/4965487/2054297/0669ce80-8ab3-11e3-94f9-d1e6accf9580.png)
@@ -653,7 +661,7 @@ In the bottom left of the screen, you are able to see your current bank balance,
 
 You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
-####Drug casebook
+### Drug casebook
 ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
 
 ![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
@@ -668,7 +676,7 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
 
-####Research
+### Research
 ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
 
 ![research](https://f.cloud.github.com/assets/4965487/2054293/f7605a3a-8ab2-11e3-8fca-d8173b930c1c.png)
@@ -689,7 +697,7 @@ The five areas of Research are as follows:
 
 * **Specialization**: This concentrates a percentage of your research on a specific cure that you are able to select in the Casebook screen.
 
-####Status
+### Status
 ![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** ![status](https://f.cloud.github.com/assets/4965487/2238605/0e36d23e-9bf7-11e3-846b-b66b625239f8.png) 
 (the pie chart and other players are not implemented)
 
@@ -705,7 +713,7 @@ In the top right corner are the names of the Administrators of the four competin
 
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
-####Charts
+### Charts
 ![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** ![graphs](https://f.cloud.github.com/assets/4965487/2238604/0942d502-9bf7-11e3-9c3a-36c36966df42.png)
 
 ![graphs](https://f.cloud.github.com/assets/4965487/2054290/f12ab1ce-8ab2-11e3-95e1-6a4f7c061b37.png)
@@ -723,7 +731,7 @@ This screen displays your statistics in chart form:
 
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
-####Policy
+### Policy
 ![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** ![policy](https://f.cloud.github.com/assets/4965487/2238606/0fb4ddc2-9bf7-11e3-9304-f3a4c53a86c2.png)
 
 ![policy](https://f.cloud.github.com/assets/4965487/2054291/f4884caa-8ab2-11e3-8f27-49a31e976d14.png)
@@ -742,7 +750,7 @@ The Staff Leave Rooms Button toggles whether you want your Staff to attend rooms
 
 This option is best for later levels, when you can afford at least one Doctor for each room. If Staff Leave Rooms is set to Yes, the Staff will leave their rooms if required elsewhere. This setting means that you may employ fewer Staff in your Hospital but it can lead to long queues and inefficiency, if Staff are forever rotating between rooms.
 
-### At The Bank 
+##  At The Bank 
 ![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)  **or** ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png)
 
 ![bank](https://f.cloud.github.com/assets/4965487/2053691/8bd34cd4-8aab-11e3-9fb3-6b1eaf2ac148.png)
@@ -757,7 +765,7 @@ The Insurance Buttons on the right of the screen show you how your Patients’ I
 
 The Inflation Rate affects how much you charge for treatment (not implemented) and the Interest Rate governs how much your Interest Payments cost you.
 
-####Statement 
+### Statement 
 ![f2_key](https://f.cloud.github.com/assets/4965487/2054153/45e148c4-8ab1-11e3-994e-709d37627644.png)  **or** left click ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png) 
 
 ![statement](https://f.cloud.github.com/assets/4965487/2053702/9f81e9b6-8aab-11e3-9dce-b01ab8550441.png) 
@@ -766,22 +774,22 @@ Left-clicking on the Bank Manager takes you to the Statement screen. Here you ca
 
 Left-clicking on the magazine on the table takes you to the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map).
 
-####Dynamic Info Bar
+### Dynamic Info Bar
 
 ![dynamic_info](https://f.cloud.github.com/assets/4965487/2238603/0472c122-9bf7-11e3-89bf-edeb100736f7.png)
 
 Whenever you’re busy in the Hospital View, the Business Controls disappear and that part of the Control Panel becomes the Dynamic Info Bar. It provides useful information on anything in your Hospital that you move the pointer over. For instance, were you to move the pointer over a door, the Dynamic Info Bar would tell you how large a queue for that room was, at that moment and how many more Patients were expected to join it.
 
-###Using Pop-up Panels
+# Using Pop-up Panels
 
-####Build Rooms Panel
+## Build Rooms Panel
 ![build_rooms](https://f.cloud.github.com/assets/4965487/2058548/11fa4fa8-8b77-11e3-9f77-bc1fc1093ced.png)
 
 Use the Build Rooms panel to select the room you want to build. There are four types of room from which to choose: Diagnosis, Treatment, Clinic, and Facility. When you left-click on one of these types, the right side of the panel opens into a list of all the rooms of that type. Left-click the room you want to build.
 This makes your pointer change into the shape of a trowel, indicating that you are ready to make a blueprint of your room. The Build Rooms panel is replaced on the screen by the [Edit Rooms/Items panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-edit-roomsitems-panel) for the second stage of the building process.
 The basic rooms all Hospitals require are listed and explained here.
 
-####Diagnosis
+## Diagnosis
 
 **GP’s Office** is where a Doctor examines Patients, to try to find out what’s wrong with them. The Doctor’s examination determines whether that Patient is sent to a Treatment Room where a cure can be attempted or whether the Patient should be referred to another Diagnosis Room for further examination.
 
@@ -793,17 +801,17 @@ The basic rooms all Hospitals require are listed and explained here.
 
 There are other kinds of Diagnosis Rooms that you’ll come across as you play CorsixTH, but these are the ones you begin with.
 
-####Treatment
+## Treatment
 **Pharmacy** is where a Nurse can administer drugs to those Patients who are believed to be in need of them, following diagnosis.
 
 **The Psychiatric Room** and **Ward** are described under [Diagnosis](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-diagnosis), above. They are both Diagnosis and Treatment rooms.
 
 **The Operating Theatre** is also a type of Treatment Room. You won’t come across one in level one of The Campaign, because you need two qualified Doctors with Surgeon Skill to carry out operations.
 
-####Clinics
+## Clinics
 There are several different types of clinics in CorsixTH. Doctors use these specially equipped rooms to cure many of the diseases you can actually see Patients suffering from, such as the **Inflation Clinic** that cures Bloaty Head. Being able to build all the different kinds of clinics in CorsixTH is a major achievement and something we don’t want to spoil by telling you all about it.
 
-####Facilities
+## Facilities
 
 These ancillary rooms aren’t as glamorous as the Clinics or Treatment Rooms but they are essential to the continual smooth running of any Hospital. 
 There are four types of facility:
@@ -824,13 +832,13 @@ will train attendee Doctors in these Skills as well. A Consultant with two Skill
 How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes.
 Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) ![small_f3_key](https://f.cloud.github.com/assets/4965487/2061162/88e669b2-8c44-11e3-8443-d2bfb24d8a72.png) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
 
-####Furnish Corridor Panel
+## Furnish Corridor Panel
 
 ![corridor_items](https://f.cloud.github.com/assets/4965487/2058549/15da6e6e-8b77-11e3-89b2-3801d98fc572.png)
 
 See [Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-corridor-objects) for details of the items that are available.
 
-####Edit Rooms/Items Panel
+## Edit Rooms/Items Panel
 
 ![editing_room](https://f.cloud.github.com/assets/4965487/2068254/9e979fb0-8d07-11e3-97cb-6d95db8394b8.png)
 
@@ -851,7 +859,7 @@ Once these structural elements have been added to your blueprint, the room is bu
 
 You may purchase additional special furnishings for the room by left-clicking on the Till Button. This opens a menu listing the items that belong in this room. You can order additional items, such as anatomical skeletons and bookcases for your Training Room. The better equipped a room is, the better it functions and the happier and more productive the staff who work in it will be.
 
-####Hire Staff Panel
+## Hire Staff Panel
 
 ![hire_staff](https://f.cloud.github.com/assets/4965487/2068472/df229f3c-8d0a-11e3-8518-84381ff4548b.png)
 
@@ -896,7 +904,7 @@ The more Handymen you have, the cleaner and safer your Hospital will be.
 
 **Receptionists** sit at their desks and direct Patients to their first GP’s Office. Without a Receptionist, Patients simply won’t come to your Hospital. The Receptionist’s Ability bar reflects how quickly she directs Patients to the Diagnosis Rooms. Busier Hospitals usually require more than one Receptionist.
 
-####Queue Panel
+## Queue Panel
 
 Managing queues is useful when you see, for example, that someone towards the back of the queue is suffering from a disease that you can cure. The sooner the disease is diagnosed, the sooner you get your cash. When you move your mouse over a door, all the Patients who are in the queue for that room display Queue icons above their heads. 
 
@@ -910,7 +918,7 @@ Patients prefer to walk as little as possible and are more likely to choose a cl
 Hold down your left mouse button on a Patient to drag it over the Door or green Queue icon, to move the Patient to the front or back of a queue.
 You can also lift a Patient out of a queue to another room of the same type. For example, if you have two GP’s Offices and a crowd is developing outside one of them, bring up the Queue Panel and click on a Patient. You can then move the Patient into the other GP’s Office queue. The Patient then leaves the current queue and joins the queue for the other office. When you click on a Patient in the Queue Panel, the Patient flashes in the Hospital View. (not implemented)
 
-####Patient Redirection Panel
+## Patient Redirection Panel
 
 ![queue_2](https://f.cloud.github.com/assets/4965487/2118175/1b529af8-90f7-11e3-8aee-104f682bcbd7.png)
 
@@ -922,7 +930,7 @@ The icon in the left sends the Patient back to the Receptionist. This is useful 
 The icon in the right discharges Patients and sends them home.
 The three icons below represent the three other Hospitals you’re competing with. By selecting one, you can refer the Patient to one of those Hospitals. This is not a bad thing to do, if you have an epidemic on your hands and you’d like to share it with your opponent. (not implemented)
 
-####Staff Information Panels
+## Staff Information Panels
 
 ![doctors](https://f.cloud.github.com/assets/4965487/2118208/c8530a38-90f9-11e3-88e5-7e8800cd7f1e.png)
 
@@ -985,13 +993,13 @@ Left-click on the cancel button to exit the panel.
 
 These buttons show how much attention he gives to each of his three main duties (sweeping, watering plants  and carrying out repairs). The bar below each picture shows you the degree of attention he is devoting to each duty. By left-clicking on a picture button, you change his priorities. You increase the amount of attention the Handyman will pay to the duty you click on, at the price of the other two duties. Experiment with different settings so you get the best out of your Handymen at all times.
 
-####Zones
+## Zones
 
 ![zones](https://f.cloud.github.com/assets/4965487/2120811/eccbb78a-91c5-11e3-8963-7a78fa844318.png)
 
 You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
 
-####Patient Information Panel
+## Patient Information Panel
 
 ![patient_menu](https://f.cloud.github.com/assets/4965487/2141274/6aaf89fa-9357-11e3-985c-96130618ac78.png)
 
@@ -1038,7 +1046,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patient�
 
 **Discharge Patient** This button commands the Patient to leave the Hospital. This would be the best advice you could give to a Patient who’s come to your Hospital with a condition you cannot treat.
 
-####Machine Maintenance Panel
+## Machine Maintenance Panel
 
 ![machine](https://f.cloud.github.com/assets/4965487/2068471/db2be5be-8d0a-11e3-8aa5-57ea541891cb.png)
 
@@ -1066,7 +1074,7 @@ As the objects begin to malfunction, they begin to smoke. (not implemented) The 
 
 **Improve Machine** This replaces the machine with a spanking new one, at a cost. The machine’s strength is returned to its original state. If you have researched improvements, the machine may have a higher strength than before so you won’t have to repair it as often.
 
-####Jukebox Panel
+## Jukebox Panel
 
 ![jukebox](https://f.cloud.github.com/assets/4965487/2120892/473940d6-91c9-11e3-945f-55642172e7e2.png)
 
@@ -1074,11 +1082,11 @@ Our musical score is made up of eight different tunes. You can select tunes you 
  
 Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
 
-###Pop Up Icons
+# Pop Up Icons
 
 Pop Up icons are used to convey important information about emergencies and impending crises that come along during the game. If you don’t respond to them, problems can explode in your face, leading to mass walkouts, loss of reputation, and a sinking feeling in your gut. You can also end up with a screen full of icons if you don’t keep on top of them. Left-click on an icon to respond to it or press ![letter_m](https://f.cloud.github.com/assets/4965487/2141715/61bc5364-935c-11e3-9de7-8ac7ed625d4c.png) to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message) or [Resignation Message](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-wage-increase-request-panel).
 
-####Emergencies
+## Emergencies
 
 ![s43](https://f.cloud.github.com/assets/4965487/2141705/4e266b5a-935c-11e3-9144-67e58fc6333c.png)
 
@@ -1086,7 +1094,7 @@ Emergencies are special circumstances in which a number of Patients have a certa
 You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency (you will need to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)). If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and go to the Receptionist. You can identify them by the flashing blue lights above their heads. The Receptionist sends them to the correct treatment room. 
 Some cures take longer than others so make sure you haven’t overestimated your Hospital’s facilities.
 
-####Epidemics
+## Epidemics
 
 ![s45](https://f.cloud.github.com/assets/4965487/2141707/4e4528b0-935c-11e3-9b36-c125afe8a557.png)
 
@@ -1122,17 +1130,17 @@ Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Gam
 
 **Miscellaneous Messages** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.  If you don't open them they will disappear after a short while and you will never know what that message was about!
 
-####Fax Message
+## Fax Message
 
 ![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
 
-####Wage Increase Request Panel
+## Wage Increase Request Panel
 
 ![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
 
-###Other
+# Other
 
-####Yearly Appraisal (Trophy Room)
+## Yearly Appraisal (Trophy Room)
 
 At the end of each year, you get high score charts to read and maybe even an award to gloat over.
 You’ll find out exactly how you’re doing, compared to the computer players.
@@ -1195,25 +1203,25 @@ Rat shooting accuracy, Rats – number shot, Plants – well looked after, Staff
 
 Hospitals sometimes have to deal with disasters and continue to work efficiently, even under the strain these things exert on normal Hospital operation. To test your mettle, we’ve included a few likely disasters in the game.
 
-####Vomit Waves
+## Vomit Waves
 
 Vomit isn’t a nice subject but your Patients are in your Hospital because they’re sick and sometimes they will actually be sick. Cleaning up this mess quickly and without fuss is part of a Handyman’s job. However, you know what it’s like. If one person sees another person being sick, the feeling of nausea spreads to both-and you have two people being sick. In a Hospital where people are sick already, if your Handymen are too busy to clean up the mess, your Hospital can suffer from wave of vomiting. Think of the way an avalanche starts with a single snowball... A vomit wave can overwhelm your Handymen and give you a genuinely serious problem to sort out. (Note: This is not fully implemented, you can get a lot of vomit, but not a "vomit wave" as such)
 
-####Boiler Breakdowns
+## Boiler Breakdowns
 
 If you have a lot of radiators and not many Handymen, there’s a risk that all the radiators will breakdown, leading to protracted periods of hot and cold, which won’t do your Patients any good at all. Once a boiler breakdown occurs, there’s nothing you can do about it. You have to wait until it is fixed again automatically.
 (Note: This is not fully implemented, breakdowns are currently random)
 
-####Earthquake!
+## Earthquake!
 
 The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore. (Note: This is not fully implemented, there is no warning tremor)
 
-####Rats 
+## Rats 
 (not implemented)
 
 The appearance of rats in your Hospital is a by-product of litter and other filth. Rats get in through holes in the skirting boards. If you see a rat, point your cursor over it and shoot! Splat one rat! Just make sure a Handyman cleans it up.
 
-####Win or Lose
+## Win or Lose
 
 Whether you win or lose a level is determined by how well you achieved the objectives contained in the Briefing you received at the beginning of the level. 
 
@@ -1223,7 +1231,7 @@ At the end of each quarter (three months), you are judged on how you have perfor
 
 If you meet the lose criteria, scandal strikes your Hospital and the game ends. 
 
-####Staff and Patient Mood Icons
+## Staff and Patient Mood Icons
 
 |  **Staff** |    |  |
 ----|----|-----------
@@ -1257,7 +1265,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
   **Other** | | |
 ![duerepair](https://f.cloud.github.com/assets/4965487/2240323/453b1d4a-9c87-11e3-9326-963fd8e81d30.png) |Machine Due For Repair | This icon pops up wherever you mark a machine for repair by a Handyman.
 
-###Keyboard Commands
+# Keyboard Commands
 
   **Key** |  **Action** 
 -----------|---------
