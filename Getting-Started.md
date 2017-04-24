@@ -1,4 +1,4 @@
-###The short version
+### The short version
 
 1. Download the appropriate installer or package from the [Releases page.](https://github.com/CorsixTH/CorsixTH/releases)
 
@@ -25,7 +25,7 @@ An alternative approach is to use wine to run the GOG installer, then point Cors
 
 If the above is too short, or it does not work, this is the somewhat longer version.
 
-####1. Operating Systems
+#### 1. Operating Systems
 
 To start, it is worthwhile to quickly ensure that your operating system is supported:
   * **Windows** (10, 8, 7 and Vista) - Supported. Note that for Windows 8 and later you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page](https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
@@ -34,13 +34,13 @@ To start, it is worthwhile to quickly ensure that your operating system is suppo
   * **Android** - [App homepage including support.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
   * **Others** - As long as you've got a C/C++ compiler and the SDL library available, then things should work.
 
-####2. Prerequisite Data
+#### 2. Prerequisite Data
 
 Currently game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com] (https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
 
 If you are unable to acquire the full game data files, then [the demo](https://th.corsix.org/Demo.zip) can be downloaded easily and used instead (though the demo only has one level, and lacks most management screens).
 
-####3. Downloading and Compiling 
+#### 3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
   * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
@@ -50,7 +50,7 @@ There are four ways to obtain a copy of CorsixTH:
 
 If you've gone with option 2 or 3, then you will now need to compile CorsixTH. See [[How To Compile]] for a guide on doing so.
 
-####4. Runtime Configuration 
+#### 4. Runtime Configuration 
 
 _Note: If using the Windows installer, this step is done at install time._
 
@@ -58,7 +58,7 @@ The next step is to decide where to put saved games and other configuration file
 
 In-depth information about the Configuration File can be found [[here|Configuration File]].
 
-####5. Go Play! 
+#### 5. Go Play! 
 
 At this point, you should be ready to try CorsixTH by launching the game executable.
 
@@ -66,7 +66,7 @@ Unless you used the Windows installer you'll be prompted for the original Theme 
 
 If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the [[IRC channel|IRC (Chat)]] or the [mailing list](https://groups.google.com/group/corsix-th-dev).
 
-####What next?
+#### What next?
 
 After trying CorsixTH, you may be interested in sticking around. If you'd like to get slightly more involved, then there are a number of ways to do so:
   * **Bug reports** - If you've noticed something which is wrong, then please report it at the [issue tracker](https://github.com/CorsixTH/CorsixTH/issues?state=open).
