@@ -9,7 +9,7 @@ These hotkeys can always be used.
 ---|---
 Arrow keys | Scroll screen 
 Shift + Arrow keys | Scroll screen faster
-+ / - | Zoom in / out 
+\+ / - | Zoom in / out 
 Shift + \ - | Zoom in / out 5x
 1 | Set game speed to "slowest" 
 2 | Set game speed to "slower" 
