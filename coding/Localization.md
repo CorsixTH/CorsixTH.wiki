@@ -20,12 +20,12 @@ To use the support for additional TrueType fonts through FreeType2 there are two
 
 **Original languages (from original game)**
 
-  English  	
-  French (Francais)  	
-  Spanish (Castellano)  	
-  German (Deutsch)  	
-  Swedish (Svenska)  	
-  Italian (Italiano)  	
+  English  
+  French (Francais)  
+  Spanish (Castellano)  
+  German (Deutsch)  
+  Swedish (Svenska)  
+  Italian (Italiano)  
 
 **New languages**
 
@@ -36,7 +36,7 @@ To use the support for additional TrueType fonts through FreeType2 there are two
   Danish (Dansk)  
   Dutch (Nederlands)  
   Finnish (Suomi)  
-  Hungarian (Magyar)
+  Hungarian (Magyar)  
   Korean (한국어)  
   Norwegian (Norsk)  
   Polish (Polski)  
