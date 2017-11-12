@@ -31,11 +31,11 @@
  27 | X-Ray |  | $4000 | 1988 | 5076 | OK 
  28 | Radiation Shield |  | $5000 | 794+1968 | ? | OK 
  29 | X-Ray Viewer |  | $500 | 2386/2390 | 5078 | OK 
- 30 | Operation Table |  | $7000 | 2310 2314 | 5080 | OK 
+ 30 | Operating Theatre Table |  | $7000 | 2310 2314 | 5080 | OK 
  31 | Lamp | Not in game? | - | - | - | - 
  32 | Sink |  | $30 | 1748 | 5082 | OK 
- 33 | Operation Sink 1 |  | $100 | 2354 | ? | OK 
- 34 | Operation Sink 2 |  | - | 2358 | ? | OK 
+ 33 | Operating Theatre Sink 1 |  | $100 | 2354 | ? | OK 
+ 34 | Operating Theatre Sink 2 |  | - | 2358 | ? | OK 
  35 | Surgeon Screen |  | $200 | 2772/2774/2776 | - | OK 
  36 | Lecture Chair |  | $50 | 2626 | 5084 | OK 
  37 | Projector |  | $100 | 2586/2808 | 5086 | OK 
