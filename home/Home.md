@@ -3,13 +3,13 @@
 -----
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
 
-**[[Getting Started]]**
-**[[Game Guide]]**
-**[[Hotkeys]]**
+**[[Getting Started]]**  
+**[[Game Guide]]**  
+**[[Hotkeys]]**  
 **[[Frequently Asked Questions]]** 
-**[[How To Compile]]**
+**[[How To Compile]]**  
 **[[Setting Up Eclipse (Any OS)]]**  
-**[[Debugger Tutorials]]**
+**[[Debugger Tutorials]]**  
 
 **Links to other related websites for CorsixTH**   
 **[Forum](http://forums.corsixth.com/)**  
