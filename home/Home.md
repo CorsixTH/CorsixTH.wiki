@@ -4,7 +4,6 @@
 Please use the list of page links which can be found on the right hand side of this page.  Here are some quick links to get you started:
 
 **[[Getting Started]]**  
-**[[Setting Up Windows Dev Software]]**  
 **[[Setting Up Eclipse (Any OS)]]**  
 **[[Debugger Tutorials]]**  
 **[[How To Compile]]**  
