@@ -151,31 +151,22 @@ The flags for supported compiler combinations on windows are listed below.
 
 |Compiler|Architecture|Generator Name|
 |-------|:----------:|--------------|
-|Visual Studio 2013| X86 | *Visual Studio 12 2013*|
-|Visual Studio 2013| X64 | *Visual Studio 12 2013 Win64*|
 |Visual Studio 2015| X86 | *Visual Studio 14 2015*|
 |Visual Studio 2015| X64 | *Visual Studio 14 2015 Win64*|
-
-The dependencies repository also contains libraries for each compiler and architecture combination. These are sorted by folder as listed in the table below.
-
-|Compiler|Architecture|Folder Name|
-|-------|:----------:|--------------|
-|Visual Studio 2013| X86 | *win_x86_msvc12*|
-|Visual Studio 2013| X64 | *win_x64_msvc12*|
-|Visual Studio 2015| X86 | *win_x86_msvc14*|
-|Visual Studio 2015| X64 | *win_x64_msvc14*|
+|Visual Studio 2017| X86 | *Visual Studio 15 2017*|
+|Visual Studio 2017| X64 | *Visual Studio 15 2017 Win64*|
 
 ### CMake
 
 Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
 
 <pre>
-cmake.exe –G “<b><i>Your generator name</b></i>” –DCMAKE_LIBRARY_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>/lib” –DCMAKE_INCLUDE_PATH=“C:/pathToFolder/deps/<b><i>library_folder_name</b></i>” ../CorsixTH
+cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
 </pre><br>
 
 For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding all repositories was located at C:\corsixTH_compile\ the command would be:
 
-<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DCMAKE_LIBRARY_PATH="C:/corsixTH_compile/deps/win_x64_msvc14/lib" -DCMAKE_INCLUDE_PATH="C:/corsixTH_compile/deps/win_x64_msvc14" ../CorsixTH
+<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DUSE_VCPKG_DEPS ../CorsixTH
 </pre>
 
 ### Compiling
@@ -190,21 +181,13 @@ When the build completes a new folder called "CorsixTH" will be created in build
 
 ### Bringing it all together
 
-Before the executable can run several files must be copied into the same folder. First go back into the deps folder and open the folder containing the libraries used in the previous step from the table. From the CMake example this would be *win_x64_msvc14*. Copy all of the ```.dll``` files and folders from this folder into the folder containing the executable. *```.lib``` files do not need to be copied*.
+Before the executable can run several files must be copied into the same folder.
 
-Finally navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
+Navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
 
 ![Files copied in](http://i.imgur.com/yCcceGQ.png)
 
 The game is now ready to run. 
-
-### Error - Cannot open 'afxres.h'
-
-Whilst compiling CorsixTH an error with the message "Could not open include file 'afxres.h' " may appear. In previous version of Visual Studio Express these files were not included. In Visual Studio 2012 onwards these files are packaged as part of the Microsoft Foundation Classes for C++ which is available in community editions.
-
-If disk space is a concern or you are using Visual Studio express edition to compile edit the CorsixTH.rc file using the instructions [here.](http://graphicscode.com/Articles/VCExpressGotchas.html/#RC1015)
-
-The easiest way to solve this problem is to install the missing package. Open Programs and Features in control panel, select Visual Studio then run the installer. In the installer choose the option to modify the installation then select "*Microsoft Foundation Classes for C++*" under *Programming Languages* - *Visual C++*. The program should now compile correctly.
 
 <a name="compilingonosx"></a>
 ## Compiling on OS X
