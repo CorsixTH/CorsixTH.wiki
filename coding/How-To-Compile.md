@@ -130,7 +130,8 @@ Run the program with
 <a name="compilingonwindows"></a>
 ## Compiling on Windows
 
-***Note:*** *This section assumes usage of Visual Studio 2013 or 2015 however other  compilers will be similar for CMake part. This guide assumes the user is using the prebuilt libraries provided in the dependencies repository.*
+***Note:*** *This section assumes usage of Visual Studio 2015 or 2017. The guide assumes you will be using the built
+in support for downloading dependencies*
 
 Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
 
@@ -139,11 +140,7 @@ Navigate to the directory where you would like to build CorsixTH and create an e
 
 `git clone https://github.com/CorsixTH/CorsixTH.git`
 
-`git clone https://github.com/CorsixTH/deps.git --depth=1`
-
-The directory should now contain three subdirectories: build, CorsixTH and deps.
-
-![Build Directory](http://i.imgur.com/XHMMrud.png)
+The directory should now contain three subdirectories: build, and CorsixTH.
 
 ### CMake Flags
 Cmake generates build files to allowing compilers to find project dependencies. As it is a cross platform generator we must manually specify the compiler and architecture we will building CorsixTH with using the generator name flag.
