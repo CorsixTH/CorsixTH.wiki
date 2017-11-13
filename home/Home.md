@@ -6,7 +6,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Getting Started]]**  
 **[[Game Guide]]**  
 **[[Hotkeys]]**  
-**[[Frequently Asked Questions]]** 
+**[[Frequently Asked Questions]]**  
 **[[How To Compile]]**  
 **[[Setting Up Eclipse (Any OS)]]**  
 **[[Debugger Tutorials]]**  
