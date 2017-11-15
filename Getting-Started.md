@@ -4,9 +4,9 @@
 
 2. Run it and follow the instructions or move to your preferred location.
 
-3. The first time you start the game it may ask for the location of Theme Hospital. If it does not you are done! :-) Happy gaming!
+3. Run the CorsixTH executable (you will use this to start Theme Hospital from now on). The first time you start the game it may ask for the location of Theme Hospital. If it does not you are done! :-) Happy gaming!
 
-Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital. If you don't have Theme Hospital already you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise for Linux for example you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
+Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital. If you don't have Theme Hospital already you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise, for Linux, for example, you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
 
 ```bash
 sudo apt-get install innoextract
@@ -36,7 +36,7 @@ To start, it is worthwhile to quickly ensure that your operating system is suppo
 
 #### 2. Prerequisite Data
 
-Currently game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com] (https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
+Currently, game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com] (https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
 
 If you are unable to acquire the full game data files, then [the demo](https://th.corsix.org/Demo.zip) can be downloaded easily and used instead (though the demo only has one level, and lacks most management screens).
 
@@ -60,9 +60,12 @@ In-depth information about the Configuration File can be found [[here|Configurat
 
 #### 5. Go Play! 
 
-At this point, you should be ready to try CorsixTH by launching the game executable.
+At this point, you should be ready to try CorsixTH.
+Run the CorsixTH executable (you will use this to start Theme Hospital from now on).
 
-Unless you used the Windows installer you'll be prompted for the original Theme Hospital install location on first startup. Other settings such as resolution can be changed in-game or edited directly in the config.txt file located as specified in step 4.
+On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GoG, Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
+
+Other settings such as resolution can be changed in-game or edited directly in the config.txt file located as specified in step 4.
 
 If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the [[IRC channel|IRC (Chat)]] or the [mailing list](https://groups.google.com/group/corsix-th-dev).
 
