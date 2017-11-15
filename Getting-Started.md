@@ -4,9 +4,9 @@
 
 2. Run it and follow the instructions or move to your preferred location.
 
-3. Run the CorsixTH executable (you will use this to start Theme Hospital from now on). The first time you start the game it may ask for the location of Theme Hospital. If it does not you are done! :-) Happy gaming!
+3. Run the CorsixTH executable. The first time you start the game it may ask for the location of Theme Hospital data files. If it does not you are done! :-) Happy gaming!
 
-Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital. If you don't have Theme Hospital already you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise, for Linux, for example, you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
+Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital data. If you don't have Theme Hospital already you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise, for Linux, for example, you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
 
 ```bash
 sudo apt-get install innoextract
@@ -61,7 +61,7 @@ In-depth information about the Configuration File can be found [[here|Configurat
 #### 5. Go Play! 
 
 At this point, you should be ready to try CorsixTH.
-Run the CorsixTH executable (you will use this to start Theme Hospital from now on).
+Run the CorsixTH executable.
 
 On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GoG, Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
 
