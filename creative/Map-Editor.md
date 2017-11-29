@@ -1,18 +1,11 @@
-# Getting the Map Editor
-
-The new Map Editor is now included in the game and can be found on the main menu. Pre 0.60 or 6ad4cad (3/2/2016) information is at the bottom of this page.
-
-# Caveats
-- Place parcels before placing floor tiles. See [#1044](https://github.com/CorsixTH/CorsixTH/issues/1044)
-
 # Controls Summary
 
 - **Left Mouse Button**: Click or drag to paint tiles on to the map using the current brush.
 - **Right Mouse Button**
-- When left mouse button isn't pressed: Click to set the brush to the tile under the cursor.
-- When left mouse button is pressed: Click to set the repeat interval for tile painting.
+- When the left mouse button isn't pressed: Click to set the brush to the tile under the cursor.
+- When the left mouse button is pressed: Click to set the repeat interval for tile painting.
 - **Arrow keys**: Move around the map while you are working on it at the Map Editor.
-- **3rd Mouse Button**: Drag to scroll map.
+- **3rd Mouse Button**: Drag to scroll the map.
 
 # Basic Map Editor Usage (Floors)
 
@@ -31,12 +24,12 @@ All floors are edited in this way; be on the floors tab of the ribbon, select a 
 
 # Painting Walls
 
-Walls are painted in a similar way to floors: switch to the "Walls" tab, pick a wall tile from one of the galleries, and then paint a rectangle. Slightly differently to floors, only two edges of the rectangle will be painted for walls, rather than everything in the rectangle. Also, for rectangles with width / height larger than 1 tile, one edge will get an inside wall, while the other edge will get the matching outside wall.
+Walls are painted in a similar way to floors: switch to the "Walls" tab, pick a wall tile from one of the galleries, and then paint a rectangle. Slightly differently to floors, only two edges of the rectangle will be painted for walls, rather than everything in the rectangle. Also, for rectangles with width/height larger than 1 tile, one edge will get an inside wall, while the other edge will get the matching outside wall.
 
 ![Wall paint](http://koala.corsix.org/TH/mapeditor_simple_wall_paint.png)
 
 
-To delete walls, floor must be painted over the walls. Whenever a rectangle of floor is painted, all walls inside the rectangle (and not on the edge of the rectangle) are deleted.
+To delete walls, the floor must be painted over the walls. Whenever a rectangle of the floor is painted, all walls inside the rectangle (and not on the edge of the rectangle) are deleted.
 
 If you don't want to delete a wall, but do want to be able to see the tiles behind it, then toggle the "Walls" button on the "View" panel of the "Home" tab. This will toggle walls between opaque and transparent, thus (when transparent) letting you see through walls. This transparent walls feature is currently available in the main game through the debug menu, and may in future be moved to a more accessible menu, so you should toggle this mode occasionally in the map editor to ensure that your map still looks good with transparent walls.
 
@@ -51,11 +44,11 @@ No hospital looks complete without a set of entrance doors. Slightly counter-int
 ![Doors](http://koala.corsix.org/TH/mapeditor_doors.png)
 
 
-There are eight doorframe pieces: north-facing / west-facing, external-wall / internal-wall, left / right. A left / right pair facing the same direction are needed to make a location appropriate for a door, though they do not need to both have the same external-ness. If a location becomes inappropriate, then the entrance doors will be automatically deleted.
+There are eight doorframe pieces: north-facing / west-facing, external-wall / internal-wall, left / right. A left/right pair facing the same direction are needed to make a location appropriate for a door, though they do not need to both have the same external-ness. If a location becomes inappropriate, then the entrance doors will be automatically deleted.
 
 # Helipads
 
-To allow for in-game emergencies to happen on your own maps, there must be helipad on the map for the emergency helicopter to land at. A helipad is a 5x5 region of the map made up of two distinct floor tiles in a "H" pattern, as in the following image:
+To allow for in-game emergencies to happen on your own maps, there must be the helipad on the map for the emergency helicopter to land at. A helipad is a 5x5 region of the map made up of two distinct floor tiles in an "H" pattern, as in the following image:
 
 ![The Helipad](http://koala.corsix.org/TH/mapeditor_helipad.png)
 
@@ -105,17 +98,6 @@ When a map is loaded, either in-game or in the editor, the camera will be set to
 
 # Parcels of Land
 
-One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of hospital, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible by using the "Parcels" toggle button on the "View" panel of the "Home" tab. Once visible, parcels are painted in a similar way to floor tiles.
+One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of the hospital site, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible by using the "Parcels" toggle button on the "View" panel of the "Home" tab. Once visible, parcels are painted in a similar way to floor tiles.
 
 ![Parcels](http://koala.corsix.org/TH/mapeditor_parcels.png)
-
-# HISTORICAL - Getting the Map Editor
-
-For Windows users, there are three ways to get the map editor:
-- Run the MapEdit.exe program included in the latest CorsixTH version.
-- Download [the latest](http://th.corsix.org/corsix-th-latest.html) pre-built win32 *OpenGL game and MapEdit* package, and run the included MapEdit.exe application.
-- Download a source code version of CorsixTH, and compile MapEdit from source.
-
-For users of other platforms, only the last option is available. To compile MapEdit, follow the HowToCompile page, noting that:
-* **WITH_OPENGL** and **BUILD_MAPEDITOR** should be specified to CMake
-* The very latest version of wxWidgets is required. This means at least wxWidgets 2.8 or 2.9.2.
