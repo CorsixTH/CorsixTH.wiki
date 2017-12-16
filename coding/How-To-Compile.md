@@ -131,19 +131,19 @@ Run the program with
 ## Compiling on Windows
 
 ***Note:*** *This section assumes usage of Visual Studio 2015 or 2017. The guide assumes you will be using the built
-in support for downloading dependencies*
+in mechanism for downloading dependencies*
 
 Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
 
 ### Setting up
-Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone the CorsixTH and deps repos using the following Git Commands:
+Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone CorsixTH using the following Git command:
 
 `git clone https://github.com/CorsixTH/CorsixTH.git`
 
-The directory should now contain three subdirectories: build, and CorsixTH.
+The directory should now contain two subdirectories: build, and CorsixTH.
 
-### CMake Flags
-Cmake generates build files to allowing compilers to find project dependencies. As it is a cross platform generator we must manually specify the compiler and architecture we will building CorsixTH with using the generator name flag.
+### (Optional) CMake Compiler Selection
+Cmake generates build files allowing compilers to find project dependencies. As it is a cross platform generator we can manually specify the compiler and architecture we will building CorsixTH with using the generator name flag.
 The flags for supported compiler combinations on windows are listed below.
 
 |Compiler|Architecture|Generator Name|
@@ -155,15 +155,21 @@ The flags for supported compiler combinations on windows are listed below.
 
 ### CMake
 
-Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command substituting your values where indicated:
+Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command to which lets CMake select the best compiler
+to use for your system:
 
+<pre>
+cmake.exe –DUSE_VCPKG_DEPS=ON ../CorsixTH
+</pre>
+
+Alternatively the compiler can be specified by passing the generator flag from the above table like so:
 <pre>
 cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
 </pre><br>
 
-For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding all repositories was located at C:\corsixTH_compile\ the command would be:
+For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
 
-<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DUSE_VCPKG_DEPS ../CorsixTH
+<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DUSE_VCPKG_DEPS=ON C:/corsixTH/src
 </pre>
 
 ### Compiling
