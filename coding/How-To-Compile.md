@@ -81,7 +81,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake liblua5.2-0 liblua5.2-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen
+    sudo apt-get install build-essential cmake git liblua5.2-0 liblua5.2-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen
 
 If you would like in game movies you can either use LibAV
 
