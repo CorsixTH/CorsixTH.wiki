@@ -87,10 +87,8 @@ If you would like in game movies you can either use LibAV
 
     sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev libavdevice-dev libswscale-dev libpostproc-dev libswresample-dev libavfilter-dev
 
-or use FFmpeg from [Jon Severinsson's PPA](https://launchpad.net/~jon-severinsson/+archive/ffmpeg):
+or use FFmpeg:
 
-    sudo add-apt-repository ppa:jon-severinsson/ffmpeg
-    sudo apt-get update
     sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample-dev libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
 
 **For Arch Linux:**
