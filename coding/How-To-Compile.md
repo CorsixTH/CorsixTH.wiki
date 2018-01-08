@@ -100,16 +100,18 @@ or use FFmpeg:
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
 
     cd <checkout-path>
-    cmake .   # <-- Note the dot at the end!
+    mkdir build
+    cd build
+    cmake ..   # <-- Note the dot at the end!
 
 If you also have Lua 5.3 installed, you may have to use the following command for CMake instead of the above:
 
-    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.3 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so
+    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.3 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so ..
     # Note that if you had already run CMake you should rm CMakeCache.txt first
 
 If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable building by adding options to CMake like
 
-    cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF .  # <-- Note the dot at the end!
+    cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF ..  # <-- Note the dot at the end!
 
 
 ### Building the program (compiling)
