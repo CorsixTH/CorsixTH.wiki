@@ -14,7 +14,7 @@ The following steps should be done
 
 In order to compile CorsixTH, the following applications need to be installed:
 
-Application | Status | Windows Example | Linux Example | OS X Example | Notes 
+Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.2 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++x14 features.
@@ -41,9 +41,9 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and OS X) | Optional | Optional | Optional | Used for version check and debugging
 
-* Note A - Homebrew installs SDL2_mixer without smpeg by default. For mp3 ability install instead with `brew install sdl2_mixer --with-smpeg2`.
+* Note A - Homebrew installs SDL2_mixer without mpg123 by default. For mp3 ability install instead with `brew install sdl2_mixer --with-mpg123`.
 * Note B - Even if you do not intend to build documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
-* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and OS X. The fix is from [Luasocket PR 69](https://github.com/diegonehab/luasocket/pull/69) and can be applied to 2.0.2 or 3.0-rc1 release with the following command, adjust for luasocket installation path. `curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN --verbose /usr/local/share/lua/5.3/socket/http.lua` Alternatively, it is in the master branch, confirmed to work with CorsixTH from 6d5e40c32 onwards.
+* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and OS X. The fix is from [Luasocket PR 69](https://github.com/diegonehab/luasocket/pull/69) and can be applied to 2.0.2 or 3.0-rc1 release with the following command, adjust for the luasocket installation path. `curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN --verbose /usr/local/share/lua/5.3/socket/http.lua` Alternatively, it is in the master branch, confirmed to work with CorsixTH from 6d5e40c32 onwards.
 
 <a name="gettingthesourcecode"></a>
 ## Getting the source code
@@ -71,7 +71,7 @@ If you do not have a Git client, then the source code of the most recent release
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
 - [Compiling on Windows](#compilingonwindows)
-- [Compiling on OS X](#compilingonosx)
+- [Compiling on macOS](#compilingonosx)
 
 
 <a name="compilingonlinux"></a>
@@ -116,7 +116,7 @@ If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable bui
 
 ### Building the program (compiling)
 
-If running CMake did not give any error, the program can be build with a simple:
+If running CMake did not give any error, the program can be built with a simple:
 
     make
 
@@ -143,7 +143,7 @@ Navigate to the directory where you would like to build CorsixTH and create an e
 The directory should now contain two subdirectories: build, and CorsixTH.
 
 ### (Optional) CMake Compiler Selection
-Cmake generates build files allowing compilers to find project dependencies. As it is a cross platform generator we can manually specify the compiler and architecture we will building CorsixTH with using the generator name flag.
+Cmake generates build files allowing compilers to find project dependencies. As it is a cross platform generator we can manually specify the compiler and architecture we will be building CorsixTH with using the generator name flag.
 The flags for supported compiler combinations on windows are listed below.
 
 |Compiler|Architecture|Generator Name|
@@ -167,7 +167,7 @@ Alternatively the compiler can be specified by passing the generator flag from t
 cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
 </pre><br>
 
-For example if you wanted to compile a X64 binary using Visual Studio 2015 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
+For example, if you wanted to compile an x64 binary using Visual Studio 2015 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
 
 <pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DUSE_VCPKG_DEPS=ON C:/corsixTH/src
 </pre>
@@ -180,7 +180,7 @@ If this command ran successfully the build folder will now contain a folder call
 
 ![Build Solution Button](http://i.imgur.com/k94FDqS.png)
 
-When the build completes a new folder called "CorsixTH" will be created in build. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
+When the build completes a new folder called "CorsixTH" will be created in the build folder. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
 
 ### Bringing it all together
 
@@ -193,7 +193,7 @@ Navigate to the CorsixTH folder containing the source code. Open the folder call
 The game is now ready to run. 
 
 <a name="compilingonosx"></a>
-## Compiling on OS X
+## Compiling on macOS
 
 ### Installing Required Libraries
 
@@ -207,13 +207,13 @@ A list of the required libraries and the minimum versions required can be found 
 Since we're using Homebrew it's a simple matter of running the following commands to install these libraries:
 
     brew install lua sdl2 freetype ffmpeg
-    brew install sdl2_mixer --with-smpeg2
+    brew install sdl2_mixer --with-mpg123
 
-For Lua version 5.3 rather than 5.2 use `homebrew/versions/lua53`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.2.
+For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.1.
 
-    luarocks-5.2 install lpeg
-    luarocks-5.2 install luafilesystem
-    luarocks-5.2 install luasocket 
+    luarocks-5.1 install lpeg
+    luarocks-5.1 install luafilesystem
+    luarocks-5.1 install luasocket 
     curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN
 	--verbose /usr/local/share/lua/5.2/socket/http.lua
 
@@ -223,13 +223,13 @@ For Lua version 5.3 rather than 5.2 use `homebrew/versions/lua53`. Now to instal
 
 Now you need to open CMake which you installed earlier. Once you have done this follow the steps below to generate an Xcode project which we will use to compile CorsixTH.
 
-1. From the main window of CMake click **Browse Source...** and navigate to the directory where you cloned the Git repository to.
+1. From the main window of CMake click **Browse Source...** and navigate to the directory that you cloned the Git repository to.
 
-2. Now click **Browse Build...** and select a directory where you want the project to be generated.
+2. Now click **Browse Build...** and select a directory where you want the project to be generated, eg build.
 
 3. Click **Configure** and allow CMake to create any directories if needed. When prompted select **Xcode** as the generator for the project and **Use default native compilers**.
 
-4. The main page will now show a large amount of red lines, this is normal. Check the log at the bottom and you can see a number of red lines stating:
+4. The main page will now show a large number of red lines, this is normal. Check the log at the bottom and you can see a number of red lines stating:
 
         Building CorsixTH
         SDL found
@@ -242,7 +242,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 
 6. Now click **Configure** again to apply the changes.
 
-7. At this stage you may be presented with an error popup stating **Error in configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. 
+7. At this stage you may be presented with an error popup stating **Error in the configuration process, project files may be invalid**. This is perfectly normal and nothing to worry about. Simply click 'OK' to proceed. 
 
 8. Click **Configure** again to apply the changes.
 
