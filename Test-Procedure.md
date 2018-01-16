@@ -1,8 +1,6 @@
-<wiki:toc />
-
 ## Introduction
-Testing is useful at any stage of development, but most helpful in the weeks leading up to a new release
-You can test against the development snapshot found at [this website.](http://www.armedpineapple.co.uk/cth/builds/) Please pick the youngest with master in the filename and check back for new builds.
+Testing is useful at any stage of development but most helpful in the weeks leading up to a new release
+You can test against the Windows development snapshot found at [Appveyor.](https://ci.appveyor.com/project/TheCycoONE/corsixth/build/artifacts)
 
 You can also find the whole procedure and also specific ones for the forthcoming release: http://forums.corsixth.com/index.php/board,16.0.html. You could also post a message there if you have any questions or problems with testing.
 
@@ -26,9 +24,11 @@ Windows Vista,
 Windows XP,  
   
 Ubuntu LTS and current,  
-Debian jessie and stretch,  
+Debian Buster, Jessie and Stretch,  
 Arch Linux,  
 
+macOS High Sierra
+macOS Sierra
 Mac OS X El Capitan,  
 Mac OS X Yosemite,  
 Mac OS X Mavericks  
