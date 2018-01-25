@@ -258,10 +258,9 @@ table.concat {"a", "b", "c"} -- Wrong
 table.concat({"a", "b", "c"})
 ```
 
-There are a few exceptions, declaration-like short statements that are normally at the top of the file:
+There is one exception. We normally write 'class "ClassName' without parenthesis:
 ```lua
-require "TH"
-dofile "hospital"
+class "Hospital"
 ```
 ### Automatic Document Generation
 
