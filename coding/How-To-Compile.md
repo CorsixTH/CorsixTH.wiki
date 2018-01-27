@@ -209,11 +209,11 @@ Since we're using Homebrew it's a simple matter of running the following command
     brew install lua sdl2 freetype ffmpeg
     brew install sdl2_mixer --with-mpg123
 
-For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.1.
+For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
 
-    luarocks-5.1 install lpeg
-    luarocks-5.1 install luafilesystem
-    luarocks-5.1 install luasocket 
+    luarocks-5.3 install lpeg
+    luarocks-5.3 install luafilesystem
+    luarocks-5.3 install luasocket 
     curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN
 	--verbose /usr/local/share/lua/5.2/socket/http.lua
 
