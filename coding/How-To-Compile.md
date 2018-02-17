@@ -33,7 +33,6 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | Not required | If not present on Linux, then background MIDIs may not be played.
-[msinttypes](http://code.google.com/p/msinttypes/) | Any | Optional | Not required | Not required | Msinttypes is required when compiling using Visual Studio 2012 & earlier.
 [FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
 [LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
