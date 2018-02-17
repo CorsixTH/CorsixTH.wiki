@@ -66,6 +66,7 @@ If you do not have a Git client, then the source code of the most recent release
   WITH_FREETYPE2 | ON | Enhanced font support
   WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
   BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.
+  USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
 
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
@@ -96,35 +97,35 @@ or use FFmpeg:
 
 ### Building the program (configuring)
 
-Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run CorsixTH:
-
+Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run corsix-th:
+```sh
     cd <checkout-path>
     mkdir build
     cd build
     cmake ..   # <-- Note the dot at the end!
+```
 
 If you also have Lua 5.3 installed, you may have to use the following command for CMake instead of the above:
-
-    cmake -D LUA_INCLUDE_DIR=/usr/include/lua5.3 -D LUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so ..
+```sh
+    cmake -DUSE_SOURCE_DATADIRS=ON -DLUA_INCLUDE_DIR=/usr/include/lua5.3 -DLUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so ..
     # Note that if you had already run CMake you should rm CMakeCache.txt first
-
+```
 If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable building by adding options to CMake like
-
+```sh
     cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF ..  # <-- Note the dot at the end!
-
+```
 
 ### Building the program (compiling)
 
 If running CMake did not give any error, the program can be built with a simple:
-
+```sh
     make
-
+```
 Run the program with
-
+```sh
     cd CorsixTH
-    ./CorsixTH
-
-
+    ./corsix-th
+```
 
 <a name="compilingonwindows"></a>
 ## Compiling on Windows
@@ -183,38 +184,37 @@ When the build completes a new folder called "CorsixTH" will be created in the b
 
 ### Bringing it all together
 
-Before the executable can run several files must be copied into the same folder.
-
-Navigate to the CorsixTH folder containing the source code. Open the folder called CorsixTH and copy the following folders, *Bitmap*, *Levels*, and *Lua* and the file called *CorsixTH.lua* to the folder holding your executable. 
-
-![Files copied in](http://i.imgur.com/yCcceGQ.png)
-
-The game is now ready to run. 
+CorsixTH on Windows includes a .vcpkg.user file which will make CorsixTH use the Lua and other resource files from the source directory as long as you run CorsixTH from Visual Studio. If you do not intend to run CorsixTH from Visual Studio then you should either copy the `Lua`, and `Bitmap` directories and the `CorsixTH.lua` file to the directory where `CorsixTH.exe` is and run, or pass `-DUSE_SOURCE_DATADIRS=ON` to the cmake line above.
 
 <a name="compilingonosx"></a>
 ## Compiling on macOS
 
 ### Installing Required Libraries
 
-Most of the libraries can be installed using Homebrew and this is what we will be using to install them, so if you don't have Homebrew (or an alternative) installed then install it now by opening Terminal and using the following command:
+For personal use most of the libraries can be installed using Homebrew and this is what we will be using to install them. Note: if you plan to redistribute the resulting `CorsixTH.app` you cannot use Homebrew to generate your dependencies; they should be built with the same compile flags and targets as CorsixTH.
 
+Install Homebrew now by opening Terminal and using the following command:
+```sh
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
+```
 If you receive any GUI popups, such as one to install xcode-select, proceed with these. Homebrew depends on Xcode Command Line Tools which includes git and many more useful programs.
 A list of the required libraries and the minimum versions required can be found [at the top of this page](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
 
 Since we're using Homebrew it's a simple matter of running the following commands to install these libraries:
-
+```sh
     brew install lua sdl2 freetype ffmpeg
     brew install sdl2_mixer --with-mpg123
+```
 
 For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
 
+```sh
     luarocks-5.3 install lpeg
     luarocks-5.3 install luafilesystem
     luarocks-5.3 install luasocket 
     curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN
 	--verbose /usr/local/share/lua/5.2/socket/http.lua
+```
 
 ### Compiling CorsixTH
 
