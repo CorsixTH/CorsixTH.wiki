@@ -206,17 +206,15 @@ Since we're using Homebrew it's a simple matter of running the following command
     brew install sdl2_mixer --with-mpg123
 ```
 
-For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries and patch luasocket. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
+For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
 
 ```sh
     luarocks-5.3 install lpeg
     luarocks-5.3 install luafilesystem
-    luarocks-5.3 install luasocket 
-    curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN
-	--verbose /usr/local/share/lua/5.2/socket/http.lua
+    luarocks-5.3 install luasocket --from=http://luarocks.org/dev
 ```
 
-### Compiling CorsixTH
+### Compiling CorsixTH (GUI)
 
 #### CMake
 
@@ -257,12 +255,38 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 3. Assuming everything went well you can now find the compiled applications in the directory you set in CMake step 5. If you did not set one it will be inside the Release or Debug folder.
 
+4. Finally run the install target to create a full app, or run the app with the run-corsix-th.sh file in the same folder.
+
+### Compiling CorsixTH (Terminal)
+
+If you are comfortable with the command line this method may be quicker and preferable.
+#### CMake
+
+1. Open Terminal in the folder created by cloning the repository and create a makefile project. Run the following command, adjusting the CMake.app folder if necessary.
+
+```sh
+/Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications
+```
+Note: If there are multiple versions of lua then specify which should be used by adding the following (for lua 5.1 installed by homebrew) `-DLUA_LIBRARY=/usr/local/lib/liblua-5.1.dylib -DLUA_PROGRAM_PATH=/usr/local/bin/lua5.1 -DLUA_INCLUDE_DIR=/usr/local/lua5.1`.
+
+#### make
+
+1. Navigate to the Corsixth folder in the given build folder above, eg `cd build`.
+
+2. Check the options available to you with `make help`. If you used the Data Sources Dirs option in CMake then install will not be on this list.
+
+3. Build CorsixTH with `make CorsixTH`
+
+4. Finally run the install target to create a full app, or run the app with the run-corsix-th.sh file in the same folder.
+
 ### Help!
 
-If you're having issues please come to the [[IRC-(Chat)]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
+If you're having difficulty please come to the [[IRC-(Chat)]] channel or post to the corsix-th-dev Google group. If you suspect there is an issue please create an issue on GitHub.
 
 1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. This is expected to be necessary if you have the Mono framework.
 
-2. If Xcode reports errors about a missing `cstdint` file. Click the CorsixTH_Top_Level project, go to Build Settings and scroll down to the **Apple LLVM - Language - C++** section. Set **C++ Language Dialect** to `C++11` and **C++ Standard Library** to `libc++`. You may also need to clear the Other C Flags section if it says "-std=c++11 -stdlib=libc++". This is expected to be necessary for 10.7-8
-
-3. If Xcode reports errors about the bootstrap.cpp file apply the patch at http://pastebin.com/x8mYrJGh, which reverts some of a recent commit that depends on c11. This is expected to be necessary for 10.7. 
+2. If CorsixTH cannot play mp3 files even when compiled with Audio and SDL mixer you may have an old version of the mixer before the switch from smpeg to mpg123. This is fixed with the following:
+```sh
+brew uninstall --force --ignore-dependencies sdl2_mixer
+brew install sdl2_mixer --with-mpg123
+```
