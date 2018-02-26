@@ -101,6 +101,10 @@ This would be very handy for people running on either very small or very big scr
 
 Estimated Difficulty: 3/5
 
+#### Jukebox
+
+The jukebox currently orders music randomly. It should order by track number, such as in the file name. If the game was compiled without audio there should be a message on opening the jukebox. Additionally, [Issue 143](https://github.com/CorsixTH/CorsixTH/issues/143) and [Issue 540](CorsixTH/CorsixTH/issues/540).
+
 ### Rooms
 
 #### DNA Fixer
@@ -238,11 +242,19 @@ New cheats, such as disabling earthquakes or epidemics
 
 Estimated Difficulty: 1/5
 
+#### Portability on macOS
+
+Add Apple specific code to let the executable look for Corsixth.lua relative to wherever it is (ie ../Resources/).
+
+#### Greater compatibility between saves made in full game or demo hospitals
+
+Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.
+
 #### TODOs in code comments
 
 Some comments in the code start with "TODO" followed by something not done at the time. This includes researching the original game, discuss with other developers, make graphics, code new or better functions. Some of the list above is noted in such way. These comments are usually up to date, but it is worth checking that they are.
 
-#### Internal documentation and testing
+#### Internal documentation
 Update the documentation whether possible, including drafts for new features by you or others.
 
 ##### Doxygen
