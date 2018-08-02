@@ -40,8 +40,11 @@
 - [[Persistence]]
 - [[RNC]]
 - [[Version Numbers]]
+
+** PACKAGER TOPICS**
 - [[How to Create Windows installer]]
 - [[How to Create Debian Package]]
+- [[Compiling for MacOS for distribution purposes]]
 
 **PLANNED RELEASES**
 - [[Planning Future Versions]]
