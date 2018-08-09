@@ -58,7 +58,7 @@ Use `CXXFLAGS="-stdlib=libc++ -std=c++11" OBJCXXFLAGS="-stdlib=libc++ -std=c++11
 instead of `./configure`<br>
 
 **FFmpeg** <br>
-Use `./configure —disable-everything --enable-asm --enable-yasm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect —enable-shared` <br>
+Use `./configure --disable-everything --enable-asm --enable-yasm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared` <br>
 instead of `./configure`<br>
 
 **Doxygen** <br>
@@ -68,6 +68,7 @@ Replace the whole of the above described process with: <br>
 `mkdir build`<br>
 `cd build`<br>
 `cmake -G "Unix Makefiles" ..`<br>
+`sudo make install`<br>
 
 **LuaFileSystem, Lpeg and LuaSocket** <br>
 After installing Luarocks, run the following to install all 3 Lua dependencies<br>
