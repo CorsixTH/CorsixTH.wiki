@@ -94,12 +94,13 @@ Get the most up to date version by running `git clone https://github.com/CorsixT
 5. In the window that appears, select **Xcode as the generator** and leave **Use default native compilers** selected and click **Done**.
 6. A check will then be performed to ensure all dependencies are met. Once this has completed, in the main window that contains lots of red highlighted option, set the option for `CMAKE_INSTALL_PREFIX` from `/usr/local` to `/Applications`.
 7. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEWER` if a build of Animviewer build is also desired.
-8. Click **Configure** again so all red highlights disappear.
-9. Click **Generate** then click **Open Project**.
+8. **OPTIONAL:**  
+9. Click **Configure** again so all red highlights disappear.
+10. Click **Generate** then click **Open Project**.
 
 ### Build and Install using Xcode
 1.  With Xcode open, from the menu bar, navigate to **Product** > **Scheme** > **Edit** > **Scheme** > **Run** > **Arguments Passed On Launch**
-2. Click the **+** symbol and enter `interpreter=/Users/colin/CorsixTH-gen/CorsixTH-$VERSION/CorsixTH/CorsixTH.lua` into the text box, then click **Close*
+2. Click the **+** symbol and enter `interpreter=/Users/colin/CorsixTH-gen/CorsixTH-$VERSION/CorsixTH/CorsixTH.lua` into the text box, then click **Close**
 3. From the menu bar again, select **Product** > **Scheme** > **ALL_BUILD**
 4. Click the **Play button** in the top left of the Xcode window to build CorsixTH
 5. If no errors are generated (warnings are fine), from the menu bar again, select **Product** > **Scheme** > **install**
