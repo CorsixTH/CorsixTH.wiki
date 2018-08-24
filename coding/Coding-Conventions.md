@@ -289,8 +289,8 @@ LDocGen is similar to DoxyGen, though more limited. (DoxyGen doesn't support lua
 
 Syntax explained by example:
 ```lua
---! Description of func3 (There's no distinction between short/long description)
---! Continuation of description
+--! Description of func3 (there's no distinction between short/long description).
+--  Continuation of description, without leading exclamation mark.
 function func3();
 
 --! Supports the class construct used in CorsixTH
