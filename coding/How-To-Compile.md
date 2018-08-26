@@ -83,17 +83,20 @@ The following commands may be suitable for installing the prerequisites; consult
 
     sudo apt-get install build-essential cmake git liblua5.2-0 liblua5.2-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
 
-If you would like in game movies you can either use LibAV
+In addition, if you would like in game movies you can either use LibAV
 
     sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev libavdevice-dev libswscale-dev libpostproc-dev libswresample-dev libavfilter-dev
 
-or use FFmpeg:
+or use the alternative movie library FFmpeg:
 
     sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample-dev libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
 
 **For Arch Linux:**
 
     sudo pacman -Sy base-devel cmake lua52 lua52-filesystem lua52-lpeg sdl2 sdl2_mixer timidity++ ffmpeg
+
+This includes the FFmpeg movie library.
+
 
 ### Building the program (configuring)
 
