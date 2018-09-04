@@ -36,7 +36,7 @@ To start, it is worthwhile to quickly ensure that your operating system is suppo
 
 #### 2. Prerequisite Data
 
-Currently, game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com] (https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
+Currently, game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com](https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
 
 If you are unable to acquire the full game data files, then [the demo](https://th.corsix.org/Demo.zip) can be downloaded easily and used instead (though the demo only has one level, and lacks most management screens).
 
