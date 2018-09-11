@@ -1,3 +1,5 @@
+*WARNING: This Wiki page concerns the old MapEdit program. It needs to be updated to reflect the current built in map editor.*
+
 # Controls Summary
 
 - **Left Mouse Button**: Click or drag to paint tiles on to the map using the current brush.
