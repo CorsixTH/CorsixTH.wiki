@@ -18,7 +18,7 @@ Should you need to edit your configuration file by hand, you'll need to find it 
 
 You can override the location of the configuration file by passing the `--config-file=filename` command-line option, or by creating a file called `config.path.txt` alongside `CorsixTH.lua` and writing a filename in that file.
 
-###Configuration Options 
+### Configuration Options 
 
 Some of these can also be changed from within the game. Any marked N/A can presently only be changed in the config.txt file.
 
