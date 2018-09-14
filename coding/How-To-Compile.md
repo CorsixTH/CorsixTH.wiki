@@ -105,10 +105,12 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
     cd <checkout-path>
     mkdir build
     cd build
-    cmake ..   # <-- Note the dot at the end!
+    cmake -DUSE_SOURCE_DATADIRS=ON ..  # <-- Note the dot at the end!
 ```
 
-If you also have Lua 5.3 installed, you may have to use the following command for CMake instead of the above:
+Note the `-D_USE_SOURCE_DATADIRS=ON`, this flag makes CorsixTH use the Lua and other binary resources from the source directory; which is useful for development. If you are building for distribution instead, or plan to install, then leave out that flag. CorsixTH will instead expect these resources to be in `${CMAKE_INSTALL_PREFIX}/share/corsix-th` which is handled automatically by `make install`.
+
+If you have multiple versions of lua installed, sometimes cmake gets confused about which one to use. You can fix this by being explicit:
 ```sh
     cmake -DUSE_SOURCE_DATADIRS=ON -DLUA_INCLUDE_DIR=/usr/include/lua5.3 -DLUA_LIBRARY=/usr/lib/i386-linux-gnu/liblua5.3.so ..
     # Note that if you had already run CMake you should rm CMakeCache.txt first
@@ -125,14 +127,26 @@ If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable bui
 
 ### Building the program (compiling)
 
-If running CMake did not give any error, the program can be built with a simple:
+If running CMake did not give any error, and USE_SOURCE_DATADIRS was set then the program can be built with a simple:
 ```sh
     make
 ```
-Run the program with
+
+and run:
 ```sh
     cd CorsixTH
     ./corsix-th
+```
+
+If you opted not to use `-DUSE_SOURCE_DATADIRS=ON` then build with:
+```sh
+    make
+    make install
+```
+
+Assuming `${CMAKE_INSTALL_PREFIX}/bin` is in your `$PATH` run with:
+```sh
+    corsix-th
 ```
 
 <a name="compilingonwindows"></a>
