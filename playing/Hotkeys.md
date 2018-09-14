@@ -2,7 +2,7 @@ If you are adding documentation about a new keyboard shortcut please list the ve
 
 The following hotkeys are currently available in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a git commit or tag in brackets after it may not be available to you if you are running an old version of CorsixTH, e.g. the latest beta that was released a few months ago.
 
-###General Hotkeys 
+### General Hotkeys 
 These hotkeys can always be used.
 
 **Key** | **Effect** 
@@ -38,7 +38,7 @@ Ctrl + Drag Window | Restricts window movement to set increments
 Ctrl + T | Dump all strings in the current language
 Spacebar/Esc | Skip in-game movies from the original Theme Hospital 
 
-###Function Keys 
+### Function Keys 
 
 These are in the same order as the buttons on the bottom tool bar; which will make it easier to remember. These buttons and the function keys are "toggle".  This means one click opens and  one more click closes the screen.
 
@@ -55,7 +55,7 @@ F8 | Charts / Graph Screen
 F9 | Policy Screen
 Shift + F10 | Restart game (reloads .lua files)
 
-###Debugging 
+### Debugging 
 These additional hotkeys are available only if the game is run in debug mode.
 
 **Key** | **Effect** 
@@ -65,23 +65,23 @@ Ctrl + D | Dump game log
 F11 | Show cheat window
 F12 | Show Lua console
 
-##Window Specific Hotkeys 
+## Window Specific Hotkeys 
 These hotkeys can be used if a specific window is currently opened.
 
-###Furnish Corridor
+### Furnish Corridor
  
 **Key** | **Effect** 
 ---|---
 Shift + Click | Increase/decrease item quantity by 5 
 Ctrl + Click | Increase/decrease item quantity by 10
 
-###Patient Window 
+### Patient Window 
 
 **Key** | **Effect** 
 ---|---
 H | Send patient home 
 
-###Edit Room / Place Objects Window 
+### Edit Room / Place Objects Window 
 
 **Key** | **Effect**
 ---|--- 
@@ -89,20 +89,20 @@ Esc | Cancel (go back one step)
 Enter | Confirm (advance one step, if possible) 
 Spacebar | Rotate object 
 
-###Bank Manager 
+### Bank Manager 
 
 **Key** | **Effect** 
 ---|---
 Ctrl + Click | Increase/decrease loan by maximum amount
 
-###Queue Window 
+### Queue Window 
 
 **Key** | **Effect** 
 ---|---
 Shift + Click | Increase/decrease maximum queue size by 5
 Ctrl + Click | Increase/decrease maximum queue size by 10
 
-###Drug Casebook 
+### Drug Casebook 
 
 **Key** | **Effect** 
 ---|---
