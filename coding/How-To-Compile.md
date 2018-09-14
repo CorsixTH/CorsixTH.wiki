@@ -105,7 +105,7 @@ Assuming that you have the prerequisites, and `<checkout-path>` is the top-level
     cd <checkout-path>
     mkdir build
     cd build
-    cmake -DUSE_SOURCE_DATADIRS=ON ..  # <-- Note the dot at the end!
+    cmake -DUSE_SOURCE_DATADIRS=ON ..  # <-- Note the dots at the end!
 ```
 
 Note the `-D_USE_SOURCE_DATADIRS=ON`, this flag makes CorsixTH use the Lua and other binary resources from the source directory; which is useful for development. If you are building for distribution instead, or plan to install, then leave out that flag. CorsixTH will instead expect these resources to be in `${CMAKE_INSTALL_PREFIX}/share/corsix-th` which is handled automatically by `make install`.
