@@ -23,7 +23,7 @@ To create a new custom level the easiest way to start is to copy the file [Corsi
 Each line beginning with a % sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
 - Name: What the level should be called (within quotes)
-- LevelFile: The name of the binary map file to load. First the Levels directory of the
+- MapFile: The name of the binary map file to load. First the Levels directory of the
   original game will be searched and then the Levels directory of CorsixTH.
 - LevelBriefing: A *one line* introduction text to the level, within quotes.
 
