@@ -1,5 +1,3 @@
-Add links for things.
-
 As of version 0.63, a new hotkey system has been added. By going to the main menu, then the options menu, and then pressing the "Hotkeys" button will take you to the new hotkey assignment window.
 
 The following hotkeys are currently available default key assignments in CorsixTH. Note that this page refers to the latest revision of CorsixTH, any key with a git commit or tag in brackets after it may not be available to you if you are running an old version of CorsixTH, e.g. the latest beta that was released a few months ago.
