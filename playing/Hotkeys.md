@@ -82,7 +82,7 @@ SHIFT + A | Toggles the little advisor doctor in the corner of the in-game scree
 I | Toggles the information bar.
 
 ### Debug Keys
-These can only be used or changed while the game is in [debug mode.](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials).
+These can only be used or changed while the game is in [debug mode.](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
 
 **Key** | **Effect**
 ---|---
