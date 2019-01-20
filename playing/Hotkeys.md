@@ -79,7 +79,7 @@ ALT + A | Toggles announcements.
 ALT + S | Toggles sound effects.
 ALT + M | Toggles music.
 SHIFT + A | Toggles the little advisor doctor in the corner of the in-game screen.
-I | Toggles the information bar.
+I | Turn off the Information boxes on new rooms.
 
 ### Debug Keys
 These can only be used or changed while the game is in [debug mode.](https://github.com/CorsixTH/CorsixTH/wiki/Debugger-Tutorials)
