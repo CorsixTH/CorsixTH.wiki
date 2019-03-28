@@ -69,6 +69,30 @@ Other settings such as resolution can be changed in-game or edited directly in t
 
 If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the [[IRC channel|IRC (Chat)]] or the [mailing list](https://groups.google.com/group/corsix-th-dev).
 
+### How to install on a Mac from GoG
+1. Buy Theme Hospital on GoG, [here](https://www.gog.com/game/theme_hospital)
+2. Download the **windows** version as a back up on to your Mac, you should now have the file `setup_theme_hospital_v3_28027.exe` The number may have changed.
+3. You need to have [innoextract](http://constexpr.org/innoextract/#use) version 1.8 as the 1.7 version shows errors, homebrew currently installs 1.7.
+4. Install xz and boost from homebrew like so,
+(google how to install homebrew if you dont have it):
+>brew install boost
+>
+>brew install xz
+5. Download the 1.8 version from [here](http://constexpr.org/innoextract/files/snapshots/) I went for `innoextract-1.8-dev-2019-01-13.tar.gz`
+6. Extract the tar and in the folder run 
+>cmake .
+
+7. then in the same directory run 
+>make install 
+ 
+8. run 
+>innoextract setup_theme_hospital_v3_28027.exe -d HOSP
+9. I moved the HOSP folder to the root of my hard drive, e.g., `/HOSP`
+10. Download the latest CorsixTH release
+11. Run the `CorsixTH.app`
+12. Select the HOSP folder it should highlight green
+
+
 #### What next?
 
 After trying CorsixTH, you may be interested in sticking around. If you'd like to get slightly more involved, then there are a number of ways to do so:
