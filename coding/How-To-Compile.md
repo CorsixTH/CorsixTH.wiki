@@ -40,9 +40,9 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and OS X) | Optional | Optional | Optional | Used for version check and debugging
 
-* Note A - Homebrew installs SDL2_mixer without mpg123 by default. For mp3 ability install instead with `brew install sdl2_mixer --with-mpg123`.
+* Note A - Homebrew's current recipe for sdl2_mixer does not include the ability to play most music formats. For full ability, including MP3 and FLAC, install instead with `brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb`.
 * Note B - Even if you do not intend to build documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
-* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and OS X. The fix is from [Luasocket PR 69](https://github.com/diegonehab/luasocket/pull/69) and can be applied to 2.0.2 or 3.0-rc1 release with the following command, adjust for the luasocket installation path. `curl -fLsS https://patch-diff.githubusercontent.com/raw/diegonehab/luasocket/pull/69.diff | patch -bfN --verbose /usr/local/share/lua/5.3/socket/http.lua` Alternatively, it is in the master branch, confirmed to work with CorsixTH from 6d5e40c32 onwards.
+* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and OS X. The fix is in the master branch, which can be installed with `luarocks install luasocket --from=http://luarocks.org/dev`.
 
 <a name="gettingthesourcecode"></a>
 ## Getting the source code
@@ -52,7 +52,7 @@ The latest source code can be cloned from the main Git repository. With a comman
     git clone https://github.com/CorsixTH/CorsixTH
 If using a graphical Git client (for example, GitHub for Windows), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
 
-If you do not have a Git client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [tarball of the git repository](http://th.corsix.org/corsix-th-latest.html) is also available.
+If you do not have a Git client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [zip of the git repository](https://github.com/CorsixTH/CorsixTH/archive/master.zip) is also available.
 
 <a name="compiling"></a>
 ## Compiling
@@ -225,15 +225,15 @@ A list of the required libraries and the minimum versions required can be found 
 Since we're using Homebrew it's a simple matter of running the following commands to install these libraries:
 ```sh
     brew install lua sdl2 freetype ffmpeg
-    brew install sdl2_mixer --with-mpg123
+    brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb
 ```
 
-For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries. If there are multiple versions of Lua specified use a number in the following, i.e. luarocks-5.3.
+For Lua version 5.1 rather than 5.3 use `lua@5.1`. Now to install the luarocks libraries. If there are multiple versions of Lua specified use the installation location in the following, i.e. for Lua 5.3 installed by homebrew,
 
 ```sh
-    luarocks-5.3 install lpeg
-    luarocks-5.3 install luafilesystem
-    luarocks-5.3 install luasocket --from=http://luarocks.org/dev
+    luarocks --lua-dir=/usr/local/opt/lua@5.3 install lpeg
+    luarocks --lua-dir=/usr/local/opt/lua@5.3 install luafilesystem
+    luarocks --lua-dir=/usr/local/opt/lua@5.3 install luasocket --from=http://luarocks.org/dev
 ```
 
 ### Compiling CorsixTH (GUI)
@@ -284,12 +284,12 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 If you are comfortable with the command line this method may be quicker and preferable.
 #### CMake
 
-1. Open Terminal in the folder created by cloning the repository and create a makefile project. Run the following command, adjusting the CMake.app folder if necessary.
+1. Open Terminal in the folder created by cloning the repository and create a makefile project. Run the following command, adjusting the CMake.app folder if necessary. CMake can be installed with `brew install cmake`.
 
 ```sh
-/Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications
+/Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications -DCORSIX_TH_DATADIR="Applications/CorsixTH.app/Contents/Resources
 ```
-Note: If there are multiple versions of lua then specify which should be used by adding the following (for lua 5.1 installed by homebrew) `-DLUA_LIBRARY=/usr/local/lib/liblua-5.1.dylib -DLUA_PROGRAM_PATH=/usr/local/bin/lua5.1 -DLUA_INCLUDE_DIR=/usr/local/lua5.1`.
+Note: If there are multiple versions of lua then specify which should be used by adding the following (for lua 5.3 installed by homebrew) `-DLUA_LIBRARY=/usr/local/lib/liblua.5.3.dylib`.
 
 #### make
 
@@ -299,7 +299,7 @@ Note: If there are multiple versions of lua then specify which should be used by
 
 3. Build CorsixTH with `make CorsixTH`
 
-4. Finally run the install target to create a full app, or run the app with the run-corsix-th.sh file in the same folder.
+4. Finally run the install target, with `make install`, to create a full app, or run the app with the run-corsix-th.sh file in the same folder.
 
 ### Help!
 
@@ -309,6 +309,5 @@ If you're having difficulty please come to the [[IRC-(Chat)]] channel or post to
 
 2. If CorsixTH cannot play mp3 files even when compiled with Audio and SDL mixer you may have an old version of the mixer before the switch from smpeg to mpg123. This is fixed with the following:
 ```sh
-brew uninstall --force --ignore-dependencies sdl2_mixer
-brew install sdl2_mixer --with-mpg123
+brew reinstall --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb
 ```
