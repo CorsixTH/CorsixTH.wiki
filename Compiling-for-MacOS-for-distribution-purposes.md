@@ -9,35 +9,27 @@ Xcode and Cmake can just be downloaded and the command line activated.
 * **Xcode** - installed from the App Store
 * **Xcode command line** - installed from the terminal by running `xcode-select --install`
 * **CMake** - https://cmake.org/download/
-* **Cmake command line** - installed from terminal by running `sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install` 
-<br>
+* **Cmake command line** - installed from terminal by running `sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install` or `brew install cmake`.
 
-**The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries for MacOS**
-<br>
+**The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries intended to be part of the release for MacOS**
 
-All downloads can be performed via the command line using Curl, or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archive may require an extractor such as The Unarchiver to be downloaded for free (at the time of writing this) from the App Store.
-<br>
+All downloads can be performed via the command line using Curl or homebrew (`brew fetch -s name`), or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
 - **SDL2** - https://www.libsdl.org/download-2.0.php
 - **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/ 
-- **Lua** - http://www.lua.org/download.html 
-- **LuaRocks** - https://luarocks.github.io/luarocks/releases/ 
-- **wxWidgets** - http://www.wxwidgets.org/downloads/ 
+- **Lua** - http://www.lua.org/download.html
+- **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/ 
 - **FreeType2** - https://download.savannah.gnu.org/releases/freetype/
-- **Timidity** - https://sourceforge.net/projects/timidity/files/TiMidity%2B%2B/
 - **FFmpeg** - https://ffmpeg.org/download.html
-- **Doxygen** - http://www.stack.nl/%7Edimitri/doxygen/ 
-<br>
 
 The below are downloaded and installed using Luarocks once that dependency has been installed
-<br>
+
 * **LuaFileSystem**
 * **LPeg**
 * **LuaSocket**
 
 ### Compiling and Installing Dependencies
 Once all dependencies are downloaded and extracted, the source code for each will need to be configured, compiled and installed. In most cases, this is a simple process via the command line using the following commands:
-<br>
 
 1. `cd /path/to/dependency/directory/` <br> Move into the extracted directory.
 
@@ -45,7 +37,7 @@ Once all dependencies are downloaded and extracted, the source code for each wil
 
 3. `make -j4` <br> Compile the source code. Note - the `-j4` flag is used to specify how many CPU cores/thread will be utilized for compiling.
 
-4. `make install` <br> Installs the compiled code.
+4. `make install` <br> Installs the compiled code. This is optional, but is useful as CMake will find the files without direction.
 <br>
 
 In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
@@ -64,30 +56,25 @@ CXXFLAGS="-stdlib=libc++ -std=c++11" OBJCXXFLAGS="-stdlib=libc++ -std=c++11" LDF
 
 **FFmpeg**
 
+Install yasm from https://yasm.tortall.net/Download.html or `brew install yasm`.
+
 Use the following command instead of `./configure`:
 ```
 ./configure --disable-everything --enable-asm --enable-yasm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
 ```
-
-**Doxygen**
-
-Replace the whole of the process described above with:
+And for `make`:
 ```
-git clone https://github.com/doxygen/doxygen.git
-cd doxygen
-mkdir build
-cd build
-cmake -G "Unix Makefiles" ..
-sudo make install
+LDFLAGS=-headerpad_max_install_names LDLIBS=-headerpad_max_install_names make
 ```
+This solves an install-time fatal error: "error: install_name_tool: changing install names or rpaths can't be redone"
 
 **LuaFileSystem, Lpeg and LuaSocket**
 
-After installing Luarocks, run the following to install all 3 Lua dependencies<br>
+After installing Luarocks (e.g. `homebrew install luarocks`), run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.<br>
 ```
-sudo -H luarocks install luafilesystem
-sudo -H luarocks install lpeg
-sudo -H luarocks install luasocket
+luarocks --lua-dir=/usr/local/opt/lua@5.3 install luafilesystem
+luarocks --lua-dir=/usr/local/opt/lua@5.3 install lpeg
+luarocks --lua-dir=/usr/local/opt/lua@5.3 install luasocket
 ```
 ## Building CorsixTH
 ### Download
