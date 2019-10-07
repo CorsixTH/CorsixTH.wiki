@@ -70,28 +70,17 @@ struct some_data_container_t {
 
 #### Variable naming
 
-All variables, with the exception of local variables, should have a prefix on their name giving their scope:
+In the past variable names would start with a type indicator prefix. This is no longer recommended and should be excluded from any new variables.
 
-
-  **Variable Scope** | **Prefix**
-  -------------------|-----------
-  Global | `g*`
-  Local | (none)
-  Class Member | `m_`
-  Class Static Member | `ms_`
-  Struct Member | (none)
-
-*Note: In the past variable names would start with a type indicator prefix. This is no longer recommended and should be excluded from any new variables. Old variables will be left alone unless they otherwise need to be refactored*
-
-After the prefixes, variable names should use CamelCase, with the first character being lower-case:
+Variable names should use CamelCase, with the first character being lower-case:
 ```cpp
 int64_t g_someGlobal64BitInteger;
 class SomeClass {
-  std::vector<int> m_someIntegers;
+  std::vector<int> someIntegers;
   void method() {
     double someLocalFloatingPointVariable;
   }
-  static bool ms_someStaticBoolean;
+  static bool someStaticBoolean;
 };
 ```
 
