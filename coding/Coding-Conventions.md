@@ -33,22 +33,9 @@ SOFTWARE.
 */
 ```
 
-#### Line widths
+#### Formatting
 
-Where it makes sense, lines should be broken to avoid having more than 80 characters on a line.
-
-#### Indentation (C/C++)
-
-Code should be indented using 4 spaces, not tabs. Braces for control statements should go on their own line, with indentation equal to that of the control statement:
-```cpp
-do_something();
-if(some_var)
-{
-    do_another_thing();
-    do_third_thing();
-}
-do_final_thing();
-```
+Formatting should follow the Google C++ Style Guide. This is enforced through the use of the included `.clang-format` file.
 
 #### Include guards
 
@@ -66,20 +53,18 @@ Where `<filename>` is the name of the file translated to upper-case, and without
 
 Class names should use CamelCase, starting with an upper-case character. Plain old data structures should have lower-case names, with underscores between words, and the `*t` suffix. For example:
 ```cpp
-class SomeComplexClass
-{
+class SomeComplexClass {
 public:
-    SomeComplexClass();
-    virtual ~SomeComplexClass();
-    void method();
+  SomeComplexClass();
+  virtual ~SomeComplexClass();
+  void method();
 private:
-    /* members, etc. */
+  /* members, etc. */
 };
 
-struct some_data_container_t
-{
-    int iSomeIntegerValue;
-    bool bSomeBoolean;
+struct some_data_container_t {
+  int iSomeIntegerValue;
+  bool bSomeBoolean;
 };
 ```
 
@@ -101,14 +86,12 @@ All variables, with the exception of local variables, should have a prefix on th
 After the prefixes, variable names should use CamelCase, with the first character being lower-case:
 ```cpp
 int64_t g_someGlobal64BitInteger;
-class SomeClass
-{
-    std::vector<int> m_someIntegers;
-    void method()
-    {
-        double someLocalFloatingPointVariable;
-    }
-    static bool ms_someStaticBoolean;
+class SomeClass {
+  std::vector<int> m_someIntegers;
+  void method() {
+    double someLocalFloatingPointVariable;
+  }
+  static bool ms_someStaticBoolean;
 };
 ```
 
