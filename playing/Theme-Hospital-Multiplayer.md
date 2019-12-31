@@ -1,7 +1,23 @@
-This is a guide showing how one can play Theme Hospital (to avoid confusion *not* CorsixTH) over the internet on almost any OS. The information is from an excellent blog at http://blog.webicity.info/2009/10/13/theme-hospital-on-modern-computers/.
+This is a guide showing how one can play Theme Hospital (to avoid confusion *not* CorsixTH) over the internet on almost any OS.
 
 An installation of Theme Hospital is of course required. There are a number of versions out there. The patched, dos compatible one is needed. If you have one file called WinMain.exe and one called Hospital.exe in your installation directory you should be fine.
-You will also need DOSBox, which can be obtained [here](http://www.dosbox.com/download.php?main=1).
+
+## Windows version
+
+IPX wrappers exist to play old multiplayer games on Windows (but they may not work with Wine on other platforms). Here is how to setup one of them:
+
+1. Download [IPX Wrapper](https://www.solemnwarning.net/ipxwrapper/).
+2. Uncompress the ZIP file.
+3. Put the four *.dll files in Theme Hospital's folder (along with Winmain.exe).
+4. Open the directplay-win*.reg file corresponding to your system architecture (you should find it in the Computer properties; if you don't know, it's not so bad if you merge both files). It usually asks for confirmation: choose Yes.
+
+From now on, you should be able to play Theme Hospital on a private network, notably a Local Area Network. To play accross the Internet, you'll have to setup or join a Virtual Private Network, either [with your OS's features](https://www.howtogeek.com/135996/how-to-create-a-vpn-server-on-your-windows-computer-without-installing-any-software/) or with a piece of software like Hamachi.
+
+## DOS version
+
+The information is from an excellent blog at http://blog.webicity.info/2009/10/13/theme-hospital-on-modern-computers/.
+
+You will need DOSBox, which can be obtained [here](http://www.dosbox.com/download.php?main=1).
 
 ### Setup
 
@@ -23,7 +39,7 @@ You can omit ` <port> `, it will then default to 213. If that doesn't work you c
 
 #### Acting as a client
 
-Ask the server player what IP he/she has. (Use www.whatismyip.com to find out). Then enter the following:
+Ask the server player what IP he/she has. (Use www.whatismyip.com to find out.) Then enter the following:
 
 ` ipxnet connect <ip-address> <port> `
 
