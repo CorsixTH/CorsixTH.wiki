@@ -9,7 +9,7 @@ Xcode and Cmake can just be downloaded and the command line activated.
 * **Xcode** - installed from the App Store
 * **Xcode command line** - installed from the terminal by running `xcode-select --install`
 * **CMake** - https://cmake.org/download/
-* **Cmake command line** - installed from terminal by running `sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install` or `brew install cmake`.
+* **Cmake command line** - installed from terminal by running `sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install`.
 
 **The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries intended to be part of the release for MacOS**
 
@@ -70,7 +70,7 @@ This solves an install-time fatal error: "error: install_name_tool: changing ins
 
 **LuaFileSystem, Lpeg and LuaSocket**
 
-After installing Luarocks (e.g. `homebrew install luarocks`), run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.<br>
+After installing Luarocks run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.<br>
 ```
 luarocks --lua-dir=/usr/local/opt/lua@5.3 install luafilesystem
 luarocks --lua-dir=/usr/local/opt/lua@5.3 install lpeg
@@ -98,12 +98,11 @@ Get the most up to date version by running `git clone https://github.com/CorsixT
 
 ### Build and Install using Xcode
 1.  With Xcode open, in the menu bar, navigate to **Product** > **Scheme** > **Edit** > **Scheme** > **Run** > **Arguments Passed On Launch**
-2. Click the **+** symbol and enter `interpreter=/Users/colin/CorsixTH-gen/CorsixTH-$VERSION/CorsixTH/CorsixTH.lua` into the text box, then click **Close**
-3. In the menu bar, select **Product** > **Scheme** > **ALL_BUILD**
-4. Click the **Play button** in the top left of the Xcode window to build CorsixTH
-5. If no errors are generated (warnings are fine), in the menu bar, select **Product** > **Scheme** > **install**
-6. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animviewer if selected)
-7. The `.app` should now be located in `/Applications`.
+2. In the menu bar, select **Product** > **Scheme** > **ALL_BUILD**
+3. Click the **Play button** in the top left of the Xcode window to build CorsixTH
+4. If no errors are generated (warnings are fine), in the menu bar, select **Product** > **Scheme** > **install**
+5. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animviewer if selected)
+6. The `.app` should now be located in `/Applications`.
 
 ### Finishing touches
 Manually copy the lfs and lpeg dependencies to the `.app` using the following commands:
