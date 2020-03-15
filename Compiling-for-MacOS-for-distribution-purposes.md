@@ -1,15 +1,21 @@
-This page details how to compile CorsixTH on MacOS so that the resulting .app can be distributed for use by others.
+This page details how to compile CorsixTH on MacOS so that the resulting .app can be distributed for use by others which involves the process of manually downloading, compiling and installing all dependencies from the command line using Terminal. 
 
-This process involves manually downloading, compiling and installing all dependencies from the command line (using Terminal), rather than utilising the quicker method of installing Homebrew and using it to download and install the dependencies which results in a `.app` that will not run on other machines that do not have the dependencies installed.
+Do not use Homebrew as doing so will result in a `CorsixTH.app` that will not run on other machines that do not have the dependencies installed.
 
 ## Dependencies
 ### Downloading Dependencies
 Xcode and Cmake can just be downloaded and the command line activated.
 
 * **Xcode** - installed from the App Store
-* **Xcode command line** - installed from the terminal by running `xcode-select --install`
+* **Xcode command line** - installed from the terminal by running 
+```
+xcode-select --install
+```
 * **CMake** - https://cmake.org/download/
-* **Cmake command line** - installed from terminal by running `sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install`.
+* **Cmake command line** - installed from terminal by running 
+```
+sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
+```
 
 **The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries intended to be part of the release for MacOS**
 
@@ -18,9 +24,11 @@ All downloads can be performed via the command line using Curl or via the GUI us
 - **SDL2** - https://www.libsdl.org/download-2.0.php
 - **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/ 
 - **Lua** - http://www.lua.org/download.html
+- **LuaRocks** - https://luarocks.github.io/luarocks/releases/ 
 - **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/ 
 - **FreeType2** - https://download.savannah.gnu.org/releases/freetype/
-- **FFmpeg** - https://ffmpeg.org/download.html
+- **yasm** - https://yasm.tortall.net/Download.html (must be installed before ffmpeg)
+- **ffmpeg** - https://ffmpeg.org/download.html
 
 The below are downloaded and installed using Luarocks once that dependency has been installed
 
@@ -31,59 +39,64 @@ The below are downloaded and installed using Luarocks once that dependency has b
 ### Compiling and Installing Dependencies
 Once all dependencies are downloaded and extracted, the source code for each will need to be configured, compiled and installed. In most cases, this is a simple process via the command line using the following commands:
 
-1. `cd /path/to/dependency/directory/` <br> Move into the extracted directory.
+1. Move into the extracted directory:
+```
+cd /path/to/dependency/directory/
+```
 
-2. `./configure` <br> Configure the source code so it is ready to compile.
+2. Configure the source code so it is ready to compile:
+```
+./configure
+```
 
-3. `make -j4` <br> Compile the source code. Note - the `-j4` flag is used to specify how many CPU cores/thread will be utilized for compiling.
+3. Compile the source code. Note - the `-j4` flag is used to specify how many CPU cores/thread will be utilised for compiling:
+```
+make -j4
+```
 
-4. `make install` <br> Installs the compiled code. This is optional, but is useful as CMake will find the files without direction.
-<br>
+4. Install the compiled code.
+```
+sudo make install
+```
 
 In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
 
-**Lua**
+**Lua**<br>
+Do not use the `./configure` command and instead of `make -j4`, use the command:
+```
+make -j4 macosx test
+``` 
 
-Use `make -j4 macosx test` <br>
-instead of `make -j4`<br>
-
-**wxWidgets**
-
+**wxWidgets**<br>
 Use the following command instead of `./configure`:
 ```
 CXXFLAGS="-stdlib=libc++ -std=c++11" OBJCXXFLAGS="-stdlib=libc++ -std=c++11" LDFLAGS="-stdlib=libc++" ./configure
 ```
 
-**FFmpeg**
-
-Install yasm from https://yasm.tortall.net/Download.html.
-
+**FFmpeg**<br>
 Use the following command instead of `./configure`:
 ```
-./configure --disable-everything --enable-asm --enable-yasm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
+./configure --disable-everything --enable-asm --enable-x86asm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
 ```
-And for `make`:
-```
-LDFLAGS=-headerpad_max_install_names LDLIBS=-headerpad_max_install_names make
-```
-This solves an install-time fatal error: "error: install_name_tool: changing install names or rpaths can't be redone"
 
-**LuaFileSystem, Lpeg and LuaSocket**
-
-After installing Luarocks run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.<br>
+**LuaFileSystem, Lpeg and LuaSocket**<br>
+After installing Luarocks run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.
 ```
-luarocks --lua-dir=/usr/local/opt/lua@5.3 install luafilesystem
-luarocks --lua-dir=/usr/local/opt/lua@5.3 install lpeg
-luarocks --lua-dir=/usr/local/opt/lua@5.3 install luasocket
+sudo -H luarocks install luafilesystem
+sudo -H luarocks install lpeg
+sudo -H luarocks install luasocket
 ```
 ## Building CorsixTH
 ### Download
 
-Download and extract the latest version of the source code from from https://github.com/CorsixTH/CorsixTH/releases <br>
+Download and extract the latest version of the source code from from https://github.com/CorsixTH/CorsixTH/releases 
 
-or <br>
+**or**
 
-Get the most up to date version by running `git clone https://github.com/CorsixTH/CorsixTH`
+Get the most up to date source code by running 
+```
+git clone https://github.com/CorsixTH/CorsixTH
+```
 
 ### Configure using Cmake
 1. Open **Cmake**.
@@ -92,17 +105,18 @@ Get the most up to date version by running `git clone https://github.com/CorsixT
 4. Click **Configure**. If a non-existent directory was specified, click **Yes** in the warning prompt to create it.
 5. In the window that appears, select **Xcode as the generator** and leave **Use default native compilers** selected and click **Done**.
 6. A check will then be performed to ensure all dependencies are met. Once this has completed, change the option for `CMAKE_INSTALL_PREFIX` from `/usr/local` to `/Applications`.
-7. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEWER` if a build of Animviewer build is also desired.
-8. Click **Configure** again so all the values get populated and are valid.
-9. Click **Generate** and then click **Open Project**.
+7. Add to the option `CMAKE_OSX_DEPLOYMENT_TARGET` the value `10.10`.
+8. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEWER` if a build of Animviewer build is also desired.
+9. Click **Configure** again so all the values become populated and are valid.
+10. Click **Generate** and then click **Open Project**.
 
 ### Build and Install using Xcode
 1.  With Xcode open, in the menu bar, navigate to **Product** > **Scheme** > **Edit** > **Scheme** > **Run** > **Arguments Passed On Launch**
 2. In the menu bar, select **Product** > **Scheme** > **ALL_BUILD**
 3. Click the **Play button** in the top left of the Xcode window to build CorsixTH
 4. If no errors are generated (warnings are fine), in the menu bar, select **Product** > **Scheme** > **install**
-5. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animviewer if selected)
-6. The `.app` should now be located in `/Applications`.
+5. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animviewer if selected in Cmake)
+6. `CorsixTH.app` should now be located in `/Applications`.
 
 ### Finishing touches
 Manually copy the lfs and lpeg dependencies to the `.app` using the following commands:
