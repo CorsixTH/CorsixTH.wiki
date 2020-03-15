@@ -93,7 +93,7 @@ Download and extract the latest version of the source code from from https://git
 
 **or**
 
-Get the most up to date source code by running 
+Get the most up to date source code by running:
 ```
 git clone https://github.com/CorsixTH/CorsixTH
 ```
@@ -119,7 +119,7 @@ git clone https://github.com/CorsixTH/CorsixTH
 6. `CorsixTH.app` should now be located in `/Applications`.
 
 ### Finishing touches
-Manually copy the lfs and lpeg dependencies to the `.app` using the following commands:
+Manually copy the lfs and lpeg dependencies to `CorsixTH.app` using the following commands:
 ```
 cp /usr/local/lib/lua/5.3/lfs.so /Applications/CorsixTH.app/Contents/Resources/
 cp /usr/local/lib/lua/5.3/lpeg.so /Applications/CorsixTH.app/Contents/Resources/
