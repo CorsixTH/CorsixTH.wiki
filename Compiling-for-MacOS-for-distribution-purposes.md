@@ -56,7 +56,7 @@ CXXFLAGS="-stdlib=libc++ -std=c++11" OBJCXXFLAGS="-stdlib=libc++ -std=c++11" LDF
 
 **FFmpeg**
 
-Install yasm from https://yasm.tortall.net/Download.html or `brew install yasm`.
+Install yasm from https://yasm.tortall.net/Download.html.
 
 Use the following command instead of `./configure`:
 ```
