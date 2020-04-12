@@ -18,7 +18,7 @@ Since we don't want to create things more than once the same syntax is used in t
 
 #### Creating Custom Levels
 
-To create a new custom level the easiest way to start is to copy the file [CorsixTH directory]/Levels/example.level and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
+To create a new custom level the easiest way to start is to copy the file [CorsixTH directory]/Levels/example.level to [[CorsixTH User Directory]](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File#location-of-configuration-file)/Levels/ and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
 Each line beginning with a % sign are directives to use when loading the game, such as what
 the level is called and where to find the map file. Available commands:
