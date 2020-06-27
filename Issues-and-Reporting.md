@@ -44,20 +44,89 @@ Here it can be helpful to include screenshots of any visual errors that happen o
 ### Additional guidance
 *Where do I find my savegames/gamelog.txt?*\
 These files and folders are located in the paths below. Savegames will be in their own Saves directory.
- *Operating System* | *Location (typical)* |
+| *Operating System* | *Location (typical)* |
 |--------------------------|--------------------------------------------------|
 | Linux / OS X | `${XDG_CONFIG_HOME}/CorsixTH/Saves` or `~/.config/CorsixTH/` |
 | Windows (7, 8, 10) | `C:\Users\<username>\Appdata\Roaming\CorsixTH\` |
 | Windows (2000 / XP) | `C:\Documents and Settings\$(User)\Application Data\CorsixTH\` |
 
 *How can I take a screenshot?*\
-CorsixTH supports native screenshots through the Ctrl+S key combination. They save as BMP images to the directory mentioned above. You can also do the following options:\
-Windows: `PrtSc` (whole screen) or `Alt+PrtSc` (current window), which save to your clipboard. You can also use the snipping tool to take screenshots (click and drag capture box).\
-Mac: `Shift + Command + 3` (whole screen) or `Shift + Command + 4` (click and drag capture box). These save to your desktop.\
-Linux (based on Ubuntu): `PrtSc` (whole screen) or `Alt+PrtSc` (current window). These should then prompt where to save the screenshot.
+CorsixTH supports native screenshots through the `Ctrl+S` key combination. They save as BMP images to the directory mentioned above. You can also do the following options:\
+<ins>Windows:</ins> `PrtSc` (whole screen) or `Alt+PrtSc` (current window), which save to your clipboard. You can also use the snipping tool to take screenshots (click and drag capture box).\
+<ins>Mac:</ins> `Shift + Command + 3` (whole screen) or `Shift + Command + 4` (click and drag capture box). These save to your desktop.\
+<ins>Linux (based on Ubuntu):</ins> `PrtSc` (whole screen) or `Alt+PrtSc` (current window). These should then prompt where to save the screenshot.
 
 *I can develop/code and want to try and help solve this issue*\
 If you are able to spare any free time to helping the CorsixTH project it is greatly appreciated. Even providing ideas or sleuthing can help out.
 
 ## For maintainers
-TBD
+Issues are broken down into various components to better signify the affected area, severity of the issue, the kind of issue, and its status. The tables below aim to mark general definitions of each part. The priority label of an issue is often important to signify what needs working on sooner than later. If you plan to fix a reported issue it is important to signify you are doing so; as suggested in the [Contributing Guidelines](https://github.com/CorsixTH/CorsixTH/blob/master/CONTRIBUTING.txt)
+
+<!-- lewri note: Should I end up doing work on labels this table will have to change -->
+### Priority
+The effect this issue has on gameplay
+| Priority | Definition | Example |
+|----------|------------|---------|
+| Critical | A very significant game-breaking bug that needs urgent addressing. Most of these would normally be caught during RC testing | Game does not launch across all Windows 10 systems
+| High | A significant bug that may be game-breaking, and requires addressing before the next release | Exploding rooms can crash the game
+| Medium | A bug that has a reasonable impact on the game but may not be game-breaking. The bug may cause some erroneous game behaviour | A room gets locked out to all patients and staff
+| Low | A bug that has a small impact on the game; and is usually fully recoverable or easily worked around. | Having jukebox window open prevents saving game |
+
+
+### States
+Breakdown the progress of an issue
+| State | Definition |
+|-------|------------|
+| Needs info | Information is missing from the issue, or additional insight is needed from the reporter |
+| Needs 'before problem' savegame | Either a save is missing from the report (and is needed), or the save provided can't be used to reproduce the issue |
+| Investigating | Issue is being looked into for further
+| Reproducible | Issue verified it happens |
+| Accepted | Issue accepted to be fixed |
+| Discussion | Attached to issues that do not have clear guidance on resolution |
+| Needs dev | Issue may have been worked on by another developer but since orphaned/abandoned. Or is awaiting development |
+| Future | A low priority issue that will be addressed at a future point |
+| Duplicate | Issue already exists |
+| Invalid | Issue report did not have enough information, or reported on an outdated version of CorsixTH |
+| Upstream | Issue lies with a 3rd party component |
+| Wontfix | Issue is not an issue, or it is very insignificant |
+| Fixed | Not currently in use |
+| Needs review | Not currently in use |
+| Stuck | Not currently in use |
+
+### Reported
+Several environmental factors that are specific to an issue
+| Reported | Definition |
+|----------|------------|
+| OSX | Issue specifically affecting Mac OS |
+| Linux | Issue specifically affecting Linux |
+| Lua x.x | Issues related to version of Lua |
+| LuaJIT | Issues related to Lua's Just-in-time compiler |
+
+### Component
+Issues relating to components of CorsixTH
+| Component | Definition |
+|-----------|------------|
+| AnimView | <!-- --> |
+| Graphical | The graphical components of CorsixTH such as tiles, objects etc. |
+| LevelEdit | Refers to the level editor |
+| Logic | All logic components |
+| Map | Mapping |
+| MapEdit | Refers to the map editor |
+| SDL2 | Handles the audio/graphical/hardware components that communicate with the operating system |
+| Translation | Deals with the various languages CorsixTH supports |
+| UI | The user interface of CorsixTH |
+
+### Type
+Defines the general nature of the issue
+| Type | Definition |
+|------|------------|
+| Bug | Generic label for issues |
+| CodeRewrite | A request to change the code of a specific function/element |
+| Enhancement | An improvement to part of the game |
+| Game crash | A bug that causes the game to crash, which may not be recoverable |
+| Game error | Warning messages within the game during normal play that may be recoverable |
+| Patch | A proposal to make a small change to address an issue |
+| Regression | Breakage of an existing feature caused by introduction of new code |
+| Suggestion | Similar to enhancement |
+| Unexpected behaviour | Anything unexpected |
+| Task | Not currently in use | 
