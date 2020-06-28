@@ -62,6 +62,11 @@ If you are able to spare any free time to helping the CorsixTH project it is gre
 ## For maintainers
 Issues are broken down into various components to better signify the affected area, severity of the issue, the kind of issue, and its status. The tables below aim to mark general definitions of each part. The priority label of an issue is often important to signify what needs working on sooner than later. If you plan to fix a reported issue it is important to signify you are doing so; as suggested in the [Contributing Guidelines](https://github.com/CorsixTH/CorsixTH/blob/master/CONTRIBUTING.txt)
 
+**META issues**\
+The CorsixTH GitHub currently has two meta issues that encompass a varied set of issues for better tracking. Any issues related to these should be linked as such.\
+[\[META\] Support for blocking off areas of the hospital](https://github.com/CorsixTH/CorsixTH/issues/826)\
+[\[META\] Graphical Glitches in game](https://github.com/CorsixTH/CorsixTH/issues/1638)
+
 <!-- lewri note: Should I end up doing work on labels this table will have to change -->
 ### Priority
 The effect this issue has on gameplay
