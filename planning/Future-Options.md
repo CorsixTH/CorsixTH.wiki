@@ -18,35 +18,23 @@ It has also been suggested that there be a cheat to specialise a chosen doctor -
 
 Different options for utilising staff including:
   
-Making specialist staff only work in the room of their specialism and a local staff room i.e.  
-
-Surgeons only working in the Operating Theatre, and only in pairs not alone.
-
-Doctors can only work in clinics.
-
-Allowing nurses to work in other rooms i.e. blood machine room.
-
-Consultants are the only ones that can diagnose.
-
-Placing the desired receptionist against the preferred desk of the player.
-
-Staff notice queues are building up and go to spare rooms from their empty queue patient-serving room or the staff room sooner.
-
-For trainees to return to the same room they were in before (Consultant too) so that they continue to learn the (chosen) skills first.
-
-When staff are called to a room that the nearest one takes the call in preference to someone at the other end of the hospital.
+- Making specialist staff only work in the room of their specialism and a local staff room i.e.  
+  - Surgeons only working in the Operating Theatre, and only in pairs not alone.
+  - Doctors can only work in clinics.
+- Allowing nurses to work in other rooms i.e. blood machine room.
+- Consultants are the only ones that can diagnose.
+- Placing the desired receptionist against the preferred desk of the player.
+- Staff notice queues are building up and go to spare rooms from their empty queue patient-serving room or the staff room sooner.
+- For trainees to return to the same room they were in before (Consultant too) so that they continue to learn the (chosen) skills first.
+- When staff are called to a room that the nearest one takes the call in preference to someone at the other end of the hospital.
 
 #### Rooms
 
-Different shaped rooms, with more than four walls, which would fit into some of the spaces left after common room choices or (sometimes deliberate) awkward outer wall shapes.
-
-Option to choose the wall and floor colour during room build.
-
-Multiple room doors with path finding consideration, forum post.](http://forums.corsixth.com/index.php/topic,5279.msg6775.html)
-
-Make some rooms smaller or add more objects so that the player can feel the size is necessary.
-
-Move a made-and-edited room. Discussion, but not coding, started in [issue 398.](https://github.com/CorsixTH/CorsixTH/issues/398)
+- Different shaped rooms, with more than four walls, which would fit into some of the spaces left after common room choices or (sometimes deliberate) awkward outer wall shapes.
+- Option to choose the wall and floor colour during room build.
+- Multiple room doors with path finding consideration, forum post. [http://forums.corsixth.com/index.php/topic,5279.msg6775.html](http://web.archive.org/web/20190506172230/http://forums.corsixth.com/index.php/topic,5279.msg6775.html)
+- Make some rooms smaller or add more objects so that the player can feel the size is necessary.
+- Move a made-and-edited room. Discussion, but not coding, started in [issue 398.](https://github.com/CorsixTH/CorsixTH/issues/398)
 
 #### Objects
 
@@ -58,21 +46,17 @@ Some automatic random garden items and road and path edge placements, e.g. Hedge
 
 #### Custom Campaigns
 
-Translatable level briefings for custom maps and campaigns.
-
-Option to start a new campaign or resume existing campaign and then be taken to a second menu that shows which levels are completed, with the option to resume or restart the latest level.
+- Translatable level briefings for custom maps and campaigns.
+- Option to start a new campaign or resume existing campaign and then be taken to a second menu that shows which levels are completed, with the option to resume or restart the latest level.
 
 #### Operating system specific/Installer
 
-Participate in windows error reporting.
+- Participate in windows error reporting.
+- Have signed executables, apps and packages.
+- Give every executable and dll files a version number. This is easier for testing. It is then possible to see which version of CorsixTH or a dll file is used and if that file needs an update to resolve an issue. 
+- Provide support for other operating systems where it makes sense to be in the same project. Forks to support considerably different platforms and interfaces, e.g. Android, are listed [in a forum thread.](http://web.archive.org/web/20190506172230/http://forums.corsixth.com/index.php/topic,1941.msg2557.html) 
 
-Have signed executables, apps and packages.
-
-Give every executable and dll files a version number. This is easier for testing. It is then possible to see which version of CorsixTH or a dll file is used and if that file needs an update to resolve an issue. 
-
-Provide support for other operating systems where it makes sense to be in the same project. Forks to support considerably different platforms and interfaces, e.g. Android, are listed [in a forum thread.](http://forums.corsixth.com/index.php/topic,1941.msg2557.html#msg2557) 
-
-#### Save game dialog
+#### Save game dialogue
 
 Add to the save game format so that it can be known which level, map and campaign it is from the save headers.
 
@@ -125,10 +109,10 @@ Provide support for scenarios with more than one timer i.e. emergencies at the s
 
 #### Miscellaneous
 
-Ability to bribe the local authority or a charity for a reputation boost.  There should of course be a chance that the player be caught out (bad headlines in the paper or a letter from an anti corruption unit) and then a reputation loss.
+- Ability to bribe the local authority or a charity for a reputation boost.  There should of course be a chance that the player be caught out (bad headlines in the paper or a letter from an anti corruption unit) and then a reputation loss.
 
-Ability to spend more on research.
+- Ability to spend more on research.
 
-Within the patient dialog, read their thoughts about the player's hospital. Could include the thoughts about competitors.
+- Within the patient dialog, read their thoughts about the player's hospital. Could include the thoughts about competitors.
 
-Seasonal illness variations e.g. more broken bones in winter months, more Elvis impersonators in the month after his death.
+- Seasonal illness variations e.g. more broken bones in winter months, more Elvis impersonators in the month after his death.
