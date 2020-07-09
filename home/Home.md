@@ -22,7 +22,7 @@ Please use the list of page links which can be found on the right hand side of t
 -----
 ##### Downloads
 
-**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)** 
+**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases/latest)** 
 
 **[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
 
