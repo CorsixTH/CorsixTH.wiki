@@ -49,7 +49,7 @@
 [Top](#Index)
 ### Version 0.20
 
-**Promo Video**
+**Promo Video**\
 [![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
 
 **Gameplay**
