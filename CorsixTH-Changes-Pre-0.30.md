@@ -49,6 +49,9 @@
 [Top](#Index)
 ### Version 0.20
 
+**Promo Video**
+[![Watch a video at youtube](http://img.youtube.com/vi/6-oZjCtyeko/0.jpg)](http://www.youtube.com/watch?v=6-oZjCtyeko)
+
 **Gameplay**
 
 - Added: Radiators and other "edge tile" objects now occupy just one edge of the tile, inline with the original game. As a result one tile corridors can now be heated properly. An addition is that you can place many such objects on a single tile as long as they face different directions.
