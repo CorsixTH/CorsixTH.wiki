@@ -47,7 +47,6 @@
 - Added: Street lamps and the dead looking tree.
 
 [Top](#Index)
-
 ### Version 0.20
 
 **Gameplay**
@@ -117,24 +116,34 @@
 [Top](#Index)
 ### Version 0.11
 
+[Top](#Index)
 ### Version 0.10
 
+[Top](#Index)
 ### Version 0.01
 
+[Top](#Index)
 ### Beta 8
 
+[Top](#Index)
 ### Beta 7
 
+[Top](#Index)
 ### Beta 6
 
+[Top](#Index)
 ### Beta 5
 
+[Top](#Index)
 ### Beta 4
 
+[Top](#Index)
 ### Beta 3
 
+[Top](#Index)
 ### Beta 2
 
+[Top](#Index)
 ### Beta 1
 .
 .
@@ -150,3 +159,4 @@
 .
 
 .
+[Top](#Index)
