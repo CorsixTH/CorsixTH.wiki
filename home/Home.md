@@ -18,6 +18,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[Facebook](https://www.facebook.com/CorsixTH)**  
 **[Twitter](https://twitter.com/CorsixTH)**  
 **[Reddit](https://reddit.com/r/corsixTH)**   
+**[Discord](https://discord.gg/Mxeztvh)**
 
 -----
 ##### Downloads
