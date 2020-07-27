@@ -3,11 +3,11 @@
 | ------- | ------------ | ------- |
 | **[0.21](#Version-021)** | _5th May 2013_ | This is mainly a bugfix release, but a few minor features are still also introduced, see the changelog |
 | **[0.20](#Version-020)** | _24th March 2013_ | In this version major new features include in-game movies, objects that occupy only the edge of a tile (such as the radiator) and the graph window with statistics. |
-| **[0.11](#Version-011)** | _17th November 2012_ |
-| **[0.10](#Version-010)** | _24th September 2012_ |
-| **[0.01](#Version-001)** | _24th March 2012_
-| **[Beta 8](#Beta-8)** | _24th September 2011_ |
-| **[Beta 7](#Beta-7)** | _24th June 2011_ |
+| **[0.11](#Version-011)** | _17th November 2012_ | This is a bugfix release. For known issues etcetera, check out the changelog of 0.10 |
+| **[0.10](#Version-010)** | _24th September 2012_ | Most notable new features this time are the addition of earthquakes and that handyman priorities are functional. |
+| **[0.01](#Version-001)** | _24th March 2012_ | New features include awards at the end of the year, a new mode called "Free Build Mode" and priorities for adviser messages. Furthermore there are as usual of course a lot of bugs that have been squashed! |
+| **[Beta 8](#Beta-8)** | _24th September 2011_ | The most noticeable new feature in this release is VIP visits! Happy gaming! |
+| **[Beta 7](#Beta-7)** | _24th June 2011_ | Rotuine release |
 | **[Beta 6](#Beta-6)** | _24th March 2011_ |
 | **[Beta 5](#Beta-5)** | _24th December 2010_ |
 | **[Beta 4](#Beta-4)** | _12th November 2010_ |
@@ -121,21 +121,202 @@
 ***
 ### Version 0.11
 
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/ElKXm65W2qg/0.jpg)](http://www.youtube.com/watch?v=ElKXm65W2qg)
+
+**Gameplay**
+
+- Fix: Patients were not fully diagnosed according to settings in the policy screen.
+- Fix: The game now handles a player trying to cheat into an earthquake on levels 1-4.
+- Fix: It was not possible to sell equipment in rooms if you had a negative balance.
+- Fix: Handymen could not be placed inside rooms.
+- Fix: Handymen would get called to clean soot in blown up rooms.
+- Fix: Machines that need to be repaired will now cancel that request if they are blown up.
+- Fix: If a cured patient was leaving a room just as it crashed because of an earthquake the game would throw an error.
+- Fix: Alien DNA could under some circumstances not have the "concentrate research" button clicked without triggering a crash.
+- Fix: A crash occurring under some circumstances if the player picked up a staff member.
+
+  
+**User Interface**
+
+- Enchancement: Since consultants are unable to learn new skills icons for not yet fully learned skills are now removed when a doctor is promoted.
+- Fix: Disabling background music no longer disables sound effects on Windows.
+- Fix: Checking if a sound exists crashed the game if there was no sound archive at all.
+- Fix: If the player paused the game from the top menu bar while an earthquake was active it would be impossible to scroll.
+
+**Graphics**
+
+- Fix: On a few levels some sliding doors would not animate correctly.
+- Fix: Vomiting standard males had the wrong animation.
+
 [Top](#Index)
 ***
 ### Version 0.10
+**Known Issues**
+
+- If the X-Ray Viewer is inaccessible in the Operating Theatre no image will be shown on it.
+- If the user exits the game via "the cross" when in windowed mode settings are not saved.
+- Radiators and other "edge tile" objects occupy a whole tile instead of just one edge of the tile.
+
+**Gameplay**
+
+- Added: Earthquakes have recently been reported!
+- Added: Handyman priorities have been added. They can also be told to stay and respond to calls in one building (parcel) only.
+- Added: Staff's happiness will change due to more environmental factors.
+- Change: The files containing dumped strings are now created alongside the config file instead of in the installation directory.
+- Fix: Handymen will now meander inside a room until the machine which needs repair is free for use.
+- Fix: The URL in the config file pointing to better quality music was outdated. Note that this only affects new installations.
+- Fix: Two identical entries were shown in the drug casebook if a new disease was discovered when it was open.
+- Fix: Don't crash when a saved game with the town map open is loaded.
+- Fix: Too large rooms could make them unusable.
+- Some graphical glitches have been fixed.
+
+**User Interface**
+
+- Added: The Map Editor and Animation Viewer have new icons.
+- Change: In debug mode all gamelog output is now also displayed in the command prompt.
+- Fix: Don't initiate a window move if it happens to be below a top menu selection.
+- Fix: Don't show the main menu under any circumstances when closing the options menu in-game.
+
+**Map Editor**
+
+- Fix: The "Save" and "Save As" buttons now do what they should do.
+- Fix: There were some strange log messages on opening the editor.
+- Added: The arrow keys can now be used to scroll the map.
+- Change: Removed a lot of tiles from the palette, since maps may not work as intended if they would be used.
 
 [Top](#Index)
 ***
 ### Version 0.01
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/ILu-Wb8YHR0/0.jpg)](http://www.youtube.com/watch?v=ILu-Wb8YHR0)
+
+**Known Issues**
+
+- If the X-Ray Viewer is inaccessible in the Operating Theatre no image will be shown on it.
+- If the user exits the game via "the cross" when in windowed mode settings are not saved.
+- Radiators and other "edge tile" objects occupy a whole tile instead of just one edge of the tile.
+
+**Gameplay**
+
+- Added: A host of awards given at year end.
+- Added: A new mode: Free Build Mode. In this mode you don't have to worry about money. All custom maps can be played in this mode.
+- Added: Patient animations such as yawning and checking watch when waiting.
+- Change: The queue size for a room can be set to 0 to prevent patients from going there.
+- Change: Patients now spend some more time in the ward.
+- Fix: Crash when removing a room that has humanoids on their way to it.
+- Fix: Patients sitting down, but about to get a soda got ordered to sit down again.
+- Fix: A crash could occur if a new room was accepted when there were multiple types of objects left to place.
+- Fix: Emergencies with diseases not available on a level no longer happen.
+- Fix: The VIP no longer makes staff be called to the rooms he visits.
+- Fix: With multiple reception desks new patients now find their way to the reception with the least queue size.
+- Fix: The wrong amount of money was returned when selling a room.
+- Fix: Aliens could not be cured on the last two levels.
+- Fix: The transparent walls setting made new rooms remove outer walls.
+- Fix: Sometimes patients who had left the hospital could still wait for a new room, making said room impossible to build.
+- Fix: A crash when the staff member left a room before the patient.
+- Fix: Build cost of objects were not always correct.
+
+**User Interface**
+
+- Added: The save and load dialogs can now sort both ascending and descending and are a little more spacy.
+- Added: More messages in the progress report dialog.
+- Added: More advice in different situations from the adviser.
+- Added: Adviser messages now has priorities, making more important messages appear faster.
+- Change: When the mouse cursor leaves the game window it will stop scrolling the in-game world.
+- Change: The message when a crash occurs is now a little more informative, and humanoids no longer get stuck as easily.
+- Fix: The staff management window is now updated when staff is hired or fired from outside the window itself.
+- Fix: If the desired language cannot be loaded on startup the game now reverts to English instead of crashing.
+- Fix: The game could not autosave if the save or load dialog was open.
+- The auto-scroll setting is now saved between sessions.
+- The adviser can now be turned off from the top menu.
+- The game uses a new icon.
+
+**Map Editor**
+
+- Fix: The game no longer crash just because the map builder has not added any access roads from the edge of the map.
 
 [Top](#Index)
 ***
 ### Beta 8
+**Promo image**\
+![First glimpse of CorsixTH Beta 8](http://th.corsix.org/lego3/screenshot-beta8.png)
+
+**Gameplay**
+- Fix: Patients should manage to use benches more often now.
+- Fix: Staff will never have the "waiting for patient" mood when in a training room or a staff room anymore.
+- Change: Which diagnosis rooms different patients go to have been changed to be more like the original game.
+- Change: No patients will arrive until you have both a receptionist and a reception desk. There will be no emergencies or VIP visits either until this criterion is met.
+- Added: People may now puke or pee on the floor.
+- Added: Various things such as litter and plants affect patient happiness.
+- Added: A doctor may now get crazy if he is waaay too tired.
+- Added: VIP visits. Watch out for those picky black suit visitors!
+- Added: The "guess cure" fax message will now properly pop up.
+
+**User Interface**
+
+- Change: The save and load dialogs now look a little different. Autosaves are stored in a separate folder and there can be up to 12 autosaves at the same time. One for each month. The dialogs now show when a save was made, and the list can also be sorted by this criterion.
+- Added: It is now possible to cycle through owned machines by right-clicking the machine name in the machine dialog.
+- Added: Sound, announcement and music volumes and on/off settings are now saved between sessions.s
+
+**Graphics**
+
+- Added: Waiting patients may sometimes check their watch or start to tap their foot.
+- Added: Soda machines now sell more than soda cans. This can be seen through the litter people throw on the floor after using said machines.
+- Added: (Animation Viewer) A new export function has been added. Note that there is currently no import equivalent, so it is mostly for people to try out and see what graphics there are in the game. In the future we hope to make it possible to import these graphics after changing them in your favourite graphics program.
+
+**Translations**
+
+- New language: Polish
 
 [Top](#Index)
 ***
 ### Beta 7
+**Promo image**\
+![First glimpse of CorsixTH Beta 7](http://th.corsix.org/lego3/screenshot-beta7.png)
+
+**Known Issues**
+- If the X-Ray Viewer is inaccessible in the Operating Theatre the whole room will be unusable.
+- There are still many features which are not yet implemented including trash, earthquakes, epidemics and awards.
+- The graph window doesn't show any graphs.
+- Handyman priorities are not yet fully implemented.
+
+**Gameplay**
+
+- Added: Staff severance pay.
+- Added: Patients may die if they don't get treated in time.
+- Added: Doctors slowly gain skill when working.
+- Added: Extra objects and the number of trainees influence speed of training in the training room.
+- Added: Even with no research new machines will eventually become available.
+- Added: Some patients have started littering your hospital with soda cans! Make sure you have enough handymen to keep your hospital clean.
+- Added: Modern heating systems aren't as reliable as they used to be. Prepare for breakdowns now and then.
+- New disease: Alien DNA! Note that there are still a few glitches to fix concerning this new disease.
+- Change: Vending maintenance costs have increased throughout the world and as a result Sodas now cost $20, up from $15.
+- Change: Heating costs are calculated on a per day basis, rather than per month.
+- Change: Machine and drug improvements are now made evenly across all eligible objects rather than maxing one at a time.
+- Change: Humanoids never meander outside anymore.
+- Fix: Handymen no longer crash the game when trying to water an unreachable plant.
+- Fix: Staff resting in the staff room should keep their sofa until fully rested if there's nothing else to do.
+- Fix: The player can't hire new staff or pay bonuses without a positive balance.
+
+**User Interface**
+
+- Added: The graph window, no graphs yet though.
+- Added: Right click menu in the queue dialog.
+- Added: Confirmation dialog when about to fire a member of staff.
+- Fix: If there is only one person who is in an emergency, use the singular form in the sentence.
+- Fix: The pickup item button in the edit room dialog is now fully functional.
+- Fix: The pointer should no longer jump around in Linux when using SDL.
+
+**Graphics**
+
+- Added: The scanner uses more than one animation.
+- Fix: Some objects were cut in half after a relocation.
+
+**Translations**
+
+- Change: If the specified language is not found, try to revert to English.
+- Fix: Competitor names are now translatable.
 
 [Top](#Index)
 ***
