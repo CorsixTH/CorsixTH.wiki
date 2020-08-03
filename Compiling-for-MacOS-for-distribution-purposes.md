@@ -64,7 +64,7 @@ In order for certain dependencies to configure, compile and install correctly, t
 **Lua**<br>
 Do not use the `./configure` command and instead of `make -j4`, use the command:
 ```
-make -j4 macosx test
+MACOSX_DEPLOYMENT_TARGET=10.10 make -j4 macosx test
 ``` 
 
 **wxWidgets**<br>
