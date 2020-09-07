@@ -1,7 +1,8 @@
 # Cheats and easter-eggs
 CorsixTH has some built-in cheats and easter-eggs which we reveal here.
 
-**Note**: The information on this page holds true for CorsixTH version 0.50.
+**Note**: The information on this page holds true for CorsixTH version 0.64*.\
+<sup>*Some cheats may be listed that are due in a future release</sup>
 
 ## Entering fax numbers
 For most cheats you first must obtain a fax and then enter a fax number. You get these faxes from time to time, but sometimes it can be tedious to wait.
@@ -17,12 +18,12 @@ To activate a cheat, you have to enter a fax number by clicking on the numbers o
 
 In brief, these are the accepted fax numbers:
 
-* Open cheat window: 24328
-* Funny announcement: 112
-* Roujin's challenge: 768546
+* Open cheat window: `24328`
+* Funny announcement: `112`
+* Roujin's challenge: `768546`*
 
 ## Cheat window
-You can open a window in which you can activate several cheats. Just enter the fax number 24328.
+You can open a window in which you can activate several cheats. Just enter the fax number `24328`.
 
 With the cheat window you can:
 
@@ -41,15 +42,17 @@ With the cheat window you can:
 
 If you used any cheat from the cheat window, you won't get any money bonus for the current level after winning. You also lose any bragging rights as well, obviously. ;-)
 
-If you started the game in debug mode, you can also access the cheat menu more easily from the debug menu or by pressing F11.
+If you started the game in debug mode, you can also access the cheat menu more easily from the debug menu or by pressing `F11`.
 
 To enable the debug mode, edit the [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/) and add the line `debug = true` (unless it already existed). Remove this line to disable debug mode.
 
 ## Funny announcement
-Enter the fax number 112. You hear the telephone ring. You also hear a funny announcement if you have an announcer.
+Enter the fax number `112`. You hear the telephone ring. You also hear a funny announcement if you have an announcer.
 
-## Roujin's challenge
-Enter the fax number 768546 to enable Roujin's challenge.
+## Roujin's challenge*
+<sup>*cheat available from 0.65</sup>\
+It's not 100% sure where the origins of the challenge are but it was either named after one of the developers called Roujin; or based loosely on the premise of the film Roujin-Z; where the Japanese hospital system is overstretched by an influx of elderly patients.
+
+Enter the fax number `768546` to enable Roujin's challenge.
 Enter the same code again to disable it.
 
-The meaning of Roujin's challenge is not documented and unknown to this wiki so far.
