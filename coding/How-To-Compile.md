@@ -28,7 +28,7 @@ Before compiling, the following development libraries need to be installed. For 
 Library | Minimum Version | Windows | Linux | OS X |Notes
 --------|-----------------|---------|-------|------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
- [Lua](http://www.lua.org/download.html) | 5.1 | Required | Required | Required | LuaJIT is no longer recommended.
+ [Lua](http://www.lua.org/download.html) | 5.1-5.3 | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4 is not yet supported.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
