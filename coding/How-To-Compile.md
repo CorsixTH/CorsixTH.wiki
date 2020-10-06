@@ -16,7 +16,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
- CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.2 or later is required.
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.5 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
 
@@ -25,8 +25,8 @@ Application | Status | Windows Example | Linux Example | macOS Example | Notes
 
 Before compiling, the following development libraries need to be installed. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
 
-Library | Minimum Version | Windows | Linux | OS X |Notes
---------|-----------------|---------|-------|------|------
+Library | Minimum Version | Windows | Linux | macOS | Notes
+--------|-----------------|---------|-------|-------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
  [Lua](http://www.lua.org/download.html) | 5.1-5.3 | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4 is not yet supported.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
@@ -38,11 +38,11 @@ Library | Minimum Version | Windows | Linux | OS X |Notes
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
 [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and OS X) | Optional | Optional | Optional | Used for version check and debugging
+[LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and macOS) | Optional | Optional | Optional | Used for version check and debugging
 
-* Note A - Homebrew's current recipe for sdl2_mixer does not include the ability to play most music formats. For full ability, including MP3 and FLAC, install instead with `brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb`.
-* Note B - Even if you do not intend to build documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
-* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and OS X. The fix is in the master branch, which can be installed with `luarocks install luasocket --from=http://luarocks.org/dev`.
+* Note A - Homebrew's current recipe for sdl2_mixer does not include the ability to play most music formats. For full ability, including MP3 and FLAC, install instead with `brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` or manually.
+* Note B - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
+* Note C - Luasocket 2.0.2 and 3.0-rc1 (the last two releases) do not work with Lua 5.2 or above on Windows and macOS. The fix is in the master branch, which can be installed with `luarocks install luasocket --from=http://luarocks.org/dev`.
 
 <a name="gettingthesourcecode"></a>
 ## Getting the source code
@@ -67,6 +67,7 @@ If you do not have a Git client, then the source code of the most recent release
   WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
   BUILD_ANIMVIEWER | OFF | Build the animation viewer as part of the build process.
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
+  WITH_LUAROCKS | OFF | Include luarocks - Lpeg, LFS and optionally Luasocket and luasec - only on macOS
 
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
@@ -287,7 +288,7 @@ If you are comfortable with the command line this method may be quicker and pref
 1. Open Terminal in the folder created by cloning the repository and create a makefile project. Run the following command, adjusting the CMake.app folder if necessary. CMake can be installed with `brew install cmake`.
 
 ```sh
-/Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications -DCORSIX_TH_DATADIR="Applications/CorsixTH.app/Contents/Resources
+/Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications -DWITH_LUAROCKS=on
 ```
 Note: If there are multiple versions of lua then specify which should be used by adding the following (for lua 5.3 installed by homebrew) `-DLUA_LIBRARY=/usr/local/lib/liblua.5.3.dylib`.
 
@@ -307,7 +308,7 @@ If you're having difficulty please come to the [[IRC-(Chat)]] channel or post to
 
 1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. This is expected to be necessary if you have the Mono framework.
 
-2. If CorsixTH cannot play mp3 files even when compiled with Audio and SDL mixer you may have an old version of the mixer before the switch from smpeg to mpg123. This is fixed with the following:
+2. If CorsixTH cannot play mp3 files even when compiled with Audio and SDL mixer you may not have the individual audio libraries (eg flac) or you have an old version of the mixer before the switch from smpeg to mpg123. This is fixed with the following:
 ```sh
 brew reinstall --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb
 ```
