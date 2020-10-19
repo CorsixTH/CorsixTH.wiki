@@ -25,19 +25,19 @@ Application | Status | Windows Example | Linux Example | macOS Example | Notes
 
 Before compiling, the following development libraries need to be installed. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
 
-Library | Minimum Version | Windows | Linux | macOS | Notes
+Library | Version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
- [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
+ [SDL](http://www.libsdl.org/index.php) | 2.0+ | Required | Required | Required |  
  [Lua](http://www.lua.org/download.html) | 5.1-5.3 | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4 is not yet supported.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
- [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
- [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0+ | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
+ [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2, 3.0+ | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3+ | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
 [Timidity](http://timidity.sourceforge.net/) | Any | Not required | Optional | Not required | If not present on Linux, then background MIDIs may not be played.
-[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
-[LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
-[Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
-[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+[FFmpeg](http://ffmpeg.org/) | 2.2.3+ | Optional | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
+[LibAV](https://www.libav.org/) | 11.1+ | Optional | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
+[Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8+ | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
+[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5.0+ | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9+ | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LuaSocket](https://github.com/diegonehab/luasocket) | 2.0.2 (linux), master<sup>C</sup> (Windows and macOS) | Optional | Optional | Optional | Used for version check and debugging
 
 * Note A - Homebrew's current recipe for sdl2_mixer does not include the ability to play most music formats. For full ability, including MP3 and FLAC, install instead with `brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` or manually.
@@ -52,7 +52,7 @@ The latest source code can be cloned from the main Git repository. With a comman
     git clone https://github.com/CorsixTH/CorsixTH
 If using a graphical Git client (for example, GitHub for Windows), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
 
-If you do not have a Git client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [zip of the git repository](https://github.com/CorsixTH/CorsixTH/archive/master.zip) is also available.
+If you do not have a [Git](https://git-scm.com/) client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [zip of the git repository](https://github.com/CorsixTH/CorsixTH/archive/master.zip) is also available.
 
 <a name="compiling"></a>
 ## Compiling
@@ -82,7 +82,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake git liblua5.2-0 liblua5.2-dev libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
+    sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
 
 In addition, if you would like in game movies you can either use LibAV
 
@@ -94,7 +94,7 @@ or use the alternative movie library FFmpeg:
 
 **For Arch Linux:**
 
-    sudo pacman -Sy base-devel cmake lua52 lua52-filesystem lua52-lpeg sdl2 sdl2_mixer timidity++ ffmpeg
+    sudo pacman -Sy base-devel cmake lua53 lua53-filesystem lua53-lpeg sdl2 sdl2_mixer timidity++ ffmpeg
 
 This includes the FFmpeg movie library.
 
@@ -175,6 +175,8 @@ The flags for supported compiler combinations on windows are listed below.
 |Visual Studio 2015| X64 | *Visual Studio 14 2015 Win64*|
 |Visual Studio 2017| X86 | *Visual Studio 15 2017*|
 |Visual Studio 2017| X64 | *Visual Studio 15 2017 Win64*|
+|Visual Studio 2019| Any* | *Visual Studio 16 2019*|
+* Starting with Visual Studio 2019 the target architecture is not defined by the generator and matches the host by default. To override use the -A flag.
 
 ### CMake
 
@@ -190,9 +192,9 @@ Alternatively the compiler can be specified by passing the generator flag from t
 cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
 </pre><br>
 
-For example, if you wanted to compile an x64 binary using Visual Studio 2015 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
+For example, if you wanted to compile a 32 bit binary using Visual Studio 2019 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
 
-<pre> cmake.exe -G "Visual Studio 14 2015 Win64" -DUSE_VCPKG_DEPS=ON C:/corsixTH/src
+<pre> cmake.exe -G "Visual Studio 16 2016" -A Win32 -DUSE_VCPKG_DEPS=ON C:/corsixTH/src
 </pre>
 
 ### Compiling
