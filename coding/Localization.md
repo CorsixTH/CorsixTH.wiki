@@ -36,6 +36,7 @@ To use the support for additional TrueType fonts through FreeType2 there are two
   Danish (Dansk)  
   Dutch (Nederlands)  
   Finnish (Suomi)  
+  Greek (Ελληνικά)  
   Hungarian (Magyar)  
   Korean (한국어)  
   Norwegian (Norsk)  
