@@ -14,7 +14,7 @@ Please use the list of page links which can be found on the right hand side of t
 **Links to other related websites for CorsixTH**   
 **[Home Page](http://www.corsixth.com/)**  
 **[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**  
-**[CorsixTH Lua Documentation](http://www.armedpineapple.co.uk/cth/docs/)**   
+**[CorsixTH Source Documentation](https://corsixth.github.io/CorsixTH/)**   
 **[Facebook](https://www.facebook.com/CorsixTH)**  
 **[Twitter](https://twitter.com/CorsixTH)**  
 **[Reddit](https://reddit.com/r/corsixTH)**   
