@@ -31,7 +31,7 @@ To start, it is worthwhile to quickly ensure that your operating system is suppo
   * **Windows** (10, 8, 7 and Vista) - Supported. Note that for Windows 8 and later you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page](https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
   * **Linux** - Supported.
   * **Mac OS X** - Supported.
-  * **Android** - [App homepage including support.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
+  * **Android** - No longer maintained. [App homepage including support.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
   * **Others** - As long as you've got a C/C++ compiler and the SDL library available, then things should work.
 
 #### 2. Prerequisite Data
@@ -43,12 +43,18 @@ If you are unable to acquire the full game data files, then [the demo](https://t
 #### 3. Downloading and Compiling 
 
 There are four ways to obtain a copy of CorsixTH:
-  * A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
-  * The **source code** of the latest stable release can be downloaded as a tarball from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
---  * Windows only: A ready-to-use executable of the latest development version can be downloaded from the youngest (last) in [this folder](https://www.armedpineapple.co.uk/cth/builds/) **Beware** that this version could be unstable at times. Not currently up to date
-  * The latest development source code can be downloaded from the [project home page](https://github.com/CorsixTH/CorsixTH/archive/master.zip) or checked out with the git client.
+  1.  A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [release page](https://github.com/CorsixTH/CorsixTH/releases).  
+You may be able to use a package manager to get a stable copy of CorsixTH for Linux on Debian and Fedora based distributions. You can see what release is available [here](https://repology.org/project/corsixth/versions) and if supported you may be able to install using  
+**Debian-based**: `sudo apt install corsix-th` or `sudo apt install corsixth` (distro dependent)  
+**Fedora**: `sudo dnf install corsix-th`
+
+  2. The **source code** of the latest stable release can be downloaded as a tarball from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
+<!-- This is out of date since 2015 --  * Windows only: A ready-to-use executable of the latest development version can be downloaded from the youngest (last) in [this folder](https://www.armedpineapple.co.uk/cth/builds/) **Beware** that this version could be unstable at times. Not currently up to date  -->
+  3. The latest development source code can be downloaded from the [project home page](https://github.com/CorsixTH/CorsixTH/archive/master.zip) or checked out with the git client.
 
 If you've gone with option 2 or 3, then you will now need to compile CorsixTH. See [[How To Compile]] for a guide on doing so.
+
+
 
 #### 4. Runtime Configuration 
 
