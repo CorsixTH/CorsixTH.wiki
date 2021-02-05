@@ -46,6 +46,15 @@ As there was a multiplayer mode in the original game, eventually CorsixTH will h
 
 The short answer is that it will be implemented when somebody decides to code it. If you are a programmer, then you could assist in implementing feature X by contributing code. If you're not, then you could send an email to the development list to show that there is a desire for feature X, which _might_ encourage existing developers to consider it.
 
+#### How can I help if I'm not a coder
+
+Spreading the word, especially at release time.
+Create art - see issues, CorsixTH-Graphics project, or chat with us to see what is wanted.
+Write documentation, such as this wiki.
+Other sites may include information about this game that changes with each update, such as version number and the changelog.
+Watch GOG for sales, for new players seeking cheap original game data. https://twitter.com/search?q=gogcom%20theme%20hospital
+
+[Lua](https://www.lua.org) is an easy language to learn, suitable as a first experience in programming.
 
 ### Configuration
 
