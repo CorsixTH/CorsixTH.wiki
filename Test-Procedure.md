@@ -1,13 +1,9 @@
 ## Introduction
-Testing is useful at any stage of development but most helpful in the weeks leading up to a new release
+Testing is useful at any stage of development but most helpful in the weeks leading up to a new release.
 You can test against the Windows development snapshot found at [Appveyor.](https://ci.appveyor.com/project/TheCycoONE/corsixth/build/artifacts)
 
-You can also find the whole procedure and also specific ones for the forthcoming release: http://forums.corsixth.com/index.php/board,16.0.html. You could also post a message there if you have any questions or problems with testing.
-
-Optional: For more information about being a part of the testing team you can look [here](http://forums.corsixth.com/index.php/topic,5349.0.html).
-
 ## Where to start
-Read up on changes made by looking at the change log, the git commits or asking on IRC. These are areas that need the focus of the testing.
+Read up on changes made by looking at the changelog, the git commits or asking on IRC, Github Discussions, or Discord. These are areas that need the focus of the testing.
 
 Set the option ''debug'' in the file Config.txt to ''true'' instead of ''false,'' save the file and start CorsixTH. Config.txt is found at the locations as described at the ConfigurationFile wiki page. 
 
@@ -16,7 +12,6 @@ The debug option gives you an extra dropdown top menu with a lot of useful optio
 ## Test procedure
 Operating Systems that the project would like to be checked are:
 
-
 Windows 10,  
 Windows 8,  
 Windows 7,  
@@ -24,14 +19,12 @@ Windows Vista,
 Windows XP,  
   
 Ubuntu LTS and current,  
-Debian Buster, Jessie and Stretch,  
+Debian stable, stable and testing,  
 Arch Linux,  
 
-macOS High Sierra
-macOS Sierra
-Mac OS X El Capitan,  
-Mac OS X Yosemite,  
-Mac OS X Mavericks  
+macOS 10.14 Mojave,  
+macOS 10.15 Catalina,  
+macOS 11 Big Sur (Apple Silicon and Intel)
 
 Other platforms are of interest but, along with XP, the project may choose to accept a non-working state. PRs that enable more platforms are welcome.
 
