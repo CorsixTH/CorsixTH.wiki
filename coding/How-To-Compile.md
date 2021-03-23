@@ -126,6 +126,12 @@ If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable bui
     cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF ..  # <-- Note the dot at the end!
 ```
 
+
+**Specific cmake for Raspberry Pi (tested on 4B)**
+```sh
+cmake -DUSE_SOURCE_DATADIRS=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-Ofast -DNDEBUG -mcpu=cortex-a72" ..
+```
+
 ### Building the program (compiling)
 
 If running CMake did not give any error, and USE_SOURCE_DATADIRS was set then the program can be built with a simple:
