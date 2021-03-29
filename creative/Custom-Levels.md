@@ -74,7 +74,7 @@ If a little more control is desired you can instead write
 
 `#emergency_control[0].Mean.Variance X Y`
 
-where X and Y are mean and variance for a normal distribution. The amount of days between two consecutive emergencies is then roughly X +- Y days.
+where ``X`` and ``Y`` are mean and variance for a normal distribution (specifically Box-Muller transformation). To avoid generating overly-repetitive emergencies, it is best to ensure your variance is at least moderately smaller than the mean e.g. a mean of ``180`` could happily have a variance of ``30`` (majority of values will be within ``150-210``).
 
 
 Fields | Effect
