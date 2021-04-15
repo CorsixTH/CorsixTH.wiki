@@ -101,10 +101,6 @@ This would be very handy for people running on either very small or very big scr
 
 Estimated Difficulty: 3/5
 
-#### Jukebox
-
-The jukebox currently orders music randomly. It should order by track number, such as in the file name. If the game was compiled without audio there should be a message on opening the jukebox. Additionally, [Issue 143](https://github.com/CorsixTH/CorsixTH/issues/143) and [Issue 540](CorsixTH/CorsixTH/issues/540).
-
 ### Rooms
 
 #### DNA Fixer
