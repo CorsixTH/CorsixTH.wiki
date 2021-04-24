@@ -17,6 +17,7 @@ To use the support for additional TrueType fonts through FreeType2 there are two
 2. Specify the location of the desired font file in the configuration file in the variable ` unicode_font `. This can also do this through the Font option in the game at the Options menu. For information how to find the configuration file check [[here|Configuration File]].
 
 ### List of languages
+NB: This list is currently being reviewed and updated
 
 **Original languages (from original game)**
 
@@ -49,14 +50,14 @@ To use the support for additional TrueType fonts through FreeType2 there are two
   Romanian (Română)  
   Latin American Spanish (Español Latinoamericano)
 
-### Status
+<!-- ### Status
 
 The status of every translation can be seen in the translation-forum: 
 [A more detailed overview can be found in the language topic of each language, found here:
 [http://forums.corsixth.com/index.php/board,15.0.html](http://forums.corsixth.com/index.php/topic,5286.0.html])
 (Additionally, translation requests will be posted there)
 
-Official translators will also receive an e-mail if there are translation requests. (If you´d like to contribute, please contact us)
+Official translators will also receive an e-mail if there are translation requests. (If you´d like to contribute, please contact us) -->
 
 ## Working on an existing language
 
