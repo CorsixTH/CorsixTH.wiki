@@ -60,6 +60,7 @@ Defines all possible AI opponents.
 Fields | Effect
 -------|-------
 Playing | Whether this particular opponent is playing or not
+Name | Their player name
 
 ##### emergency_control
 
@@ -227,9 +228,11 @@ Fields | Effect
 
 Furthermore we are as time goes by introducing some new definitions:
 #### town
+Interest rates are defined as per 10,000, ie InterestRate of 100 and OverdraftDiff of 200 means an interest rate of 1% and overdraft interest rate of 3%.
 
-
-  Fields | Effect
+  Fields | Effect (default)
 -------|-------
-  StartCash | Defines how much cash the player should have at the beginning of the level.
-  InterestRate | The bank's interest rate for loans on this level.
+  StartCash | Defines how much cash the player should have at the beginning of the level (40,000)
+  InterestRate | The bank's interest rate for loans on this level (100)
+  StartRep | The starting reputation (500)
+  OverdraftDiff | The difference between the regular interest rate and the overdraft interest rate (200)
