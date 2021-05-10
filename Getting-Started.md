@@ -46,7 +46,8 @@ There are four ways to obtain a copy of CorsixTH:
   1.  A **ready-to-use executable** (compiled binary) or **installer** for the latest stable release can be downloaded from the [release page](https://github.com/CorsixTH/CorsixTH/releases).  
 You may be able to use a package manager to get a stable copy of CorsixTH for Linux on Debian and Fedora based distributions. You can see what release is available [here](https://repology.org/project/corsixth/versions) and if supported you may be able to install using  
 **Debian-based**: `sudo apt install corsix-th` or `sudo apt install corsixth` (distro dependent)  
-**Fedora**: `sudo dnf install corsix-th`
+**Fedora**: `sudo dnf install corsix-th`  
+A **Flatpak** is also available on [Flathub](https://flathub.org/apps/details/com.corsixth.corsixth). It contains all the needed dependencies (except the original game assets) and runs in a sandboxed environment.
 
   2. The **source code** of the latest stable release can be downloaded as a tarball from the [release page](https://github.com/CorsixTH/CorsixTH/releases). 
 <!-- This is out of date since 2015 --  * Windows only: A ready-to-use executable of the latest development version can be downloaded from the youngest (last) in [this folder](https://www.armedpineapple.co.uk/cth/builds/) **Beware** that this version could be unstable at times. Not currently up to date  -->
