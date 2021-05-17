@@ -57,14 +57,14 @@ The status of every translation can be seen in the translation-forum:
 [http://forums.corsixth.com/index.php/board,15.0.html](http://forums.corsixth.com/index.php/topic,5286.0.html])
 (Additionally, translation requests will be posted there)
 
-Official translators will also receive an e-mail if there are translation requests. (If you´d like to contribute, please contact us) -->
+Official translators will also receive an e-mail if there are translation requests. (If you'd like to contribute, please contact us) -->
 
 ## Working on an existing language
-
+<!-- 
 If you´d like to help out with our current translations, please get in touch with our Localisation Management team. The easiest way to do this is through our forum [via PM (Bluebaerry and/or SimplyRyan). Please send us a message with your language as subject and your e-mail address. Once you have done this, you will become one of our official translators.
 
 *But First, one Important thing:*
-If there is work to do, we will announce it via e-mail and in the forum (So you might want to keep an eye on the post of your language here: [http://forums.corsixth.com/index.php/board,11.0.html](http://forums.corsixth.com/index.php/board,11.0.html])). Please let us know what you do, when you do, so we can keep track of the translations process and the status of all languages. 
+If there is work to do, we will announce it via e-mail and in the forum (So you might want to keep an eye on the post of your language here: [http://forums.corsixth.com/index.php/board,11.0.html](http://forums.corsixth.com/index.php/board,11.0.html])). Please let us know what you do, when you do, so we can keep track of the translations process and the status of all languages.  -->
 
 Depending on how technical you are, there are then two ways to get started:
 
@@ -76,7 +76,7 @@ The second is where we provide you a little assistance. Providing the text in a 
 
 ### Finding Translatable Strings
 
-To see what strings can be translated, consult the existing language files [https://github.com/CorsixTH/CorsixTH/tree/master/CorsixTH/Lua/languages](http://forums.corsixth.com/index.php/topic,5288.0.html])) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
+To see what strings can be translated, consult the existing language files [here](https://github.com/CorsixTH/CorsixTH/tree/master/CorsixTH/Lua/languages) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
 This should create several text files in the directory your config file and your savegames are also located in.
   - debug-strings-orig.txt: Contains strings of the legacy system
   - debug-strings-new-lines.txt: Contains strings of the new string system line-by-line
@@ -155,8 +155,8 @@ The files CorsixTH/Lua/config_finder.lua and WindowsInstaller/config_template.tx
 
 ### FAQ
 
-  Q: I want to help but I'm quite new to the game
-  A: No problem, head over to this forum post which has lots of useful information - [http://forums.corsixth.com/index.php/topic,3446.0.html](60]`)
+<!--  Q: I want to help but I'm quite new to the game
+  A: No problem, head over to this forum post which has lots of useful information - [http://forums.corsixth.com/index.php/topic,3446.0.html](60]`) -->
 
   Q: Do I need any special tools to help translate?
   A: You can use any text editor that supports UTF-8. But we recommend Notepad++.
