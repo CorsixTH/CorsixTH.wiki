@@ -18,7 +18,7 @@ Like [OpenTTD](http://en.wikipedia.org/wiki/OpenTTD) (up until 2010), we have ta
 
 #### How do I play the game in my own language?
 
-If you want to play the game in a language not present in the original game, check out [this page] (http://forums.corsixth.com/index.php/board,11.0.html).
+If you want to play the game in a language not present in the original game, check out [this page](http://forums.corsixth.com/index.php/board,11.0.html).
 
 #### Isn't it a waste of time to recreate something which works fine in DOSBox? 
 
@@ -27,14 +27,14 @@ The original game does work in DOSBox, but it retains all of the problems which 
   * Sound is always temperamental
   * Lack of useful features like staff zoning
   * Limited set of levels
-  * The beta 5 crash in the [French Version] (http://fr.wikipedia.org/wiki/Theme_Hospital#Bug_de_la_version_fran.C3.A7aise)
+  * The beta 5 crash in the [French Version](http://fr.wikipedia.org/wiki/Theme_Hospital#Bug_de_la_version_fran.C3.A7aise)
   * Miscellaneous bugs and glitches
 
 By creating an open source clone, we can fix the problems of the original, add new features, and natively support a wider range of hardware and operating systems.
 
 #### Why are you sticking to 2D - surely it would be better to recreate Theme Hospital in 3D? 
 
-Firstly, moving from 2D to 3D could cause some of the charm of the original game to be lost. The commercial [Hospital Tycoon] (http://en.wikipedia.org/wiki/Hospital_Tycoon) went down the 3D route, and was not well received (although obviously being in 3D was not the sole reason for it flopping).
+Firstly, moving from 2D to 3D could cause some of the charm of the original game to be lost. The commercial [Hospital Tycoon](http://en.wikipedia.org/wiki/Hospital_Tycoon) went down the 3D route, and was not well received (although obviously being in 3D was not the sole reason for it flopping).
 
 Secondly, doing everything in 3D would require 3D artwork. Until there is a recreation of the original artwork, we only have the original game artwork to use, which is all in 2D.
 
