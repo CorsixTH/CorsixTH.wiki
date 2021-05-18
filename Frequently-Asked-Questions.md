@@ -9,7 +9,7 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
   * All "modern" versions of **Windows** (i.e. 10, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu, Arch Linux, and Fedora.
   * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.8 to 10.11
-  * **Android** has a port of CorsixTH available [here] (https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth) ([Apparently not available now](https://i.imgur.com/Rmm0CnC.png))
+  * **Android** has a port of CorsixTH available [here](https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth) ([Apparently not available now](https://i.imgur.com/Rmm0CnC.png))
   * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ 14 compiler, CMake, and SDL 2 are available.
 
 #### Why is a copy of the original game required? 
