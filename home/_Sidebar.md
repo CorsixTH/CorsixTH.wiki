@@ -42,6 +42,7 @@
 - [[Version Numbers]]
 
 **PACKAGER TOPICS**
+- [[Cutting a version]]
 - [[How to Create Windows installer]]
 - [[How to Create Debian Package]]
 - [[Compiling for MacOS for distribution purposes]]
