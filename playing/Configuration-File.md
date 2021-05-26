@@ -11,6 +11,7 @@ Should you need to edit your configuration file by hand, you'll need to find it 
 | *Operating System* | *Location (typical)* |
 |--------------------------|--------------------------------------------------|
 | Linux / OS X | `${XDG_CONFIG_HOME}/CorsixTH/config.txt` or `~/.config/CorsixTH/config.txt` |
+| Linux (Flatpak) | `~/.var/app/com.corsixth.corsixth/config/CorsixTH/config.txt` |
 | Windows | `$(APPDATA)\CorsixTH\config.txt` |
 | Windows (95 / 98) | `C:\WINDOWS\Application Data\CorsixTH\config.txt` |
 | Windows (2000 / XP) | `C:\Documents and Settings\$(User)\Application Data\CorsixTH\config.txt` |
