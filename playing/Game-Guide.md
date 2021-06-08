@@ -1199,7 +1199,7 @@ These will need to be implemented at some point and are:
 
 Rat shooting accuracy, Rats – number shot, Plants – well looked after, Staff happiness, Patient happiness, Cleanliness, Emergency success rate, Waiting times, Well kept machines, Research (being really fast or too slow,) Good TECH – similar to previous 
 
-##Disasters
+# Disasters
 
 Hospitals sometimes have to deal with disasters and continue to work efficiently, even under the strain these things exert on normal Hospital operation. To test your mettle, we’ve included a few likely disasters in the game.
 
