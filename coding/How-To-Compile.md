@@ -23,7 +23,7 @@ Application | Status | Windows Example | Linux Example | macOS Example | Notes
 <a name="prerequisitelibraries"></a>
 ## Prerequisite libraries
 
-Before compiling, the following development libraries need to be installed. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
+Before compiling, the following development libraries need to be installed. On Windows, the prerequisite libraries can be obtained automatically during the cmake step by running with `–DUSE_VCPKG_DEPS=ON`. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
 
 Library | Version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
