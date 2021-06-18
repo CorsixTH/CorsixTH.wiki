@@ -90,7 +90,7 @@ Estimated Difficulty: 4/5
 The Advisor is a lot more helpful now, but there are still places where he could offer some advice: feel free to say where you think he could do this.
 Regular players know these things, but they are very helpful for anyone who has never played this game before - or maybe not played for a long time. If a player finds him annoying, they can now turn him off with the "Shift" + "A" key or by unchecking this in the in-game Options menu.
 
-Examples - objective updates  [issue 1514](http://code.google.com/p/corsix-th/issues/detail?id=1514)
+Examples - objective updates  [issue 1514](https://web.archive.org/web/20160620064025/http://code.google.com/p/corsix-th/issues/detail?id=1514)
 
 Estimated Difficulty: 1/5
 
@@ -148,12 +148,7 @@ Estimated Difficulty: 2/5
 Currently there is no support for scaling the graphics and a quick reset to 100%. This would be very handy for people running on either very small or big screens. Or who just has bad eyesight.
 
 Estimated Difficulty: 4?/5
-
-#### Announcement Queue System
-
-There are times when the announcements overlap each other, at times there can be three or more at the same time; which makes it hard to know what has been said.  Advisor messages are now queued (priorities may need tweaking), we need a similar system for announcements so that information announcements have a higher priority to random funny announcements.
-
-Estimated Difficulty: 4/5
+In progress by Flackr
 
 #### Multiplayer Support
 
@@ -184,7 +179,8 @@ Estimated Difficulty: 1/5
 
 #### Portability on macOS
 
-Add Apple specific code to let the executable look for Corsixth.lua relative to wherever it is (ie ../Resources/).
+Add Apple specific code to let the executable look for Corsixth.lua relative to wherever it is (ie ../Resources/).  
+In progress by yangfl.
 
 #### Greater compatibility between saves made in full game or demo hospitals
 
