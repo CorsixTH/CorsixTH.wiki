@@ -1,5 +1,0 @@
-OpenRCT2 has a [nice page](https://github.com/OpenRCT2/OpenRCT2/wiki/Required-RCT2-files) which lists the exact files and folders needed to play the game. This is great if you want to save space on backup HDDs and ignore the extra GoG (or other) cruft included.
-
-It would be great if someone could list the exact folders / files needed for CorsixTH. The [getting started](https://github.com/CorsixTH/CorsixTH/wiki/Getting-Started) FAQ implies that most of the files in the `HOSP` directory are needed. I don't have this folder. However I have an `app` folder containing the `Data`, `QData`, `Levels` etc folders - but a load of gog junk too.
-
-I'm sure someone with even basic knowledge of the CorsixTH source code knows where to add a print-line to output what exact files / folders are actually loaded by CorsixTH and dump that output into a page in the FAQ (and where to put those files when running the compiled engine). I understand the requirements may change with time but it would be a great start.
