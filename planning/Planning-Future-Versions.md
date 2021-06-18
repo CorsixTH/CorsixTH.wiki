@@ -11,22 +11,6 @@ This page outlines features the community is working on, and that will most like
   no number | Create a small tremor prior to bigger earthquakes. | Under development | 10%
   [issue 476](https://github.com/CorsixTH/CorsixTH/issues/476) | Falling over animations. | Not added
 
-#### Additions since 0.50
-([From this full list pick out major bug fixes and new features.](https://github.com/CorsixTH/CorsixTH/compare/v0.50...master))
-
-  **Issue** | **Summary** 
-  ----------|------------
-[639](https://github.com/CorsixTH/CorsixTH/pull/639) | New Lua Map Editor
-[971](https://github.com/CorsixTH/CorsixTH/pull/971) | Drug price impacts on reputation
-[676](https://github.com/CorsixTH/CorsixTH/pull/676) | Custom Campaigns
-[912](https://github.com/CorsixTH/CorsixTH/pull/912) | Machines smoke according to damage levels
-[957](https://github.com/CorsixTH/CorsixTH/pull/957) | Free rooms in free build mode
-[872](https://github.com/CorsixTH/CorsixTH/pull/872) | Fixed situations where sound is played despite being turned off
-[834](https://github.com/CorsixTH/CorsixTH/pull/834) | Use the 'resize_room' cursor when editing a room
-[837](https://github.com/CorsixTH/CorsixTH/pull/837) | VIP no longer gives money and reputation to mediocre hospitals
-[914](https://github.com/CorsixTH/CorsixTH/pull/914) | Fixes to staff management screen
-
-Many improvements to the C++ and Lua code, and internal documentation. 
 
 #### Deadlines
 
