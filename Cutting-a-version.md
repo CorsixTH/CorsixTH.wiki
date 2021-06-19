@@ -9,13 +9,13 @@
 * Draft a new release in GitHub from the tag, and copy the changelog to the description
 * Create the release artifacts:
 
-## Sig file for Debian distros:
+## Source signing file for Debian distros:
 ```sh
-wget https://github.com/CorsixTH/CorsixTH/archive/v<version>.tar.gz
+wget https://github.com/CorsixTH/CorsixTH/archive/refs/tags/v<version>.tar.gz
 git -C <path_to_clone> archive --format=tar.gz --prefix=CorsixTH-<version>/ -o `pwd`/CorsixTH.tar.gz v<version>
-gpg --detach-sign CorsixTH.tar.gz
-mv CorsixTH.tar.gz.sig v<version>.tar.gz.sig
-gpg --verify v0.65-beta1.tar.gz.sig v0.65-beta1.tar.gz
+gpg --detach-sign --armor CorsixTH.tar.gz
+mv CorsixTH.tar.gz.asc CorsixTH-<version>.tar.gz.sig
+gpg --verify CorsixTH-<version>.tar.gz.sig CorsixTH-<version>.tar.gz
 ```
 Finally, assuming it's good, upload the sig file to the release page.
 
