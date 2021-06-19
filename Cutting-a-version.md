@@ -17,7 +17,7 @@ gpg --detach-sign --armor CorsixTH.tar.gz
 mv CorsixTH.tar.gz.asc CorsixTH-<version>.tar.gz.sig
 gpg --verify CorsixTH-<version>.tar.gz.sig CorsixTH-<version>.tar.gz
 ```
-Finally, assuming it's good, upload the sig file to the release page.
+Finally, assuming it's good, upload the asc file to the release page.
 
 ## Windows
 [[How To Create Windows Installer]]
