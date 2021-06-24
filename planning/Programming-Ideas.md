@@ -196,6 +196,6 @@ Update the documentation whether possible, including drafts for new features by 
 ##### Doxygen
 Doxygen outputs many errors, these may relate to outdated configuration or parts of the program.
 ##### Luatest
-Increase to 100% coverage.
+Increase to 80% coverage.
 ##### LDocgen
 Enable, improve and extend.
