@@ -103,6 +103,7 @@ Breakdown the progress of an issue
 Several environmental factors that are specific to an issue
 | Reported | Definition |
 |----------|------------|
+| Windows | Issue specifically affecting Windows |
 | OSX | Issue specifically affecting Mac OS |
 | Linux | Issue specifically affecting Linux |
 | Lua x.x | Issues related to version of Lua |
