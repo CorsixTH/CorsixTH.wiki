@@ -25,6 +25,8 @@ function xxx:applyHotfix(num, issue)
   if num == Y then
     -- Put hotfix code here
     self.hotfixY = true
+    local string = "Game successfully patched with hotfix " .. num .. " (Issue #" .. issue .. ")"
+    self.app.world:gameLog(string)
   else
     local string = "Hotfix " .. num .. " not found. The game may result in unexpected behavior."
     self.app.world:gameLog(string)
