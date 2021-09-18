@@ -7,10 +7,14 @@ Face huggers equipped with intelligent alien blood
 Gradual alien metamorphosis and desire to destroy our cities
 ## Cure
 The DNA is mechanically removed, cleaned of alien elements and replaced quickly
-
+## Diagnosis Rooms
+None
+## Cure Room
+DNA Fixer is required to cure the patient. Unlike most rooms, it requires a qualified Doctor with the Research Skill to operate.
 ## About
 * Alien DNA has been fully implemented into CorsixTH
-* Patients with Alien DNA only ever arrive through a Emergency Event. Possibility due to the unique spirite model being limited from using normal diagnostic rooms
+* First encountered in the main campaign at Battenberg (Level 12, final level)
+* Patients with Alien DNA only ever arrive through a Emergency Event. Possibility due to the unique sprite model being limited from using normal diagnostic rooms
 
 ## Change Log
 * Beta 7 - New disease: Alien DNA! Note that there are still a few glitches to fix concerning this new disease.
