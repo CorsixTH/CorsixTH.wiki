@@ -7,6 +7,10 @@ Being bitten by a radioactive (and invisible) ant
 Patients suffer no discomfort. Indeed, many use the condition to play practical jokes on their families
 ## Cure
 A colourful liquid drunk in the Pharmacy soon restores the patient to full observability
+## Diagnosis Rooms
+* GP's Office
+* Scanner
+* X-Ray
 ## Cure Room
 The Pharmacy with a Nurse
 ## About
