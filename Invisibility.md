@@ -1,0 +1,16 @@
+# Invisibility (Disease)
+
+Invisible Patient with the body completely see through with only a walking cane and a hat visible.
+
+![Invisibility](https://static.wikia.nocookie.net/bullfrogproductions/images/a/ac/Invisibility_Dude.jpg/revision/latest/scale-to-width-down/250?cb=20180503030844)
+## Cause
+Being bitten by a radioactive (and invisible) ant
+## Symptom
+Patients suffer no discomfort. Indeed, many use the condition to play practical jokes on their families
+## Cure
+A colourful liquid drunk in the Pharmacy soon restores the patient to full observability
+## Cure Room
+The Pharmacy with a Nurse
+## About
+* Invisibility has been fully implemented in the current build of CorsixTH
+* First encountered in the main campaign at Toxicity (Level 1)
