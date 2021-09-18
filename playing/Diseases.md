@@ -34,6 +34,6 @@ Last updated: r1506
 | **Fractured Bones**      | Yes         |                   |            | Yes     |           |               |       |             |      |
 | **Baldness**             | Yes         |                   |            | Yes     |           | Yes           | Yes   |             |      |
 | **Hairyitis**            | Yes         |                   |            | Yes     |           |               | Yes   |             |      |
-| **Alien DNA**            | Yes         |                   |            |         |           |               |       |             |      |
+| **[Alien DNA](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease))**            | Yes         |                   |            |         |           |               |       |             |      |
 | **Jellyitis**            | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
 | **Serious Radiation**    | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
