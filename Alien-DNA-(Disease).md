@@ -1,0 +1,18 @@
+## Description
+Patients who have had their DNA changed into Green Walking Aliens!
+
+![Alien Cure in Progress!](https://static.wikia.nocookie.net/bullfrogproductions/images/4/42/Alien_DNA.jpg/revision/latest/scale-to-width-down/213?cb=20190506094300)
+### Cause
+Face huggers equipped with intelligent alien blood
+### Symptoms
+Gradual alien metamorphosis and desire to destroy our cities
+### Cure
+The DNA is mechanically removed, cleaned of alien elements and replaced quickly
+
+## About
+* Alien DNA has been fully implemented into CorsixTH
+* Patients with Alien DNA only ever arrive through a Emergency Event. Possibility due to the unique spirite model being limited from using normal diagnostic rooms
+
+## Change Log
+* Beta 7 - New disease: Alien DNA! Note that there are still a few glitches to fix concerning this new disease.
+* Version 0.11 - Fix: Alien DNA could under some circumstances not have the "concentrate research" button clicked without triggering a crash.
