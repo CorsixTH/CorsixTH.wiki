@@ -1,4 +1,4 @@
-Invisible Patient with the body completely see through with only a walking cane and a hat visible.
+Invisible Patient with the body completely see through with only a walking cane, shoes and a hat visible.
 
 ![Invisibility](https://static.wikia.nocookie.net/bullfrogproductions/images/a/ac/Invisibility_Dude.jpg/revision/latest/scale-to-width-down/250?cb=20180503030844)
 ## Cause
