@@ -4,7 +4,7 @@ Last updated: r1506
 
 | Disease                  | GP's Office | General Diagnosis | Cardiogram | Scanner | Ultrascan | Blood Machine | X-Ray | Psychiatric | Ward |
 |--------------------------|-------------|-------------------|------------|---------|-----------|---------------|-------|-------------|------|
-| **Invisibility**         | Yes         |                   |            | Yes     |           |               | Yes   |             |      |
+| **[Invisibility](https://github.com/CorsixTH/CorsixTH/wiki/Invisibility-(Disease))**         | Yes         |                   |            | Yes     |           |               | Yes   |             |      |
 | **Sleeping Illness**     | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
 | **Transparency**         | Yes         |                   |            | Yes     |           |               |       |             |      |
 | **Uncommon Cold**        | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
