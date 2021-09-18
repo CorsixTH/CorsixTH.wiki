@@ -1,12 +1,11 @@
-## Description
 Patients who have had their DNA changed into Green Walking Aliens!
 
 ![Alien Cure in Progress!](https://static.wikia.nocookie.net/bullfrogproductions/images/4/42/Alien_DNA.jpg/revision/latest/scale-to-width-down/213?cb=20190506094300)
-### Cause
+## Cause
 Face huggers equipped with intelligent alien blood
-### Symptoms
+## Symptoms
 Gradual alien metamorphosis and desire to destroy our cities
-### Cure
+## Cure
 The DNA is mechanically removed, cleaned of alien elements and replaced quickly
 
 ## About
