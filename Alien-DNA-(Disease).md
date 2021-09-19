@@ -17,5 +17,5 @@ DNA Fixer is required to cure the patient. Unlike most rooms, it requires a qual
 * Patients with Alien DNA only ever arrive through a Emergency Event. Possibility due to the unique sprite model being limited from using normal diagnostic rooms
 
 ## Change Log
-* Beta 7 - New disease: Alien DNA! Note that there are still a few glitches to fix concerning this new disease.
+* [Beta 7](https://github.com/CorsixTH/CorsixTH/wiki/CorsixTH-Changes-Pre-0.30#Beta-7) - New disease: Alien DNA! Note that there are still a few glitches to fix concerning this new disease.
 * Version 0.11 - Fix: Alien DNA could under some circumstances not have the "concentrate research" button clicked without triggering a crash.
