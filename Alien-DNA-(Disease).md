@@ -10,7 +10,7 @@ The DNA is mechanically removed, cleaned of alien elements and replaced quickly
 ## Diagnosis Rooms
 None
 ## Cure Room
-[DNA Fixer](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#DNA%20Clinic) is required to cure the patient. Unlike most rooms, it requires a qualified Doctor with the Research Skill to operate.
+[DNA Fixer](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#dna-clinic) is required to cure the patient. Unlike most rooms, it requires a qualified Doctor with the Research Skill to operate.
 ## About
 * Alien DNA has been fully implemented into CorsixTH
 * First encountered in the main campaign at Battenberg (Level 12, final level)
