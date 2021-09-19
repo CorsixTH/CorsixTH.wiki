@@ -8,7 +8,7 @@ Patients suffer no discomfort. Indeed, many use the condition to play practical 
 ## Cure
 A colourful liquid drunk in the Pharmacy soon restores the patient to full observability
 ## Diagnosis Rooms
-* [GP's Office](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#gp's-office)
+* [GP's Office](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#gps-office)
 * [Scanner](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#scanner)
 * [X-Ray](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#x-Ray)
 ## Cure Room
