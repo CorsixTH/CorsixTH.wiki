@@ -1,4 +1,4 @@
-Patients who have had their DNA changed into Green Walking Aliens!
+Alien DNA is a [disease](https://github.com/CorsixTH/CorsixTH/wiki/Diseases) where patients have had their DNA changed turning them into green walking aliens!
 
 ![Alien Cure in Progress!](https://static.wikia.nocookie.net/bullfrogproductions/images/4/42/Alien_DNA.jpg/revision/latest/scale-to-width-down/213?cb=20190506094300)
 ## Cause
