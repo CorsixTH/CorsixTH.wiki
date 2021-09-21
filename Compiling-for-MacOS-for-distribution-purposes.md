@@ -106,9 +106,10 @@ git clone https://github.com/CorsixTH/CorsixTH
 5. In the window that appears, select **Xcode as the generator** and leave **Use default native compilers** selected and click **Done**.
 6. A check will then be performed to ensure all dependencies are met. Once this has completed, change the option for `CMAKE_INSTALL_PREFIX` from `/usr/local` to `/Applications`.
 7. Add to the option `CMAKE_OSX_DEPLOYMENT_TARGET` the value `10.10`.
-8. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEWER` if a build of Animviewer build is also desired.
-9. Click **Configure** again so all the values become populated and are valid.
-10. Click **Generate** and then click **Open Project**.
+8. Tick the option `WITH_LUAROCKS`. 
+9. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEWER` if a build of Animviewer build is also desired.
+10. Click **Configure** again so all the values become populated and are valid.
+11. Click **Generate** and then click **Open Project**.
 
 ### Build and Install using Xcode
 1. In the menu bar, select **Product** > **Scheme** > **ALL_BUILD**
@@ -116,10 +117,3 @@ git clone https://github.com/CorsixTH/CorsixTH
 3. If no errors are generated (warnings are fine), in the menu bar, select **Product** > **Scheme** > **install**
 4. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animviewer if selected in Cmake)
 5. `CorsixTH.app` should now be located in `/Applications`.
-
-### Finishing touches
-Manually copy the lfs and lpeg dependencies to `CorsixTH.app` using the following commands:
-```
-cp /usr/local/lib/lua/5.4/lfs.so /Applications/CorsixTH.app/Contents/Resources/
-cp /usr/local/lib/lua/5.4/lpeg.so /Applications/CorsixTH.app/Contents/Resources/
-```
