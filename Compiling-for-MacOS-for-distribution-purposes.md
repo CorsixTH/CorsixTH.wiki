@@ -102,7 +102,7 @@ git clone https://github.com/CorsixTH/CorsixTH
 1. Open **Cmake**.
 2. Click **Browse Source** to set the source code directory. This is the directory that was created when the source code was extracted or git-cloned.
 3. Click **Browse Build** to set the build directory. This should be an empty or non-existent folder that will be created in the next step.
-4. Click **Configure**. If a non-existent directory was specified, click **Yes** in the warning prompt to create it.
+4. Click **Configure**. If a non-existent directory was specifiednin the previous step, click **Yes** in the warning prompt to create it.
 5. In the window that appears, select **Xcode as the generator** and leave **Use default native compilers** selected and click **Done**.
 6. A check will then be performed to ensure all dependencies are met. Once this has completed, change the option for `CMAKE_INSTALL_PREFIX` from `/usr/local` to `/Applications`.
 7. Add to the option `CMAKE_OSX_DEPLOYMENT_TARGET` the value `10.10`.
@@ -120,6 +120,6 @@ git clone https://github.com/CorsixTH/CorsixTH
 ### Finishing touches
 Manually copy the lfs and lpeg dependencies to `CorsixTH.app` using the following commands:
 ```
-cp /usr/local/lib/lua/5.3/lfs.so /Applications/CorsixTH.app/Contents/Resources/
-cp /usr/local/lib/lua/5.3/lpeg.so /Applications/CorsixTH.app/Contents/Resources/
+cp /usr/local/lib/lua/5.4/lfs.so /Applications/CorsixTH.app/Contents/Resources/
+cp /usr/local/lib/lua/5.4/lpeg.so /Applications/CorsixTH.app/Contents/Resources/
 ```
