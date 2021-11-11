@@ -1,7 +1,7 @@
 # Cheats and easter-eggs
 CorsixTH has some built-in cheats and easter-eggs which we reveal here.
 
-**Note**: The information on this page holds true for CorsixTH version 0.64*.\
+**Note**: The information on this page holds true for CorsixTH version 0.65*.\
 <sup>*Some cheats may be listed that are due in a future release</sup>
 
 ## Entering fax numbers
