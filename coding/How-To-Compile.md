@@ -182,6 +182,7 @@ The flags for supported compiler combinations on windows are listed below.
 |Visual Studio 2017| X86 | *Visual Studio 15 2017*|
 |Visual Studio 2017| X64 | *Visual Studio 15 2017 Win64*|
 |Visual Studio 2019| Any* | *Visual Studio 16 2019*|
+|Visual Studio 2022| Any* | *Visual Studio 17 2022*|
 * Starting with Visual Studio 2019 the target architecture is not defined by the generator and matches the host by default. To override use the -A flag.
 
 ### CMake
