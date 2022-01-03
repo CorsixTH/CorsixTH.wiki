@@ -170,9 +170,13 @@ Local variables and table fields should use lower case underscore-separated name
 
 Local variables which need to exist in order to discard parts of a multiple-return-value function, but are never otherwise used, should be given a single underscore as a name.
 
+Class fields which should not be referenced externally should have names beginning with an underscore. A field beginning with an underscore should not be referenced outside of the Class it is defined in. A local field beginning with an underscore represents an unused value and should not be accessed at all.
+
 #### Function naming (Lua)
 
 Function names should use CamelCase. Global function names should begin with an upper-case character, whereas locals and method names should begin with a lower-case character.
+
+Private method names should start with an underscore.
 
 #### Nested Functions
 
