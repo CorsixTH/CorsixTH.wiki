@@ -47,8 +47,8 @@ NB: This list is currently being reviewed and updated
 
 **Works in progress**
 
-  Romanian (Română)  
-  Latin American Spanish (Español Latinoamericano)
+  Romanian (Română)  [Abandoned, help wanted]
+  Latin American Spanish (Español Latinoamericano) [Abandoned, help wanted]
 
 <!-- ### Status
 
