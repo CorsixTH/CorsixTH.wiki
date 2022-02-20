@@ -78,10 +78,6 @@ Option to auto-hide this menu or pin it - like the OS dock.
 
 CorsixTH lacks support for Right-to-Left languages like Arabic and Hebrew etc, see [PR 910](https://github.com/CorsixTH/CorsixTH/pull/910). A different implementation may be made.
 
-#### Mouse pointer should be locked in window boundaries when playing CorsixTH in windowed mode
-
-Nothing stops the player from moving mouse pointer outside the game window now. This makes scrolling difficult and it is possible to click outside the window, see [issue 723](https://github.com/CorsixTH/CorsixTH/issues/723).
-
 #### Animation Viewer
 
 Remember location of files between uses.
