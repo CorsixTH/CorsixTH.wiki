@@ -16,7 +16,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
- CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.5 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
 
@@ -28,7 +28,7 @@ Before compiling, the following development libraries need to be installed. On W
 Library | Version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0+ | Required | Required | Required |  
- [Lua](http://www.lua.org/download.html) | 5.1-5.3 | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4 is not yet supported.
+ [Lua](http://www.lua.org/download.html) | 5.1-5.4.x (see note) | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0+ | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 / 2.9.2, 3.0+ | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3+ | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
