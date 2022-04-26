@@ -22,10 +22,11 @@ sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
 All downloads can be performed via the command line using Curl or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
 - **SDL2** - https://www.libsdl.org/download-2.0.php
-- **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/ 
+- **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/
+- **OpenSSL** - https://www.openssl.org/source/ (1.x.yz is currently used)
 - **Lua** - http://www.lua.org/download.html
-- **LuaRocks** - https://luarocks.github.io/luarocks/releases/ 
-- **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/ 
+- **LuaRocks** - https://luarocks.github.io/luarocks/releases/
+- **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/
 - **FreeType2** - https://download.savannah.gnu.org/releases/freetype/
 - **yasm** - https://yasm.tortall.net/Download.html (must be installed before ffmpeg)
 - **ffmpeg** - https://ffmpeg.org/download.html
@@ -61,6 +62,12 @@ sudo make install
 
 In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
 
+**OpenSSL**<br>
+Use the following command instead of `./configure`:
+```
+./Configure darwin64-x86_64-cc no-shared -mmacosx-version-min=10.10
+```
+
 **Lua**<br>
 Do not use the `./configure` command and instead of `make -j4`, use the command:
 ```
@@ -84,7 +91,8 @@ After installing Luarocks run the following to install all 3 Lua dependencies, a
 ```
 sudo -H luarocks install luafilesystem
 sudo -H luarocks install lpeg
-sudo -H luarocks install luasocket
+sudo -H luarocks install luasocket --from=http://luarocks.org/dev
+sudo -H luarocks install luasec
 ```
 ## Building CorsixTH
 ### Download
