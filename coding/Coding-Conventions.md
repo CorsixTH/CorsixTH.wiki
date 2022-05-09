@@ -90,6 +90,10 @@ Method names should use CamelCase, starting with a lower-case character. Private
 
 Functions intended to be called from Lua should have the `l_` prefix, and then be lower-case and underscore-separated. Functions which are Lua helpers should have the `luaT_` prefix, and then be lower-case. Other functions should either use CamelCase, starting with an upper-case character, or be lower-case and underscore-separated.
 
+#### Clang-tidy
+
+Clang-tidy is a C/C++ linter. The warnings should be observed. If one is a false positive then use a NOLINTNEXTLINE to ignore as little code as possible. Include a explanation comment.
+
 ### Lua code
 
 #### License (Lua)
@@ -238,6 +242,14 @@ There is one exception. We normally write 'class "ClassName' without parenthesis
 ```lua
 class "Hospital"
 ```
+
+#### Luacheck
+
+Luacheck is a Lua linter. Its warnings are a useful development aid and should be followed. Intentional errors can be ignored with a comment such as the following, which ends the line of the offending code and includes a reason. Do not add filewide ignores in .luacheckrc.
+```lua
+-- luacheck: ignore 212 keep args from parent class
+ ```
+
 ### Automatic Document Generation
 
 LDocGen is a documentation generator for lua written for CorsixTH.
