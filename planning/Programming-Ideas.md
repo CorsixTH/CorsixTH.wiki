@@ -177,11 +177,6 @@ New cheats, such as disabling earthquakes or epidemics
 
 Estimated Difficulty: 1/5
 
-#### Portability on macOS
-
-Add Apple specific code to let the executable look for Corsixth.lua relative to wherever it is (ie ../Resources/).  
-In progress by yangfl.
-
 #### Greater compatibility between saves made in full game or demo hospitals
 
 Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.
