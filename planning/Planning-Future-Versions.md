@@ -1,16 +1,12 @@
 This page outlines features the community is working on, and that will most likely end up in the game in the not so distant future. Either the next release or the one after that. It all depends on how much time to spare the developers have though.
 
-#### New features
-
+#### New features (obsolete)
+<!-- Currently hidden
   **Issue** | **Summary** | **Status** | **Completeness**
   ----------|-------------|------------|-----------------
-  no number | Grim Reaper | Under development | Being tested
-  no number | Level Board Clips| Movies complete! code changes needed to use them! | 50%
   no number | Draw graphs for insurance company payouts. | No development yet | 0%
-  no number | Draw graphs for patient illness status. | No development yet | 0%
-  no number | Create a small tremor prior to bigger earthquakes. | Under development | 10%
-  [issue 476](https://github.com/CorsixTH/CorsixTH/issues/476) | Falling over animations. | Not added
-
+  [issue 476](https://github.com/CorsixTH/CorsixTH/issues/476) | Falling over animations. | Disabled, buggy
+-->
 
 #### Deadlines
 
