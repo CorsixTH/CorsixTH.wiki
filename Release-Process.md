@@ -55,7 +55,8 @@ cmake --build . --config RelWithDebInfo --clean-first
 cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x64\Microsoft.VC143.CRT\*.dll" "<corsix_root>\build_<ver>_x64\WindowsInstaller\x64"
 cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x86\Microsoft.VC143.CRT\*.dll" "<corsix_root>\build_<ver>_x64\WindowsInstaller\x86"
 ```
-Note: It may be useful to use [Dependencies](https://github.com/lucasg/Dependencies) to verify the correct runtime to copy.
+Note: To determine the appropriate version of the runtime if there are multiple installed, check `CMakeCache.txt` in the build folder.
+The same version will be in the CMAKE_AR variable. 
 * Edit Win32Script.nsi and set PRODUCT_VERSION to the version being released
 * Run NSIS and compile Win32Script.nsi
 * Rename the resulting CorsixTHInstaller.exe to the release page
