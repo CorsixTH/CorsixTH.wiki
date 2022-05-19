@@ -11,11 +11,11 @@
 git tag -s v<ver> -m "CorsixTH <ver>" 
 ```
 * Create a draft release page in github for the new tag, attach changelog (ensure prerelease is checked)
+* Create sig file for the release and put it on the release page
 * Announce to packagers that tag is available
 * On previously announced date, publish the release
 * Repeat every two weeks for further betas, and finally a release candidate.
 * Repeat for final version but do not flag as prerelease - there should be no new changes from the last release candidate EXCEPT the version bumping commits mentioned above.
-* Create sig file for the release
 
 ## Windows Packager
 ### Before new version is tagged
