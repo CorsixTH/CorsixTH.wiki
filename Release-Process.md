@@ -6,12 +6,12 @@
 * Update `CorsixTH/corsix-th.6`, in particular to point to the new tag for the license
 * Increase the `SAVEGAME_VERSION` and add a line to `getVersion` in `CorsixTH/Lua/app.lua` for the new version (include -beta1 for now).
 * Commit and push the changes
-* Tag and sign the beta. Use the alternative workflow described by [Debian](https://wiki.debian.org/Creating%20signed%20GitHub%20releases).
+* Tag and sign the release
 ```
 git tag -s v<ver> -m "CorsixTH <ver>" 
 ```
 * Create a draft release page in github for the new tag, attach changelog (ensure prerelease is checked)
-* Create sig file for the release and put it on the release page
+* Create sig file for the release, using the alternate flow described by [Debian](https://wiki.debian.org/Creating%20signed%20GitHub%20releases). and put it on the release page
 * Announce to packagers that tag is available
 * On previously announced date, publish the release
 * Repeat every two weeks for further betas, and finally a release candidate.
