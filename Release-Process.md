@@ -59,4 +59,4 @@ Note: To determine the appropriate version of the runtime if there are multiple 
 The same version will be in the CMAKE_AR variable. 
 * Edit Win32Script.nsi and set PRODUCT_VERSION to the version being released
 * Run NSIS and compile Win32Script.nsi
-* Rename the resulting CorsixTHInstaller.exe to the release page
+* Add the resulting CorsixTHInstaller.exe to the release page
