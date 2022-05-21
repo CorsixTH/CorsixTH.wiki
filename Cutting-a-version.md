@@ -1,10 +1,11 @@
 # Release Checklist
 * Ensure the changelog.txt and LICENSE.txt files are up to date
-* Cut a release branch: release/<version>
+* Bump the version in CorsixTH/Lua/api_version.lua
+* Bump the SAVEGAME_VERSION in CorsixTH/Lua/app.lua
 * Add a new version line to App:getVersion in CorsixTH/Lua/app.ua
-* Add the release line to CorsixTH/com.corsixth.corsixth.metainfo.xml
+* Add the release block to CorsixTH/com.corsixth.corsixth.metainfo.xml - validate (appstreamcli validate <file>.xml)
 * Bump the release link in CorsixTH/corsix-th.6
-* `git commit` and push all of the above changes
+* `git commit` and push all of the above changes to CorsixTH organization
 * `tag --sign --annotate --message="<version> release" v<version>` and push the tag
 * Draft a new release in GitHub from the tag, and copy the changelog to the description
 * Create the release artifacts:
