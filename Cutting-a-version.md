@@ -6,7 +6,7 @@
 * Add the release block to CorsixTH/com.corsixth.corsixth.metainfo.xml - validate (appstreamcli validate <file>.xml)
 * Bump the release link in CorsixTH/corsix-th.6
 * `git commit` and push all of the above changes to CorsixTH organization
-* `tag --sign --annotate --message="<version> release" v<version>` and push the tag
+* `git tag --sign --annotate -m "<version> release" v<version>` and push the tag
 * Draft a new release in GitHub from the tag, and copy the changelog to the description
 * Create the release artifacts:
 
