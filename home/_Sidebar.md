@@ -40,6 +40,7 @@
 - [[Version Numbers]]
 
 **PACKAGER TOPICS**
+- [[Release Process]]
 - [[Cutting a version]]
 - [[How to Create Windows installer]]
 - [[How to Create Debian Package]]
