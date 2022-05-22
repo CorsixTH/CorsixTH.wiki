@@ -21,7 +21,8 @@ gpg --verify CorsixTH-<version>.tar.gz.sig CorsixTH-<version>.tar.gz
 Finally, assuming it's good, upload the asc file to the release page.
 
 ## Windows
-[[How To Create Windows Installer]]
+* Create Windows Installer: [[How To Create Windows Installer]]
+* Create 'portable' zip file, by installing and then zipping the resulting folder. Remove Uninstall.exe from the archive.
 
 ## MacOS
 [[Compiling for MacOS for distribution purposes]]
