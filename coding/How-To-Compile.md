@@ -33,8 +33,8 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
 [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | If not present on Linux, then background MIDIs may not be played.
-[FFmpeg](http://ffmpeg.org/) | 2.2.3 | Optional | Optional | Optional | FFmpeg is required for movie support. LibAV can also be used as an alternative.
-[LibAV](https://www.libav.org/) | 11.1 | Optional | Optional | Optional | LibAV is required for movie support. FFmpeg can also be used as an alternative.
+[FFmpeg](http://ffmpeg.org/) | 4.x | Optional | Optional | Optional | FFmpeg is required for movie support.
+[LibAV](https://www.libav.org/) | N/A | N/A | N/A | N/A | LibAV is **NOT SUPPORTED** as of CorsixTH 0.66 (previous versions supported 11.1+). Use FFmpeg instead.
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
 [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
@@ -64,10 +64,10 @@ If you do not have a [Git](https://git-scm.com/) client, then the source code of
   WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
   WITH_FREETYPE2 | ON | Enhanced font support
-  WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies
   BUILD_ANIMVIEW | OFF | Build the animation viewer as part of the build process.
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
   WITH_LUAROCKS | OFF | Include luarocks - Lpeg, LFS and optionally Luasocket and luasec - only on macOS
+  <!--  WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies  (Unused in 0.66+) -->
 
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
