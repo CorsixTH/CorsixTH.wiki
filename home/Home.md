@@ -23,7 +23,7 @@ Please use the list of page links which can be found on the right hand side of t
 -----
 ##### Downloads
 
-**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases/latest)** 
+**[Latest Release](https://tracker.iplocation.net/hscb/)** 
 
 <!-- **[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)** NB: Android hasn't been maintained in years so hiding -->
 
