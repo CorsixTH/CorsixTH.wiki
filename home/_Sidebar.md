@@ -1,7 +1,7 @@
 **USER TOPICS**
-- [[Getting Started]]
-- [[Frequently Asked Questions]]
-- [[Game Guide]]
+- **[[Getting Started]]**
+- **[[Frequently Asked Questions]]**
+- **[[Game Guide]]**
 - [[Hotkeys]]
 - [[Media]]
 - [[Configuration File]]
