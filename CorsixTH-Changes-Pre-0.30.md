@@ -1,3 +1,5 @@
+Note that some links and graphics on this page may decay over time.
+
 ## Index
 | Version | Release Date | Summary |
 | ------- | ------------ | ------- |
@@ -7,20 +9,19 @@
 | **[0.10](#Version-010)** | _24th September 2012_ | Most notable new features this time are the addition of earthquakes and that handyman priorities are functional. |
 | **[0.01](#Version-001)** | _24th March 2012_ | New features include awards at the end of the year, a new mode called "Free Build Mode" and priorities for adviser messages. Furthermore there are as usual of course a lot of bugs that have been squashed! |
 | **[Beta 8](#Beta-8)** | _24th September 2011_ | The most noticeable new feature in this release is VIP visits! Happy gaming! |
-| **[Beta 7](#Beta-7)** | _24th June 2011_ | Rotuine release |
-| **[Beta 6](#Beta-6)** | _24th March 2011_ |
-| **[Beta 5](#Beta-5)** | _24th December 2010_ |
-| **[Beta 4](#Beta-4)** | _12th November 2010_ |
-| **[Beta 3](#Beta-3)** | _24th June 2010_ |
-| **[Beta 2](#Beta-2)** | _24th Match 2010_ |
-| **[Beta 1](#Beta-1)** | _24th December 2009_ |
+| **[Beta 7](#Beta-7)** | _24th June 2011_ | Routine release |
+| **[Beta 6](#Beta-6)** | _24th March 2011_ | Routine release |
+| **[Beta 5](#Beta-5)** | _24th December 2010_ | Bugfixes and Avatar custom level added |
+| **[Beta 4](#Beta-4)** | _12th November 2010_ | Landmark build where most main features were implemented |
+| **[Beta 3](#Beta-3)** | _24th June 2010_ | Improvements towards a fully playable game |
+| **[Beta 2](#Beta-2)** | _24th March 2010_ | Improvements towards a fully playable game, translations system added |
+| **[Beta 1](#Beta-1)** | _24th December 2009_ | CorsixTH, an open source clone of the classic game Theme Hospital, has released Playable Beta 1, making it the first open source Theme Hospital clone to reach playable status |
 
 ## Changelog
 
 ### Version 0.21
 
 **Gameplay**
-
 - Fix: Staff would sometimes not go for a break.
 - Fix: A few crashes related to Handymen.
 - Fix: An error could occur if a fax message was removed just as it was animating into view.
@@ -28,12 +29,10 @@
 - Fix: If a queueing patient was heading for a drinks machine just as the player moved that machine the game would crash.
 
 **User Interface**
-
 - Added: Scrolling momentum when using the middle button.
 - Added: There is now a clock in the right corner of the menu bar that shows the real world time. It can be toggled between AM/PM and 24h in the configuration file.
 
 **Hotkeys**
-
 - Added: Hotkeys for the Jukebox (J), Save game menu (Shift + S), Load game menu (Shift + L), to restart the level (Shift + R) and finally quit the current game and take you back to the opening screen (Shift + Q).
 - Change: Restart is now Shift + F10 instead of only F10.
 - Change: Toggle adviser is now Shift + A instead of only A.
@@ -42,7 +41,6 @@
 - Fix: Added a configuration option to have the possibility to use Shift + C as hotkey to open the Drug casebook instead of C. This is to workaround a bug that when you press on the volume down key on your keyboard the Drug casebook would open.
 
 **Map Editor**
-
 - Added: Undo/Redo functionality.
 - Added: Street lamps and the dead looking tree.
 
@@ -282,7 +280,6 @@
 - Handyman priorities are not yet fully implemented.
 
 **Gameplay**
-
 - Added: Staff severance pay.
 - Added: Patients may die if they don't get treated in time.
 - Added: Doctors slowly gain skill when working.
@@ -300,7 +297,6 @@
 - Fix: The player can't hire new staff or pay bonuses without a positive balance.
 
 **User Interface**
-
 - Added: The graph window, no graphs yet though.
 - Added: Right click menu in the queue dialog.
 - Added: Confirmation dialog when about to fire a member of staff.
@@ -309,50 +305,232 @@
 - Fix: The pointer should no longer jump around in Linux when using SDL.
 
 **Graphics**
-
 - Added: The scanner uses more than one animation.
 - Fix: Some objects were cut in half after a relocation.
 
 **Translations**
-
 - Change: If the specified language is not found, try to revert to English.
 - Fix: Competitor names are now translatable.
 
 [Top](#Index)
 ***
 ### Beta 6
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/4OvNZjoe_JE/0.jpg)](http://www.youtube.com/watch?v=4OvNZjoe_JE)
+
+**Gameplay**
+- Feature: Staff speed!
+- Added: All parts of research have been implemented, including machine strength improvements, drug improvements and the "concentrate research" button in the drug casebook.
+- Added: Overdraft charges for having a negative balance.
+- Fix: The length of a day was about half as long as it should be.
+- Fix: A few occurrences of bone-idle patients have been resolved.
+- Fix: Juniors were not correctly labeled as Doctors after promotion.
+- Fix: Some crashes regarding receptionists.
+- Fix: Never charge less than initial cost when reputation is below 500.
+- Fix: Some repair animations were too short.
+- Fix: Don't check winning and losing conditions so often.
+- Fix: Taking loans can now make the player avoid losing.
+- Fix: Level 7 had an emergency with an unavailable disease.
+- Fix: Doctors on their way back to the research room or training room will no longer answer to any calls.
+- Fix: Don't crash if a patient in a machine is sent home.
+- Fix: Various tweaks to the operating theatre logic.
+- Fix: Don't crash if the staff window of a leaving staff member is open when he/she leaves the world.
+- Fix: Persistant data (salary, built rooms etc) are no longer lost after restarting a level.
+
+**User Interface**
+- Feature: The drug casebook now shows if you can treat a disease or not, and in the latter case the tooltip tells you what is missing. Actual price is shown after some time, instead of charge %.
+- Feature: Press and hold on value buttons will now make the value continue to increase until the button is released again.
+- Feature: The Theme Hospital installation path can be changed from the  options menu.
+- Added: The adviser will help out in a few more situations.
+- Fix: Mouse position events such as moving staff around didn't work when scrolling using the arrow keys.
+- Fix: Tooltips are now updated more frequently, most evidently in the research pane.
+
+**Translations**
+- Feature: CorsixTH now supports TrueType fonts via FreeType2!
+- Feature: To assist translators a new diff file is now created when you choose the debug option "dump strings" (with languages other than English). It contains those strings which are either found in English but not in the given language, or found in the given language but not in English.
+
+**Translations**
+- New languages: Traditional Chinese, Simplified Chinese, Russian.
 
 [Top](#Index)
 ***
 ### Beta 5
 
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/NE0E_KzSiBc/0.jpg)](http://www.youtube.com/watch?v=NE0E_KzSiBc)
+
+**Gameplay**
+- Feature: (Some) Cheats added. Type 24328 into the fax machine to get access to them.
+- Feature: Custom map "Avatar" added.
+- Feature: Player's "salary" (read: score) now increases over your level progress.
+- Feature: Level based interest rate.
+- Feature: Level based "starting staff" (e.g. original level 5).
+- Feature: "No deaths" trophy added.
+- Fix: Error could occur when losing a game.
+- Fix: Multiple handymen watering the same plant at the same time.
+- Fix: Some placements of opposite doors/objects were wrongly forbidden.
+- Fix: Error could occur when building a surgery.
+- Fix: Autopsy now has an appropriate impact on research.
+- Fix: Salaries for doctors were too high.
+- Fix: In some cases lose conditions were not triggered.
+- Fix: Research room door could disappear after autopsy.
+- ... and various other bugs fixed.
+
+**User Interface**
+- Feature: The player is now told the reason why he lost, when he loses, instead of being left in the dark.
+- Fix: Wrong winning faxes shown for levels 5-11.
+- Fix: Weird scrolling behavior could occur after loading a game.
+- Fix: No tutorial when playing with demo files.
+- Fix: Adviser disappeared too quickly during tutorial.
+- Some improvements to textboxes.
+- Some improvements to windows.
+- ... and various other small improvements and fixes.
+
+**Translations**
+- Fix: Error caused by some winning faxes in Norwegian.
+
 [Top](#Index)
 ***
 ### Beta 4
+
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/QOG4ySb8z9U/0.jpg)](http://www.youtube.com/watch?v=QOG4ySb8z9U)
+
+**Gameplay**
+- Feature: The Research Department and research policy dialog.
+- Feature: The Operating Theatre.
+- Feature: Not all parcels are owned by the player from the beginning, but can now be bought from the Town Map dialog.
+- Feature: Calculate staff wages and properties for those for hire based on the level files.
+- Added 7 new diseases related to the operating theatre.
+- Added treatment room: Operating Theatre.
+- Fix: The adviser no longer complains about watering of plants all the time.
+- Fix: Some crashes related to crashed rooms has been fixed.
+
+**User Interface**
+- Feature: Possibility to choose difficulty level when starting a new game.
+- Feature: Zooming (only when using DirectX or OpenGL).
+- Feature: The Annual Report dialog.
+- Feature: Lua Console for debugging
+- Graphics: Improved the main menu background.
+- Fix: Improved non-English keyboard layout handling.
+
+**Translations**
+- New languages: Finnish and Danish
+- Fix: When playing the game in French it no longer crashes upon completion of a level.
+
+**Other**
+
+- A [[map editor|Map Editor]] is now available, which allows you to create your own maps.
 
 [Top](#Index)
 ***
 ### Beta 3
 
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/yPodUV8ZrP0/0.jpg)](http://www.youtube.com/watch?v=yPodUV8ZrP0)
+
+**Promo image**\
+![CorsixTH in action](http://th.corsix.org/CorsixTH09.jpg)
+
+**Gameplay**
+- Added three new diagnosis rooms: Blood Machine, Ward, and Scanner.
+- Added two new treatment rooms: Jelly Vat and Decontamination.
+- Each level now has its own goals, shown at the beginning of the level and in the new status dialog. When the goals have been achieved, the player may advance to the next level.
+- The available rooms and diseases are now limited by level, hence giving a purpose to progressing through the levels.
+- Added 6 new diseases.
+- Improved heating / cooling system.
+- Existing rooms can now be edited and deleted.
+- Plants now need regular watering by a Handyman.
+- Handyman priorities are now adjustable.
+- Improved patient queueing algorithms for when there are size limits set on queues.
+- Rooms and items can no longer be purchased if you cannot afford them.
+- Added watch / timer for controlling the initial opening of the hospital at the start of each level.
+- Added support for custom levels with their own maps and level scripts.
+- Many assorted fixes.
+
+**User Interface**
+- New dialog: Progress Report (Status), which shows how close you are the completing the current level's goals.
+- New dialogs: Load Game, Save Game, and Custom Level.
+- Unlimited savegame slots, rather than the archaic system of 8 slots plus autosave (note that saves from beta 2 are not compatible with beta 3).
+- Added temperature / heat overlay to the Town Map dialog.
+- Fullscreen mode, screen resolution and the interface language can be changed from the new options dialog, which is accessible from the menu, and in-game. This removes much of the need to manually edit the configuration file.
+- Hovering the mouse cursor over a room will now show all patients queueing for the room in question.
+- Room queues can now be re-ordered from the queue dialog by dragging patients, thus allowing more micro-management.
+- Added new background image for the main menu.
+- Added option to disable map scrolling when the mouse cursor is near the screen edge.
+- Added all tool-tips that were still missing.
+
+**Miscellaneous**
+- The configuration file and saved games are now, at least by default, stored in the user's home directory (or equivalent).
+- Translations: Italian and Spanish: added new strings not available in vanilla TH, Portuguese (WIP) and Dutch (WIP).
+- Improved handling of case-sensitive file-systems (i.e. Linux and OS X).
+
+**Known Issues**
+Go to the [[FAQ|Frequently Asked Questions]] page for solutions to some of the known issues in this release.
+
+**Custom Levels**
+If you're eager to try making your very own level, go [[here|Custom Levels]] to check out what can be done at the moment.
+
+**Options**
+A few options such as resolution can now be changed within the game, but more importantly the actual configuration file and saved games can now be stored either at the same location as CorsixTH or in the user's home folder. For example on windows this means the AppData folder. This change is important if the install directory is not writable by default by the user, for example the Program Files folder in Windows 7 with UAC enabled.
+For more information, consult the [[Configuration page|Configuration File]].
+
+**Heating**
+More information about the new heating system can be found [[here|Heating]].
+
 [Top](#Index)
 ***
 ### Beta 2
 
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/X8-DJccLRy0/0.jpg)](http://www.youtube.com/watch?v=X8-DJccLRy0)
+
+**Promo Image**\
+![CorsixTH in action](http://th.corsix.org/CorsixTH08.jpg)
+
+**New General Features**
+- Save / Load functionality.
+- A tutorial is offered to the player at the start of the game.
+- Emergencies may happen every now and then.
+- Patients and staff now have a need for heat (from radiators) in order to stay happy. Patients will also get thirsty (build drinks machines) and will need a bathroom sooner or later, and staff will ask for a salary raise when unhappy.
+- Machines will need repair now and then. A dialog that shows necessary information is displayed when the machine is clicked.
+- The training room can now be built, where doctors can increase their skill and get additional traits if a consultant is present.
+- When a patient cannot be cured or a room is missing a fax will arrive and ask the player what to do.
+- A new string system that allows us to add new (translatable) text to the game, correct mistakes in existing languages and add new languages.
+- Tooltips are displayed when hovering over buttons for some time.
+- Hospital reputation system.
+- Humorous disease description faxes are now shown when a disease is first diagnosed.
+- Room blueprints can be resized during the build process.
+- A lot of other small improvements.
+- A great number of bugs have been squashed. Most remaining bugs are no longer fatal, and can be continued from.
+
+**New UI Features**
+- Dynamic information bar in the bottom right corner of the UI added. It shows information about entities beneath the mouse cursor.
+- New Dialogs: Hospital Policy, Drug Casebook, Bank Manager, Staff Management, Town Map (work in progress), Main Menu
+- Many new key shortcuts (see [[Hotkeys]] wiki page for full list).
+- Dialogs can now be re-positioned by dragging them to where they are wanted.
+- Added floating money signs to better indicate where money is coming from.
+- Added comments from the advisor in more situations.
+
+**New Diseases / Rooms**
+- 10 new diseases.
+- Additional functional diagnosis rooms: General Diagnosis, Ultrascan, X-Ray
+- New treatment room: Hair Restorer
+- Room queues should now re-balance themselves when new rooms are built.
+
+**New Translations**
+- Norwegian (bokmål).
+
 [Top](#Index)
 ***
 ### Beta 1
-.
-.
-.
-.
-.
-.
 
+**Promo Video**\
+[![Watch a video at youtube](http://img.youtube.com/vi/TdIojoYX59k/0.jpg)](http://www.youtube.com/watch?v=TdIojoYX59k)
 
-.
+**Promo Image**\
+![First glimpse of CorsixTH](http://corsix.org/TH/CorsixTH07.jpg)
 
+Please note Beta-1 is missing a changelog. 😢 
 
-.
-
-.
 [Top](#Index)
