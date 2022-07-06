@@ -52,12 +52,7 @@
 
 **RELEASES**
 - [[CorsixTH Changes Pre 0.30]]
-- [[About Beta 6 - 2011-03-24|About Beta6]]
-- [[About Beta 5 - 2010-12-24|About Beta5]]
-- [[About Beta 4 - 2010-11-12|About Beta4]]
-- [[About Beta 3 - 2010-06-24|About Beta3]]
-- [[About Beta 2 - 2010-03-24|About Beta2]]
-- [[About Beta 1 - 2009-12-24|About Beta1]]
+- [[Releases 0.30 and above | https://github.com/CorsixTH/CorsixTH/releases ]]
 
 **PLANNING HISTORY**
 - [[Planning Version 0.30]]
