@@ -1,6 +1,6 @@
 ### The short version
 
-1. Download the appropriate installer or package from the [Releases page.](https://tracker.iplocation.net/hscb/)
+1. Download the appropriate installer or package from the [Releases page.](https://github.com/CorsixTH/CorsixTH/releases)
 
 2. Run it and follow the instructions or move to your preferred location.
 
