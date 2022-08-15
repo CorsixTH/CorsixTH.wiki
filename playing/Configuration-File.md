@@ -15,7 +15,7 @@ Should you need to edit your configuration file by hand, you'll need to find it 
 | Windows | `$(APPDATA)\CorsixTH\config.txt` |
 | Windows (95 / 98) | `C:\WINDOWS\Application Data\CorsixTH\config.txt` |
 | Windows (2000 / XP) | `C:\Documents and Settings\$(User)\Application Data\CorsixTH\config.txt` |
-| Windows (Vista / 7 / 8) | `C:\Users\$(User)\AppData\Roaming\CorsixTH\config.txt` |
+| Windows (Vista and above) | `C:\Users\$(User)\AppData\Roaming\CorsixTH\config.txt` |
 
 You can override the location of the configuration file by passing the `--config-file=filename` command-line option, or by creating a file called `config.path.txt` alongside `CorsixTH.lua` and writing a filename in that file.
 
