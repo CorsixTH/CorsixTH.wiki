@@ -6,7 +6,7 @@ Tea is Britain's national drink and is solidified in British culture. Tea's orig
 
 Tea is made from various kinds of tea leaves, some often distinct by name and region (e.g. Assam). British tea, however is most commonly known as a generic "black tea" without distinct origin. For those of more refined tastes, there is also Earl Grey; and for a lighter note Breakfast Tea. Outside of common black teas, you can also get green tea, fruit tea, and even white tea!
 
-Want to read more? Try the full Wikipedia article: [Tea in the United Kingdom](https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom)
+Want to read more? Try the full Wikipedia article: <a href="https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom" target="_blank">Tea in the United Kingdom</a>
 
 # ☕ How to tea ☕
 Different teas require different preparations (temperature, brew time, etc). However, here we'll only be covering how to make a classic British tea. For our overseas friends (because why would the British need such instructions?), the easiest way to find some suitable tea is the English Breakfast variety.\
@@ -15,7 +15,7 @@ Different teas require different preparations (temperature, brew time, etc). How
 ## Preparation
 You will need:
 - A mug/cup for each person. A saucer for your cup if you're feeling fancy
-- (Optional) A [teapot](https://www.denbypottery.com/under-100/teapot/001010009) if you're feeling fancy and have lots of friends
+- (Optional) A <a href="https://www.denbypottery.com/under-100/teapot/001010009" target="_blank">teapot</a> if you're feeling fancy and have lots of friends
 - 1 tea bag for each cup or mug; more for a teapot (like 2 or 3)
 - A kettle or other way to boil water
 - Cold milk and sugar as required
@@ -23,7 +23,7 @@ You will need:
 ## Words of ~~warning~~ wisdom
 - Milk last, never first
 - Always ask if someone wants milk and/or sugar (and how much)
-- Some people like to use loose tea leaves, make sure you have [a suitable infuser](https://senchateabar.com/blogs/blog/tea-infuser) if so!
+- Some people like to use loose tea leaves, make sure you have <a href="https://senchateabar.com/blogs/blog/tea-infuser" target="_blank">a suitable infuser</a> if so!
 - Never let a British person catch you using a microwave to boil water
 
 ## Make the tea
