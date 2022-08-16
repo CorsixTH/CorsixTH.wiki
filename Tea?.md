@@ -4,7 +4,7 @@ Did you know that Theme Hospital was created by British video game developers? P
 # ☕ A brief history of tea ☕
 Tea is Britain's national drink and is solidified in British culture. Tea's origins date back to China but most notoriously introduced to Britain through the British East India Company in the 17th Century. Back then, it was seem as a drink for the wealthy but over time became common in all classes.
 
-Tea is made from various kinds of tea leaves, some often distinct by name and region (e.g. Assam). British tea, however is most commonly known as a generic "black tea" without distinct origin. For those of more refined teas, there is also Earl Grey; and for a lighter taste Breakfast Tea. Outside of common black teas, you can also get green tea, fruit tea, and even white tea!
+Tea is made from various kinds of tea leaves, some often distinct by name and region (e.g. Assam). British tea, however is most commonly known as a generic "black tea" without distinct origin. For those of more refined tastes, there is also Earl Grey; and for a lighter note Breakfast Tea. Outside of common black teas, you can also get green tea, fruit tea, and even white tea!
 
 Want to read more? Try the full Wikipedia article: [Tea in the United Kingdom](https://en.wikipedia.org/wiki/Tea_in_the_United_Kingdom)
 
