@@ -36,7 +36,7 @@ NB: A stovetop kettle usually whistles when done; water in the ~~evil~~ microwav
 3. Once boiled and the water has calmed down, pour this in the mug/cup or teapot. Allow it to steep (infuse) to the desired strength.\
 **Q:** But how will I know when it's strong enough?!\
 **A:** On first attempt you probably won't. But you should steep your teabag for no less than 2 minutes; and generally no more than 5.
-4. Remove the teabags by gently squeezing them against the side of the vessel. Don't be too rough, or the tea can become very bitter.
+4. Remove the teabags by gently squeezing them against the side of the vessel then remove them. Don't be too rough, or the tea can become very bitter.
 5. Add your milk and sugar as needed.
 6. Serve and enjoy!
 
