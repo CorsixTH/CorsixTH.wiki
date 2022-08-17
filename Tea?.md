@@ -40,6 +40,9 @@ NB: A stovetop kettle usually whistles when done; water in the ~~evil~~ microwav
 5. Add your milk and sugar as needed.
 6. Serve and enjoy!
 
+*Did you know?* Tea has been taken so seriously that there is even an international standard for making it? [ISO 3103!](https://en.wikipedia.org/wiki/ISO_3103) \
+Note the method above differs from this standard <sub>because I don't want science, I want tea damnit!</sub>
+
 # ☕ Reflecting Thoughts ☕
 How did you find your tea? Maybe it was too strong? Too weak? You can play around with timings to make a brew perfect for you! Maybe it just wasn't your *cup of tea*? But fret not. There's an entire world of tea out there to discover!
 
