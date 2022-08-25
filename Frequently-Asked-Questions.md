@@ -68,20 +68,11 @@ Information about the configuration file can be found [here](https://github.com/
 
 #### How do I use CorsixTH with the Mac OS X version of Theme Hospital from gog.com? 
 
-In order for CorsixTH to recognize the game assets of the Mac version of Theme Hospital, please unpack a certain folder using your favourite extractor:
-
-1. Open the .dmg file in your extractor program.
-2. Walk down the folder hierarchy by double clicking the largest of the presented files six times (The first one is called 4.hfs).
-3. Extract the folder called C.harddisk to any place on your drive.
-4. Point CorsixTH to that folder.
-
-Alternatively you can:
-
-1. Install the game from the .dmg by double clicking it and dragging the game into the ``/Applications`` folder.
+1. Install the game from the .pkg by double clicking and following the steps onscreen.
 2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
-3. Inside it find the folder ``/Contents/Resources`` and locate file named ``Theme Hospital.boxer``
-4. Right click it and select "Show package contents" again.
-5. You should see the ``C.harddisk`` folder now, copy it somewhere outside of the package and point CorsixTH to it.
+3. Inside it find the folder ``/game``
+5. Copy that folder to an easy to locate spot like your ``/Documents`` or ``/Desktop`` folders.
+6. Select that folder (if necessary) when first opening CorsixTH
 6. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
 
 ### Gameplay
