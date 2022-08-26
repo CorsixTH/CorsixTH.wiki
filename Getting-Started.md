@@ -79,14 +79,15 @@ If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Que
 ### How to install on a Mac from GoG
 1. Buy Theme Hospital on GoG, [here](https://www.gog.com/game/theme_hospital)
 2. Download the **Mac** version as a back up on to your Mac, you should now have the file `theme_hospital_enUS_1_0_3_33062.pkg`. The number may have changed.
-1. Install the game from the .pkg by double clicking and following the steps onscreen.
-2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
-3. Inside it find the folder ``/game``
-5. Copy that folder to an easy to locate spot like your ``/Documents`` or ``/Desktop`` folder.
-6. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
-10. Download the latest CorsixTH release
-11. Run the `CorsixTH.app`
-12. Select the `game` folder (if necessary). It should highlight green
+3. Install the game from the .pkg by double clicking and following the steps onscreen.
+4. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
+5. Open ``/Contents`` then ``Resources``
+6. Inside it find the folder ``/game``
+7. Copy that folder to an easy to locate spot like your ``/Documents`` or ``/Desktop`` folder.
+8. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
+9. Download the latest CorsixTH release
+10. Run the `CorsixTH.app`
+11. Select the `game` folder (if necessary). It should highlight green
 
 
 #### What next?
