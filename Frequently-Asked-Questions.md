@@ -70,10 +70,11 @@ Information about the configuration file can be found [here](https://github.com/
 
 1. Install the game from the .pkg by double clicking and following the steps onscreen.
 2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
-3. Inside it find the folder ``/game``
+3. Open ``/Contents`` then ``Resources``
+4. Inside it find the folder ``/game``
 5. Copy that folder to an easy to locate spot like your ``/Documents`` or ``/Desktop`` folders.
 6. Select that folder (if necessary) when first opening CorsixTH
-6. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
+7. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
 
 ### Gameplay
 
