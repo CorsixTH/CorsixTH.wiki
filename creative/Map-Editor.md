@@ -1,69 +1,75 @@
-*WARNING: This Wiki page concerns the old MapEdit program. It needs to be updated to reflect the current built in map editor.*
-
 # Controls Summary
 
 - **Left Mouse Button**: Click or drag to paint tiles on to the map using the current brush.
-- **Right Mouse Button**
-- When the left mouse button isn't pressed: Click to set the brush to the tile under the cursor.
-- When the left mouse button is pressed: Click to set the repeat interval for tile painting.
+- **Right Mouse Button**: Click or drag to set the brush to the tile(s) under the cursor. 
+- **3rd Mouse Button**: Click and drag to scroll the map.
 - **Arrow keys**: Move around the map while you are working on it at the Map Editor.
-- **3rd Mouse Button**: Drag to scroll the map.
 
 # Basic Map Editor Usage (Floors)
 
 When you launch the map editor, you should initially see something like the following:
 
-![first screen](https://cloud.githubusercontent.com/assets/4965487/4362042/d609f514-4289-11e4-8569-97a981b64247.png)
+![First load](https://user-images.githubusercontent.com/22282491/186958210-a8a31081-1254-4802-89c9-aa0ef2055981.png)
 
-As long as things work, the log window on the right can be ignored, and will hence not be included in any more screenshots. The main pane of the map editor shows the map which you're working on. This map can be scrolled by holding down the middle/3rd mouse button and dragging, or by using the scrollbars adjacent to the map pane. To the left of the map pane is the ribbon, which has three tabs - "Home", "Floors", and "Walls".
+The map can be scrolled by holding down the middle/3rd mouse button and dragging, or by using the arrow keys on the keyboard. The floating window is the tool panel. It can also be moved around the screen by clicking and holding the left mouse button.
 
-To begin making a map, switch to the "Floors" tab, click on one of the tiles in the simple floors gallery, and then drag out a rectangle in the map pane (using the left mouse button). The result should be something along the lines of:
+To begin making a map, switch to the "Inside" tab, click on one of the tiles in the gallery, and then click a tile or drag out a rectangle on the map (using the left mouse button). The result should be something along the lines of:
 
-![Floor paint](http://koala.corsix.org/TH/mapeditor_simple_foor_paint.png)
+![Floor Example](https://user-images.githubusercontent.com/22282491/186958643-b175bb1a-9af9-4a0f-86a0-4b34dffe4e17.png)
 
-
-All floors are edited in this way; be on the floors tab of the ribbon, select a tile from a floor gallery, and then drag a rectangle in the map pane.
+The same click or click-and-drag technique is how all floor tiles are placed. This applies to the Inside, Outside, Foliage, Hedgerow, Pond and Road tabs.
 
 # Painting Walls
 
-Walls are painted in a similar way to floors: switch to the "Walls" tab, pick a wall tile from one of the galleries, and then paint a rectangle. Slightly differently to floors, only two edges of the rectangle will be painted for walls, rather than everything in the rectangle. Also, for rectangles with width/height larger than 1 tile, one edge will get an inside wall, while the other edge will get the matching outside wall.
+Walls are painted in a similar way to floors: switch to the "North wall" or "West wall" tab, pick a wall tile from one of the galleries, and then you can click to place a single wall tile or click and drag it in a line that matches the orientation of the wall. However, unlike floors, you cannot draw rectangles with walls and must switch between the North and West facing walls.
 
-![Wall paint](http://koala.corsix.org/TH/mapeditor_simple_wall_paint.png)
+![Wall Example](https://user-images.githubusercontent.com/22282491/186959612-380e2960-ed5e-4d62-98fd-c3b048dc4ecf.png)
 
+# Removing Walls
+To delete a wall, select "Delete walls" from the lower half of the tool window. You can now click or and click-and-drag in the same way that the wall was painted. Make sure that you are clicking on the tile below the wall and not the wall itself.
 
-To delete walls, the floor must be painted over the walls. Whenever a rectangle of the floor is painted, all walls inside the rectangle (and not on the edge of the rectangle) are deleted.
+![Delete Wall](https://user-images.githubusercontent.com/22282491/186960615-86378070-04bd-4d0e-8bc9-4e2fd0352394.png)
 
-If you don't want to delete a wall, but do want to be able to see the tiles behind it, then toggle the "Walls" button on the "View" panel of the "Home" tab. This will toggle walls between opaque and transparent, thus (when transparent) letting you see through walls. This transparent walls feature is currently available in the main game through the debug menu, and may in future be moved to a more accessible menu, so you should toggle this mode occasionally in the map editor to ensure that your map still looks good with transparent walls.
-
-In typical maps, most of the available wall tiles won't be used. Hence it makes sense to only put in the tile gallery the walls which are typically used. To do this, left click on the extension button of the gallery (which is just to the right of the left and right arrow buttons) and un-tick the "Internal" and "Barrier" groups. This leaves just the "External" group, which contains the typically used wall tiles ("Internal" walls are used within a game, but rarely placed on a map before a game, while "Barrier" walls are created and destroyed automatically during a game). The following screenshot shows this:
-
-![Wall Categories](http://koala.corsix.org/TH/mapeditor_choose_wall_categories.png)
 
 # Entrance Doors
 
-No hospital looks complete without a set of entrance doors. Slightly counter-intuitively, entrance doors cannot be placed directly. Instead, they are automatically created in all appropriate locations. An "appropriate location" is a wall segment, three tiles long, with a correctly-orientated piece of doorframe wall at the ends of the segment, and no wall in the middle of the segment. In the following picture, the two north-facing external-wall doorframe pieces were placed, and the piece of wall between them deleted, resulting in an entrance door being created automatically:
+No hospital looks complete without a set of entrance doors. Slightly counter-intuitively, entrance doors do not appear in the tool window. Instead, they appear as two small wall pieces, and the doors themselves will be automatically created between them. 
 
-![Doors](http://koala.corsix.org/TH/mapeditor_doors.png)
+When you place an entrance you MUST place it over 3-tile gap in the walls instead of trying to place it over existing walls, otherwise there will be a piece of wall in the middle that will break your entrance.
 
+![Entrance](https://user-images.githubusercontent.com/22282491/186960798-a0b11eb0-d726-4901-81d3-22543e272546.png)
 
-There are eight doorframe pieces: north-facing / west-facing, external-wall / internal-wall, left / right. A left/right pair facing the same direction are needed to make a location appropriate for a door, though they do not need to both have the same external-ness. If a location becomes inappropriate, then the entrance doors will be automatically deleted.
 
 # Helipads
 
-To allow for in-game emergencies to happen on your own maps, there must be the helipad on the map for the emergency helicopter to land at. A helipad is a 5x5 region of the map made up of two distinct floor tiles in an "H" pattern, as in the following image:
+To allow for in-game emergencies to happen on your own maps, there must be the helipad on the map for the emergency helicopter to land at. A helipad is a 5x5 region of the map made up of two distinct floor tiles in an "H" pattern. Fortunately, the editor provides a shortcut for you that allows you to create the exact pattern required.
 
-![The Helipad](http://koala.corsix.org/TH/mapeditor_helipad.png)
+![Heliport](https://user-images.githubusercontent.com/22282491/186961754-1137bfa0-a5f7-48db-baa1-a55eeed26f51.png)
 
+There is a second stage that is required to make the helipad work. You must tell the game which helipad belongs to which player. This is primarily to support multiplayer maps, but is still required for single player maps. All you need to do is select the "Heliport 1" tab and then click in the middle of the already placed helipad.
 
-Any such 5x5 region will automatically be detected by the map editor and marked as the helipad for the map. If there are multiple such regions, one will be chosen in an unspecified manner.  The orientation of the H must be as in the above picture and the planned helipad must be accessible to plot 1 from the start of the game.  If the first of these conditions is not met, then the game will not see it as the helipad.  If the second condition is not met, the game may crash when you accept an emergency challenge. 
+![Heliport 2](https://user-images.githubusercontent.com/22282491/186966460-80ee9ea2-ffc3-49b0-b88f-454179abd015.png)
+
+Be careful: If you still have the "Heliport 1" tab selected when interacting with the top menu you might accidentally place the helipad locator tile out on the grass somewhere. It is best to select another tool before saving your map.
+
+You can probably guess that the same steps must be followed to place the helipad locator tiles for other players for multiplayer maps, but you need to remember to adjust the "Player Count" using the top menu.
+
+![Player Count](https://user-images.githubusercontent.com/22282491/186966942-eeb2a6d3-15a2-44ae-9fe1-3075d30ca2c4.png)
+
+Don't forget to connect your helipad to the hospital using the path tiles too, otherwise the emergencies won't work.
 
 # Advanced Painting
 
-To set the brush without explicitly choosing a tile from the gallery, right click on a tile in the map pane. This will set the brush to the tile under the cursor. If there are multiple options for what the brush could be (e.g. a grass floor versus a tree, or a north-facing wall versus a west-facing wall), then right clicking multiple times will cycle through the options.
+To set the brush without explicitly choosing a tile from the gallery, right click on a tile in the map. This will set the brush to the tile under the cursor. You can use this to quickly correct mistakes or to save yourself from having to look through the menus to find a tile you have already placed.
+
+You can also click and hold the right mouse button to drag out a rectangle of tiles to select. This allows you to copy and paste larger areas at once, which can be very helpful for alternating floor patterns or outdoor decoration.
+
+![Repeat](https://user-images.githubusercontent.com/22282491/186967544-3066282c-5934-4c18-9fa8-4013b4f79288.png)
 
 If you have started painting, but decide that you want to cancel the paint, then you can. To do this, expand the paint rectangle to larger than just a single tile, then reduce it back down to a single tile, and then return the mouse cursor to the middle of the tile. This will reduce the paint rectangle to an empty rectangle, at which point the left mouse button can be released and no painting will be done.
 
 To paint patterns, a feature called repeat-interval can be used. To use this, start painting a rectangle, and then with the left mouse button still held down, click the right mouse button. The distance (in whole tiles) between the origin of the paint rectangle and the position of the right click determines the repeat interval.
+
 
 ## Standard Grass Pattern
 
@@ -96,10 +102,18 @@ Finally complete the pattern by drawing a third rectangle, like the second, but 
 
 # Default Camera Position
 
-When a map is loaded, either in-game or in the editor, the camera will be set to the map's default camera position. When a map is saved, the default camera position is set to the position of the camera at the time of the saving. Hence you should always save your map at the same place you want players to start looking at.
+When a map is loaded, either in-game or in the editor, the camera will be set to a certain camera position. You can, and should, tell the game where you want the camera to be positioned. You do this using the "Camera" tabs. There are four of them, one for each player in a multiplayer game. To set the camera position simply select a Camera tab and then click a location in the map. It doesn't have to be inside the first plot of land, but that is usually a good idea.
+
+![Camera](https://user-images.githubusercontent.com/22282491/186968841-f185ada2-957a-479c-a17a-aaead3a1b16b.png)
+
 
 # Parcels of Land
 
-One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of the hospital site, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible by using the "Parcels" toggle button on the "View" panel of the "Home" tab. Once visible, parcels are painted in a similar way to floor tiles.
+One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of the hospital site, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible when you select any of the Parcel tools. Any tiles belonging to Parcel 0 (outside) are not labelled with a 0, so if there's no number on a tile then it is considered outside.
 
-![Parcels](http://koala.corsix.org/TH/mapeditor_parcels.png)
+![Parcels](https://user-images.githubusercontent.com/22282491/186969492-198cb2c3-9171-49e8-9e1c-0fefde34ce59.png)
+
+
+# Playing your new map
+
+Once you've saved your map you will have a new .map file in the folder you chose to save it to. To turn that map into a fully playable level you should follow the guide to creating [Custom Levels](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Levels)
