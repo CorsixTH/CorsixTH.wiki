@@ -58,6 +58,21 @@ You can probably guess that the same steps must be followed to place the helipad
 
 Don't forget to connect your helipad to the hospital using the path tiles too, otherwise the emergencies won't work.
 
+
+# Default Camera Position
+
+When a map is loaded, either in-game or in the editor, the camera will be set to a certain camera position. You can, and should, tell the game where you want the camera to be positioned. You do this using the "Camera" tabs. There are four of them, one for each player in a multiplayer game. To set the camera position simply select a Camera tab and then click a location in the map. It doesn't have to be inside the first plot of land, but that is usually a good idea.
+
+![Camera](https://user-images.githubusercontent.com/22282491/186968841-f185ada2-957a-479c-a17a-aaead3a1b16b.png)
+
+
+# Parcels of Land
+
+One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of the hospital site, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible when you select any of the Parcel tools. Any tiles belonging to Parcel 0 (outside) are not labelled with a 0, so if there's no number on a tile then it is considered outside.
+
+![Parcels](https://user-images.githubusercontent.com/22282491/186969492-198cb2c3-9171-49e8-9e1c-0fefde34ce59.png)
+
+
 # Advanced Painting
 
 To set the brush without explicitly choosing a tile from the gallery, right click on a tile in the map. This will set the brush to the tile under the cursor. You can use this to quickly correct mistakes or to save yourself from having to look through the menus to find a tile you have already placed.
@@ -73,45 +88,28 @@ To paint patterns, a feature called repeat-interval can be used. To use this, st
 
 ## Standard Grass Pattern
 
-To paint a region of grass in the same style as the original game, start by painting a rectangle of one grass tile:
+To paint a region of grass in the same style as the original game, start by painting a rectangle of one grass tile then paint over the same rectangle with a different grass tile, but using the repeat interval feature. To do this, start the rectangle in the same place, then with the left mouse button still held, right click in an adjacent tile, then proceed to drag to the opposite corner of the rectangle, then release the left mouse button:
 
-![Grass Patterns](http://koala.corsix.org/TH/mapeditor_repeat_grass_1.png)
+![Alternate2a](https://user-images.githubusercontent.com/22282491/187023278-81a6116e-38a2-43a9-bcc5-aa911df26c81.png)
+![Alternate2b](https://user-images.githubusercontent.com/22282491/187023589-f288d3c9-0c28-42c9-93ef-ed4560c70ecf.png)
 
-
-Then paint over the same rectangle with a different grass tile, but using the repeat interval feature. To do this, start the rectangle in the same place, then with the left mouse button still held, right click two tiles away from the start tile, then proceed to drag to the opposite corner of the rectangle, then release the left mouse button:
-
-![Grass Patterns](http://koala.corsix.org/TH/mapeditor_repeat_grass_2.png)
 
 
 ## Alternating Floor Pattern
 
-Another possible use of the repeat-interval feature is to create a pattern of alternating floor tiles. Whereas the grass pattern is a two-stage process, this is a three-stage process. Start by placing down a rectangle of one type of floor tile:
+Another possible use of the repeat-interval feature is to create a pattern of alternating floor tiles. To do this, place any number of tiles in whatever shape you wish to repeat and then click and hold the right mouse button to select all of them:
 
-![Floor Patterns](http://koala.corsix.org/TH/mapeditor_repeat_floor_1.png)
+![GridA](https://user-images.githubusercontent.com/22282491/187026121-26f617a1-2a0c-4704-b5f5-786a3b28d582.png)
 
+Then, starting from anywhere in the map but in this case starting from the top corner, click and hold the left mouse button as you drag over the area you want to paint over
 
-Then place down a rectangle of the other floor tile, setting a repeat interval two tiles away diagonally:
+![GridB](https://user-images.githubusercontent.com/22282491/187026148-97119dd4-f0ad-4668-acd6-00f0cf361727.png)
 
-![Floor Patterns](http://koala.corsix.org/TH/mapeditor_repeat_floor_2.png)
+Finally complete the pattern by releasing the left mouse button.
 
+![GridC](https://user-images.githubusercontent.com/22282491/187026155-95b81d94-7be3-4738-a8ae-4afec6b9059c.png)
 
-Finally complete the pattern by drawing a third rectangle, like the second, but offset by one tile diagonally:
-
-![Floor Patterns](http://koala.corsix.org/TH/mapeditor_repeat_floor_3.png)
-
-
-# Default Camera Position
-
-When a map is loaded, either in-game or in the editor, the camera will be set to a certain camera position. You can, and should, tell the game where you want the camera to be positioned. You do this using the "Camera" tabs. There are four of them, one for each player in a multiplayer game. To set the camera position simply select a Camera tab and then click a location in the map. It doesn't have to be inside the first plot of land, but that is usually a good idea.
-
-![Camera](https://user-images.githubusercontent.com/22282491/186968841-f185ada2-957a-479c-a17a-aaead3a1b16b.png)
-
-
-# Parcels of Land
-
-One important, but invisible, part of a map are the purchasable parcels of land. Each tile in the map has a parcel number associated with it. Parcel number 0 is considered the outside, parcel number 1 is player 1's initial piece of the hospital site, and other parcels are purchasable pieces of land. For a map to be playable, part of it must be painted as parcel number 1, and for a map to be interesting, other parts should be painted as supplementary parcels. Parcels are made visible when you select any of the Parcel tools. Any tiles belonging to Parcel 0 (outside) are not labelled with a 0, so if there's no number on a tile then it is considered outside.
-
-![Parcels](https://user-images.githubusercontent.com/22282491/186969492-198cb2c3-9171-49e8-9e1c-0fefde34ce59.png)
+This can be used on any rectangular set of tiles, which means it can also make it easy to replicate the two-toned grass pattern if you need to put that back in.
 
 
 # Playing your new map
