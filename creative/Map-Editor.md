@@ -56,6 +56,8 @@ You can probably guess that the same steps must be followed to place the helipad
 
 ![Player Count](https://user-images.githubusercontent.com/22282491/186966942-eeb2a6d3-15a2-44ae-9fe1-3075d30ca2c4.png)
 
+WARNING: In versions prior to 0.67 setting the player count to 4 will make map unable to be loaded again. Stick with solo player maps in earlier versions of the game.
+
 Don't forget to connect your helipad to the hospital using the path tiles too, otherwise the emergencies won't work.
 
 
