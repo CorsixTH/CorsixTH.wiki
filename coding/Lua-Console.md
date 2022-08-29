@@ -42,42 +42,56 @@ Since r1228, `_` is a shorthand for `TheApp.ui.debug_cursor_entity`, which is th
 
 This will print "Hello world!" to the console:
 
-    print("Hello world!")
+```lua
+print("Hello world!")
+```
 
 This slightly more interesting version will let the adviser say the greeting instead:
 
-    TheApp.ui.adviser:say({text = "Hello world!"})
+```lua
+TheApp.ui.adviser:say({text = "Hello world!"})
+```
 
 ### Inspect an entity
 
 Hover over the entity (humanoid or object) you want to know more about, then execute this code:
 
-    print(serialize(_, {detect_cycles = true, max_depth = 1, pretty = true}))
+```lua
+print(serialize(_, {detect_cycles = true, max_depth = 1, pretty = true}))
+```
 
-To recurse into the members of that entity that are themselves tables, use a higher value than 1 for max_depth, but be wary of too high values, since some references (e.g. to world) can result in a huge number of lines to be printed into the console.
+To recurse into the members of that entity that are themselves tables, use a higher value than **1** for `max_depth` (entities usually have some values at depth **2**), but be wary of too high values, since some references (e.g. to world) can result in a huge number of lines to be printed into the console; or could cause a crash or infinite loop.
 
 ### Inspect an open window
 
-This will print the values of a window of type UIStaff (staff window) that is currently open. If no such window is open, an error will happen in the print_table function (but it will not crash the game).
+This will print the values of a window of type UIStaff (staff window) that is currently open. If no such window is open, the function will return `nil` (but it will not crash the game).
 
-    local w = TheApp.ui:getWindow(UIStaff)
-    print_table(w, 0)
+```lua
+local w = TheApp.ui:getWindow(UIStaff)
+print(serialize(w, {detect_cycles = true, max_depth = 1, pretty = true}))
+```
 
 ### Changing a value
 
 In this example, we will change some values of the running game to something else. First, let's see a valid example:
 
-    TheApp.world.day = 1
+```lua
+TheApp.world.day = 1
+```
 
 This will change the date to the 1st of the current month. This works pretty well, you can immediately see the date changing at the bottom of the screen when you execute the code. However, when you use the lua console not only to inspect something but to change a value, be careful not to enter a value the game may not be expecting.
 
-For example, we could also set the day to 300 or even -10.5.
-    TheApp.world.day = -10.5
+For example, we could also set the day to `300` or even `-10.5`.
+```lua
+TheApp.world.day = -10.5
+```
 Surprisingly, the game handles this quite gracefully: In both cases the days will continue to count up until it hits the last day (or more) of the current month, then continue normally with the first of the next month (the display may look a bit weird since neither the minus sign nor decimal point exist in the font, or the number may not fit).
 Note that this is not guaranteed to be the case in all parts of the code. Values out of the expected range can and will cause erratic behavior and/or crashes.
 
 But we're not done yet. The dynamic typing of Lua allows us to enter something even more sinister:
-    TheApp.world.day = "apple"
+```lua
+TheApp.world.day = "apple"
+```
 
 Now this will not crash the game immediately, and the date will even be shown as the appleth of January (or whatever month it was) for a short moment, but as soon as the next day arrives, the game will crash (as you cannot add 1 to "apple").
 
@@ -88,5 +102,7 @@ Congratulations, you have managed to crash the game. The lesson of this of cours
 While the lua console is certainly good enough to write a one-liner or a few quick lines, it isn't comparable to a full-fledged text editor. Notably, you cannot currently select a section of text, nor copy&paste. There are also still some minor display / usability issues.
 So you might want to write a lua script in the text editor of your choice, save it in the same dir as the CorsixTH executable, and then execute it from the lua console. You can do that with the following code:
 
-    loadfile("myfile.lua")()
+```lua
+loadfile("myfile.lua")()
+```
 Note that the lua function dofile cannot be used as it is redefined in CorsixTH.lua.
