@@ -52,9 +52,9 @@ This slightly more interesting version will let the adviser say the greeting ins
 
 Hover over the entity (humanoid or object) you want to know more about, then execute this code:
 
-    print_table(_, 0)
+    print(serialize(_, {detect_cycles = true, max_depth = 1, pretty = true}))
 
-To recurse into the members of that entity that are themselves tables, use a higher value than 0 for the second parameter, but be wary of too high values, since some references (e.g. to world) can result in a huge number of lines to be printed into the console.
+To recurse into the members of that entity that are themselves tables, use a higher value than 1 for max_depth, but be wary of too high values, since some references (e.g. to world) can result in a huge number of lines to be printed into the console.
 
 ### Inspect an open window
 
