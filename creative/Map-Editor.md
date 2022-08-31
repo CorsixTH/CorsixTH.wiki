@@ -75,6 +75,30 @@ One important, but invisible, part of a map are the purchasable parcels of land.
 ![Parcels](https://user-images.githubusercontent.com/22282491/186969492-198cb2c3-9171-49e8-9e1c-0fefde34ce59.png)
 
 
+# Road decoration
+
+The roads that run down the sides of a lot of levels are completely optional. Patients and VIPs will treat them like any other outdoor tile. You are free to experiment with the layouts of the roads and all of the associated tiles, but if you want to copy the original game's road design then it looks something like this:
+
+![image](https://user-images.githubusercontent.com/22282491/187748019-d6d88230-8f1f-4fb3-a632-ca1eb5f77a95.png)
+
+
+# Final Checks
+
+A valid game map needs to have some outdoor path connecting the edge of the map to your hospital entrance. Here's a quick list of other things you can check to make sure your map plays as smoothly as possible:
+
+* Parcel 1 has been set on every square of the main hospital building
+* Additional parcel numbers are set on every square of additional hospital buildings that the player can purchase
+* The default camera position has been set correctly, ideally near the main entrance.
+* A valid helipad that connects to the path that leads to the Parcel 1 building.
+* The helipad has the Heliport 1 flag assigned to it.
+* Additional helipads for a multiplayer map, if applicable, are set up in the same way
+
+
+# Playing your new map
+
+Once you've saved your map you will have a new .map file in the folder you chose to save it to. To turn that map into a fully playable level you should follow the guide to creating [Custom Levels](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Levels)
+
+
 # Advanced Painting
 
 To set the brush without explicitly choosing a tile from the gallery, right click on a tile in the map. This will set the brush to the tile under the cursor. You can use this to quickly correct mistakes or to save yourself from having to look through the menus to find a tile you have already placed.
@@ -112,8 +136,3 @@ Finally complete the pattern by releasing the left mouse button.
 ![GridC](https://user-images.githubusercontent.com/22282491/187026155-95b81d94-7be3-4738-a8ae-4afec6b9059c.png)
 
 This can be used on any rectangular set of tiles, which means it can also make it easy to replicate the two-toned grass pattern if you need to put that back in.
-
-
-# Playing your new map
-
-Once you've saved your map you will have a new .map file in the folder you chose to save it to. To turn that map into a fully playable level you should follow the guide to creating [Custom Levels](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Levels)
