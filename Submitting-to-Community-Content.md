@@ -1,3 +1,92 @@
+## What is [Community Content](https://github.com/CorsixTH/CommunityContent)
+Community Content is CorsixTH's user generated content repository and a great place to submit your works! It allows a seamless way to share your creations of maps, level, and campaigns. You may also remix submissions to Community Content into your own work and create different challenges from ones before.
+
+## Submissions
+In order to submit work, you'll want to make it first. You should see our articles about using the [Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor), and [Creating Level Files](https://github.com/CorsixTH/CorsixTH/wiki/Custom-Levels). <!-- Need campaign wiki page here --> Submissions will also need to follow our [Contributing Guidelines](https://github.com/CorsixTH/CommunityContent/blob/main/CONTRIBUTING.md), however this page also provides additional guidance. (If you're a git guru, you'll probably be a dab hand at doing this already)
+
+### Setting up your repository
+#### Forking
+In order to submit your content you'll first need to [fork CorsixTH/CommunityContent](https://github.com/CorsixTH/CommunityContent/fork). You'll be presented with a screen like this. Click create to begin!\
+![image](https://user-images.githubusercontent.com/20030128/188002103-283b48e2-77ad-4c4a-9ca4-764cc171562c.png)\
+Congratulations, you now have a fork of CommunityContent!
+
+#### Make a branch
+Your forked repository will now have something like this at the top of the file tree:\
+![image](https://user-images.githubusercontent.com/20030128/188003708-fa9c106e-7c2b-453b-93e3-a2eba5f2473c.png)\
+We'll want to click the `1 branch` text, then press the green button `New branch`. We'll get a fancy screen now.\
+![image](https://user-images.githubusercontent.com/20030128/188003131-bebe2f04-1348-4e94-b7a6-bc56310342c0.png)\
+Give your branch a name, but importantly make sure your `Branch source` points to CorsixTH/CommunityContent and not your fork. It should auto-select the `main` branch.
+
+Congratulations, you now have your branch to work on! Select its name on the next screen under `Active branches`.
+
+### Adding Files
+Now you're in your branch, you can now add your submission.
+#### File Hierarchy
+Community Content submissions need to follow a specific file structure/hierarchy. Depending on what you're submitting, you'll want to place your files in a specific directory. See the example tree layouts below:
+
+**Levels**
+```
+CorsixTH Community Content/
+├─ Levels/
+│  ├─ My Level/
+│  │  ├─ LICENSE.txt
+│  │  ├─ MyLevel.level
+│  │  ├─ MyLevel.map
+```
+**Maps**
+```
+CorsixTH Community Content/
+├─ Maps/
+│  ├─ My Map/
+│  │  ├─ LICENSE.txt
+│  │  ├─ MyMap.map
+```
+**Campaigns**
+```
+CorsixTH Community Content/
+├─ Campaigns/
+│  ├─ My Campaign/
+│  │  ├─ LICENSE.txt
+│  │  ├─ My Campaign.campaign
+│  │  ├─ FirstLevel.level
+│  │  ├─ SecondLevel.level
+│  │  ├─ FirstLevel.map
+│  │  ├─ SecondLevel.map
+```
+#### Uploading Files
+**Tip:** GitHub hates empty directories 😢. So we'll combat that!
+
+1. Select the folder `Levels`, `Maps`, or `Campaigns` depending on what you are submitting.
+2. Remember how GitHub hates empty directories? We'll need to make your `LICENSE.txt` file with some fancy tricks.  named after your submission e.g. Freetown-upon-Wye.
+   * Go to `Add file` > `Create new file`
+   * In the name your file box, make a directory (named after your submission e.g. Freetown-upon-Wye), following by a foward-slash `/`, then `LICENSE.txt`. GitHub will automatically make the new directory when you hit `/`\
+![image](https://user-images.githubusercontent.com/20030128/188007409-c9e43963-e418-4461-a5d6-7cb056ff2345.png)
+   * Copy in your license content. You can look at the [example-license.txt](https://github.com/CorsixTH/CommunityContent/blob/main/example-license.txt) file for a template.
+   * Submit your file as a commit to your branch.\
+![image](https://user-images.githubusercontent.com/20030128/188008384-4b3051ae-ef18-4a40-bf91-f47037fa812d.png)
+3. The page will now load into our new folder, woohoo! Now we can upload our level/map/campaign files using `Add File` > `Upload Files`
+4. You can either drag and drop your files, or click the link to upload them. Once all your files are added, commit the changes.\
+![image](https://user-images.githubusercontent.com/20030128/188009543-cdf9f3dc-8ed3-49c7-a22d-c5db7f30ba33.png)
+
+### Make that pull request!
+Now that our submission is uploaded, we can now make a Pull Request. You'll now see this yellow bar on your fork. Press `Compare & pull request` to begin.\
+![image](https://user-images.githubusercontent.com/20030128/188010769-f8966cd3-9891-4e67-b184-6e93894d6833.png)
+
+You'll be presented with a lengthy textbox, which forms part of our submission. It tells us:
+- What you're submitting
+- Who made the submission
+- You're happy with the terms of CorsixTH Community Content
+
+Answer all the questions necessary, then press "Create pull request" to get the submission going.
+
+### What next?
+Your submission will now be reviewed by the CorsixTH team. We may come back with some questions, or changes needed to your files.
+Once everything is tickety-boo, your submission will be accepted and added to Community Content. Huzzah! 
+
+
+***
+
+
 ## Why We License
 A license can be a good thing to have for published works. They define what a person/organisation can and can't do with your work. Without it, there's not much freedom to what can be done with it by someone else.
 
