@@ -57,7 +57,7 @@ CorsixTH Community Content/
 **Tip:** GitHub hates empty directories 😢. So we'll combat that!
 
 1. Select the folder `Levels`, `Maps`, or `Campaigns` depending on what you are submitting.
-2. Remember how GitHub hates empty directories? We'll need to make your `LICENSE.txt` file with some fancy tricks.  named after your submission e.g. Freetown-upon-Wye.
+2. Remember how GitHub hates empty directories? We'll need to make your `LICENSE.txt` file with some fancy tricks.
    * Go to `Add file` > `Create new file`
    * In the name your file box, make a directory (named after your submission e.g. Freetown-upon-Wye), following by a foward-slash `/`, then `LICENSE.txt`. GitHub will automatically make the new directory when you hit `/`\
 ![image](https://user-images.githubusercontent.com/20030128/188007409-c9e43963-e418-4461-a5d6-7cb056ff2345.png)
