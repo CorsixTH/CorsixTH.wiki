@@ -17,7 +17,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
- C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
+ C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
 
 <a name="prerequisitelibraries"></a>
@@ -61,11 +61,13 @@ If you do not have a [Git](https://git-scm.com/) client, then the source code of
 
   Option | Default | Description
   -------|---------|------------
+  BUILD_CORSIXTH | ON | Build the game itself
   WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
   WITH_FREETYPE2 | ON | Enhanced font support
   BUILD_ANIMVIEW | OFF | Build the animation viewer as part of the build process.
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
+  WITH_LUAJIT | OFF | Use LuaJIT instead of Lua
   WITH_LUAROCKS | OFF | Include luarocks - Lpeg, LFS and optionally Luasocket and luasec - only on macOS
   <!--  WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies  (Unused in 0.66+) -->
 
@@ -183,6 +185,7 @@ The flags for supported compiler combinations on windows are listed below.
 |Visual Studio 2017| X64 | *Visual Studio 15 2017 Win64*|
 |Visual Studio 2019| Any* | *Visual Studio 16 2019*|
 |Visual Studio 2022| Any* | *Visual Studio 17 2022*|
+|MinGW| Any | *MinGW Makefiles*|
 * Starting with Visual Studio 2019 the target architecture is not defined by the generator and matches the host by default. To override use the -A flag.
 
 ### CMake
