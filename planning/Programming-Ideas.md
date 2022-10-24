@@ -113,7 +113,7 @@ Estimated Difficulty: 1/5
 #### Scanner
 
 This is mostly implemented, however the Doctor should sit at the console before the scanning starts.  
-The Doctors actions with the console should affect the scanner so that when the doctor presses some buttons -> scanner goes down, press buttons -> goes up, pulls handle -> scanner tilts. That is not possible at the moment as we need some new functionality in use_object. see [issue 375](http://code.google.com/p/corsix-th/issues/detail?id=375)
+The Doctors actions with the console should affect the scanner so that when the doctor presses some buttons -> scanner goes down, press buttons -> goes up, pulls handle -> scanner tilts. That is not possible at the moment as we need some new functionality in use_object. see [issue 375](https://web.archive.org/web/20100715090529/http://code.google.com/p/corsix-th/issues/detail?id=375)
 
 Estimated Difficulty: 2/5
 
@@ -131,9 +131,10 @@ Estimated Difficulty: 2/5
 
 #### Patients in queues
 
-When hovering over a patient in the queue dialog the corresponding patient in the world should flash.
+When hovering over a patient in the queue dialog the corresponding patient in the world should flash (lewri: not sure I agree with flash, but showing the queueing icon should suffice).
 
 Estimated Difficulty: 3/5
+`lewri to investigate`
 
 #### Editing a room
 
@@ -142,13 +143,6 @@ When the player click on "edit room" button, the room should flash on hover over
 It should be possible to use the "edit room" button to pick up and move objects in the corridors. During hover over the object it should flash or flicker much the same as a room will.
 
 Estimated Difficulty: 2/5
-
-#### Graphical scaling
-
-Currently there is no support for scaling the graphics and a quick reset to 100%. This would be very handy for people running on either very small or big screens. Or who just has bad eyesight.
-
-Estimated Difficulty: 4?/5
-In progress by Flackr
 
 #### Multiplayer Support
 
@@ -175,11 +169,12 @@ One suggestion is that when the player first open the hospital that one patient 
 
 New cheats, such as disabling earthquakes or epidemics
 
-Estimated Difficulty: 1/5
+Estimated Difficulty: 1/5\
+`In progress by tobylane`?
 
 #### Greater compatibility between saves made in full game or demo hospitals
 
-Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.
+~~Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.~~ Lewri: this one is currently shelved due to [#2096](https://github.com/CorsixTH/CorsixTH/pull/2096). 
 
 #### TODOs in code comments
 
