@@ -86,7 +86,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
     sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
 
-In addition, if you would like in game movies you can either use LibAV
+In addition, if you would like in game movies you can either use LibAV (for versions before CorsixTH 0.66)
 
     sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev libavdevice-dev libswscale-dev libpostproc-dev libswresample-dev libavfilter-dev
 
