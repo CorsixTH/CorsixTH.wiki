@@ -70,7 +70,7 @@ In order for certain dependencies to configure, compile and install correctly, t
 **ogg & vorbis**<br>
 Use the following command instead of `./configure`:
 ```
-./cmake .
+cmake .
 ```
 
 **OpenSSL**<br>
