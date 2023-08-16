@@ -23,6 +23,7 @@ All downloads can be performed via the command line using Curl or via the GUI us
 
 - **SDL2** - https://github.com/libsdl-org/SDL/releases
 - **MikMod** - https://mikmod.sourceforge.net/#files (must be installed before SDL2 mixer)
+- **ogg** - https://github.com/xiph/ogg/releases (must be installed before Vorbis)
 - **vorbis** - https://github.com/xiph/vorbis/releases (must be installed before SDL2 mixer)
 - **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/ (must be installed before SDL2 mixer)
 - **mpg123** - https://sourceforge.net/projects/mpg123/files/mpg123/ (must be installed before SDL2 mixer)
