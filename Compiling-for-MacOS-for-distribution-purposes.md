@@ -25,7 +25,7 @@ All downloads can be performed via the command line using Curl or via the GUI us
 - **MikMod** - https://mikmod.sourceforge.net/#files
 - **vorbis** - https://github.com/xiph/vorbis/releases
 - **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/
-- **MPG123** - https://sourceforge.net/projects/mpg123/files/mpg123/
+- **mpg123** - https://sourceforge.net/projects/mpg123/files/mpg123/
 - **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/
 - **OpenSSL** - https://www.openssl.org/source/ (1.x.yz is currently used)
 - **Lua** - http://www.lua.org/download.html
