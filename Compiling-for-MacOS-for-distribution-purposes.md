@@ -67,7 +67,7 @@ sudo make install
 
 In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
 
-**vorbis**<br>
+**ogg & vorbis**<br>
 Use the following command instead of `./configure`:
 ```
 ./cmake .
