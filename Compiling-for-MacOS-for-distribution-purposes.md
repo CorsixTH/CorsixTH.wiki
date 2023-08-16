@@ -22,11 +22,11 @@ sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
 All downloads can be performed via the command line using Curl or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
 - **SDL2** - https://github.com/libsdl-org/SDL/releases
-- **MikMod** - https://mikmod.sourceforge.net/#files
-- **vorbis** - https://github.com/xiph/vorbis/releases
-- **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/
-- **mpg123** - https://sourceforge.net/projects/mpg123/files/mpg123/
-- **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/
+- **MikMod** - https://mikmod.sourceforge.net/#files (must be installed before SDL2 mixer)
+- **vorbis** - https://github.com/xiph/vorbis/releases (must be installed before SDL2 mixer)
+- **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/ (must be installed before SDL2 mixer)
+- **mpg123** - https://sourceforge.net/projects/mpg123/files/mpg123/ (must be installed before SDL2 mixer)
+- **SDL2 mixer** - http://www.libsdl.org/projects/SDL_mixer/
 - **OpenSSL** - https://www.openssl.org/source/ (1.x.yz is currently used)
 - **Lua** - http://www.lua.org/download.html
 - **LuaRocks** - https://luarocks.github.io/luarocks/releases/
