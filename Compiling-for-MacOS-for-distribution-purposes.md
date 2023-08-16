@@ -21,7 +21,7 @@ sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
 
 All downloads can be performed via the command line using Curl or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
-- **SDL2** - https://www.libsdl.org/download-2.0.php
+- **SDL2** - https://github.com/libsdl-org/SDL/releases
 - **MikMod** - https://mikmod.sourceforge.net/#files
 - **vorbis** - https://github.com/xiph/vorbis/releases
 - **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/
