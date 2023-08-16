@@ -22,6 +22,10 @@ sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
 All downloads can be performed via the command line using Curl or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
 - **SDL2** - https://www.libsdl.org/download-2.0.php
+- **MikMod** - https://mikmod.sourceforge.net/#files
+- **vorbis** - https://github.com/xiph/vorbis/releases
+- **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/
+- **MPG123** - https://sourceforge.net/projects/mpg123/files/mpg123/
 - **SDL2_mixer** - http://www.libsdl.org/projects/SDL_mixer/
 - **OpenSSL** - https://www.openssl.org/source/ (1.x.yz is currently used)
 - **Lua** - http://www.lua.org/download.html
@@ -61,6 +65,12 @@ sudo make install
 ```
 
 In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
+
+**vorbis**<br>
+Use the following command instead of `./configure`:
+```
+./cmake .
+```
 
 **OpenSSL**<br>
 Use the following command instead of `./configure`:
