@@ -31,7 +31,7 @@ All downloads can be performed via the command line using Curl or via the GUI us
 - **Lua** - http://www.lua.org/download.html
 - **LuaRocks** - https://luarocks.github.io/luarocks/releases/
 - **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/
-- **FreeType2** - https://download.savannah.gnu.org/releases/freetype/
+- **FreeType2** - https://sourceforge.net/projects/freetype/files/freetype2/
 - **yasm** - https://yasm.tortall.net/Download.html (must be installed before ffmpeg)
 - **ffmpeg** - https://ffmpeg.org/download.html
 
