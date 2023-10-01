@@ -1,4 +1,4 @@
-If you have not played in a while or never played this game before, then you may have forgotten how things work or wonder what all the rooms are for and what do the other objects do etc. 
+Welcome to CorsixTH! If you haven't played in a while or never played Theme Hospital before, then you may have forgotten how things work or wonder what all the rooms and objects are for. This guide explains how to play CorsixTH and where it differs from Theme Hospital.
 
 [Opening Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-opening-screen)  
 [The Staff](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-staff)  
@@ -19,111 +19,118 @@ If you have not played in a while or never played this game before, then you may
 
 ![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/15629342/9f0f5680-250e-11e6-93e7-a63c98e25b88.png)
 
-We'll start with the opening screen and menu, in the bottom right is the tip of the day, you can see more by clicking on the Next Tip or the Previous Tip button.  At the top of the menu in the middle of the screen is the Campaign button.
+We'll start with the opening screen and the main menu. The Tip of the Day appears in the bottom right corner. You can read through the tips by clicking on the Next Tip or the Previous Tip buttons.  At the top of the main menu is the Campaign button.
 
 ## Campaign
-
 ![campaign menu](https://f.cloud.github.com/assets/4965487/2129821/d52e35a0-928b-11e3-8a71-b6a511da7c79.png)
 
-At the top there is a space for you to enter a name, this will be the name you will be known as in the game or in other words the name of your hospital.  Usually this will show your login name the first time you open this menu, but if you change it, this will be remembered the next time you open this menu.
+The Campaign consists of the twelve original levels from Theme Hospital.
+
+At the top, there is a field for you to enter a player name. This is what you will be referred to as in-game. Usually this will show your login name when you open this menu for the first time, but you can change it to whatever you prefer. This will be remembered the next time you open this menu.
 
 ![turn on tutorial](https://f.cloud.github.com/assets/4965487/2129823/d8c10a94-928b-11e3-977f-3b3ca95f5829.png)
 
-Then we have the Tutorial button, this is off by default and once turned on you will be taken to the first level of the campaign and get some guidance to get you started.  You will have to select a difficulty first and click on start.
+The Tutorial is set to off by default. If set to on, you will be taken to the first level of the campaign and receive some guidance to get you started.
 
 ![difficulty](https://f.cloud.github.com/assets/4965487/2129841/fe7842f2-928b-11e3-820e-a360395bed07.png)
 
-There are three difficulty settings with the campaign, easy, medium and hard.  The campaign are the twelve original levels from Theme Hospital.
+There are three difficulty settings with the campaign: Junior (Easy), Doctor (Medium), and Consultant (Hard). Select a difficulty level and click Start to begin.
 
 ## Custom Campaign
 
 ![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
 
-The next button on the first menu is "Custom Campaign", this is where you load campaigns other than the one in Theme Hospital.  Two are available with the game and others will soon be available on our forum.
+Custom Campaign is where you can play multi-level campaigns other than the original campaign from Theme Hospital. Two campaigns are included with CorsixTH and others will soon be available on our forum.
 
-To the right is the briefing from the map selected.
+The briefing for the selected map appears on the right.
 
 ## Single Scenario
 
 ![custom game](https://cloud.githubusercontent.com/assets/4965487/15629361/0363710c-250f-11e6-80cd-3f11d11b7cb8.png)
 
-The next button on that first menu "Single Scenario" is for custom games, these are maps you have created yourself, or ones you have downloaded from the forum.  We have included some to get you started, these are single levels, use the button above for multi level campaigns of our own.
+Single Scenario is for custom games using maps that you have either created yourself or downloaded from the forum. We have included some levels to get you started.
 
-On the custom game menu there is an option to turn on Free Build.  In this mode there is no money and there are no goals, so you can never win or lose.  This is nice if you want to practice your building skills or test out your own map creations.
+The briefing for the selected map appears on the right.
 
-To the right is the briefing from the map selected.
+The Free Build option can be enabled by clicking the cross. In this mode, there is no money and there are no goals, so you can never win or lose. This is nice if you want to practice your building skills or test out your own map creations.
 
 ## Continue Game
 
-Back to the first menu and the next button is "Continue Game", pressing this will load the last game that was played.
+Continue Game will load the most recently saved game that was played.
 
 ## Load Game
 
-Next is load game - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
+Load Game allows you to select a game which you want to play - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
 ## Settings
 
 ![settings](https://f.cloud.github.com/assets/4965487/2129842/079147d0-928c-11e3-8ae1-3c62ed8859ec.png)
 
-Then there is the Settings button,  here you can change from Full screen to Windowed mode, change the size of the resolution to match your monitors settings, change the in-game language and turn off all sounds.  Note: with the language settings that unless Theme Hospital was released in your language that only the menus and Adviser will change, any announcements will not alter.  You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+Settings lets you switch between Full screen and Windowed mode, change the resolution to match your monitor's settings, change the in-game language, and turn off all sounds. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-There are also two further menus that can be accessed from the Settings Menu, the first one is Customise and then Folders.
+Note: unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. Any receptionist announcements will not change.
 
-## Folder Locations
-
-![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
-
-Folder Locations can be changed from the default to wherever you want, although the location of TH Data must be where your Theme Hospital files are located.  There should be no real need to change Font unless the language settings require a different font with none standard characters.  If Theme Hospital was released in your language you should be okay, if however it is one of the new languages added by us and there are none standard characters or glyph's etc. then select a font that contains these. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+There are also two further menus that can be accessed from the Settings Menu, Customise and Folders.
 
 ## Customise
 
 ![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
 
-Custom Settings allow you to alter the game a little, hover over the button or label to find out what each one does. You can also edit these and other settings direct in the [config.txt](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+Custom Settings allow you to further adjust the gameplay, such as disabling the introduction movie and enabling building while paused. Hover over the button or label to display an explanation for each setting. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+
+## Folder Locations
+
+![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
+
+Folder Locations can be changed from the default directory to wherever you want, although the location of TH Data must be where your Theme Hospital files are located. There should be no real need to change Font unless your language settings require a different font with non-standard characters. If Theme Hospital was originally released in your language, you should be okay. If you have selected one of the newer languages that we've added and it contains non-standard characters or glyphs etc., then select a font that contains these characters. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ## Map Editor
 
-Just above the exit button is "[Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor)", this is where you can create you own maps.
+The [Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor) is where you can create your own maps for custom levels and campaigns.
+
+## Exit
+Exit will close CorsixTH and return you to your desktop. You will be asked for confirmation first.
 
 # The Staff
+
+## Doctor
+
+![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
+![another doctor](https://github.com/CorsixTH/CorsixTH/assets/142453312/7de1f463-733a-4c16-909e-60a8e8464ce6)
+
+Each doctor will be either a Junior, a General Practitioner (GP), or a Consultant. Juniors are trainees and are cheap to hire, but they are inexperienced and will often make mistakes. You can train them in the [Training Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) so that they can be promoted to a higher Seniority. Consultants are the highest level of Seniority and will diagnose patients more quickly and more accurately. You do have to pay them more, or else they will eventually become unhappy and threaten to quit.
+
+Doctor may also have up to three different Skills: Surgeon, Psychiatrist and Researcher. Junior and GPs (but not Consultants) can learn these skills in the Training Room.
 
 ## Nurse
 
 ![nurse](https://f.cloud.github.com/assets/4965487/2067152/94e2dfee-8cf7-11e3-8e5e-fce7cd464600.png)
 
-These ladies will work in the ward, pharmacy or fracture clinic. They can get very busy, so be prepared to hire more than one.
-
-## Doctor
-
-![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
-
-There are three specialists and then a General Practitioner(GP) with no special skills. These are a Surgeon, Psychiatrist and a Researcher.  Some Doctors can have more than one of these specialisms.  Then there are the grades, which start with a Junior and end with a Consultant.
-
-Juniors are trainees and are cheap to hire, but they are learning and will make mistakes.  You had better get them trained in the training room quickly so that they can gain more skills.  Consultants are at the top of their game and will diagnose patients more quickly and are less likely to make mistakes.  You do have to pay them more, otherwise they will walk out.
+These women work in the Pharmacy, Ward, and Fracture Clinic. They will also vaccinate contagious patients during an [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) They can get very busy, so be prepared to hire more than one.
 
 ## Handyman
 
 ![handyman](https://f.cloud.github.com/assets/4965487/2067134/6a5022b4-8cf7-11e3-943b-9b7b37f59701.png)
 
-These guys work really hard, they repair your expensive machines so that they don't blow up, they water the plants and their worst job is sweeping up the litter, vomit and I won't say what else they have to clean up - yuk.
-
-In bigger hospitals they can be run off their feet, so make sure you employ enough of them.
+These guys work really hard. They repair your expensive machines so that they won't explode, they water the plants so that they stop wilting, and most importantly, they keep your hospital clean by sweeping up all the litter, vomit, and goodnes knows what else - yuk! Make sure you employ enough of them so that they aren't run off their feet.
 
 ## Receptionist
 
 ![receptionist](https://f.cloud.github.com/assets/4965487/2067101/341bbeb0-8cf7-11e3-9c9d-76f3fa3dc0be.png)
 
-She works tirelessly, never complains, does not take breaks; she just keeps going.  She is vital to your hospital  to staff the reception desk and direct your patients to the various rooms.
+She works tirelessly, never complains, and does not need to take breaks; she just keeps going all year round. She is vital to your hospital because she staffs the reception desk and directs your patients to various rooms.
 
 ## Others
 
 ![vip](https://f.cloud.github.com/assets/4965487/2067099/322e8bdc-8cf7-11e3-962b-6e01ad0b2d46.png)
 
-Apart from all the patients that will visit your hospital, from time to time you will get an important visitor, these are VIPs that will walk around your hospital and check to see how well things are being run. The Health Inspector is also a VIP.
+From time to time, your hospital will be visited by a Very Important Visitor. These VIPs will walk around your hospital, peer into every room, and check to see how well things are being run.
+
+In later levels, you may also be visited by the Health Inspector, who briefly visits your hospital towards the end of [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) and evaluates how many contagious patients are still in the hospital.
 
 ![reaper](https://f.cloud.github.com/assets/4965487/2067108/3edeb21c-8cf7-11e3-8d6c-63fbf67e0f59.png)
 
-You might also see the Grim Reaper wandering the corridors, this will happen if you get a treatment wrong, have wrongly guessed the cure or your drugs just weren't up to the job.  You won't want to see him often, as this means you are making a mess of things and will soon be getting the push.  Not all dead patients are dispatched this way, the good ones get a better send off!
+You might also see the Grim Reaper appear in the corridors. This will happen when a patient is about to leave this world after your doctors got the treatment wrong, guessed the wrong cure, or your drugs simply weren't up to the job. You won't want to see him often, as this means you are making a mess of things and will soon be getting the push! Not all dead patients will be dispatched this way - the good ones get a better send off!
 
 # The Rooms
 
@@ -131,12 +138,11 @@ You might also see the Grim Reaper wandering the corridors, this will happen if 
 
 ![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
-Patients receive their initial consultation and results in the GP's Office
+Patients receive their initial consultation and diagnosis results in the GP's Office.
 
-This is the fundamental diagnosis room in your hospital. New patients are sent here to find out what is wrong with them. They are then sent either to further diagnosis or to a room where they can be cured.
-You might want to build another GP's Office if this one gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
+This is the fundamental diagnosis room in your hospital. Incoming patients are sent here to find out what is wrong with them. They will then be either referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
 
-_The GP's Office requires any Doctor_
+_The GP's Office requires any Doctor._
 
 ## General Diagnosis
 
