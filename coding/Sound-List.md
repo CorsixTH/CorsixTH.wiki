@@ -1,6 +1,6 @@
 # Introduction
 
-Inside the **HOSP\SOUND\DATA** directory you should find **MINHEAP.DAT** as well as 6 **SOUND-X.DAT** files. Each file corresponds to an in-game language and can be extracted to find many .wav audio files, limited to a filename of just 8 characters each due to a MS-DOS FAT file system limitation.
+Inside the **HOSP\SOUND\DATA** directory, you should find **MINHEAP.DAT** as well as six **SOUND-X.DAT** files. Each file corresponds to an in-game language and can be extracted to find many .wav audio files, limited to a filename of just eight characters each due to a MS-DOS FAT file system limitation.
 
   Filename | Language | Files
   ---------|----------|------
@@ -21,7 +21,7 @@ The easiest way to extract sounds from your chosen .DAT file is with CorsixTH it
 * Windows: `Program Files\CorsixTH\Lua\audio.lua`
 
 
-Next, open the file in a text editor, such as [Notepad++](http://notepad-plus-plus.org/download) and uncomment (By removing the double hyphens "--") the line below which you will find approximately around line 236. Change the path to the directory you would like the sounds extracted to.
+Next, open the file in a text editor, such as [Notepad++](http://notepad-plus-plus.org/download), and uncomment (by removing the double hyphens "--") the line below, which you will find approximately around line 235. Change the path to the directory you would like the sounds extracted to.
 
 ` --self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] `
 
@@ -50,14 +50,14 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   Filename | Size (bytes) | (Official) File Title | Description/Use case
   ---------|--------------|---------------------|---------------------
   ADDITEMJ | 6,384 | adding item ot list of things to buy (stamp sound) | 
-  ALIEN001 | 48,160 | alien001.wav | Announcer: "Red alert! Alien attack!"
-  ALIEN002 | 47,072 | alien002.wav | Announcer: "Aliens have landed, help!"
-  ALIEN003 | 82,080 | alien003.wav | Announcer: "Aliens do exist and are in the building!"
-  ALIEN004 | 75,072 | alien004.wav | Announcer: "Aliens are requested not to disrupt the hospital too much!"
+  ALIEN001 | 48,160 | alien001.wav | Announcer: "Red alert! Alien attack!" (unused)
+  ALIEN002 | 47,072 | alien002.wav | Announcer: "Aliens have landed, help!" (unused)
+  ALIEN003 | 82,080 | alien003.wav | Announcer: "Aliens do exist and are in the building!" (unused)
+  ALIEN004 | 75,072 | alien004.wav | Announcer: "Aliens are requested not to disrupt the hospital too much!" (unused)
   ALIEN005 | 54,496 | alien005.wav | Announcer: "Aliens, please sign the visitors book"
-  ALIENSHP | 50,752 | Genewars alien spacecraft loop | 
-  ANGEL | 31,136 | angel.wav | 
-  APPEAR | 78,656 | Invisible man appear | Harp
+  ALIENSHP | 50,752 | Genewars alien spacecraft loop | Unused
+  ANGEL | 31,136 | angel.wav | Dying patient ascending to heaven
+  APPEAR | 78,656 | Invisible man appear | Harp (unused)
   ATMOS | 117,920 |  | Quiet atmospheric noise
   AUCTION | 15,024 | Auction hammer hits wood | 
   AUT_KLNK | 16,912 | Autoposy machine Klunk | 
@@ -106,7 +106,7 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   DECONTAM | 140,256 | Decontamination machine in use | Decontamination machine
   DELANAME | 6,656 | Deleting name letter - typewriter soundish | Delete character (name entry)
   DELITEMJ | 1,776 | deleting item ot list of things to buy (rev. stamp sound) | Delete item menu
-  DEVACCIN | 7,616 | Very rough de-vaccinate sound | Inflator machine(?)
+  DEVACCIN | 7,616 | Very rough de-vaccinate sound |
   DE_BUILD | 6,240 | De-Building windows and doors | 
   DICE122M | 171,072 | Game board screen wav | 
   DICEYFIN | 158,304 | Final Dicey (game board) wav | 
@@ -243,13 +243,13 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   MAINT008 | 78,752 | maint008.wav | Announcer: "Handyman, please repair Electrolysis machine"
   MAINT009 | 55,136 | maint009.wav | Announcer: "Maintenance required in Jelly Vat"
   MAINT010 | 60,832 | maint010.wav | Announcer: "Handyman call to Cardio machine"
-  MAINT011 | 72,560 | maint011.wav | Announcer: "Handyman, please repair Diagnosis machine"
+  MAINT011 | 72,560 | maint011.wav | Announcer: "Handyman, please repair Diagnosis machine" (unused)
   MAINT012 | 68,128 | maint012.wav | Announcer: "Maintenance required in Decontamination"
   MAINT013 | 69,280 | maint013.wav | Announcer: "Handyman, please maintain Inflator"
   MAINT014 | 60,512 | maint014.wav | Announcer: "Maintenance required in Fracture machine"
   MAINT015 | 46,944 | maint015.wav | Announcer: "Handyman call to Blood Machine"
   MAINT016 | 56,928 | maint016.wav | Announcer: "Handyman to attend Ultrascanner"
-  MORPH | 80,976 | People morphing back to themselves | 
+  MORPH | 80,976 | People morphing back to themselves | Unused
   NEWFAX | 10,896 | New fax - one just come in | 
   NEWSFOLD | 21,248 | Newspaper page being turned | 
   NEWSTURN | 36,944 | Newspaper page being turned over | 
@@ -331,13 +331,13 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   REQD008 | 52,320 | reqd008.wav | Announcer: "Doctor required in GP's Office"
   REQD009 | 37,408 | reqd009.wav | Announcer: "Nurse required in Ward"
   REQD010 | 63,008 | reqd010.wav | Announcer: "Two surgeons required in Operating Theatre"
-  REQD011 | 64,480 | reqd011.wav | Announcer: "Another surgeon required in Operating Theatre"
+  REQD011 | 64,480 | reqd011.wav | Announcer: "Another surgeon required in Operating Theatre" (unused)
   REQD012 | 51,104 | reqd012.wav | Announcer: "Nurse required in Pharmacy"
   REQD013 | 48,032 | reqd013.wav | Announcer: "Doctor required in X-Ray"
   REQD014 | 54,176 | reqd014.wav | Announcer: "Doctor required in Inflator room"
   REQD015 | 53,344 | reqd015.wav | Announcer: "Doctor required in DNA Fixer"
   REQD016 | 48,576 | reqd016.wav | Announcer: "Doctor needed in Hair Restoration"
-  REQD017 | 46,736 | reqd017.wav | Announcer: "Doctor required in Training"
+  REQD017 | 46,736 | reqd017.wav | Announcer: "Doctor required in Training" (unused)
   REQD019 | 52,960 | reqd019.wav | Announcer: "Doctor wanted in Electrolysis"
   REQD020 | 39,392 | reqd020.wav | Announcer: "Doctor required in Jelly Vat"
   REQD021 | 62,752 | reqd021.wav | Announcer: "Doctor required in General Diagnosis"
@@ -405,10 +405,10 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   VACCIN | 7,616 | Very rough vaccinate sound | 
   VGM001 | 20,736 | Videogame 001 | 
   VGM002 | 48,768 | Videogame 002 | 
-  VGM003 | 26,368 | Videogame 003 | 
-  VGM004 | 17,168 | Videogame 004 | 
-  VGM005 | 36,400 | Videogame 005 | 
-  VGMEND | 49,984 | Videogame end | 
+  VGM003 | 26,368 | Videogame 003 | Unused
+  VGM004 | 17,168 | Videogame 004 | Unused
+  VGM005 | 36,400 | Videogame 005 | Unused
+  VGMEND | 49,984 | Videogame end | Unused
   VIP001 | 69,280 | vip001.wav | Announcer: "Watch out, we've got a VIP in the building"
   VIP002 | 59,488 | vip002.wav | Announcer: "A VIP has entered the building"
   VIP003 | 56,608 | vip003.wav | Announcer: "A VIP is currently visiting"
