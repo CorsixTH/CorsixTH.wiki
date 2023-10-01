@@ -64,25 +64,30 @@ Load Game allows you to select a game which you want to play - see [Load](https:
 
 ## Settings
 
-![settings](https://f.cloud.github.com/assets/4965487/2129842/079147d0-928c-11e3-8ae1-3c62ed8859ec.png)
+![settings](https://github.com/CorsixTH/CorsixTH/assets/142453312/51e73d6c-1384-4000-ae69-c07c854e0805)
 
-Settings lets you switch between Full screen and Windowed mode, change the resolution to match your monitor's settings, change the in-game language, and turn off all sounds. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+Settings lets you switch between Fullscreen and Windowed mode, change the resolution, change the in-game language, adjust the scroll speed, and more. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-Note: unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. Any receptionist announcements will not change.
+Note: Unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. Any receptionist announcements will not change.
 
-There are also two further menus that can be accessed from the Settings Menu, Customise and Folders.
+There are also three further menus that can be accessed from the Settings Menu: Customise, Folders, and Hotkeys.
 
 ## Customise
 
-![custom settings](https://f.cloud.github.com/assets/4965487/2129848/0dda8520-928c-11e3-9d72-9f80f4d7f693.png)
+![customise](https://github.com/CorsixTH/CorsixTH/assets/142453312/f85ab9c3-6fc7-4aba-a2d0-c2a2454016e3)
 
-Custom Settings allow you to further adjust the gameplay, such as disabling the introduction movie and enabling building while paused. Hover over the button or label to display an explanation for each setting. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+Custom Settings allow you to further adjust the gameplay, such as disabling the introduction movie, enabling building while paused, and enabling the ability to delete rooms containing destroyed machinery for a fee. Hover over the button or label to display an explanation for each setting. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ## Folder Locations
 
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
 Folder Locations can be changed from the default directory to wherever you want, although the location of TH Data must be where your Theme Hospital files are located. There should be no real need to change Font unless your language settings require a different font with non-standard characters. If Theme Hospital was originally released in your language, you should be okay. If you have selected one of the newer languages that we've added and it contains non-standard characters or glyphs etc., then select a font that contains these characters. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+
+## Hotkeys
+![hotkeys](https://github.com/CorsixTH/CorsixTH/assets/142453312/536d9a96-f03b-4786-ae9d-155c35991c90)
+
+Hotkeys allow you to reassign shortcuts to your keyboard. The Accept button will save your changes, the Reset to Defaults button will restore the default hotkeys, and the Cancel button will discard your unsaved changes.
 
 ## Map Editor
 
@@ -98,35 +103,35 @@ Exit will close CorsixTH and return you to your desktop. You will be asked for c
 ![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
 ![another doctor](https://github.com/CorsixTH/CorsixTH/assets/142453312/7de1f463-733a-4c16-909e-60a8e8464ce6)
 
-Each doctor will be either a Junior, a General Practitioner (GP), or a Consultant. Juniors are trainees and are cheap to hire, but they are inexperienced and will often make mistakes. You can train them in the [Training Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) so that they can be promoted to a higher Seniority. Consultants are the highest level of Seniority and will diagnose patients more quickly and more accurately. You do have to pay them more, or else they will eventually become unhappy and threaten to quit.
+Doctors will be either a Junior, a Doctor, or a Consultant. Juniors are trainees and are cheap to hire, but they are inexperienced and will often make mistakes. You can train them in the [Training Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) so that they can be promoted to a higher Seniority. Consultants are the highest level of Seniority and will diagnose patients more quickly and more accurately. You do have to pay them more, or else they will eventually become unhappy and threaten to quit.
 
-Doctor may also have up to three different Skills: Surgeon, Psychiatrist and Researcher. Junior and GPs (but not Consultants) can learn these skills in the Training Room.
+A Doctor may also have up to three different Skills: Surgeon, Psychiatrist and Researcher. Junior and Doctors (but not Consultants) can learn any of these skills in the Training Room.
 
 ## Nurse
 
 ![nurse](https://f.cloud.github.com/assets/4965487/2067152/94e2dfee-8cf7-11e3-8e5e-fce7cd464600.png)
 
-These women work in the Pharmacy, Ward, and Fracture Clinic. They will also vaccinate contagious patients during an [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) They can get very busy, so be prepared to hire more than one.
+These women work in the Pharmacy, Ward, and Fracture Clinic. They will also vaccinate contagious patients during an [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics). They can become very busy, so be prepared to hire more than one.
 
 ## Handyman
 
 ![handyman](https://f.cloud.github.com/assets/4965487/2067134/6a5022b4-8cf7-11e3-943b-9b7b37f59701.png)
 
-These guys work really hard. They repair your expensive machines so that they won't explode, they water the plants so that they stop wilting, and most importantly, they keep your hospital clean by sweeping up all the litter, vomit, and goodnes knows what else - yuk! Make sure you employ enough of them so that they aren't run off their feet.
+These guys work really hard. They repair your expensive machines so that they won't explode, they water the plants so that they stop wilting, and most importantly of all, they keep your hospital corridors clean by sweeping up all the litter, vomit, and goodness knows what else - yuk! Make sure you employ enough of them so that they aren't run off their feet.
 
 ## Receptionist
 
 ![receptionist](https://f.cloud.github.com/assets/4965487/2067101/341bbeb0-8cf7-11e3-9c9d-76f3fa3dc0be.png)
 
-She works tirelessly, never complains, and does not need to take breaks; she just keeps going all year round. She is vital to your hospital because she staffs the reception desk and directs your patients to various rooms.
+She works tirelessly, never complains, and does not need to take breaks; she just keeps going all year round. She is vital to your hospital because she staffs the reception desk and directs your patients to diagnosis rooms.
 
 ## Others
 
 ![vip](https://f.cloud.github.com/assets/4965487/2067099/322e8bdc-8cf7-11e3-962b-6e01ad0b2d46.png)
 
-From time to time, your hospital will be visited by a Very Important Visitor. These VIPs will walk around your hospital, peer into every room, and check to see how well things are being run.
+From time to time, your hospital will be visited by a Very Important Visitor (VIP). They will walk around your hospital, peer into every room, and check to see how well things are being run.
 
-In later levels, you may also be visited by the Health Inspector, who briefly visits your hospital towards the end of [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) and evaluates how many contagious patients are still in the hospital.
+In later levels, you may also be briefly visited by the Health Inspector, who will evaluate how many contagious patients are still in the hospital at the end of an [Epidemic](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics).
 
 ![reaper](https://f.cloud.github.com/assets/4965487/2067108/3edeb21c-8cf7-11e3-8d6c-63fbf67e0f59.png)
 
@@ -138,9 +143,9 @@ You might also see the Grim Reaper appear in the corridors. This will happen whe
 
 ![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
-Patients receive their initial consultation and diagnosis results in the GP's Office.
+Patients receive their initial consultation and results in the GP's Office.
 
-This is the fundamental diagnosis room in your hospital. Incoming patients are sent here to find out what is wrong with them. They will then be either referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
+This is the fundamental diagnosis room in your hospital. Incoming patients are sent here to find out what is wrong with them. They will then either be referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
 
 _The GP's Office requires any Doctor._
 
@@ -148,10 +153,11 @@ _The GP's Office requires any Doctor._
 
 ![gen_diag](https://f.cloud.github.com/assets/4965487/2066087/7297ef9a-8cea-11e3-8863-76df7a4e2c1f.png)
 
-A Doctor uses the General Diagnosis Room for basic diagnosis of patients. Cheap and often very effective
-Patients who require further diagnosis are sent to be checked here. If a GP's Office doesn't find out what is wrong with them, General Diagnosis often will. From here they will be sent back to the GP's office for analysis of the results produced here. 
+A Doctor uses the General Diagnosis Room for basic diagnosis of patients. Cheap and often very effective.
 
-_The General Diagnosis Room requires any Doctor_
+Patients who require further diagnosis are sent to be examined here. If a GP's Office doesn't find out what is wrong with them, General Diagnosis often will. Afterwards, they will be sent back to the GP's office for an analysis of their results. 
+
+_The General Diagnosis Room requires any Doctor._
 
 ## Psychiatric
 
@@ -159,18 +165,17 @@ _The General Diagnosis Room requires any Doctor_
 
 The Psychiatry Room cures mad patients and helps in the diagnosis of other patients, but needs a Doctor with Psychiatry skills.
 
-Patients diagnosed with psychiatric illnesses must visit the Psychiatry Dept. to receive counselling. Psychiatrists can also make diagnoses, finding out what type of illnesses the patients have and, if mental in origin, treating them using the trusty couch. 
+Patients diagnosed with psychiatric illnesses must visit the Psychiatry Room to receive counselling. Psychiatrists can also diagnose patients, finding out what type of illnesses they have, and if mental in origin, later treating them using the trusty couch. 
 
-_The Psychiatry Dept. requires a Psychiatrically-trained Doctor_
+_The Psychiatry Room requires a Psychiatrist._
 
 ## Ward
 
 ![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
 
-Wards are useful for both diagnosis and pre-operative assessment. 
-Patients are kept here for observation by a Nurse during diagnosis. They remain here prior to having a operation. 
+Wards are useful for both diagnosis and pre-operative assessment. Patients are kept here for observation by a Nurse during diagnosis and also remain here prior to having a operation. 
 
-_The Ward requires one Nurse_
+_The Ward requires at least one Nurse._
 
 ## Operating Theatre
 
@@ -178,15 +183,15 @@ _The Ward requires one Nurse_
 
 This important installation is where a variety of conditions are treated. The Theatre has to be a good size, and must be filled with the correct equipment. It is a vital part of your hospital.
 
-_The Operating Theatre requires two Doctors with Surgeon qualifications.
-It also requires maintenance_
+_The Operating Theatre requires two Doctors with Surgeon qualifications. It also requires maintenance._
 
 ## Pharmacy
 
 ![pharmacy](https://f.cloud.github.com/assets/4965487/2066071/5d7b4dd2-8cea-11e3-8ba5-6ec9c07e1bbe.png)
 
-The Nurse dispenses drugs here to cure patients
-Patients who have been diagnosed and whose treatment is a drug must visit the Pharmacy to take their medicine. As more and more drug cures are researched and become available, this room gets busier. You might want to build another Pharmacy later.
+The Nurse dispenses drugs to cure patients in a Pharmacy.
+
+Patients who have been diagnosed with an illness that can be treated with a drug must visit the Pharmacy to take their medicine. As more and more drug cures are researched and become available, this room gets busier. You might want to build another Pharmacy later.
 
 _This room needs a nurse_
 
@@ -196,10 +201,9 @@ _This room needs a nurse_
 
 A Doctor uses the Cardio Room to diagnose Patients.
 
-Patients are diagnosed and checked in here, before going back to a GP's Office to be assigned to a cure. 
+Patients are diagnosed using the cardio, before heading back to a GP's Office to discuss their results.
 
-_The Cardio requires any Doctor. 
-It also requires maintenance_ 
+_The Cardio requires any Doctor. It also requires maintenance._ 
 
 ## Scanner
 
@@ -207,20 +211,19 @@ It also requires maintenance_
 
 A Doctor uses the Scanner Room to diagnose Patients.
 
-Patients are accurately diagnosed using the sophisticated Scanner. They then go and see a Doctor in the GP's Office for further treatment.
+Patients are accurately diagnosed using the sophisticated Scanner. They then return to the GP's Office for an analysis of their scan.
 
-_The Scanner requires any Doctor. 
-It also requires maintenance_
+_The Scanner requires any Doctor. It also requires maintenance._
 
 ## Ultrascan
 
 ![ultra_scanner](https://f.cloud.github.com/assets/4965487/2066069/5a79779e-8cea-11e3-83bc-5fb2af7b253f.png)
 
-A Doctor uses the Ultrascan Room to diagnose Patients
-The Ultrascan is virtually the ultimate in diagnostic equipment. It costs a lot but is worth it if you want superb diagnosing in your hospital. 
+A Doctor uses the Ultrascan Room to diagnose Patients.
 
-_The Ultrascan requires any Doctor.
-It also requires maintenance_
+The Ultrascan is the ultimate in diagnostic equipment. It costs a fortunate but is worthwhile if you want superb diagnosis in your hospital. 
+
+_The Ultrascan requires any Doctor. It also requires maintenance._
 
 ## Blood Machine Room
 
@@ -228,10 +231,9 @@ It also requires maintenance_
 
 A Doctor uses the Blood Machine Room to diagnose Patients.
 
-The Blood Machine is a piece of diagnosis equipment which checks the cells in a patient's blood to find out what is wrong with them. 
+The Blood Machine is an advanced piece of diagnosis equipment which checks the cells in a patient's blood to find out what is wrong with them. 
 
-_The Blood Machine Room requires any Doctor.
-It also requires maintenance_
+_The Blood Machine Room requires any Doctor. It also requires maintenance._
 
 ## X-ray
 
@@ -239,10 +241,9 @@ It also requires maintenance_
 
 A Doctor uses the X-ray Room to diagnose Patients.
 
-The X-Ray machine photographs people's insides using special radiation to provide staff with a good idea of what is wrong with them. 
+The X-ray machine photographs people's insides using special radiation to provide staff with a good idea of what is wrong with them. 
 
-_The x-ray requires any Doctor.
-It also requires maintenance_
+_The x-ray requires any Doctor. It also requires maintenance._
 
 ## Inflation
 
@@ -252,29 +253,7 @@ A Doctor uses the Inflator Room to cure Patients with Bloaty Heads.
 
 Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and instantly re-inflated to the correct pressure. 
 
-_The Inflation Clinic requires any Doctor.  
-It also requires on-going maintenance by a Handyman_ 
-
-## DNA Clinic
-
-![dna](https://f.cloud.github.com/assets/4965487/2066084/6ff57f46-8cea-11e3-9339-4ace1c9d634b.png)
-
-A Doctor uses the DNA-Fixer Room to cure patients with Alien DNA.
-
-Patients who have been meddled with by aliens from another world must have their DNA replaced in this room. The DNA Fixer Machine is a very complex piece of equipment and it would be sensible to keep a fire extinguisher in the room with it, just in case.  
-
-_It requires a Doctor with Research qualifications to work it_
-
-## Hair Restoration
-
-![hair_restorer](https://f.cloud.github.com/assets/4965487/2066074/635330da-8cea-11e3-8729-0f5b4c228e0e.png)
-
-A Doctor uses the Hair-Restorer Room to cure Baldness.
-
-Patients suffering from the extreme condition of Baldness will be directed towards the Hair Restorer Machine in this Clinic. A Doctor will operate the machine, and it will rapidly seed the patient's head with fresh hair.
-
-_The Hair Restoration Clinic requires any Doctor.  
-It also requires periodic maintenance_
+_The Inflation Clinic requires any Doctor. It also requires maintenance._ 
 
 ## Slack Tongue Clinic
 
@@ -284,8 +263,7 @@ A Doctor uses the Tongue-Slicing Room to cure Slack Tongues.
 
 Patients diagnosed in the GP's Office with Slack Tongue will be sent to this clinic for treatment. The Doctor will use a piece of high-tech machinery to extend the tongue and snip it off, thus returning the patient to normal good health. 
 
-_The Slack Tongue Clinic requires any Doctor.  
-It also needs maintenance every so often_
+_The Slack Tongue Clinic requires any Doctor. It also requires maintenance._
 
 ## Fracture Clinic
 
@@ -293,23 +271,19 @@ It also needs maintenance every so often_
 
 A Nurse uses the Fracture Clinic to repair Broken Bones.
 
-Those patients unlucky enough to have Broken Bones will go here. The Cast Removal Machine will use powerful industrial lasers to slice off any hardened cast, causing only a little agony to the patient.
+Patients unlucky enough to have Broken Bones will be sent here. The Cast Removal Machine will use powerful industrial lasers to slice off any hardened cast, causing only a little agony to the patient.
 
-_The Fracture Clinic requires a Nurse. 
-It also needs maintenance every so often_
+_The Fracture Clinic requires a Nurse. It also requires maintenance._
 
-## Training
+## Hair Restoration
 
-![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
+![hair_restorer](https://f.cloud.github.com/assets/4965487/2066074/635330da-8cea-11e3-8729-0f5b4c228e0e.png)
 
-A Training room with a Consultant can be used to train other Doctors.
+A Doctor uses the Hair-Restorer Room to cure Baldness.
 
-Your Juniors and Doctors can gain valuable extra qualifications by studying in this room. A Consultant with Surgery, Research or Psychiatric skills will pass these on to any Doctors being trained. Doctors who already have these skills will find their ability to use them increases whilst here. 
+Patients suffering from the extreme condition of Baldness will be directed towards the Hair Restorer Machine in this Clinic. A Doctor will operate the machine, and it will rapidly seed the patient's head with fresh hair.
 
-Note: You cannot build Training rooms until later in the game.
-How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes. Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed, by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
-
-_The Training Room requires a Consultant_
+_The Hair Restoration Clinic requires any Doctor. It also requires maintenance._
 
 ## Electrolysis Clinic
 
@@ -319,19 +293,17 @@ A Doctor uses the Electrolysis room to cure Hairyitis.
 
 Patients with Hairyitis are directed to this room, where a special machine called the Electrolyser yanks out the hairs and seals the pores electrically using a compound not unlike grout.  
 
-_The Electrolysis Room requires any Doctor. 
-It also needs maintenance by a Handyman_
+_The Electrolysis Room requires any Doctor. It also requires maintenance._
 
 ## Jelly Vat
 
-A Doctor uses the Jelly-vat to cure Jellyitis.
-
 ![jelly_vat](https://f.cloud.github.com/assets/4965487/2066073/61dc7fc2-8cea-11e3-8d1d-c057955c68de.png)
 
-Patients cursed with the risible illness Jellyitis must wobble their way to the Jelly Clinic, and be placed in the Jelly Vat. This cures them in a way still not fully understood by the medical profession. 
+A Doctor uses the Jelly-vat to cure Jellyitis.
 
-_The Jelly Vat Clinic requires any Doctor. 
-It also needs a Handyman for maintenance_
+Patients with Jellyitis must wobble their way to the Jelly Clinic, be placed in the Jelly Vat, and have their flesh poured over a new skeleton. This cures them in a way still not fully understood by the medical profession. 
+
+_The Jelly Vat Clinic requires any Doctor. It also requires maintenance._
 
 ## Decontamination
 
@@ -339,37 +311,45 @@ It also needs a Handyman for maintenance_
 
 A Doctor uses the Decontamination Shower to cure Radioactivity.
 
-Patients who have been exposed to Radiation are quickly shown to the Decontamination Clinic. This room contains a shower which cleanses them off all the horrid radioactivity and muck. 
+Patients who have been exposed to Radiation are quickly shown to the Decontamination Clinic. This room contains a shower which cleanses them of all the horrid radioactivity and muck. 
 
-_The Decontamination Shower requires any Doctor. 
-It also needs maintaining by a Handyman_
+_The Decontamination Shower requires any Doctor. It also requires maintenance._
+
+## DNA Clinic
+
+![dna](https://f.cloud.github.com/assets/4965487/2066084/6ff57f46-8cea-11e3-9339-4ace1c9d634b.png)
+
+A Doctor uses the DNA-Fixer Room to cure patients with Alien DNA.
+
+Patients who have been meddled with by visitors from another world must have their DNA replaced in this room using a very complex piece of equipment. 
+
+_It requires a Doctor with Research qualifications to work it. Unusually, it does NOT require maintenance and will never break down._
 
 ## Staff Room
 
 Doctors, handymen and Nurses relax in the staff room and become less tired.
 
-Your staff get tired as they carry out their jobs. They require this room to relax and refresh themselves.  Tired staff slow down, demand more money and will eventually quit. They also make more mistakes. Building a staff room with plenty for them to do is very worthwhile. Make sure there is room for several staff members at one time. 
+Your staff will become tired as they carry out their jobs. They require this room to relax and refresh themselves. Tired staff move slower, make more mistakes, and become unhappy, causing them to demand pay rises and eventually quit. Building a staff room with plenty to do is very worthwhile. Make sure there is room for several staff members at one time. 
 
-## Research Dept.
+## Research Dept
 
 Doctors with Research skills can discover new drugs and machines in the Research Room.
 
-New drugs and cures are invented or improved in the Research Room. It's a vital part of your hospital, and will do wonders for your cure percentages.
+New diagnosis rooms, cures, and drugs are invented or improved upon in the Research Room. It's a vital part of your hospital and will do wonders for your cure percentages.
 
 ![autopsy](https://cloud.githubusercontent.com/assets/4965487/4049516/10f8f7c0-2d4e-11e4-9529-7ef3c811e7f5.png)
  
-The Auto-Autopsy Machine is the first machine available and with this you can dispose of troublesome or unwelcome patients, and do research on their remains. *(this means that they have to die first)* 
-Be warned - using this machine is extremely controversial, if you are found out it will cost you dearly in a loss of reputation.
+The Auto Autopsy Machine is the first machine available for the Research Room. If you have a patient who has not been successfully diagnosed, you can send them to this machine and perform research on their remains. *This process will kill the patient* (although this will not be officially recorded as a death on the [Yearly Appraisal](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#yearly-appraisal-trophy-room) screen). Be warned - this machine is extremely controversial and has a small chance of being discovered when used, costing you dearly in reputation.
  
 ![computer](https://cloud.githubusercontent.com/assets/4965487/4049517/159bd932-2d4e-11e4-97fe-b6c84de38e18.png)
 
-Next, once you have researched it will be the Computer, this is a key research component and the last machine you need to research for this room is
+The next item that unlocks once you have researched it is the Computer. This is a key research component.
  
 ![chemical_mixer](https://cloud.githubusercontent.com/assets/4965487/4049519/17e41060-2d4e-11e4-9deb-7e571f61e5e2.png)
 
- the Atom Analyser, also known as the Chemical mixer. These machines speed up the whole research process.
+The last machine that can be researched for this room is the Atom Analyser, also known as the Chemical Mixer. These machines speed up the research process.
 
-_The Research Room requires a Doctor with Research qualifications_
+_The Research Room requires at least one Doctor with Research qualifications._
 
 ## Toilets
 
@@ -377,7 +357,19 @@ _The Research Room requires a Doctor with Research qualifications_
 
 Build Toilets to stop Patients making a mess in your hospital!
 
-Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities.  You can build extra stalls and wash-basins if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
+Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities. You can build extra stalls and sinks if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
+
+## Training
+
+![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
+
+A Training room with a Consultant can be used to train other Doctors.
+
+Your Juniors and Doctors can gain valuable extra qualifications by studying in this room. A Consultant with Surgery, Research or Psychiatric skills will pass these on to any Juniors and Doctors being trained. Doctors who already have these skills will find their ability to use them increases whilst here. 
+
+How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes. Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
+
+_The Training Room requires a Consultant._
 
 # Corridor Objects 
 
@@ -385,57 +377,51 @@ Patients feeling a call of nature will need to unburden themselves in the comfor
 
 ![reception_desk](https://f.cloud.github.com/assets/4965487/2065985/32c174aa-8ce9-11e3-9e84-bc6a8e1f3dd1.png)
 
-Requires a Receptionist who directs patients to Doctors. You need to place at least one of these near each entrance of your hospital to enable your Receptionist  to process patients and assign them to Diagnosis Rooms. Right-clicking will rotate the desk before placement.
+Requires a Receptionist who directs patients to Doctors. You need to place at least one of these near the entrance of your hospital to enable your Receptionist to process patients and assign them to Diagnosis Rooms. Right-clicking will rotate the desk before placement.
 
 ## Bench
 
 ![bench](https://f.cloud.github.com/assets/4965487/2065988/38f37382-8ce9-11e3-98a0-964398a68f22.png)
 
-Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placement  with the left button.
+Provides seating for one patient, making waiting more comfortable. Place these in busy locations. They can be rotated by using the right mouse button before placing them with the left button.
 
 ## Drinks machine
 
 ![vending](https://f.cloud.github.com/assets/4965487/2066000/5af6fa1c-8ce9-11e3-845c-1584f35794e0.png)
 
-Stops patients from getting thirsty and provides revenue. Put drinks machines around your hospital to make your patients happier. They can be rotated with the right mouse button and placed with the left. They require no maintenance once installed.
+Stops patients from getting thirsty and provides revenue. Placing drinks machines around your hospital makes your patients happier. They can be rotated with the right mouse button and placed with the left button. They require no maintenance once installed.
 
 ## Litter Bomb
 
 ![bomb](https://f.cloud.github.com/assets/4965487/2067122/52b6a48e-8cf7-11e3-8c97-86f387e95d97.png)
 
-So you can sabotage opponents' hospitals (neither are implemented.)
+So you can sabotage opponents' hospitals (neither are currently implemented.)
 
-- the following can also be purchased to go into rooms.
+The following items can also be placed inside rooms.
 
 ## Fire extinguisher
 
-VIP's like to see these and they minimise danger from malfunctioning machinery.
-
 ![fire](https://f.cloud.github.com/assets/4965487/2065990/3eff5200-8ce9-11e3-8ec9-052368cb6511.png)
 
-Place these in Rooms and Clinics to reduce the risk of a machine malfunctioning. When placed in corridors, they make the building overall safer. 
+Minimises danger from malfunctioning machinery and impresses VIPs. Place these in Rooms and Clinics to reduce the risk of a machine exploding. When placed in corridors, they make the building safer overall.
 
 ## Radiator
 
-keeps your hospital from getting cold.
-
 ![radiator](https://f.cloud.github.com/assets/4965487/2066016/a67c60bc-8ce9-11e3-8c09-2050e366c709.png)
 
-These moderate the [temperatures](https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital. Place them at intervals along your walls. Right-clicking rotates them, and left-clicking places them. They require no maintenance once positioned. 
+Keeps your hospital from getting cold. These moderate the [temperatures](https://github.com/CorsixTH/CorsixTH/wiki/Heating) in your hospital and may [randomly malfunction](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#boiler-breakdowns). Place them at intervals along your walls. Right-clicking rotates them and left-clicking places them. They require no maintenance once installed. 
 
 ## Plant
 
-keeps patients happy and purifies the air.
-
 ![plant](https://f.cloud.github.com/assets/4965487/2065989/3d716a86-8ce9-11e3-8c0f-5fe23fc830d0.png)
 
-These cheer up your patients and purify the air, making it more healthy. Handymen will water the plants automatically, but you can adjust their priorities to make sure the plants stay healthy. 
+Keeps patients happy and purifies the air. Healthy plants make both your patients and staff happier. Handymen will water the plants automatically, but you can adjust their priorities to make sure the plants stay hydrated.
 
 ## Bin
 
-In theory patients put their rubbish here. You never actually see them being used though!
-
 ![bin](https://f.cloud.github.com/assets/4965487/2067128/59c3d346-8cf7-11e3-9f35-a54e23c5c644.png)
+
+Patients put their rubbish here. You never actually see them being used, though!
 
 # Staff Room Objects
 
@@ -449,7 +435,7 @@ Employees resting in the Staff Room will sit quietly on a sofa unless there's a 
 
 ![pool_table](https://f.cloud.github.com/assets/4965487/2066050/102869de-8cea-11e3-9368-2bd9f864851d.png)
 
-Helps your male staff relax, nurses prefer the TV or video game.
+Helps your male staff relax. Nurses prefer the TV or Video Game.
 
 ## TV
 
@@ -461,37 +447,9 @@ Make sure your staff don't miss their favourite programmes.
 
 ![video_game](https://f.cloud.github.com/assets/4965487/2066054/1497cda2-8cea-11e3-8a5e-1403a41ec362.png)
 
-Let your staff relax with Hi-Octane playing space invaders.
+Let your staff relax with [Hi-Octane](https://en.wikipedia.org/wiki/Hi-Octane).
 
-# Training Room Objects
-
-## Projector
-
-![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
-
-The Consultant will use this when he is teaching 
-
-## Lecture chair
-
-![chair](https://f.cloud.github.com/assets/4965487/2067120/518f48c2-8cf7-11e3-8e6f-a5765ac3cad3.png)
-
-Your learning Doctors sit here to take notes, get bored and doodle idly. The more chairs you place, the larger your class sizes can be.
-
-- The next two can also be purchased to go into the Psychiatric Room
-
-## Bookcase
-
-![book_shelf](https://f.cloud.github.com/assets/4965487/2067232/5cf28c50-8cf8-11e3-81eb-8d7fca194730.png)
-
-Reference material for Doctors.
-
-## Skeleton
-
-![skeleton](https://f.cloud.github.com/assets/4965487/2067238/6a8d73ca-8cf8-11e3-8cfc-4a852a31eea3.png)
-
-Used for training purposes and the Halloween party.
-
-# Toilet
+# Toilet Objects
 
 ## Sink
 
@@ -503,17 +461,46 @@ Your more hygiene-conscious patients may wash their soiled hands in this. If the
 
 ![loo](https://f.cloud.github.com/assets/4965487/2066218/d7ad3eca-8ceb-11e3-83fb-fed611552a3f.png)
 
-Do you really need me to tell you what these are used for?!  You should place more than one if you don't want it messy or queues to build up!
+Patients, er, use this. You should place more than one if you don't want queues to build up!
+
+
+# Training Room Objects
+
+## Projector
+
+![projector](https://f.cloud.github.com/assets/4965487/2067110/40493a5a-8cf7-11e3-8e67-d12ce585d1f6.png)
+
+The Consultant will use this while teaching.
+
+## Lecture chair
+
+![chair](https://f.cloud.github.com/assets/4965487/2067120/518f48c2-8cf7-11e3-8e6f-a5765ac3cad3.png)
+
+Your learning Doctors sit here to take notes, get bored and doodle idly. The more chairs you place, the larger your class sizes can be.
+
+The next two items can also be placed in the Psychiatric Room.
+
+## Bookcase
+
+![book_shelf](https://f.cloud.github.com/assets/4965487/2067232/5cf28c50-8cf8-11e3-81eb-8d7fca194730.png)
+
+Reference material for Doctors.
+
+## Skeleton
+
+![skeleton](https://f.cloud.github.com/assets/4965487/2067238/6a8d73ca-8cf8-11e3-8cfc-4a852a31eea3.png)
+
+Used for training purposes and the Halloween party. In the Training Room, the Consultant may point at this while teaching.
 
 # Room Objects 
 
-- These are common for a lot of the rooms
+These items are common for a lot of the rooms.
 
 ## Desk
 
 ![desk](https://f.cloud.github.com/assets/4965487/2067118/4cf4cc60-8cf7-11e3-91cc-a03b8698c42b.png)
 
-Essential for a Doctor or Nurse to put to their PC on.
+Essential for a Doctor or Nurse to put their PC on.
 
 ## Filing cabinet
 
@@ -523,8 +510,6 @@ Contains patient files, notes and research documents.
 
 ## Chair
 Patients sit here and discuss their illnesses.
-
-and then there are:
 
 ## Beds
 
@@ -562,22 +547,22 @@ Hidden, until you move the pointer to the top edge of the screen, is the Menu Ba
 File | Options | Charts
 -----|---------|--------
 ![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | ![options](https://f.cloud.github.com/assets/4965487/2058482/24e5de74-8b73-11e3-9d22-cf5a38b6316a.png) | ![charts](https://f.cloud.github.com/assets/4965487/2058479/086f0414-8b73-11e3-9ab1-c817ad06de78.png)
-From the File Menu, you load, save, restart or quit | From the Options Menu, you can change sound settings and volume, toggle the Announcer’s Voice on or off, alter the speed of the game, choose the music from the Jukebox Panel, change the clock format, change heating colour scheme and opt to always pay wage requests. | From the Charts Menu, you can access the Business Screens and re-read the Briefing for the current level.
+From the File Menu, you can load, save, restart or quit | From the Options Menu, you can change sound settings and volume, toggle the Announcements, adjust the speed of the game, choose the music from the Jukebox, change the clock format, change heating colour scheme, and opt to always pay wage requests. | From the Charts Menu, you can access the Business Screens and re-read the Briefing for the current level.
 
-You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu and from here you can either select an existing save (double left click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png).  Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
+You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu where you can either select an existing save (double left-click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png). Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
 
 ![save](https://f.cloud.github.com/assets/4965487/2061218/83027e2a-8c47-11e3-97e8-bb0186a87892.png)
 
 You can also load an existing save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png)
   
-This opens the load game menu, just double left click on the game you want to load or click back if you have changed your mind.
+This opens the load game menu. Simply double left-click on the game you want to load or click Back if you have changed your mind.
 
 ![load](https://f.cloud.github.com/assets/4965487/2061220/852420d2-8c47-11e3-8620-85ec961be608.png)
 
-There is also an Autosave function which will save your game each month to the Autosave folder.  
+There is also an Autosave function which will save your game at the start of every month to the Autosave folder.
 You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
 
-To load your quick save press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
+To load your quick save, press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
 
 There is only one quick save slot, so once you create another one the previous one is gone forever, you can only load your quick save from within an existing game.
 
@@ -667,7 +652,7 @@ In the bottom left of the screen, you are able to see your current bank balance,
 
 You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
-### Drug casebook
+### Drug Casebook
 ![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
 
 ![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
@@ -678,9 +663,9 @@ The Casebook lists the diseases and Diagnosis Rooms you have discovered, diagnos
 
 Note that on the drug cure (a glass beaker), there is a number. This is the effectiveness percentage of that drug. Researching drugs raises their effectiveness.
 
-Keep a regular track of the percentages in the Drug Casebook, as they will change frequently over time and will require readjustment. Overcharging makes money in the short term, but dissuades new Patients from entering the Hospital. Undercharging increases the number of admissions to the Hospital and potentially raises your Reputation, but each treatment earns you less.
+Keep a regular track of the percentages in the Drug Casebook, as they will change frequently over time and will require readjustment. Overcharging makes money in the short term, but dissuades new Patients from entering the Hospital. Undercharging increases the number of admissions to the Hospital and potentially raises your Reputation, but each treatment earns you less. (This has not been fully implemented and has no effect at the moment.)
 
-The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure.(over or under charging has no affect at the moment)
+The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure. 
 
 ### Research
 ![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
@@ -877,8 +862,8 @@ in ability. A Doctor is described by three crucial characteristics: Seniority, A
 ![skill_level](https://f.cloud.github.com/assets/4965487/2068605/fc7bd434-8d0c-11e3-883f-d56a22ceea9c.png)
 
 The stethoscope, bag, and car on a slider bar indicate the Doctor’s seniority. You can tell from
-the item the arrow points to whether the Doctor is a Junior (stethoscope), GP (bag), or
-Consultant (car)-or, to put it another way-whether a Doctor is poor, average, or excellent. The
+the item the arrow points to whether the Doctor is a Junior (stethoscope), Doctor (bag), or
+Consultant (car) - or, to put it another way - whether a Doctor is poor, average, or excellent. The
 Doctor’s seniority influences the speed at which he cures Patients, the accuracy of his diagnoses
 and the size of his salary. Most importantly, only the most senior Doctors-the Consultants-can train other Doctors in your Hospital (see Training Rooms).
 
@@ -1070,7 +1055,7 @@ You can find out the Strength of a machine by passing the mouse over it and look
 
 Continual use leads to deterioration. This bar shows you that process, falling from right to left.
 
-As the objects begin to malfunction, they begin to smoke. (not implemented) The longer this continues, the more likely it is that the machine will explode. When a machine explodes, it kills all occupants of the room and renders the room useless. You will not be able to edit or delete the room once it has been destroyed.
+As the objects begin to malfunction, they begin to smoke. (not implemented) The longer this continues, the more likely it is that the machine will explode. When a machine explodes, it kills all occupants of the room and renders the room useless. You will not be able to edit or delete the room once it has been destroyed (unless you have remove destroyed rooms enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
 
 ![repair](https://f.cloud.github.com/assets/4965487/2120871/06a219e0-91c8-11e3-9610-a81372ad8bc5.png)
 
@@ -1220,7 +1205,7 @@ If you have a lot of radiators and not many Handymen, there’s a risk that all 
 
 ## Earthquake!
 
-The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore. (Note: This is not fully implemented, there is no warning tremor)
+The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore (unless you have remove destroyed rooms enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
 
 ## Rats 
 (not implemented)
@@ -1244,11 +1229,11 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![hot](https://f.cloud.github.com/assets/4965487/2238845/0c725bf4-9c05-11e3-9f35-85b314b58104.png)|Hot |Staff are overheating. You might have too many radiators, or the boiler thermostat might be malfunctioning. In this case, you can do nothing until it’s automatically fixed.
 ![cold](https://f.cloud.github.com/assets/4965487/2238847/17447bca-9c05-11e3-988f-284c66fe1cf8.png)|Cold | Either Staff require more radiators to warm them up or the boiler is on the blink and your radiators are temporarily out of order.
 ![diagnosis_complete](https://f.cloud.github.com/assets/4965487/2238869/34337c9e-9c06-11e3-86f3-e89ff51253e8.png)|Diagnosis Complete | This is self explanatory, isn’t it?
-![more diagnosis](https://f.cloud.github.com/assets/4965487/2238872/4573e7e6-9c06-11e3-9c6a-b3f28990e0f6.png)|Patient Needs More Diagnosis| This Patient will be sent for further diagnosis  automatically.
-![resign_b](https://f.cloud.github.com/assets/4965487/2238862/e6e2e074-9c05-11e3-8bd5-f0abbf7cc3be.png)|Staff Resigning | This member of Staff is threatening to leave the Hospital in disgust. A [Pop-Up Icon](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-pop-up-icons) will inform you of the demands being made or it maybe they have had enough and there is nothing you can do to keep them.
+![more diagnosis](https://f.cloud.github.com/assets/4965487/2238872/4573e7e6-9c06-11e3-9c6a-b3f28990e0f6.png)|Patient Needs More Diagnosis| This Patient will be sent for further diagnosis automatically.
+![resign_b](https://f.cloud.github.com/assets/4965487/2238862/e6e2e074-9c05-11e3-8bd5-f0abbf7cc3be.png)|Staff Resigning | This member of Staff is threatening to leave the Hospital in disgust. A [Pop-Up Icon](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-pop-up-icons) will inform you of the demands being made, or maybe they have had enough and there is nothing you can do to keep them.
 ![tired](https://f.cloud.github.com/assets/4965487/2238856/a03ffdc8-9c05-11e3-958b-31c228cab55c.png)|Staff Tired | The Staff member will soon be heading for the Staff Room for a rest. If you’ve built one, that is.
 ![waitingforpatient](https://f.cloud.github.com/assets/4965487/2238854/8cc477b0-9c05-11e3-99be-82c26842e912.png)|Staff Waiting For Patient| This Staff member is ready to see the next Patient.
-![no more diagnosis](https://f.cloud.github.com/assets/4965487/2240258/731de5f8-9c82-11e3-940c-a324bcf73836.png) |No More Diagnosis |Your Staff have exhausted all the possibilities for  For diagnosing this Patient, without finding exactly what is what with him or her.
+![no more diagnosis](https://f.cloud.github.com/assets/4965487/2240258/731de5f8-9c82-11e3-940c-a324bcf73836.png) |No More Diagnosis |Your Staff have exhausted all the possibilities for diagnosing this Patient, without finding exactly what is what with him or her.
   **Patients** | | |
 ![hot](https://f.cloud.github.com/assets/4965487/2238845/0c725bf4-9c05-11e3-9f35-85b314b58104.png)|Hot |Patients will soon require visits to Drinks machines. You might have too many radiators, or the boiler thermostat might be malfunctioning. In this case, you can do nothing until it is fixed automatically. 
 ![cold](https://f.cloud.github.com/assets/4965487/2238847/17447bca-9c05-11e3-988f-284c66fe1cf8.png)|Cold |Either Patients require more radiators to warm them up or the boiler is on the blink and your radiators are temporarily out of order.
@@ -1256,7 +1241,7 @@ If you meet the lose criteria, scandal strikes your Hospital and the game ends.
 ![sad](https://f.cloud.github.com/assets/4965487/2240250/72fa913e-9c82-11e3-8a7f-0251d7c8b82c.png)|Unhappy |Patients require treatment that is more prompt, drinks, toilet facilities, more moderate temperatures, plants and fire extinguishers, or greater cleanliness from your Hospital.
 ![kicked](https://f.cloud.github.com/assets/4965487/2240252/7307f874-9c82-11e3-9283-20b6157f6c33.png)|Leaving/Fed Up | Patients achieve this state when they’ve been unhappy for a considerable length of time.
 ![cured](https://f.cloud.github.com/assets/4965487/2240249/72f9feea-9c82-11e3-88e8-39e21caef03f.png)|Patient Cured |Your treatment has been 100 per cent successful. The Patient will now leave, happy.
-![notcured](https://f.cloud.github.com/assets/4965487/2240260/7320581a-9c82-11e3-992b-9d3714d8e4a0.png)|Patient Not Cured | Treatment has been unsuccessful. The Patient is about to meet his or her maker or worse!
+![notcured](https://f.cloud.github.com/assets/4965487/2240260/7320581a-9c82-11e3-992b-9d3714d8e4a0.png)|Patient Not Cured | Treatment has been unsuccessful. The Patient is about to meet their maker or worse!
 ![notpaying](https://f.cloud.github.com/assets/4965487/2240259/732000c2-9c82-11e3-9c29-0d3169c5f86f.png)|Patient Not Paying | Your charges for treatment are almost certainly set too high, and the Patient, although cured successfully, is refusing to cough up the readies.
 ![needtoilet](https://f.cloud.github.com/assets/4965487/2240256/730e4d1e-9c82-11e3-8979-7a1b47d6de7e.png)|Patient Going To The Toilet | Even characters in computer games need to relieve themselves occasionally.
 ![a3578e](https://f.cloud.github.com/assets/4965487/2240291/1372b4fa-9c85-11e3-862e-1848ae469ff1.png)|Contagious Disease |Patient must be treated soon and is at risk of  starting an epidemic.
