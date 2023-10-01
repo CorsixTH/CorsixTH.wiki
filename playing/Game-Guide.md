@@ -56,7 +56,7 @@ The Free Build option can be enabled by clicking the cross. In this mode, there 
 
 ## Continue Game
 
-Continue Game will load the most recently saved game that was played.
+Continue Game will load your most recent save file. This will usually be an autosave if you haven't manually saved in a while.
 
 ## Load Game
 
@@ -167,7 +167,7 @@ The Psychiatry Room cures mad patients and helps in the diagnosis of other patie
 
 Patients diagnosed with psychiatric illnesses must visit the Psychiatry Room to receive counselling. Psychiatrists can also diagnose patients, finding out what type of illnesses they have, and if mental in origin, later treating them using the trusty couch. 
 
-_The Psychiatry Room requires a Psychiatrist._
+_The Psychiatry Room requires a Doctor with the Psychiatrist qualification._
 
 ## Ward
 
@@ -193,7 +193,7 @@ The Nurse dispenses drugs to cure patients in a Pharmacy.
 
 Patients who have been diagnosed with an illness that can be treated with a drug must visit the Pharmacy to take their medicine. As more and more drug cures are researched and become available, this room gets busier. You might want to build another Pharmacy later.
 
-_This room needs a nurse_
+_This room needs a nurse._
 
 ## Cardiogram
 
@@ -323,7 +323,7 @@ A Doctor uses the DNA-Fixer Room to cure patients with Alien DNA.
 
 Patients who have been meddled with by visitors from another world must have their DNA replaced in this room using a very complex piece of equipment. 
 
-_It requires a Doctor with Research qualifications to work it. Unusually, it does NOT require maintenance and will never break down._
+_It requires a Doctor with the Research qualification to work it. Unusually, it does NOT require maintenance and will never break down._
 
 ## Staff Room
 
@@ -349,7 +349,7 @@ The next item that unlocks once you have researched it is the Computer. This is 
 
 The last machine that can be researched for this room is the Atom Analyser, also known as the Chemical Mixer. These machines speed up the research process.
 
-_The Research Room requires at least one Doctor with Research qualifications._
+_The Research Room requires at least one Doctor with the Research qualification._
 
 ## Toilets
 
@@ -559,7 +559,7 @@ This opens the load game menu. Simply double left-click on the game you want to 
 
 ![load](https://f.cloud.github.com/assets/4965487/2061220/852420d2-8c47-11e3-8620-85ec961be608.png)
 
-There is also an Autosave function which will save your game at the start of every month to the Autosave folder.
+There is also an Autosave function which will automatically save your game at the start of every month to the Autosave folder.
 You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
 
 To load your quick save, press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
