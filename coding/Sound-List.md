@@ -25,27 +25,25 @@ Next, open the file in a text editor, such as [Notepad++](http://notepad-plus-pl
 
 ` --self:dumpSoundArchive[ [ E:\CPP\2K8\CorsixTH\DataRaw\Sound\ ] ] `
 
-Should look like:
+This line should look like:
 
 ` self:dumpSoundArchive[ [ C:\your\path\here\ ] ] `
 
 
-Open CorsixTH and all of the .wav files should be created in your chosen directory. The filepath must end with a slash or it won't work.
+Open CorsixTH and all of the .wav files should be extracted in your chosen directory. The filepath must end with a slash or else it won't work.
 
 
 ### Extract sounds using other programs
 
-There are various 3rd party tools that can be used to extract the sounds from the game.
-* [DKSound (Dungeon Keeper Sound v1.0)](http://dungeon-keeper.net/index.php?option=com_remository&Itemid=79&func=startdown&id=108) (Link broken; Instructions at bottom of the page)
+There are various third-party tools that can be used to extract the sounds from the game.
+* [DKSound (Dungeon Keeper Sound v1.0)](https://github.com/CorsixTH/CorsixTH/wiki/Sound-List#dksound-dungeon-keeper-sound-v10-extraction-guide)
 * [GAP (Game Audio Player v1.32)](https://www.google.com/?q=game+audio+player+1.32)
-
-
 
 ## Sounds List
 
-The table below lists all of the English (SOUND-0.DAT) audio files in the game. Upon extracting, as well as filenames you are able to see each files Title and Comment metadata fields, which gives additional hidden information about the games development, sound authors, and how some sounds were created.
+The table below lists all of the English (SOUND-0.DAT) audio files in the game. In addition to filenames, you will able to see each file's Title and Comment metadata fields, which gives additional hidden information about the game's development, sound authors, and how some sounds were created.
 
-The total filesize of the English extracted sounds will be 16.2 MiB.
+The total filesize of the English extracted sounds will be 16.2 MB.
 
   Filename | Size (bytes) | (Official) File Title | Description/Use case
   ---------|--------------|---------------------|---------------------
@@ -426,16 +424,16 @@ The total filesize of the English extracted sounds will be 16.2 MiB.
   YESX | 7,152 | Yes version x | Yes click
 
 
-The "Description/Use case" column above consists of our best efforts to identify the sounds where possible. The "Title" column is data directly from the game files. Feel free to correct any errors or add additional information to the "Description/Use case" column where necessary.
+The "Description/Use case" column consists of our best efforts to identify the sounds where possible. The "Title" column is data taken directly from the game files. Feel free to correct any errors or add additional information to the "Description/Use case" column where necessary.
 
 ## DKSound (Dungeon Keeper Sound v1.0) Extraction guide
 
-Dungeon Keeper Sound v1.0 was designed for Dungeon Keeper, but uses the same file format at Theme Hospital. When opening a file you can choose the option for Theme Hospital format files. The program is in French but it is pretty easy to figure out, the "Extract Selected" feature is a button on the toolbar and does not appear on the menus.
+Dungeon Keeper Sound v1.0 was designed for Dungeon Keeper, which uses the same file format as Theme Hospital. When opening a file, you can choose the option for Theme Hospital format files. The program is in French, but it's pretty easy to figure out. The "Extract Selected" feature is a button on the toolbar and does not appear on the menus.
 
 ![dksound_open](https://f.cloud.github.com/assets/4965487/2302258/c6456da0-a173-11e3-8e4b-716d0253cbd1.png)
 
-**Above:** When using the DKSound tool you can select the option to open Theme Hospital sound files.
+**Above:** When using the DKSound tool, you can select the option to open Theme Hospital sound files.
 
 ![dksound_main](https://f.cloud.github.com/assets/4965487/2302259/c6460774-a173-11e3-86ea-e3074f0fae88.png)
 
-**Above:** Once you have opened the DAT file you will see its contents.
+**Above:** Once you have opened the DAT file, you will see its contents.
