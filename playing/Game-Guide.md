@@ -101,7 +101,7 @@ Exit will close CorsixTH and return you to your desktop. You will be asked for c
 ## Doctor
 
 ![doctor](https://f.cloud.github.com/assets/4965487/2067096/2c2c0bd8-8cf7-11e3-9c4b-25836f5b8cf1.png)
-![another doctor](https://github.com/CorsixTH/CorsixTH/assets/142453312/7de1f463-733a-4c16-909e-60a8e8464ce6)
+![another doctor](https://github.com/CorsixTH/CorsixTH/assets/142453312/b33bc516-9526-4b40-83ae-6514a50fad81)
 
 Doctors will be either a Junior, a Doctor, or a Consultant. Juniors are trainees and are cheap to hire, but they are inexperienced and will often make mistakes. You can train them in the [Training Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) so that they can be promoted to a higher Seniority. Consultants are the highest level of Seniority and will diagnose patients more quickly and more accurately. You do have to pay them more, or else they will eventually become unhappy and threaten to quit.
 
