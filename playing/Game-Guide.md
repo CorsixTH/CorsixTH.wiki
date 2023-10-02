@@ -511,6 +511,9 @@ Contains patient files, notes and research documents.
 ## Chair
 Patients sit here and discuss their illnesses.
 
+## Screen
+Patients and surgeons will undress and put their clothes back on behind this screen, out of the player's view.
+
 ## Beds
 
 ![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
