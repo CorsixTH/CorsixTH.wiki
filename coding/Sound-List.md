@@ -54,14 +54,14 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   ALIEN004 | 75,072 | alien004.wav | Announcer: "Aliens are requested not to disrupt the hospital too much!" (unused)
   ALIEN005 | 54,496 | alien005.wav | Announcer: "Aliens, please sign the visitors book"
   ALIENSHP | 50,752 | Genewars alien spacecraft loop | Unused
-  ANGEL | 31,136 | angel.wav | Dying patient ascending to heaven
-  APPEAR | 78,656 | Invisible man appear | Harp (unused)
-  ATMOS | 117,920 |  | Quiet atmospheric noise
+  ANGEL | 31,136 | angel.wav | Dying patient ascends to heaven
+  APPEAR | 78,656 | Invisible man appear | Harp (unused, possibly intended for curing Invisible patients)
+  ATMOS | 117,920 | _(no title provided)_ | Quiet atmospheric noise
   AUCTION | 15,024 | Auction hammer hits wood | 
-  AUT_KLNK | 16,912 | Autoposy machine Klunk | 
-  AUT_OPEN | 48,800 | Autotopsy machine open doors | 
-  AUT_OUT | 81,232 | Autopsy machine's base slides out | 
-  AUT_ROCK | 11,024 | Autopsy Machine rock snd to add weight | 
+  AUT_KLNK | 16,912 | Autoposy machine Klunk | Auto Autopsy machine
+  AUT_OPEN | 48,800 | Autotopsy machine open doors | Auto Autopsy machine
+  AUT_OUT | 81,232 | Autopsy machine's base slides out | Auto Autopsy machine
+  AUT_ROCK | 11,024 | Autopsy Machine rock snd to add weight | Auto Autopsy machine
   BALLCUS2 | 10,208 | Ball hits cushion 2 - quieter | Pool ball hits cushion (Quiet)
   BALLCUSH | 11,312 | Ball hits cushion as people play pool in staff room | Pool ball hits cushion
   BALLHIT | 11,936 | Pool balls collide | Pool balls hitting each other
@@ -87,33 +87,33 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   BUILDCLK | 6,864 | Building windows and doors click | On placing windows/doors)
   CAMCLICK | 4,576 | Camera click for info. panel people toggle | Sound heard when taking a screenshot
   CANDROP | 36,208 | Can dropping to bottom of machine. | Drinks machine
-  CARDIO1 | 15,088 | Cardio footstep 1 | 
-  CARDIO2 | 11,776 | Cardio footstep 2 | 
+  CARDIO1 | 15,088 | Cardio footstep 1 | Patient running on Cardio
+  CARDIO2 | 11,776 | Cardio footstep 2 | Patient running on Cardio
   CASHREG | 36,032 | Cash Register | Cash register SFX
   CCABSHRT | 14,496 | In-game filing cabinet closing | 
   CHALKCUE | 5,712 | Doctor chalking cue | 
   CHEAT001 | 59,424 | cheat001.wav | Announcer: "Hospital administrator is cheating!"
   CHEAT002 | 54,752 | cheat002.wav | Announcer: "Warning! A cheat is running the hospital!"
   CHEAT003 | 44,448 | cheat003.wav | Announcer: "Cheat alert! Cheat alert!"
-  CHEER | 79,568 | Cheering (cure successfull) | 
+  CHEER | 79,568 | Cheering (cure successfull) | Patient cured
   CHOPPER2 | 58,576 | Chopper v. 2 | Emergency helicopter
-  CLOTHES | 9,584 | Clothes dumped on top of screen | 
+  CLOTHES | 9,584 | Clothes dumped on top of screen | Patient/surgeons using Screen to change clothes
   CNTDOWN | 10,176 | Countdown (Red number in corner) | Countdown tick
   COINSLT2 | 32,656 | Coin in slot v. 2 | Drinks machine
-  DEADRAT2 | 14,192 | Dead rat t.b.replaced | 
+  DEADRAT2 | 14,192 | Dead rat t.b.replaced | Rat killed
   DECONTAM | 140,256 | Decontamination machine in use | Decontamination machine
   DELANAME | 6,656 | Deleting name letter - typewriter soundish | Delete character (name entry)
   DELITEMJ | 1,776 | deleting item ot list of things to buy (rev. stamp sound) | Delete item menu
   DEVACCIN | 7,616 | Very rough de-vaccinate sound |
   DE_BUILD | 6,240 | De-Building windows and doors | 
-  DICE122M | 171,072 | Game board screen wav | 
-  DICEYFIN | 158,304 | Final Dicey (game board) wav | 
+  DICE122M | 171,072 | Game board screen wav | Plays during cutscene before Level 12 and bonus rat levels, and during the Win cutscene
+  DICEYFIN | 158,304 | Final Dicey (game board) wav | Plays during cutscene before most levels
   DNA | 13,232 | Alien DNA machine in use - loop | 
   DOORCLO2 | 15,072 | Door closing 2 | 
   DOOROPE3 | 25,664 | Door open 3 | 
   ELEDOOR2 | 47,376 | Electric fron door | Hospital doors
   EMERG001 | 85,280 | Emerg001.wav | Announcer: "Staff announcement, incoming patients with Heaped Piles"
-  EMERG002 | 75,728 |  | Announcer: "Staff announcement, patients with The Squits are on the way"
+  EMERG002 | 75,728 | _(no title provided)_ | Announcer: "Staff announcement, patients with The Squits are on the way"
   EMERG003 | 95,264 | emerg003.wav | Announcer: "Staff announcement, incoming patients with Television Personalities"
   EMERG004 | 81,568 | emerg004.wav | Announcer: "Staff announcement, patients with Uncommon Cold on the way"
   EMERG005 | 85,248 | emerg005.wav | Announcer: "Staff announcement, incoming patients with Fractured Bones"
@@ -146,7 +146,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   EMERG032 | 94,624 | emerg032.wav | Announcer: "Staff announcement, incoming patients with Gastric Ejections"
   EMERG033 | 80,288 | emerg033.wav | Announcer: "Staff announcement, patients arriving with Iron Lungs"
   EMERG034 | 84,640 | emerg034.wav | Announcer: "Staff announcement, incoming patients with Golf Stones"
-  ENTANAME | 7,328 | Entering name - Typewriter sound | 
+  ENTANAME | 7,328 | Entering name - Typewriter sound | Used on Theme Hospital's title screen
   EPID001 | 47,392 | epid001.wav | Announcer: "Epidemic alert, standby!"
   EPID002 | 67,104 | epid002.wav | Announcer: "Staff announcement, epidemic warning!"
   EPID003 | 51,168 | epid003.wav | Announcer: "Warning, epidemic alert!"
@@ -156,7 +156,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   EPID007 | 34,848 | epid007.wav | Announcer: "Epidemic contained"
   EPID008 | 43,616 | epid008.wav | Announcer: "Epidemic emergency over"
   EXPLODE | 72,736 | Explosion (machines) | 
-  FALLOVER | 23,472 | fallover | Patient falls over
+  FALLOVER | 23,472 | fallover | Patient falls over during earthquake or before dying
   FANFARE | 92,160 | Fanfare - Hospital open | 
   FARTFIVE | 90,528 | Fart five | 
   FARTFOUR | 39,840 | Fart four | 
@@ -192,7 +192,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   HEADFILL | 39,440 | Head fill with air | Inflate head (Inflator machine)
   HLIGHT5 | 35,216 | Highlight version 5 | Cursor highlight
   HLIGHTP2 | 35,232 | Highlight people icon above heads v.2 | Mouse over highlight
-  IGNITE2 | 36,832 | Handyman's torch ignite |
+  IGNITE2 | 36,832 | Handyman's torch ignite | Handyman repairing machine
   INUSE006 | 72,512 | In use 006 (A-Autopsy or Hair Restorer) | 
   ISPOT001 | 82,992 | Inside spot effect 001 | Phone ringing (inside spot effect)
   ISPOT002 | 63,696 | Inside spot effect 002 | Coughing
@@ -232,8 +232,8 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   LAVA003 | 6,832 | lava 003 | Grim Reaper Lava pool bubble
   LAVA004 | 9,856 | lava 004 | Grim Reaper Lava pool bubble
   LAVA005 | 3,632 | lava 005 | Grim Reaper Lava pool bubble
-  LAVAFALL | 16,608 | Person falling into lava | Scream
-  MACHWARN | 120,016 | Machine warning - about to blow | 
+  LAVAFALL | 16,608 | Person falling into lava | Dying patient screaming
+  MACHWARN | 120,016 | Machine warning - about to blow | Klaxon
   MAINT004 | 62,368 | maint004.wav | Announcer: "Handyman call to repair Tongue Slicer"
   MAINT005 | 61,680 | maint005.wav | Announcer: "Handyman to repair X-Ray please"
   MAINT006 | 63,520 | maint006.wav | Announcer: "Handyman call to repair DNA Fixer"
@@ -248,9 +248,9 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   MAINT015 | 46,944 | maint015.wav | Announcer: "Handyman call to Blood Machine"
   MAINT016 | 56,928 | maint016.wav | Announcer: "Handyman to attend Ultrascanner"
   MORPH | 80,976 | People morphing back to themselves | Unused
-  NEWFAX | 10,896 | New fax - one just come in | 
-  NEWSFOLD | 21,248 | Newspaper page being turned | 
-  NEWSTURN | 36,944 | Newspaper page being turned over | 
+  NEWFAX | 10,896 | New fax - one just come in | Pop Up icon appears
+  NEWSFOLD | 21,248 | Newspaper page being turned | Patient reading newspaper on toilet
+  NEWSTURN | 36,944 | Newspaper page being turned over | Patient reading newspaper on toilet
   NO4 | 5,744 | no version 4 | Menu item click
   OCABSHRT | 16,144 | In-game opening filing cabinet | 
   OPARM | 26,272 | Operating theatre arm being moved | 
@@ -263,10 +263,10 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   PICKUPSM | 5,952 | Pick up small (for objects) | 
   PLACE_R | 6,960 | Placing object down - rock falling experiment | 
   PLAC_ST2 | 10,064 | Place staff version 2 | 
-  POOLSHT2 | 9,696 | Pool shot 2 - break | 
-  POOPLOP3 | 88,816 | Poo plop 3 | 
+  POOLSHT2 | 9,696 | Pool shot 2 - break | Pool table in Staff Room
+  POOPLOP3 | 88,816 | Poo plop 3 | Patient using the toilet
   POOTHUD | 19,536 | Poo thud when the people can't keep it in any longer! | 
-  POP | 23,888 | Man's bloaty head getting popped | 
+  POP | 23,888 | Man's bloaty head getting popped | Inflation machine
   POUR | 41,904 | Pouring liquid | Pharmacy cabinet
   PROJDOWN | 36,944 | Projector screen down | Training room
   PROJON | 3,008 | Projector switch on and startup | Training room
@@ -274,13 +274,13 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   PROJSLID | 10,816 | Projector sheet slide into place | Training room
   PROJTAP | 5,216 | Tap on projector to illustrate point students are learning | Training room
   PROJUP | 36,640 | Projector screen up | Training room
-  PUKE | 41,232 | Puke | 
-  PUKE2 | 55,584 | Puke 2 | 
+  PUKE | 41,232 | Puke | Patient vomits
+  PUKE2 | 55,584 | Puke 2 | Patient vomits
   QUAKE001 | 52,896 | quake001.wav | Announcer: "Warning! Earthquake reported"
   QUAKE002 | 46,816 | quake002.wav | Announcer: "Warning! Earthquake imminent"
   QUAKE003 | 43,488 | quake003.wav | Announcer: "Attention! Earthquake warning"
   QUAKE004 | 47,520 | quake004.wav | Announcer: "Attention! Earthquake on the way"
-  QUAKE2 | 52,736 | Earthquake loop | 
+  QUAKE2 | 52,736 | Earthquake loop | Low rumbling
   RAND001 | 46,048 | rand001.wav | Announcer: "White courtesy phone"
   RAND002 | 54,304 | rand002.wav | Announcer: "Doctor Jekyll to psychiatry please"
   RAND003 | 48,864 | rand003.wav | Announcer: "No smoking in the hospital please"
@@ -316,8 +316,8 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   RAND044 | 79,264 | rand044.wav | Announcer: "Could people please try not to be sick in the corridors"
   RAND045 | 92,704 | rand045.wav | Announcer: "Doctor Lecter report to security please, Doctor Lecter to security"
   RAND046 | 49,696 | rand046.wav | Announcer: "Your sound card is working"
-  REAPCOME | 43,008 | Reaper appearing idea | 
-  REAPERGO | 39,104 | Reaper vanishing idea | 
+  REAPCOME | 43,008 | Reaper appearing idea | Grim Reaper appears
+  REAPERGO | 39,104 | Reaper vanishing idea | Grim Reaper disappears
   REAPSWIP | 25,904 | Reaper swipe | 
   REQD001 | 66,848 | reqd001.wav | Announcer: "Doctor, attend immediately in Cardio please"
   REQD002 | 61,728 | reqd002.wav | Announcer: "Doctor, attend in the Scanner room please"
@@ -342,7 +342,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   REQD023 | 64,672 | reqd023.wav | Announcer: "Researcher needed in Research Department"
   REQD024 | 66,336 | reqd024.wav | Announcer: "Doctor required in Decontamination"
   RESEARCH | 200,736 | Research loop - bubbles and rat on wheel | Research screen background loop
-  ROCKET | 32,464 | Rocket | 
+  ROCKET | 32,464 | Rocket | Shooting at rat with bazooka (bonus level)
   SACK | 15,488 | Someone getting the sack (a slap) | 
   SACK001 | 31,008 | sack001.wav | Announcer: "Doctor dismissed"
   SACK002 | 39,200 | sack002.wav | Announcer: "Doctor is leaving"
@@ -366,14 +366,14 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   SCRATCH | 5,776 | Head scratch | 
   SELECTX | 2,032 | select version x | Close window button click
   SHAKHNDS | 4,096 | Shaking hand after a poo session | 
-  SHOTGUN | 42,448 | Shotgun | Rat shoot
+  SHOTGUN | 42,448 | Shotgun | Shooting at rat
   SHUTFLAP | 10,768 | Trainee doctor shutting wooden flap | 
   SIT | 6,080 | Sit | 
   SLICESQ1 | 13,776 | Slicer (tongue) crank squeak 1 | 
   SLICESQ2 | 21,376 | Slicer (tongue) squeak 2 | 
   SMFLAP | 12,016 | Plastic bin rough flap | 
   SM_OBJ | 8,064 | Small object placed down (like doctor's thermometer) | 
-  SNAPSHOT | 25,184 | Taking a snapshot of the screen location | 
+  SNAPSHOT | 25,184 | Taking a snapshot of the screen location | Camera shutter sound
   SORRY001 | 43,808 | sorry001.wav | Announcer: "We apologise for the amount of litter"
   SORRY002 | 48,928 | sorry002.wav | Announcer: "We apologise for the extreme cold"
   SORRY003 | 48,800 | sorry003.wav | Announcer: "We're sorry for the excessive heat"
@@ -383,12 +383,12 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   SPARK | 18,864 | Spark for the de-hairyitis machine | 
   SQUEAK1 | 5,600 | Chair squeak 1 | 
   SSPARK | 13,824 | Small Spark for the de-hairyitis machine | 
-  SWALLOW | 18,528 | Swallow | Patient
-  SWEEP | 8,192 | Sweep (Handyman with broom) | 
+  SWALLOW | 18,528 | Swallow | Patient consuming drug in Pharmacy
+  SWEEP | 8,192 | Sweep (Handyman with broom) | Handyman repairing machine
   SWOOSH | 5,696 | Swoosh | Object rotation
   TAPTURN | 7,136 | Tap turn at toilet sink (squeak) | 
   TFLUSH | 89,104 | Toilet flush | 
-  THERM_IN | 11,936 | Thermometer shoved in the gob | 
+  THERM_IN | 11,936 | Thermometer shoved in the gob | General Diagnosis
   TICKTOCK | 35,328 | ticktock | Clock timer
   TOILETC | 18,912 | Toilet door close | Toilet cubicle
   TOILETO | 16,416 | Toilet door open | Toilet cubicle
@@ -398,11 +398,11 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   TROLLEY | 36,624 | Trolley wheel squeak | 
   TYPING | 6,064 | Single typewriter key press | 
   ULTRAHUM | 7,840 | Ultrascan hum | 
-  UPDOWN | 43,536 | Up and Down (Hall of Fame screen) | 
-  UZIBRST | 40,112 | Uzi burst | Rat shoot
-  VACCIN | 7,616 | Very rough vaccinate sound | 
-  VGM001 | 20,736 | Videogame 001 | 
-  VGM002 | 48,768 | Videogame 002 | 
+  UPDOWN | 43,536 | Up and Down (Hall of Fame screen) | Switching between Halls of Fame/Shame
+  UZIBRST | 40,112 | Uzi burst | Shooting at rat with uzi (bonus level)
+  VACCIN | 7,616 | Very rough vaccinate sound | Contagious patient marked for vaccination
+  VGM001 | 20,736 | Videogame 001 | Video Game in Staff Room
+  VGM002 | 48,768 | Videogame 002 | Video Game in Staff Room
   VGM003 | 26,368 | Videogame 003 | Unused
   VGM004 | 17,168 | Videogame 004 | Unused
   VGM005 | 36,400 | Videogame 005 | Unused
@@ -413,7 +413,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   VIP004 | 56,160 | vip004.wav | Announcer: "A VIP is touring the building"
   VIP005 | 45,344 | vip005.wav | Announcer: "We have a VIP with us"
   VIP008 | 55,248 | vip008.wav | Announcer: "A man from the ministry's in the hospital"
-  VOMSPLAT | 21,424 | Sik Splat | Vomit
+  VOMSPLAT | 21,424 | Sik Splat | Vomit hitting floor
   WATER | 53,584 | Water (ing plants) | 
   WATER4 | 30,544 | Water 4 | 
   WEE | 80,608 | Lady weeing | 
