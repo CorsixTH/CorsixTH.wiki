@@ -146,7 +146,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   EMERG032 | 94,624 | emerg032.wav | Announcer: "Staff announcement, incoming patients with Gastric Ejections"
   EMERG033 | 80,288 | emerg033.wav | Announcer: "Staff announcement, patients arriving with Iron Lungs"
   EMERG034 | 84,640 | emerg034.wav | Announcer: "Staff announcement, incoming patients with Golf Stones"
-  ENTANAME | 7,328 | Entering name - Typewriter sound | Used on Theme Hospital's title screen
+  ENTANAME | 7,328 | Entering name - Typewriter sound | Type character (name entry)
   EPID001 | 47,392 | epid001.wav | Announcer: "Epidemic alert, standby!"
   EPID002 | 67,104 | epid002.wav | Announcer: "Staff announcement, epidemic warning!"
   EPID003 | 51,168 | epid003.wav | Announcer: "Warning, epidemic alert!"
@@ -251,11 +251,11 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   NEWFAX | 10,896 | New fax - one just come in | Pop Up icon appears
   NEWSFOLD | 21,248 | Newspaper page being turned | Patient reading newspaper on toilet
   NEWSTURN | 36,944 | Newspaper page being turned over | Patient reading newspaper on toilet
-  NO4 | 5,744 | no version 4 | Menu item click
+  NO4 | 5,744 | no version 4 | No click
   OCABSHRT | 16,144 | In-game opening filing cabinet | 
   OPARM | 26,272 | Operating theatre arm being moved | 
   OPENFLAP | 16,208 | Opening flappy doors squeak | 
-  PAGETUR2 | 8,032 | Page turn v.2 | 
+  PAGETUR2 | 8,032 | Page turn v.2 | Next page click
   PHCABCL | 10,992 | Pharmacy cabinet close | 
   PHCABO | 19,312 | Pharmacy cabinet open | 
   PHTAP | 6,160 | Pharmacy tap glass beaker | 
@@ -266,7 +266,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   POOLSHT2 | 9,696 | Pool shot 2 - break | Pool table in Staff Room
   POOPLOP3 | 88,816 | Poo plop 3 | Patient using the toilet
   POOTHUD | 19,536 | Poo thud when the people can't keep it in any longer! | 
-  POP | 23,888 | Man's bloaty head getting popped | Inflation machine
+  POP | 23,888 | Man's bloaty head getting popped | Inflator machine
   POUR | 41,904 | Pouring liquid | Pharmacy cabinet
   PROJDOWN | 36,944 | Projector screen down | Training room
   PROJON | 3,008 | Projector switch on and startup | Training room
@@ -373,7 +373,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   SLICESQ2 | 21,376 | Slicer (tongue) squeak 2 | 
   SMFLAP | 12,016 | Plastic bin rough flap | 
   SM_OBJ | 8,064 | Small object placed down (like doctor's thermometer) | 
-  SNAPSHOT | 25,184 | Taking a snapshot of the screen location | Camera shutter sound
+  SNAPSHOT | 25,184 | Taking a snapshot of the screen location | Camera shutter sound, also heard in Lose cutscenes
   SORRY001 | 43,808 | sorry001.wav | Announcer: "We apologise for the amount of litter"
   SORRY002 | 48,928 | sorry002.wav | Announcer: "We apologise for the extreme cold"
   SORRY003 | 48,800 | sorry003.wav | Announcer: "We're sorry for the excessive heat"
@@ -384,7 +384,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   SQUEAK1 | 5,600 | Chair squeak 1 | 
   SSPARK | 13,824 | Small Spark for the de-hairyitis machine | 
   SWALLOW | 18,528 | Swallow | Patient consuming drug in Pharmacy
-  SWEEP | 8,192 | Sweep (Handyman with broom) | Handyman repairing machine
+  SWEEP | 8,192 | Sweep (Handyman with broom) | Handyman cleaning litter/vomit
   SWOOSH | 5,696 | Swoosh | Object rotation
   TAPTURN | 7,136 | Tap turn at toilet sink (squeak) | 
   TFLUSH | 89,104 | Toilet flush | 
@@ -394,7 +394,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   TOILETO | 16,416 | Toilet door open | Toilet cubicle
   TONGCHOP | 17,184 | tongue being chopped off | Slicer machine
   TONGUE1 | 32,800 | Tongue being stretched | Slicer machine
-  TORCH2 | 20,192 | Hadyman's blowtorch loop | 
+  TORCH2 | 20,192 | Hadyman's blowtorch loop | Handyman repairing machine
   TROLLEY | 36,624 | Trolley wheel squeak | 
   TYPING | 6,064 | Single typewriter key press | 
   ULTRAHUM | 7,840 | Ultrascan hum | 
