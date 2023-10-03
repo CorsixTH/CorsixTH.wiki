@@ -1126,9 +1126,9 @@ diagnosed or who has been successfully diagnosed with an illness your Hospital c
 
 ![s47](https://f.cloud.github.com/assets/4965487/2141711/4e4ad9e0-935c-11e3-8146-efa23f508f04.png)
 
-**Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to their outrageous salary demands or sack them for their impudence. If you ignore [them](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-wage-increase-request-panel), they’ll just leave! 
+**Resignation** This icon appears when members of staff are threatening to resign! Do you cave-in to [their outrageous salary demands](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-resignation) or sack them for their impudence. If you ignore them, they’ll just leave! 
 
-Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu you can opt to always pay their demands instead (WAGE REQUESTS).
+Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) menu, you can opt to always pay their demands instead (WAGE REQUESTS).
 
 ![s49](https://f.cloud.github.com/assets/4965487/2141708/4e45c842-935c-11e3-98b4-e8be490bb851.png)
 
@@ -1242,7 +1242,7 @@ The Status Screen shows you, in terms of percentage, how close you are to meetin
 
 At the end of each quarter (three months), you are judged on how you have performed. If you have satisfied all the objectives, you may proceed to the next Hospital or remain where you are. Remaining where you are lets you build up your score and money. However, you must proceed through all the levels to complete the game. As well as having to meet all the criteria for winning, you must avoid meeting any of the losing criteria that were also outlined in the Briefing.
 
-If you meet the lose criteria, scandal strikes your Hospital and the game ends. There are a number of possible scandals but you really don’t want know what they are, let alone ever.
+If you meet the lose criteria, scandal strikes your Hospital and the game ends. There are a number of possible scandals but you really don’t want know what they are, let alone ever see them.
 
 ## Staff and Patient Mood Icons
 
