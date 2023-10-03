@@ -76,8 +76,8 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   BOMB | 19,792 | Bomb launch | Place litter bomb?
   BONESUP | 38,352 | Bones rising up in jelly machine | 
   BONUS2 | 29,408 | Pay bonus to a person v.2 | Cash register SFX
-  BONUSAL2 | 46,112 | Pay bonus to all (up wage actually) v.2 | Triple cash register SFX
-  BOO | 63,472 | boo for pharmacy cure failing | Patient death
+  BONUSAL2 | 46,112 | Pay bonus to all (up wage actually) v.2 | Triple cash register SFX, pay rise granted
+  BOO | 63,472 | boo for pharmacy cure failing | Patient killed
   BOOKBACK | 10,928 | Putting book back into bookcase | 
   BOOKPAGE | 21,328 | Book turn page | 
   BRE_IN | 9,104 | Breath in | 
@@ -106,8 +106,8 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   DELITEMJ | 1,776 | deleting item ot list of things to buy (rev. stamp sound) | Delete item menu
   DEVACCIN | 7,616 | Very rough de-vaccinate sound |
   DE_BUILD | 6,240 | De-Building windows and doors | 
-  DICE122M | 171,072 | Game board screen wav | Plays during cutscene before Level 12 and bonus rat levels, and during the Win cutscene
-  DICEYFIN | 158,304 | Final Dicey (game board) wav | Plays during cutscene before most levels
+  DICE122M | 171,072 | Game board screen wav | Musical sting from Level 12, bonus level, and Win Game cutscene
+  DICEYFIN | 158,304 | Final Dicey (game board) wav | Musical sting from most pre-level cutscenes
   DNA | 13,232 | Alien DNA machine in use - loop | 
   DOORCLO2 | 15,072 | Door closing 2 | 
   DOOROPE3 | 25,664 | Door open 3 | 
@@ -180,9 +180,9 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   FLAP_2 | 24,544 | Door flap 2 | Double doors flapping 2
   FLAP_3 | 15,696 | Door flap 3 | Double doors flapping 3
   FOOTTAP | 4,416 | Foot tap | 
-  FRACSLAM | 16,464 | Fracture clinic slam | Fracture clinic machine slam
+  FRACSLAM | 16,464 | Fracture clinic slam |
   FRACTAP2 | 44,240 | Fracture clinic tape removal v. 2 | 
-  FRAC_MTR | 22,512 | Fracture clinic machine motor | Fracture clinic machine motor
+  FRAC_MTR | 22,512 | Fracture clinic machine motor |
   FUSE | 11,296 | "Fuse" - beepy countdown sound for litter bombs | 
   GETHEAD | 13,888 | Getting remains of popped head | Inflator machine
   GETUP | 7,344 | Get up from seat | 
@@ -232,7 +232,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   LAVA003 | 6,832 | lava 003 | Grim Reaper Lava pool bubble
   LAVA004 | 9,856 | lava 004 | Grim Reaper Lava pool bubble
   LAVA005 | 3,632 | lava 005 | Grim Reaper Lava pool bubble
-  LAVAFALL | 16,608 | Person falling into lava | Dying patient screaming
+  LAVAFALL | 16,608 | Person falling into lava | Dying patient screams
   MACHWARN | 120,016 | Machine warning - about to blow | Klaxon
   MAINT004 | 62,368 | maint004.wav | Announcer: "Handyman call to repair Tongue Slicer"
   MAINT005 | 61,680 | maint005.wav | Announcer: "Handyman to repair X-Ray please"
@@ -251,7 +251,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   NEWFAX | 10,896 | New fax - one just come in | Pop Up icon appears
   NEWSFOLD | 21,248 | Newspaper page being turned | Patient reading newspaper on toilet
   NEWSTURN | 36,944 | Newspaper page being turned over | Patient reading newspaper on toilet
-  NO4 | 5,744 | no version 4 | No click
+  NO4 | 5,744 | no version 4 | No icon clicked
   OCABSHRT | 16,144 | In-game opening filing cabinet | 
   OPARM | 26,272 | Operating theatre arm being moved | 
   OPENFLAP | 16,208 | Opening flappy doors squeak | 
@@ -264,7 +264,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   PLACE_R | 6,960 | Placing object down - rock falling experiment | 
   PLAC_ST2 | 10,064 | Place staff version 2 | 
   POOLSHT2 | 9,696 | Pool shot 2 - break | Pool table in Staff Room
-  POOPLOP3 | 88,816 | Poo plop 3 | Patient using the toilet
+  POOPLOP3 | 88,816 | Poo plop 3 | Patient using toilet
   POOTHUD | 19,536 | Poo thud when the people can't keep it in any longer! | 
   POP | 23,888 | Man's bloaty head getting popped | Inflator machine
   POUR | 41,904 | Pouring liquid | Pharmacy cabinet
@@ -414,14 +414,14 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   VIP005 | 45,344 | vip005.wav | Announcer: "We have a VIP with us"
   VIP008 | 55,248 | vip008.wav | Announcer: "A man from the ministry's in the hospital"
   VOMSPLAT | 21,424 | Sik Splat | Vomit hitting floor
-  WATER | 53,584 | Water (ing plants) | 
+  WATER | 53,584 | Water (ing plants) | Handyman watering plants
   WATER4 | 30,544 | Water 4 | 
   WEE | 80,608 | Lady weeing | 
   WETTING3 | 41,024 | Wetting him / herself | 
   WRONG2 | 4,000 | "Wrong!" action - can't do. version 2 | Invalid object placement
   XRAY2 | 6,576 | Xray version 2 | X-ray flash
   YAWN1 | 74,192 | Yawn 1 | Yawning
-  YESX | 7,152 | Yes version x | Yes click
+  YESX | 7,152 | Yes version x | Yes icon clicked
 
 
 The "Description/Use case" column consists of our best efforts to identify the sounds where possible. The "Title" column is data taken directly from the game files. Feel free to correct any errors or add additional information to the "Description/Use case" column where necessary.
