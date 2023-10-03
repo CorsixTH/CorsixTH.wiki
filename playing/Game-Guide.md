@@ -19,28 +19,28 @@ Welcome to CorsixTH! If you haven't played in a while or never played Theme Hosp
 
 ![opening screen menu](https://cloud.githubusercontent.com/assets/4965487/15629342/9f0f5680-250e-11e6-93e7-a63c98e25b88.png)
 
-We'll start with the opening screen and the main menu. The Tip of the Day appears in the bottom right corner. You can read through the tips by clicking on the Next Tip or the Previous Tip buttons.  At the top of the main menu is the Campaign button.
+We'll start with the opening screen and the main menu. The Tip of the Day appears in the bottom right corner. You can read through more tips by clicking on the Next Tip and Previous Tip buttons.
 
 ## Campaign
 ![campaign menu](https://f.cloud.github.com/assets/4965487/2129821/d52e35a0-928b-11e3-8a71-b6a511da7c79.png)
 
 The Campaign consists of the twelve original levels from Theme Hospital.
 
-At the top, there is a field for you to enter a player name. This is what you will be referred to as in-game. Usually this will show your login name when you open this menu for the first time, but you can change it to whatever you prefer. This will be remembered the next time you open this menu.
+The Player Name is what you will be referred to as in-game. Usually this will show your login name when you open this menu for the first time, but you can change it to whatever you prefer. This will be remembered the next time you open this menu.
 
 ![turn on tutorial](https://f.cloud.github.com/assets/4965487/2129823/d8c10a94-928b-11e3-977f-3b3ca95f5829.png)
 
-The Tutorial is set to off by default. If set to on, you will be taken to the first level of the campaign and receive some guidance to get you started.
+The Tutorial is set to Off by default. If set to On, you will be taken to the first level of the campaign and receive some guidance to get you started.
 
 ![difficulty](https://f.cloud.github.com/assets/4965487/2129841/fe7842f2-928b-11e3-820e-a360395bed07.png)
 
-There are three difficulty settings with the campaign: Junior (Easy), Doctor (Medium), and Consultant (Hard). Select a difficulty level and click Start to begin.
+There are three difficulty settings for the campaign: Junior (Easy), Doctor (Medium), and Consultant (Hard). Select a difficulty level and click Start to begin.
 
 ## Custom Campaign
 
 ![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
 
-Custom Campaign is where you can play multi-level campaigns other than the original campaign from Theme Hospital. Two campaigns are included with CorsixTH and others will soon be available on our forum.
+Custom Campaign is where you can play multi-level campaigns other than the original campaign from Theme Hospital. Two campaigns are included with CorsixTH and others will be available online.
 
 The briefing for the selected map appears on the right.
 
@@ -48,11 +48,11 @@ The briefing for the selected map appears on the right.
 
 ![custom game](https://cloud.githubusercontent.com/assets/4965487/15629361/0363710c-250f-11e6-80cd-3f11d11b7cb8.png)
 
-Single Scenario is for custom games using maps that you have either created yourself or downloaded from the forum. We have included some levels to get you started.
+Single Scenario is for custom games using maps that you have either created yourself or downloaded from the Internet. We have included some levels to get you started.
 
 The briefing for the selected map appears on the right.
 
-The Free Build option can be enabled by clicking the cross. In this mode, there is no money and there are no goals, so you can never win or lose. This is nice if you want to practice your building skills or test out your own map creations.
+The Free Build option can be enabled by changing the red cross to a green tick. In this mode, there is no money and there are no goals, so you can never win or lose. This is nice if you want to practice your building skills or test out your own map creations.
 
 ## Continue Game
 
@@ -68,7 +68,7 @@ Load Game allows you to select a game which you want to play - see [Load](https:
 
 Settings lets you switch between Fullscreen and Windowed mode, change the resolution, change the in-game language, adjust the scroll speed, and more. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-Note: Unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. Any receptionist announcements will not change.
+Note: Unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. The receptionist's announcements will not change.
 
 There are also three further menus that can be accessed from the Settings Menu: Customise, Folders, and Hotkeys.
 
@@ -82,7 +82,7 @@ Custom Settings allow you to further adjust the gameplay, such as disabling the 
 
 ![folder locations](https://f.cloud.github.com/assets/4965487/2129846/0aedd7d6-928c-11e3-81d3-798dd4341a31.png)
 
-Folder Locations can be changed from the default directory to wherever you want, although the location of TH Data must be where your Theme Hospital files are located. There should be no real need to change Font unless your language settings require a different font with non-standard characters. If Theme Hospital was originally released in your language, you should be okay. If you have selected one of the newer languages that we've added and it contains non-standard characters or glyphs etc., then select a font that contains these characters. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
+Folder Locations can be changed from the default directory to wherever you want, although the location of TH Data must be where your Theme Hospital files are located. There should be no real need to change the Font unless your language settings require a different font with non-standard characters. If Theme Hospital was originally released in your language, you should be okay. If you have selected one of the newer languages that we've added and it contains non-standard characters or glyphs etc., then select a font that contains these characters. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
 ## Hotkeys
 ![hotkeys](https://github.com/CorsixTH/CorsixTH/assets/142453312/536d9a96-f03b-4786-ae9d-155c35991c90)
@@ -94,7 +94,7 @@ Hotkeys allow you to reassign shortcuts to your keyboard. The Accept button will
 The [Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor) is where you can create your own maps for custom levels and campaigns.
 
 ## Exit
-Exit will close CorsixTH and return you to your desktop. You will be asked for confirmation first.
+When you've finished playing, Exit will close CorsixTH and return you to your desktop. You will be asked for confirmation first.
 
 # The Staff
 
@@ -117,7 +117,7 @@ These women work in the Pharmacy, Ward, and Fracture Clinic. They will also vacc
 
 ![handyman](https://f.cloud.github.com/assets/4965487/2067134/6a5022b4-8cf7-11e3-943b-9b7b37f59701.png)
 
-These guys work really hard. They repair your expensive machines so that they won't explode, they water the plants so that they stop wilting, and most importantly of all, they keep your hospital corridors clean by sweeping up all the litter, vomit, and goodness knows what else - yuk! Make sure you employ enough of them so that they aren't run off their feet.
+These guys work really hard. They repair your expensive machines so that they won't explode, they water the plants so that they stop wilting, and most importantly of all, they keep your hospital clean by sweeping up all the litter, vomit, and goodness knows what else on the floor - yuk! Make sure you employ enough of them so that they aren't run off their feet.
 
 ## Receptionist
 
@@ -135,7 +135,7 @@ In later levels, you may also be briefly visited by the Health Inspector, who wi
 
 ![reaper](https://f.cloud.github.com/assets/4965487/2067108/3edeb21c-8cf7-11e3-8d6c-63fbf67e0f59.png)
 
-You might also see the Grim Reaper appear in the corridors. This will happen when a patient is about to leave this world after your doctors got the treatment wrong, guessed the wrong cure, or your drugs simply weren't up to the job. You won't want to see him often, as this means you are making a mess of things and will soon be getting the push! Not all dead patients will be dispatched this way - the good ones get a better send off!
+You might also see the Grim Reaper appear in your hospital. This indicates that a patient is about to leave this world after your doctors got the treatment wrong, guessed the wrong cure, or your drugs simply weren't up to the job. You won't want to see him often, as this means you are making a mess of things and will soon be getting the push! Not all dead patients will be dispatched this way - the good ones get a better send off!
 
 # The Rooms
 
@@ -145,7 +145,7 @@ You might also see the Grim Reaper appear in the corridors. This will happen whe
 
 Patients receive their initial consultation and results in the GP's Office.
 
-This is the fundamental diagnosis room in your hospital. Incoming patients are sent here to find out what is wrong with them. They will then either be referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
+This is the fundamental diagnosis room in your hospital. All incoming patients are sent here to find out what is wrong with them. They will then either be referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
 
 _The GP's Office requires any Doctor._
 
@@ -173,7 +173,9 @@ _The Psychiatry Room requires a Doctor with the Psychiatrist qualification._
 
 ![bed](https://f.cloud.github.com/assets/4965487/2066159/3acef864-8ceb-11e3-8b2f-07a7d992b737.png)
 
-Wards are useful for both diagnosis and pre-operative assessment. Patients are kept here for observation by a Nurse during diagnosis and also remain here prior to having a operation. 
+Wards are useful for both diagnosis and pre-operative assessment. Patients are kept here for observation by a Nurse during diagnosis and also remain here prior to having a operation.
+
+Note that patients who undergo surgery won't need to rest in the Ward afterwards. They'll head home as soon as the procedure has finished.
 
 _The Ward requires at least one Nurse._
 
@@ -201,7 +203,7 @@ _This room needs a nurse._
 
 A Doctor uses the Cardio Room to diagnose Patients.
 
-Patients are diagnosed using the cardio, before heading back to a GP's Office to discuss their results.
+Patients are diagnosed by running on the cardio, before heading back to a GP's Office to discuss their results.
 
 _The Cardio requires any Doctor. It also requires maintenance._ 
 
@@ -251,7 +253,7 @@ _The x-ray requires any Doctor. It also requires maintenance._
 
 A Doctor uses the Inflator Room to cure Patients with Bloaty Heads.
 
-Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and instantly re-inflated to the correct pressure. 
+Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and re-inflated to the correct pressure. 
 
 _The Inflation Clinic requires any Doctor. It also requires maintenance._ 
 
@@ -993,6 +995,18 @@ These buttons show how much attention he gives to each of his three main duties 
 
 You can also select the zone your handymen work in, by default this is "All Plots".  Clicking on this will cycle through all available plots if you have purchased any, you can look at the [Town Map](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-town-map) to see the plot numbers for each building.  Handymen will still go into other plots to go to or from a staffroom, unless there is one in their plot.
 
+## Staff Resignation
+
+![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
+
+When a member of Staff wants to resign, a resignation icon appears above his head. At the same time, a pop-up icon appears. The member of Staff continues to work while waiting for your answer. If you ignore the icon for a whole Theme Hospital month, it will disappear, followed by the utterly disillusioned member of Staff, who walks out of your Hospital forever. 
+
+If you left-click the icon, the Staff Resignation Panel appears. When Staff want to resign, it’s usually because they feel they should be paid more, either in the form of a bonus or a salary rise. When you open the Staff Resignation Panel, you are told which grievance they have. 
+
+**Moneybags** To pay the demand, left-click on this icon. The member of Staff returns to work, happier. 
+
+**Sack** To get rid of this troublemaker, left-click here and they walk straight out of the Hospital. And good riddance to them. 
+
 ## Patient Information Panel
 
 ![patient_menu](https://f.cloud.github.com/assets/4965487/2141274/6aaf89fa-9357-11e3-985c-96130618ac78.png)
@@ -1072,9 +1086,11 @@ As the objects begin to malfunction, they begin to smoke. (not implemented) The 
 
 ![jukebox](https://f.cloud.github.com/assets/4965487/2120892/473940d6-91c9-11e3-945f-55642172e7e2.png)
 
-Our musical score is made up of eight different tunes. You can select tunes you don’t want to hear or select new ones by going to the Jukebox Panel. The Jukebox Panel is available from the Menu Bar (see the [Menu Bar](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)) or by pressing ![letter_j](https://f.cloud.github.com/assets/4965487/2120896/993cd974-91c9-11e3-866f-5009f56e73bf.png).
- 
-Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
+Our musical score is made up of eight different tunes. You can select tunes you don’t want to hear or select new ones by going to the Jukebox Panel.
+
+The Jukebox Panel is available from the Menu Bar (see the [Menu Bar](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)) or by pressing ![letter_j](https://f.cloud.github.com/assets/4965487/2120896/993cd974-91c9-11e3-866f-5009f56e73bf.png). Your choice of music doesn’t affect the psychiatric well being of Staff or Patients but it will probably affect yours.
+
+You can replace the default soundtrack with your own music files under [Folder Locations](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#folder-locations).
 
 # Pop Up Icons
 
@@ -1085,8 +1101,7 @@ Pop Up icons are used to convey important information about emergencies and impe
 ![s43](https://f.cloud.github.com/assets/4965487/2141705/4e266b5a-935c-11e3-9144-67e58fc6333c.png)
 
 Emergencies are special circumstances in which a number of Patients have a certain disease or condition.
-You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency (you will need to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)). If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and go to the Receptionist. You can identify them by the flashing blue lights above their heads. The Receptionist sends them to the correct treatment room. 
-Some cures take longer than others so make sure you haven’t overestimated your Hospital’s facilities.
+You don’t have to diagnose these Patients; you already know what’s wrong with them. Instead, you have to try to cure them all within a certain time limit, if you choose to accept the Emergency (you will need to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message)). If you do choose to handle the Emergency, a Nurse’s watch appears in the bottom left hand corner of the screen. This counts down the time you have in which to cure the Emergency Patients. The Patients arrive in a helicopter on the helipad outside your Hospital and head straight to the correct treatment room. You can identify them by the flashing blue lights above their heads. Some cures take longer than others so make sure you haven’t overestimated your Hospital’s facilities.
 
 ## Epidemics
 
@@ -1096,8 +1111,7 @@ Some cures take longer than others so make sure you haven’t overestimated your
 
 **Declare An Epidemic** If you declare an Epidemic then treatment of this disease proceeds as normal. Your Patients are automatically vaccinated, halting the spread of the disease. You are fined and your Reputation suffers.
 
-**Attempt A Cover-Up** A Cover-Up is a race against time. All infected Patients are denoted by a flashing Bug icon above their heads. The Epidemic Watch then starts counting down the time before a suspicious Health Inspector is due to call round. When he arrives at the Reception, he begins looking for infected patients. Each one he finds costs you a fine and a loss of Reputation.  To stop the disease spreading, left-click on the Epidemic Watch to mark Patients with Bug icons above their heads for vaccination. Any spare Nurses then charge through your Hospital, attempting to reach and vaccinate each marked infected Patient. The Patient who
-should be vaccinated next is indicated by an arrow above his or her head. Vaccination prevents Patients spreading the disease further but they still have to be cured. Beating the battle against an Epidemic before the clock count down earns you financial compensation and a Reputation boost.
+**Attempt A Cover-Up** A Cover-Up is a race against time. All infected Patients are denoted by a flashing Bug icon above their heads. The Epidemic Watch then starts counting down the time before a suspicious Health Inspector is due to call round. When he arrives at the Reception, he begins looking for infected patients. Each one he finds costs you a fine and a loss of Reputation. To stop the disease spreading, left-click on the Epidemic Watch to mark Patients with Bug icons above their heads for vaccination. Any spare Nurses then charge through your Hospital, attempting to reach and vaccinate each marked infected Patient. The Patient who should be vaccinated next is indicated by an arrow above his or her head. Vaccination prevents Patients spreading the disease further but they still have to be cured. Beating the battle against an Epidemic before the clock count down earns you financial compensation and a Reputation boost.
 
 **Miscellaneous** Several of other, less important Pop Up icons appear from time to time, but you have to open the [Fax](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-fax-message) to see the details.
 
@@ -1122,76 +1136,11 @@ Note: If you look in the [Options](https://github.com/CorsixTH/CorsixTH/wiki/Gam
 
  ![s55](https://f.cloud.github.com/assets/4965487/2141706/4e3bf60a-935c-11e3-8e20-c4437bccc093.png)
 
-**Miscellaneous Messages** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on.  If you don't open them they will disappear after a short while and you will never know what that message was about!
+**Miscellaneous Messages** Occasionally your fax machine will burst into life with an incoming message of some kind. These messages usually add more detail to an event you’re already aware of, such as exactly what a VIP thought of your Hospital, how many emergency Patients you cured or how big your last bonus was, and so on. If you don't open them they will disappear after a short while and you will never know what that message was about!
 
 ## Fax Message
 
 ![fax](https://f.cloud.github.com/assets/4965487/2325462/c1129eac-a3d5-11e3-96a0-6d4753f5456b.png)
-
-## Wage Increase Request Panel
-
-![wage_request](https://f.cloud.github.com/assets/4965487/2325542/ed93aef2-a3d6-11e3-889f-4438260e2cf1.png)
-
-# Other
-
-## Yearly Appraisal (Trophy Room)
-
-At the end of each year, you get high score charts to read and maybe even an award to gloat over.
-You’ll find out exactly how you’re doing, compared to the computer players.
-
-**Hall of Fame** (not implemented)
-
-Left-click the Thumbs Up icon to see the top ten performers.
-
-**Hall Of Shame** (not implemented)
-
-Left-click the Thumbs Down icon to find out just how badly you did.
-
-**Prizes and Trophies** (not fully implemented)
-
-At the end of the year you can receive awards (money or a boost to your reputation) for doing good work during that year.  You can also receive a penalty for poor performance, which will either be a deduction from your reputation or your bank balance.
-
-At the moment there are only a few available, we will add some more at various times over the next few months as time allows. It is not possible to add many at the moment though as various other elements will need to be in the game first i.e. rats, computer players etc. The amount you receive/lose and the target/pre set amount will vary per level and is dependent on the values set in the level file. 
-
-**No Deaths**
-
-If you have killed no patients at all during the past year you will receive a monetary award.
-
-**Cures**
-
-If you have cured enough of your patients you will receive a monetary award. If you don't cure enough though, your bank balance will suffer.
-
-**Few deaths/Too many deaths**
-
-If you have killed only a few patients you will receive a small award and if you kill too many you will receive a penalty. 
-
-**Cure v Deaths**
-
-There is also an award for where your ratio of cured patients is high when compared to those you have killed.  There is also a penalty for when the ratio is poor.
-
-**Super VIP visits**
-
-If you please all of the VIP’s that visit your hospital during the past year you will receive a small boost to your reputation. You will have to get a “super” feedback for each visit you have had though!
-
-**High vending sales**
-
-If your vending sales (cans of coke) are high (above the pre set amount) you will receive a monetary award.  
-
-**High Reputation** 
-
-If you have had a high reputation throughout the last year you will receive a monetary award if it was always above a certain threshold.
-
-There are also smaller awards for having a reputation above a pre set level and a penalty if you fall below another pre set level.
-
-**Hospital Value**
-
-If your hospital value is above a pre set amount you receive an award and if it is less than another pre set value you receive a penalty. 
-
-**Other Prizes**
-
-These will need to be implemented at some point and are:
-
-Rat shooting accuracy, Rats – number shot, Plants – well looked after, Staff happiness, Patient happiness, Cleanliness, Emergency success rate, Waiting times, Well kept machines, Research (being really fast or too slow,) Good TECH – similar to previous 
 
 # Disasters
 
@@ -1215,6 +1164,76 @@ The incidence of a small tremor will prepare you for the larger quakes which wil
 
 The appearance of rats in your Hospital is a by-product of litter and other filth. Rats get in through holes in the skirting boards. If you see a rat, point your cursor over it and shoot! Splat one rat! Just make sure a Handyman cleans it up.
 
+# Other
+
+## Yearly Appraisal (Trophy Room)
+
+At the end of each year, you get high score charts to read and maybe even an award to gloat over. You’ll find out exactly how you’re doing, compared to the computer players.
+
+**Hall of Fame** (not implemented)
+
+Left-click the Thumbs Up icon to see the top ten performers.
+
+**Hall Of Shame** (not implemented)
+
+Left-click the Thumbs Down icon to find out just how badly you did.
+
+**Prizes and Trophies** (not fully implemented)
+
+At the end of the year, you can receive awards (money or a boost to your reputation) for doing good work during that year. You can also receive a penalty for poor performance, which will be a deduction from either your reputation or your bank balance. The amount you receive/lose and the target/pre set amount will vary per level and is dependent on the values set in the level file. 
+
+Currently, there are only a few awards available. We plan to implement more as time allows. Please note that various other gameplay elements may need to be added first (i.e. rats, computer players etc).
+
+**No Deaths**
+
+If you have killed no patients at all during the past year, you will receive a monetary award.
+
+**Cures**
+
+If you have cured enough of your patients, you will receive a monetary award. If you don't cure enough though, your bank balance will suffer.
+
+**Few deaths/Too many deaths**
+
+If you have killed only a few patients, you will receive a small award. If you kill too many, you will receive a penalty. 
+
+**Cure v Deaths**
+
+There is an award for where your ratio of cured patients to killed patients is high. There is also a penalty for when the ratio is poor.
+
+**Super VIP visits**
+
+If you please all of the VIPs who visit your hospital during the past year, you will receive a small boost to your reputation. You will have to get a “super” feedback for each visit you have had though!
+
+**High vending sales**
+
+If your vending sales (cans of coke) are high (above the pre set amount), you will receive a monetary award.  
+
+**High Reputation** 
+
+If you had a high reputation throughout the last year and was kept above a certain threshold, you will receive a monetary award.
+
+There are also smaller awards for having a reputation above a pre set level and a penalty if you fall below another pre set level.
+
+**Hospital Value**
+
+If your hospital value is above a pre set amount, you receive an award. If it is below another pre set value, you receive a penalty. 
+
+**Other Prizes**
+
+These will need to be implemented at some point and are:
+
+* Rat shooting accuracy
+* Rats – number shot
+* Plants – well looked after
+* Staff happiness
+* Patient happiness
+* Cleanliness
+* Emergency success rate
+* Waiting times
+* Well kept machines
+* Research (being really fast or too slow)
+* Good TECH – similar to previous 
+
 ## Win or Lose
 
 Whether you win or lose a level is determined by how well you achieved the objectives contained in the Briefing you received at the beginning of the level. 
@@ -1223,7 +1242,7 @@ The Status Screen shows you, in terms of percentage, how close you are to meetin
 
 At the end of each quarter (three months), you are judged on how you have performed. If you have satisfied all the objectives, you may proceed to the next Hospital or remain where you are. Remaining where you are lets you build up your score and money. However, you must proceed through all the levels to complete the game. As well as having to meet all the criteria for winning, you must avoid meeting any of the losing criteria that were also outlined in the Briefing.
 
-If you meet the lose criteria, scandal strikes your Hospital and the game ends. 
+If you meet the lose criteria, scandal strikes your Hospital and the game ends. There are a number of possible scandals but you really don’t want know what they are, let alone ever.
 
 ## Staff and Patient Mood Icons
 
