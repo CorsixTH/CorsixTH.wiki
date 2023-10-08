@@ -46,4 +46,5 @@ Once these steps are done, make a Pull Request targeting the current release bra
 
 ### Applying the permanent solution
 Make your fixes on the master branch too as your normally would. However, in your ``afterLoad`` make sure you delete the hotfix parameter for next release:\
-``self.hotfixY = nil``
+``self.hotfixY = nil``\
+You also need to delete the `applyHotfix` function; or at the least delete the specific hotfix from it.
