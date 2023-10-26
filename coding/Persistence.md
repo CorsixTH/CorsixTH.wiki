@@ -167,16 +167,16 @@ The most important thing is to ensure that any functions which might get referen
 
 If compatibility of savegames is desired between different versions of the source code (i.e. taking a savegame, then moving to a newer revision of the source, then loading said savegame), then there are other things to consider:
 
-  - Remember that any new fields on a table (i.e. ones which weren't used when the save was taken, but acquired a use in the new code) may be `nil` after loading a savegame from a previous version. This must be gracefully handled at all places where the field is used.
+  - Remember that any new fields on a table (i.e. ones which weren't used when the save was taken, but acquired a use in the new code) may be `nil` after loading a savegame from a previous version. This must be gracefully handled at all places where the field is used. An afterLoad in the relevant file can be used to bring old savegames up to date with new fields.
 
     For example, if the `Hospital` class didn't have a `reputation` field, and a save was taken, then in some newer version of the code, the `reputation` field got initialised in the `Hospital` constructor and used throughout the code, and then said save was loaded, then the `reputation` field would be nil in all `Hospital` instances, despite there being no way of that happening normally.
 
   - If new upvalues are added to a non-permanent persistable function (for example, the new code uses a local variable from a parent function which the old code didn't), then when an older savegame is loaded, accesses to these new upvalues will act like accesses to globals with the same names. Hence the introduction of new upvalues should be avoided if savegame compatibility is desired. Alternatively, if new upvalues need to be introduced, and savegame compatibility needs to be maintained, then a copy of the original persistable function can be made somewhere, and the new code given a new persistable name.
 
-  - Non-permanent persistable functions should not be deleted - move them to the end of the file or to a new file specially for deprecated persistable functions.
+  - Non-permanent persistable functions should not be deleted - move them to the end of the file or to a new file specially for deprecated persistable functions. They can be named _ (a Lua placeholder) and labelled in a comment with the current date, for future removal.
 
     If a non-permanent persistable function disappears from the source code, then any savegames which include an instance of that function will fail to load. Similarly, if a permanent function disappears or is renamed (included those which are implicity named by being global or class methods), then any savegames which include a reference to that function will fail to load, though references to implicitly named permanent functions are rare.
 
-For major changes, the cost of maintaining compatibility with savegames of previous versions will be too large. For minor changes, trying to maintain compatibility is usually a worthwhile goal.
+For major changes, the cost of maintaining compatibility with savegames of previous versions could be too large. For minor changes, trying to maintain compatibility is usually a worthwhile goal.
 
 Another thing to bear in mind is that the memory addresses of Lua objects (i.e. the result of calling `tostring` on functions and tables) should not be used for anything important, as these addresses will change across a save/load.
