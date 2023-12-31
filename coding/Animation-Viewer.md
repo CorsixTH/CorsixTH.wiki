@@ -39,12 +39,12 @@ Obtain the latest stable copy of [wxWidgets (minimum 3.0+) from here.](https://w
     
 ### CMake
 
-If wxWidgets is installed systemwide, e.g. via homebrew, it can be discovered by CMake. All that is required is to add **-DBUILD_ANIMVIEWER=ON** to any otherwise functioning cmake command.  
+If wxWidgets is installed systemwide, e.g. via homebrew, it can be discovered by CMake. All that is required is to add **-DBUILD_ANIMVIEW=ON** to any otherwise functioning cmake command.  
 If it is not then use the following command, substituting the following 'cmake' for a functioning cmake command and the path with the wxWidgets path.
 
-	cmake -DBUILD_ANIMVIEWER=ON -DwxWidgets_CONFIG_EXECUTABLE=build_files/wxwidgets/build-release/build-install/bin/wx-config
+	cmake -DBUILD_ANIMVIEW=ON -DwxWidgets_CONFIG_EXECUTABLE=build_files/wxwidgets/build-release/build-install/bin/wx-config
 
-Alternatively open the CMake app. Scroll down to the **BUILD_ANIMVIEWER** option. Select this to build AnimView. Now there will be one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where wxWidgets is located and go to **build-release**, **build-install**, **bin** and select **wx-config**. Click **Configure** again to apply the changes. Finally click **Generate** to make the XCode project file
+Alternatively open the CMake app. Scroll down to the **BUILD_ANIMVIEW** option. Select this to build AnimView. Now there will be one red line for the option **wxWidgets_CONFIG_EXECUTABLE**. Click in the **Value** box for this option and click the **...** button. Now in the Finder window navigate to the directory where wxWidgets is located and go to **build-release**, **build-install**, **bin** and select **wx-config**. Click **Configure** again to apply the changes. Finally click **Generate** to make the XCode project file
 
 ### XCode
 
