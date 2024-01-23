@@ -2,7 +2,7 @@ AKA the TODO list
 
 This is a summary of ideas for programmers of things we know are not yet in the game or not yet fully working. 
 
-When you are considering starting work on a missing feature or on finishing off something that is not fully working, you can choose to join us in the IRC channel or the developer group where we can help and coordinate efforts.
+When you are considering starting work on a missing feature or on finishing off something that is not fully working, you can choose to join us, in the chat channels linked in the homepage, where we can help and coordinate efforts.
 
 *Note:* WIP = Work In Progress, which means that there is currently a programmer working on this feature. They may accept help, or you may take over if they are dormant.
 
@@ -63,16 +63,15 @@ Started by:  ? , Date verified:  ? , Target release:  ?
 The main menu animations are finished?, but this will need some coding (C/C++) to be implemented into the game. There will need to be sort of interaction with the mouse and animation to be able to have the trainers pointer to select the right menu items, i.e. continue last game, start new game, start network game and load saved game. These were the options in TH (do we want the same or to do things differently – this has yet to be decided).
 
 The animation can be found here: 
-[Forums: Main Menu](http://forums.corsixth.com/index.php/topic,229.0.html)
+[Forums: Main Menu](https://web.archive.org/web/20190505042900/http://forums.corsixth.com/index.php/topic,229.0.html)
 
 Estimated Difficulty: 4/5
 
 #### Offer Letter
 
-Started by:  Joe.w , Date verified:  07/04/2013, Target release:  ?  
+Started by: ? , Date verified: ?, Target release:  ?  
 
-[Here](https://dl.dropbox.com/s/xlci1p6t5fsuek2/WINLEVEL.MP4) and also here on the [Forum](http://forums.corsixth.com/index.php/topic,5375.30.html) there is what Joe has produced so far. 
-
+[Previously discussed on the forum.](https://web.archive.org/web/20190505042901/http://forums.corsixth.com/index.php/topic,5375.30.html) 
 In TH once you had achieved all of the goals you would be sent an offer letter and be given the chance to take on your next challenge or stay where you are.  This letter is a movie file and there is also an overlay of text. The text comes from the language files and is already being used, as we are presently using the fax machine. To replicate TH we need the movie to stop on the last frame whist the text appears to be typed onto the letter. There is also an overlay of two buttons (accept or decline).  We could use the existing movie or create our own or give players the choice.
 
 Estimated Difficulty: 4/5
@@ -96,7 +95,7 @@ Estimated Difficulty: 1/5
 
 #### Interface & font scaling
 
-Currently there is no support for scaling the interface and fonts (menus and text).
+[Discussed in issue 1210.](https://github.com/CorsixTH/CorsixTH/issues/1210) Currently there is no support for scaling the interface and fonts (menus and text).
 This would be very handy for people running on either very small or very big screens. Or who just has poor eyesight. A zoom in feature to enlarge the hospital plan or the ability to left click on the plan so it can double in size - so we can see the detail.
 
 Estimated Difficulty: 3/5
@@ -119,9 +118,9 @@ Estimated Difficulty: 2/5
 
 #### Operating theatre
 
-1. Surgeons are only using one side of the sink to wash their hands, both sides should be used and if they wash hands at the same time they should stand next to each other - see [issue 694](http://code.google.com/p/corsix-th/issues/detail?id=694).
+1. Surgeons are only using one side of the sink to wash their hands, both sides should be used and if they wash hands at the same time they should stand next to each other - see [google code issue 694](https://web.archive.org/web/20160620064026/http://code.google.com/p/corsix-th/issues/detail?id=694).
 
-2. Surgeons do not pair up, so will instead opt to go to separate rooms and both wait for a second surgeon to join them.  This did also happen in TH, but I am sure we can do it better - see [issue 776](http://code.google.com/p/corsix-th/issues/detail?id=776). Ideally they should go to a theatre where there is already a surgeon waiting before going to an empty theatre.
+2. Surgeons do not pair up, so will instead opt to go to separate rooms and both wait for a second surgeon to join them.  See [google code issue 776](https://web.archive.org/web/20160620064027/http://code.google.com/p/corsix-th/issues/detail?id=776). Ideally they should go to a theatre where there is already a surgeon waiting before going to an empty theatre.
 
 3. The placement of the x-ray viewer has caused problems if there was an object that blocked its path to the door. This has been somewhat fixed, but it would be better if small objects were passable (see notes on radiators)
 
@@ -165,13 +164,6 @@ We might need to wait until we have the AIs before this can be changed.
 
 One suggestion is that when the player first open the hospital that one patient is spawned (providing there is a staffed desk) so the player knows all is well - see [issue 1647](http://code.google.com/p/corsix-th/issues/detail?id=1647).
 
-#### New Cheats
-
-New cheats, such as disabling earthquakes or epidemics
-
-Estimated Difficulty: 1/5\
-`In progress by tobylane`?
-
 #### Greater compatibility between saves made in full game or demo hospitals
 
 ~~Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.~~ Lewri: this one is currently shelved due to [#2096](https://github.com/CorsixTH/CorsixTH/pull/2096). 
@@ -184,8 +176,8 @@ Some comments in the code start with "TODO" followed by something not done at th
 Update the documentation whether possible, including drafts for new features by you or others.
 
 ##### Doxygen
-Doxygen outputs many errors, these may relate to outdated configuration or parts of the program.
+Increase coverage.
 ##### Luatest
-Increase to 80% coverage.
+Increase coverage.
 ##### LDocgen
 Enable, improve and extend.
