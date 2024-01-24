@@ -2,11 +2,11 @@
 
 1. Download the appropriate installer or package from the [Releases page.](https://github.com/CorsixTH/CorsixTH/releases)
 
-2. Run it and follow the instructions or move to your preferred location.
+2. Run it and follow the instructions, or move to your preferred location.
 
-3. Run the CorsixTH executable. The first time you start the game it may ask for the location of Theme Hospital data files. If it does not you are done! :-) Happy gaming!
+3. Run the CorsixTH executable. The first time you start the game, it may ask for the location of Theme Hospital data files. If it does not, you are done! :-) Happy gaming!
 
-Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital data. If you don't have Theme Hospital already you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise, for Linux, for example, you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
+Otherwise, point CorsixTH to an installation, the CD (the HOSP folder) or somewhere else you have put Theme Hospital data. If you don't have Theme Hospital already, you can buy it at [gog.com](https://www.gog.com) or download [the demo](https://th.corsix.org/Demo.zip). As an example, if you did buy the original game from www.gog.com and installed it on Windows using default settings, you will want to point CorsixTH to C:\Program Files\GOG.com\Theme Hospital on first startup.  Otherwise, for Linux, for example, you will need to extract them from the installer with a 3rd-party tool using `innoextract`:
 
 ```bash
 sudo apt-get install innoextract
@@ -17,7 +17,7 @@ then use the `app` folder that gets extracted as the root of my data files in Co
 
 An alternative approach is to use wine to run the GOG installer, then point CorsixTH to `~/.wine/drive_c/Program Files/GOG.com/Theme Hospital` (or wherever the game was installed).
 
-4. Optionally copy the CD contents to a good place on your harddrive and point the game there instead so that you don't need to have the CD in the tray all the time.
+4. Optionally copy the CD contents to a good place on your computer and point the game there instead so that you don't need to have the CD in the tray all the time.
 
 5. Play the game!
 
@@ -30,13 +30,13 @@ If the above is too short, or it does not work, this is the somewhat longer vers
 To start, it is worthwhile to quickly ensure that your operating system is supported:
   * **Windows** (10, 8, 7 and Vista) - Supported. Note that for Windows 8 and later you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page](https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but have in mind that it was written a few years ago.
   * **Linux** - Supported.
-  * **Mac OS X** - Supported.
-  * **Android** - No longer maintained. [App homepage including support.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
+  * **macOS** - Supported.
+  * **Android** - [Third party project, including Chromebook support.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
   * **Others** - As long as you've got a C/C++ compiler and the SDL library available, then things should work.
 
 #### 2. Prerequisite Data
 
-Currently, game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com](https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain sub-directories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
+Currently, game assets (graphics, sounds, levels, translations, etc.) are loaded from the original game files. Therefore, **you will require the original CD** or a copy from e.g. [gog.com](https://www.gog.com) in order to use CorsixTH. If you've got a copy of the original game disk lying around, then great - copy the `HOSP` folder (which should contain subdirectories called `Data`, `QData`, `Levels`, etc.) from the root of the CD to somewhere on your hard drive.
 
 If you are unable to acquire the full game data files, then [the demo](https://th.corsix.org/Demo.zip) can be downloaded easily and used instead (though the demo only has one level, and lacks most management screens).
 
@@ -61,7 +61,7 @@ If you've gone with option 2 or 3, then you will now need to compile CorsixTH. S
 
 _Note: If using the Windows installer, this step is done at install time._
 
-The next step is to decide where to put saved games and other configuration files. The default location is the logged in user's "AppData" folder for Windows and XDG_CONFIG_HOME or equivalent for Linux and OS X. Continue to step 5 if that sounds good to you. If you want the game to put these files somewhere else, then create a file in the CorsixTH root directory called "config.path.txt" and let it contain one row specifying where to put the files instead. E.g. _~/.config/CorsixTH_ (where ~ is your home directory)
+The next step is to decide where to put saved games and other configuration files. The default location is the current user's "AppData" folder for Windows and XDG_CONFIG_HOME or equivalent for Linux and macOS. Continue to step 5 if that sounds good to you. If you want the game to put these files somewhere else, then create a file in the CorsixTH root directory called "config.path.txt" and let it contain one row specifying where to put the files instead. E.g. _~/.config/CorsixTH_ (where ~ is your home directory)
 
 In-depth information about the Configuration File can be found [[here|Configuration File]].
 
@@ -70,14 +70,14 @@ In-depth information about the Configuration File can be found [[here|Configurat
 At this point, you should be ready to try CorsixTH.
 Run the CorsixTH executable.
 
-On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GoG, Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
+On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GoG, Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder, or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
 
 Other settings such as resolution can be changed in-game or edited directly in the config.txt file located as specified in step 4.
 
-If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the [[IRC channel|IRC (Chat)]] or the [mailing list](https://groups.google.com/group/corsix-th-dev).
+If things don't go quite so smoothly, then consult the [[FAQ|Frequently Asked Questions]] wiki page and the [list of common errors](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#Common_errors), or ask on the chat channels found on the homepage.
 
 ### How to install on a Mac from GoG
-1. Buy Theme Hospital on GoG, [here](https://www.gog.com/game/theme_hospital)
+1. Buy [Theme Hospital on GoG.](https://www.gog.com/game/theme_hospital)
 2. Download the **Mac** version as a back up on to your Mac, you should now have the file `theme_hospital_enUS_1_0_3_33062.pkg`. The number may have changed.
 3. Install the game from the .pkg by double clicking and following the steps onscreen.
 4. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
@@ -87,7 +87,7 @@ If things don't go quite so smoothly then consult the [[FAQ|Frequently Asked Que
 8. (optional) You can delete the installed Theme Hospital from ``/Applications`` folder.
 9. Download the latest CorsixTH release
 10. Run the `CorsixTH.app`
-11. Select the `game` folder (if necessary). It should highlight green
+11. Select the `game` folder (if necessary). It should highlight green.
 
 
 #### What next?
