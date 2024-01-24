@@ -8,8 +8,8 @@ The obvious name of OpenTH was already taken by an existing project. All of the 
 
   * All "modern" versions of **Windows** (i.e. 10, 8, 7, Vista) are fully supported, and testing takes place on them regularly.
   * **Linux** is fully supported, with testing happening regularly on Ubuntu, Arch Linux, and Fedora.
-  * **Mac OS X** lacks a developer supporting it, but it has been confirmed that CorsixTH works with 10.8 to 10.11
-  * **Android** has a port of CorsixTH available [here](https://play.google.com/store/apps/details?id=uk.co.armedpineapple.cth) ([Apparently not available now](https://i.imgur.com/Rmm0CnC.png))
+  * **macOS** is supported from 10.15 (Catalina) to 14 (Sonoma).
+  * **Android** has a port of CorsixTH available [here.](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)
   * Other platforms are not supported at this time, but CorsixTH should work as long as a C++ 14 compiler, CMake, and SDL 2 are available.
 
 #### Why is a copy of the original game required? 
@@ -66,7 +66,7 @@ The save game folder is by default located in the same directory as the configur
 
 Information about the configuration file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File). You can find gamelog.txt at the same location as the config file.
 
-#### How do I use CorsixTH with the Mac OS X version of Theme Hospital from gog.com? 
+#### How do I use CorsixTH with the macOS version of Theme Hospital from gog.com? 
 
 1. Install the game from the .pkg by double clicking and following the steps onscreen.
 2. Find the installed game in the ``/Applications`` folder, right click it and select "Show package contents".
@@ -123,10 +123,10 @@ When this doesn't solve your issue, you probably using corrupt .sam files (origi
 If CorsixTH can't find the intro' movie in the installation folder of Theme Hospital it will skip playing it, this can be resolved easily. Copy the INTRO folder from the original Theme Hospital CD to the folder where you've installed Theme Hospital on your computer.
 
 #### Some hotkeys don't work (anymore)
-Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on Mac OS X.*
+Then probably the settings of your keyboard are wrong or changed. When you put the settings of your keyboard on something like ''United States (international)'' or US English, the problem should be solved. You can do this through the taskbar at Windows (the little keyboard icon.) *This solution also works on macOS.*
 
-### Mac OS X
-Mac OS X by default quarantines most files from the internet. To open CorsixTH you may need to right click and choose open (for the first time only) or unquarantine the file from the command line app Terminal by typing 'xattr -d -r com.apple.quarantine ~/Applications/CorsixTH/CorsixTH.app' (adjusting the path to where you have the app).
+### macOS
+By default, most files from the internet are quarantined. To open CorsixTH you may need to right click and choose open (for the first time only) or unquarantine the file from the command line app Terminal by typing 'xattr -d -r com.apple.quarantine ~/Applications/CorsixTH/CorsixTH.app' (adjusting the path to where you have the app).
 
 ### Linux
 
