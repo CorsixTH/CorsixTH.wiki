@@ -9,7 +9,7 @@ These tests are run automatically by the Github Actions workflow so any failures
 This guide assumes you have successfully built and ran CorsixTH locally ([see](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile)).
 
 ## Installing busted
-CorsixTH uses busted as the testing framework. To install busted locally:
+CorsixTH uses [Busted](https://lunarmodules.github.io/busted/) as the testing framework. To install busted locally:
 
 - Install luarocks as the lua package manager, then install busted and luacheck. Install as follows on Ubuntu based systems
 
