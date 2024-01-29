@@ -6,7 +6,7 @@ Do not use Homebrew as doing so will result in a `CorsixTH.app` that will not ru
 ### Downloading Dependencies
 Xcode and Cmake can just be downloaded and the command line activated.
 
-* **Xcode** - installed from the App Store
+* **Xcode** - installed from the App Store, or
 * **Xcode command line** - installed from the terminal by running 
 ```
 xcode-select --install
@@ -98,12 +98,17 @@ Use the following command instead of `./configure`:
 ```
 
 **LuaFileSystem, Lpeg and LuaSocket**<br>
-After installing Luarocks run the following to install all 3 Lua dependencies, adjusting the lua install path if necessary.
+After installing Luarocks run the following to install all 4 Lua dependencies, adjusting the lua install path if necessary.
 ```
 sudo -H luarocks install luafilesystem
 sudo -H luarocks install lpeg
-sudo -H luarocks install luasocket --from=http://luarocks.org/dev
+sudo -H luarocks install luasocket
 sudo -H luarocks install luasec
+```
+To make universal binary builds in luarocks, enter the following.
+```
+luarocks config variables.CC "MACOSX_DEPLOYMENT_TARGET=11.0 SDKROOT=$(xcrun --show-sdk-path) clang -arch x86_64 -arch arm64"
+luarocks config variables.LD "MACOSX_DEPLOYMENT_TARGET=11.0 clang -arch x86_64 -arch arm64"
 ```
 ## Building CorsixTH
 ### Download
