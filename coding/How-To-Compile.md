@@ -19,6 +19,7 @@ Application | Status | Windows Example | Linux Example | macOS Example | Notes
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
+vcpkg | Optional | https://vcpkg.io/en/getting-started | Not Tested | Not Tested | Highly recommended for Windows and necessary for the CMake presets.
 
 <a name="prerequisitelibraries"></a>
 ## Prerequisite libraries
@@ -69,7 +70,6 @@ If you do not have a [Git](https://git-scm.com/) client, then the source code of
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
   WITH_LUAJIT | OFF | Use LuaJIT instead of Lua
   WITH_LUAROCKS | OFF | Include luarocks - Lpeg, LFS and optionally Luasocket and luasec - only on macOS
-  <!--  WITH_LIBAV | OFF | Use LibAV instead of FFMpeg for movies  (Unused in 0.66+) -->
 
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
@@ -161,40 +161,25 @@ Assuming `${CMAKE_INSTALL_PREFIX}/bin` is in your `$PATH` run with:
 <a name="compilingonwindows"></a>
 ## Compiling on Windows
 
-***Note:*** *This section assumes usage of Visual Studio 2015 or 2017. The guide assumes you will be using the built
-in mechanism for downloading dependencies*
+***Note:*** *This section assumes usage of Visual Studio 2022 and that you have followed the getting started guide to install vcpkg.
 
-Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found. 
+Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found.
 
 ### Setting up
+Ensure that VCPKG_ROOT environment variable points to the vcpkg install directory. https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-cmd
+
 Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone CorsixTH using the following Git command:
 
 `git clone https://github.com/CorsixTH/CorsixTH.git`
 
-The directory should now contain two subdirectories: build, and CorsixTH.
 
-### (Optional) CMake Compiler Selection
-Cmake generates build files allowing compilers to find project dependencies. As it is a cross platform generator we can manually specify the compiler and architecture we will be building CorsixTH with using the generator name flag.
-The flags for supported compiler combinations on windows are listed below.
-
-|Compiler|Architecture|Generator Name|
-|-------|:----------:|--------------|
-|Visual Studio 2015| X86 | *Visual Studio 14 2015*|
-|Visual Studio 2015| X64 | *Visual Studio 14 2015 Win64*|
-|Visual Studio 2017| X86 | *Visual Studio 15 2017*|
-|Visual Studio 2017| X64 | *Visual Studio 15 2017 Win64*|
-|Visual Studio 2019| Any* | *Visual Studio 16 2019*|
-|Visual Studio 2022| Any* | *Visual Studio 17 2022*|
-|MinGW| Any | *MinGW Makefiles*|
-* Starting with Visual Studio 2019 the target architecture is not defined by the generator and matches the host by default. To override use the -A flag.
 
 ### CMake
 
-Open a command prompt *(Note: bash will not work)* and navigate into the empty build directory. Run the following command to which lets CMake select the best compiler
-to use for your system:
+Open a command prompt *(Note: bash will not work)* and navigate into checkout directory of CorsixTH. Run the following command:
 
 <pre>
-cmake.exe –DUSE_VCPKG_DEPS=ON ../CorsixTH
+cmake.exe --prefix win-dev
 </pre>
 
 Alternatively the compiler can be specified by passing the generator flag from the above table like so:
@@ -202,24 +187,16 @@ Alternatively the compiler can be specified by passing the generator flag from t
 cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
 </pre><br>
 
-For example, if you wanted to compile a 32 bit binary using Visual Studio 2019 and the folder holding the source code was located at C:\corsixTH\src\ the command would be:
-
-<pre> cmake.exe -G "Visual Studio 16 2016" -A Win32 -DUSE_VCPKG_DEPS=ON C:/corsixTH/src
-</pre>
 
 ### Compiling
 
-If this command ran successfully the build folder will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
+If this command ran successfully a new build/dev directory will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
 
 ![Visual Studio - Selecting build type](http://i.imgur.com/kt5GWct.png)
 
 ![Build Solution Button](http://i.imgur.com/k94FDqS.png)
 
 When the build completes a new folder called "CorsixTH" will be created in the build folder. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
-
-### Bringing it all together
-
-CorsixTH on Windows includes a .vcpkg.user file which will make CorsixTH use the Lua and other resource files from the source directory as long as you run CorsixTH from Visual Studio. If you do not intend to run CorsixTH from Visual Studio then you should either copy the `Lua`, and `Bitmap` directories and the `CorsixTH.lua` file to the directory where `CorsixTH.exe` is and run, or pass `-DUSE_SOURCE_DATADIRS=ON` to the cmake line above.
 
 <a name="compilingonosx"></a>
 ## Compiling on macOS
