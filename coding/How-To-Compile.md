@@ -182,11 +182,7 @@ Open a command prompt *(Note: bash will not work)* and navigate into checkout di
 cmake.exe --prefix win-dev
 </pre>
 
-Alternatively the compiler can be specified by passing the generator flag from the above table like so:
-<pre>
-cmake.exe –G “<b><i>Your generator name</b></i>” –DUSE_VCPKG_DEPS=ON ../CorsixTH
-</pre><br>
-
+There are also prefixes for building release builds for 64 and 32 bit windows.
 
 ### Compiling
 
