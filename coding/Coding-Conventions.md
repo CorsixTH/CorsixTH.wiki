@@ -3,7 +3,7 @@
 [LDocGen](#ldocgen-syntax)<br>
 
 ### C/C++ code
-Where it doesn't conflict with this file, the official [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) should be followed.
+Where it doesn't conflict with this file, the official [C++ Core Guidelines](https://isocpp.github.io/CppCoreGuidelines/CppCoreGuidelines#c-core-guidelines) should be followed.
 
 #### License (C/C++)
 
