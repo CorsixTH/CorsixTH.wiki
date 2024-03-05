@@ -33,9 +33,9 @@ SOFTWARE.
 */
 ```
 
-#### Formatting
+#### Formatting/Style
 
-Formatting should follow the Google C++ Style Guide. This is enforced through the use of the included `.clang-format` file.
+Formatting should follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html). This is enforced through the use of the included `.clang-format` file. Do not use the official core guidelines for formatting.
 
 #### Include guards
 
