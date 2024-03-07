@@ -149,3 +149,9 @@ git clone https://github.com/CorsixTH/CorsixTH
 3. If no errors are generated (warnings are fine), in the menu bar, select **Product** > **Scheme** > **install**
 4. Click the **Play button** again in the top left of the Xcode window to install CorsixTH (and Animview if selected in Cmake)
 5. `CorsixTH.app` should now be located in `/Applications`.
+
+
+**NOTE:** To force a code signature to make CorxixTH run, you may need to run
+```
+codesign --force --deep --sign - /Applications/CorsixTH.app
+```
