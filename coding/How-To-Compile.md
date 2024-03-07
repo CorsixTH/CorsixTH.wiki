@@ -24,7 +24,7 @@ vcpkg | Optional | https://vcpkg.io/en/getting-started | Not Tested | Not Tested
 <a name="prerequisitelibraries"></a>
 ## Prerequisite libraries
 
-Before compiling, the following development libraries need to be installed. On Windows, the prerequisite libraries can be obtained automatically during the cmake step by running with `–DUSE_VCPKG_DEPS=ON`. For select platforms compiled prerequisite libraries can be obtained at [The CorsixTH deps repository](https://github.com/CorsixTH/deps):
+Before compiling, the following development libraries need to be installed. Each Library will have its own instructions on how to install or use them. Some libraries are optional but come with caveats if not used.
 
 Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
