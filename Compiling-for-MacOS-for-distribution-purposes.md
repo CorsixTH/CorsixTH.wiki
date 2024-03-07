@@ -137,7 +137,7 @@ git clone https://github.com/CorsixTH/CorsixTH
 4. Click **Configure**. If a non-existent directory was specified in the previous step, click **Yes** in the warning prompt to create it.
 5. In the window that appears, select **Xcode as the generator** and leave **Use default native compilers** selected and click **Done**.
 6. A check will then be performed to ensure all dependencies are met. Once this has completed, change the option for `CMAKE_INSTALL_PREFIX` from `/usr/local` to `/Applications`.
-7. Add to the option `CMAKE_OSX_DEPLOYMENT_TARGET` the value `10.10`.
+7. Add to the option `CMAKE_OSX_DEPLOYMENT_TARGET` the value `10.13`.
 8. Tick the option `WITH_LUAROCKS`. 
 9. **OPTIONAL:** Tick the box for `BUILD_ANIMVIEW` if a build of Animview build is also desired.
 10. Click **Configure** again so all the values become populated and are valid.
