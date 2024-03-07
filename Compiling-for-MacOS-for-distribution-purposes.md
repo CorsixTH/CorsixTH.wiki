@@ -100,6 +100,10 @@ Use the following command instead of `./configure`:
 ```
 ./configure --disable-everything --enable-asm --enable-x86asm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
 ```
+or for Apple Silicon
+```
+./configure --arch=arm64 --disable-everything --enable-asm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
+```
 
 **LuaFileSystem, Lpeg and LuaSocket**<br>
 After installing Luarocks run the following to install all 4 Lua dependencies, adjusting the lua install path if necessary.
