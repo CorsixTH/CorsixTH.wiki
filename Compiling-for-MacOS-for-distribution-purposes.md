@@ -76,11 +76,11 @@ cmake .
 **OpenSSL**<br>
 Use the following command instead of `./configure`:
 ```
-./Configure darwin64-x86_64-cc no-shared -mmacosx-version-min=10.10
+./Configure darwin64-x86_64-cc no-shared -mmacosx-version-min=10.13
 ```
 or for Apple Silicon
 ```
-./Configure darwin64-arm64-cc no-shared -mmacosx-version-min=10.10
+./Configure darwin64-arm64-cc no-shared -mmacosx-version-min=10.13
 ```
 
 **Lua**<br>
