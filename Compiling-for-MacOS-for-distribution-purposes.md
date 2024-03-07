@@ -6,35 +6,35 @@ Do not use Homebrew as doing so will result in a `CorsixTH.app` that will not ru
 ### Downloading Dependencies
 Xcode and Cmake can just be downloaded and the command line activated.
 
-* **Xcode** - installed from the App Store, or
-* **Xcode command line** - installed from the terminal by running 
+- **Xcode** - installed from the App Store
+- **Xcode command line** - installed from the terminal by running 
 ```
 xcode-select --install
 ```
-* **CMake** - https://cmake.org/download/
-* **Cmake command line** - installed from terminal by running 
+- **[CMake](https://cmake.org/download/)**
+- **Cmake command line** - installed from terminal by running 
 ```
 sudo "/Applications/CMake.app/Contents/bin/cmake-gui" --install
 ```
 
-**The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries intended to be part of the release for MacOS**
+**The source code must be downloaded for the below dependencies. Do not download any pre-compiled binaries intended to be part of a release for MacOS**
 
 All downloads can be performed via the command line using Curl or via the GUI using a web browser. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
-- **SDL2** - https://github.com/libsdl-org/SDL/releases
-- **MikMod** - https://mikmod.sourceforge.net/#files (must be installed before SDL2 mixer)
-- **ogg** - https://github.com/xiph/ogg/releases (must be installed before Vorbis)
-- **vorbis** - https://github.com/xiph/vorbis/releases (must be installed before SDL2 mixer)
-- **flac** - https://ftp.osuosl.org/pub/xiph/releases/flac/ (must be installed before SDL2 mixer)
-- **mpg123** - https://sourceforge.net/projects/mpg123/files/mpg123/ (must be installed before SDL2 mixer)
-- **SDL2 mixer** - http://www.libsdl.org/projects/SDL_mixer/
-- **OpenSSL** - https://www.openssl.org/source/ (1.x.yz is currently used)
-- **Lua** - http://www.lua.org/download.html
-- **LuaRocks** - https://luarocks.github.io/luarocks/releases/
-- **wxWidgets (only for Animview)** - http://www.wxwidgets.org/downloads/
-- **FreeType2** - https://sourceforge.net/projects/freetype/files/freetype2/
-- **yasm** - https://yasm.tortall.net/Download.html (must be installed before ffmpeg)
-- **ffmpeg** - https://ffmpeg.org/download.html
+- **[SDL2](https://github.com/libsdl-org/SDL/releases)**
+- **[MikMod](https://mikmod.sourceforge.net/#files)** - must be installed before SDL2 mixer
+- **[ogg](https://github.com/xiph/ogg/releases)** - must be installed before Vorbis
+- **[vorbis](https://github.com/xiph/vorbis/releases)** - must be installed before SDL2 mixer
+- **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL2 mixer
+- **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
+- **[SDL2 mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
+- **[OpenSSL](https://www.openssl.org/source/)** - 1.x.yz is currently used
+- **[Lua](http://www.lua.org/download.html)**
+- **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
+- **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
+- **[FreeType2](https://sourceforge.net/projects/freetype/files/freetype2/)**
+- **[yasm](https://yasm.tortall.net/Download.html)** - must be installed before ffmpeg
+- **[ffmpeg](https://ffmpeg.org/download.html)**
 
 The below are downloaded and installed using Luarocks once that dependency has been installed
 
