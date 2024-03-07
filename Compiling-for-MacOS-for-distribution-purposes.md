@@ -28,7 +28,7 @@ All downloads can be performed via the command line using Curl or via the GUI us
 - **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL2 mixer
 - **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
 - **[SDL2 mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
-- **[OpenSSL](https://www.openssl.org/source/)** - 1.x.yz is currently used
+- **[OpenSSL](https://www.openssl.org/source/)**
 - **[Lua](http://www.lua.org/download.html)**
 - **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
 - **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
@@ -77,6 +77,10 @@ cmake .
 Use the following command instead of `./configure`:
 ```
 ./Configure darwin64-x86_64-cc no-shared -mmacosx-version-min=10.10
+```
+or for Apple Silicon
+```
+./Configure darwin64-arm64-cc no-shared -mmacosx-version-min=10.10
 ```
 
 **Lua**<br>
