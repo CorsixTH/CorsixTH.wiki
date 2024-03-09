@@ -179,14 +179,14 @@ Navigate to the directory where you would like to build CorsixTH and create an e
 Open a command prompt *(Note: bash will not work)* and navigate into checkout directory of CorsixTH. Run the following command:
 
 <pre>
-cmake.exe --prefix win-dev
+cmake.exe --preset win-dev
 </pre>
 
 There are also prefixes for building release builds for 64 and 32 bit windows.
 
 ### Compiling
 
-If this command ran successfully a new build/dev directory will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
+If this command ran successfully a new build\dev directory will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
 
 ![Visual Studio - Selecting build type](http://i.imgur.com/kt5GWct.png)
 
