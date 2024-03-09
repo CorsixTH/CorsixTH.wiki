@@ -34,15 +34,13 @@ gpg --verify CorsixTH-<version>.tar.gz.sig CorsixTH-<version>.tar.gz
 * Create new build folders for new version x64 and x86
 * Create packages for the new builds:
 ```
-mkdir build_<ver>_x64
-cd build_<ver>_x64
-cmake .. -G "Visual Studio 17 2022" -A x64 -DUSE_VCPKG_DEPS=1
+cmake --preset win-x64-rel
+cd build\win-x64-rel
 cmake --build . --config RelWithDebInfo
 
-cd ..
-mkdir build_<ver>_x86
-cd build_<ver>_x86
-cmake .. -G "Visual Studio 17 2022" -A Win32 -DUSE_VCPKG_DEPS=1
+cd ..\..
+cmake --preset win-x86-rel
+cd build\win-x86-rel
 cmake --build . --config RelWithDebInfo
 ```
 
@@ -52,19 +50,19 @@ cmake --build . --config RelWithDebInfo
 ### When each new version is tagged
 * Perform a clean build
 ```
-cd build_<ver>_x64
+cd build\win-x64-rel
 cmake --build . --config RelWithDebInfo --clean-first
-cd ..
-cd build_<ver>_x86
+cd ..\..
+cd build\win-x86-rel
 cmake --build . --config RelWithDebInfo --clean-first
 ```
 * Delete everything from "WindowsInstaller\x86" and "WindowsInstaller\x64"
-* Copy all `dll`, `exe`, and `lua` files and folders in `build_<ver>_x64\CorsixTH\RelWithDebInfo` to `WindowsInstaller\x64"
-* Copy all `dll`, `exe`, and `lua` files and folders in `build_<ver>_x86\CorsixTH\RelWithDebInfo` to `WindowsInstaller\x86"
+* Copy all `dll`, `exe`, and `lua` files and folders in `build\win-x64-rel\CorsixTH\RelWithDebInfo` to `WindowsInstaller\x64"
+* Copy all `dll`, `exe`, and `lua` files and folders in `build\win-x86-rel\CorsixTH\RelWithDebInfo` to `WindowsInstaller\x86"
 * Copy the needed visual studio runtime redistributable files into the above locations.
 ```
-cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x64\Microsoft.VC143.CRT\*.dll" "<corsix_root>\build_<ver>_x64\WindowsInstaller\x64"
-cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x86\Microsoft.VC143.CRT\*.dll" "<corsix_root>\build_<ver>_x64\WindowsInstaller\x86"
+cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x64\Microsoft.VC143.CRT\*.dll" "<corsix_root>\WindowsInstaller\x64"
+cp "C:\Program Files\Microsoft Visual Studio\2022\Community\VC\Redist\MSVC\14.32.31326\x86\Microsoft.VC143.CRT\*.dll" "<corsix_root>\WindowsInstaller\x86"
 ```
 Note: To determine the appropriate version of the runtime if there are multiple installed, check `CMakeCache.txt` in the build folder.
 The same version will be in the CMAKE_AR variable. 
