@@ -26,6 +26,8 @@ vcpkg | Optional | https://vcpkg.io/en/getting-started | Not Tested | Not Tested
 
 Before compiling, the following development libraries need to be installed. Each Library will have its own instructions on how to install or use them. Some libraries are optional but come with caveats if not used.
 
+**If you are using vcpkg all of these libraries will be installed automatically when you run cmake later in the guide**
+
 Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
@@ -161,18 +163,12 @@ Assuming `${CMAKE_INSTALL_PREFIX}/bin` is in your `$PATH` run with:
 <a name="compilingonwindows"></a>
 ## Compiling on Windows
 
-***Note:*** *This section assumes usage of Visual Studio 2022 and that you have followed the getting started guide to install vcpkg.
-
 Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found.
+
+***Note:*** *This section assumes usage of Visual Studio 2022 and that you have followed the getting started guide to install vcpkg.
 
 ### Setting up
 Ensure that VCPKG_ROOT environment variable points to the vcpkg install directory. https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-cmd
-
-Navigate to the directory where you would like to build CorsixTH and create an empty folder inside called build. Clone CorsixTH using the following Git command:
-
-`git clone https://github.com/CorsixTH/CorsixTH.git`
-
-
 
 ### CMake
 
@@ -188,11 +184,13 @@ There are also prefixes for building release builds for 64 and 32 bit windows.
 
 If this command ran successfully a new build\dev directory will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
 
+*At this time there is a bug with vcpkg sdl2-mixer which prevents Debug builds from working. Use either Release or RelWithDebInfo.*
+
 ![Visual Studio - Selecting build type](http://i.imgur.com/kt5GWct.png)
 
 ![Build Solution Button](http://i.imgur.com/k94FDqS.png)
 
-When the build completes a new folder called "CorsixTH" will be created in the build folder. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc)
+When the build completes a new folder called "CorsixTH" will be created in the build\win-dev folder. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc). It is suitable for running in place with the default win-dev preset options.
 
 <a name="compilingonosx"></a>
 ## Compiling on macOS
