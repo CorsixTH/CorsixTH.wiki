@@ -164,34 +164,124 @@ Assuming `${CMAKE_INSTALL_PREFIX}/bin` is in your `$PATH` run with:
 <a name="compilingonwindows"></a>
 ## Compiling on Windows
 
-Ensure you have the [prerequisite applications](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-applications)  installed and the option to add cmake.exe to your system path is selected during installation. A reboot may be required to correctly update the path variable if cmake.exe is not found.
+The below provides a simple-to-use instruction set for compiling CorsixTH in Windows with Visual Studio 2022.
+You __<ins>do not</ins>__ need to download any of prerequesites unless mentioned below.
 
-***Note:*** *This section assumes usage of Visual Studio 2022 and that you have followed the getting started guide to install vcpkg.
+Before starting you may wish to familiarise yourself with the [Example Reference of directory structure for Windows instructions](#windirstruct) at the bottom of this section. *Command line instructions can also be found there too.*
+<a name="wincompilesetup">
+<details>
+   <summary><b>Setup</b></summary>
 
-### Setting up
-Ensure that VCPKG_ROOT environment variable points to the vcpkg install directory. https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-cmd
+1. Download Visual Studio's installer (C++ compiler in prerequisite applications)
+   - When installing:
+     - Choose the workload from `Desktop & Mobile > Desktop development with C++`. This by default includes ability to operate localised vcpkg and cmake.
+     - On the Optional section on Desktop development with C++ also select `C++ MFC for latest vXXX build tools (x86 & x64)`<sup>[[1]](#footnoteswinsetup)</sup>
+     - On Individual Components search for "git" and choose `Code tools > Git for Windows`\
+     ![visual-studio-1](https://github.com/CorsixTH/CorsixTH/assets/20030128/7a12ffd0-3986-45f2-84ba-8f747dd3da63)
 
-### CMake
+2. Once installed, close the program for now.
+3. Download the FluidR3 soundfont file (FluidR3 in prerequisite libraries) and keep it for later.
+4. Create yourself a folder you want to work on this project in (e.g. C:\dev).
+   - You should make this in File Explorer to get the correct permissions easily.
+   - With `vcpkg`, using spaces ` ` or `+` in your directory structure is highly discouraged. Use `-` or `_` instead.
+5. Using git make a copy of the CorsixTH source files.
+  - In Command Prompt or Powershell run: `cd <path-to-your-project>`.
+  - Run `git clone https://github.com/CorsixTH/CorsixTH.git`. This creates a folder called CorsixTH (the repository)<sup>[[2]](#footnoteswinsetup)</sup>.
+   
+   </details>
 
-Open a command prompt *(Note: bash will not work)* and navigate into checkout directory of CorsixTH. Run the following command:
+> [!CAUTION]
+> When we open this project in Visual Studio it will automatically try to configure potentially under the incorrect preset. If you want to avoid that:
+> - Open Visual Studio and use the "Continue without code" option so we can modify settings.
+> - Go to `Tools > Options > CMake > When cache is out of date: "Never run configure step automatically"`.
+> - Note that doing this means you must use `Project > Configure cache` to run the configure process manaully.
+<details>
+   <summary><b>CMake Configure</b></summary>
 
-<pre>
-cmake.exe --preset win-dev
-</pre>
+1. Open the project in Visual Studio:
+   - Go to `File > Open > CMake`. Navigate to your CorsixTH repository folder and select `CMakeLists.txt`.
+     - The CMake has finished loading once "CMake Overview Pages" tab loads.
+2. On the toolbar you will see a "Local machine" dropdown and another dropdown to the right of it potentially saying "linux-dev".
+On this second dropdown change this to "win-dev" (for development builds, recommended) or "win-x64-rel" (for release builds).\
+![visual-studio-2](https://github.com/CorsixTH/CorsixTH/assets/20030128/1a6adb73-e994-4af3-96a1-770a32932b13)
+   - If the preset is on "linux-dev" you may wish to stop the automatic Configure action. Click the chat bubble in the bottom left.
+   Click the red stop button, then the following X to cancel configure.
+3. Once you select the preset desired it will automatically begin configuring (unless you disabled automatic configure, see above).
+   - If this is your first run of configure for this preset it will take some time while it downloads and compiles all dependencies.
+4. When CMake is completed a folder called `build\<preset>` will be made. This contains the build scripts. If you now open `CorsixTH_Top_Level.sln` you can make your build.
+   
+   </details>
+<a name="wincompilecompile"></a>
+<details>
+   <summary><b>Compiling</b></summary>
+   
+1. On the toolbar you will see two dropdowns, the second potentially saying `x64`. On the first dropdown choose your build type (Release, Debug, or RelWithDebInfo).<sup>[[3]](#footnoteswinsetup)</sup>
+2. On the Solution Explorer on the right hand side you will see an options called `ALL_BUILD` (for all modules) and `CorsixTH` (for just the program).
+Right click the option desired and select "Build". A `CorsixTH\<build_type>` folder will now be created in `CorsixTH\<preset>` containing the program.\
+![visual-studio-3](https://github.com/CorsixTH/CorsixTH/assets/20030128/e608f7ba-b7aa-473f-9e78-1b82f37f5b9a)
+   - `CorsixTH.exe` may attempt to automatically launch from Visual Studio. You can close `CorsixTH.exe` safely.
+   - If you chose ALL_BUILD on `win-dev` an `Animview\<build_type>` also exists at the same hierarchy level. AnimView lets you view animations from the original Theme Hospital files.
+3. Now prepare to complete the built artifact:
+   - You should now place the soundfont downloaded earlier as below:
+     - For `win-dev` in the CorsixTH source `CorsixTH\CorsixTH`
+     - For `win-x64-rel` and `win-x86-rel` in the `CorsixTH\build\<preset>\CorsixTH\<build_type>` folder.
+   - In `win-dev` preset, this program will launch as is without additional actions because it calls missing files from the CorsixTH source folder.<sup>[[4]](#footnoteswinsetup)</sup>
+   - In other presets, from the CorsixTH source, Lua files and other folders should be copied over. This includes:
+     - CorsixTH.lua
+     - Bitmap
+     - Campaigns
+     - Graphics
+     - Levels
+     - Lua
+   
+   </details>
 
-There are also prefixes for building release builds for 64 and 32 bit windows.
-
-### Compiling
-
-If this command ran successfully a new build\dev directory will now contain a folder called "CorsixTH_Top_Level.sln". Opening this file will load Visual Studio, change the build type to your choice such as Release then click Build Solution. 
-
-*At this time there is a bug with vcpkg sdl2-mixer which prevents Debug builds from working. Use either Release or RelWithDebInfo.*
-
-![Visual Studio - Selecting build type](http://i.imgur.com/kt5GWct.png)
-
-![Build Solution Button](http://i.imgur.com/k94FDqS.png)
-
-When the build completes a new folder called "CorsixTH" will be created in the build\win-dev folder. Open this folder and the executable will be located within a folder with the same name as type of build you completed (e.g. Release/Debug...etc). It is suitable for running in place with the default win-dev preset options.
+<a name="footnoteswinsetup"></a><ins>Footnotes</ins>\
+<sup>[[1]](#wincompilesetup) The version number of this component can change over time. So use the newer version if presented. (at time of writing,
+   this was v143).\
+[[2]](#wincompilesetup) If you are modifying C++ files for a test build, you would do those here.\
+[[3]](#wincompilecompile) Due to an known issue in SDL2_mixer debug currently does not work. Use `Release` or `RelWithDebInfo` instead.\
+[[4]](#wincompilecompile) `win-dev` builds can't be moved to other machines unless you change `"USE_SOURCE_DATADIRS"` in `CMakePresets.json` to `OFF`. You will then need to also add all other files mentioned in the artifact directory.
+</sup>
+<a name="windirstruct"></a>
+<details>
+  <summary><b>Example Reference of directory structure for Windows instructions ([ ] denotes comments)</b></summary>
+  
+  ```
+  C:\dev
+  ├─ CorsixTH [repository]
+  │  ├─ CMakePresents.json
+  │  ├─ CMakeLists.txt
+  │  ├─ build [cmake configure folder]
+  │  │  ├─ dev [named after cmake configure preset]
+  │  │  │  ├─ CorsixTH
+  │  │  │  │  ├─ Release [Built program named after build type]
+  │  │  │  ├─ AnimView [if built]
+  │  │  │  │  ├─ Release   
+  │  ├─ CorsixTH [source for Lua etc.]
+  │  │  ├─ CorsixTH.lua
+  │  │  ├─ Bitmap
+  │  │  ├─ Campaigns
+  │  │  ├─ Graphics
+  │  │  ├─ Levels
+  │  │  ├─ Lua
+  ```
+  
+</details>
+   
+<details>
+   <summary><b>Basic instructions to compile fully via command line <ins>(without Visual Studio IDE)</ins></b></summary>
+   
+   *You can still compile using the command line, if you prefer and know how (and can manage prerequisites as necessary).*
+   
+   **Basic example command line instructions (adjust according to your needs)**
+   ```bash
+   cmake --preset win-dev
+cd build/dev
+cmake --build . --config RelWithDebInfo
+   ```
+   Some packaging notes in the Visual Studio instructions (Compling, step 3) may still be relevant depending on your build.
+</details>
 
 <a name="compilingonosx"></a>
 ## Compiling on macOS
