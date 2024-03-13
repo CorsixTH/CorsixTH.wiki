@@ -270,9 +270,10 @@ Right click the option desired and select "Build". A `CorsixTH\<build_type>` fol
 </details>
    
 <details>
-   <summary><b>Basic instructions to compile fully via command line <ins>(without Visual Studio IDE)</ins></b></summary>
+   <summary><b>Basic instructions to compile fully via command line <ins>(without using Visual Studio IDE)</ins></b></summary>
    
-   *You can still compile using the command line, if you prefer and know how (and can manage prerequisites as necessary).*
+   *You can still compile using the command line, if you prefer and know how (and can manage prerequisites as necessary).\
+Note: You'll still need Visual Studio or the [Build Tools for Visual Studio](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022) installed for this to work.*
    
    **Basic example command line instructions (adjust according to your needs)**
    ```bash
