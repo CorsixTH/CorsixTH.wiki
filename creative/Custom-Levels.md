@@ -21,13 +21,16 @@ Since we don't want to create things more than once the same syntax is used in t
 To create a new custom level the easiest way to start is to copy the file [CorsixTH directory]/Levels/example.level to [[CorsixTH User Directory]](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File#location-of-configuration-file)/Levels/ and give it a new name retaining the file ending. That file contains some general advice to what can be done at the moment.
 
 Each line beginning with a % sign are directives to use when loading the game, such as what
-the level is called and where to find the map file. Available commands:
+the level is called and where to find the map file. The value of the setting should be in quotes. Two new lines creates a new paragraph, but additional new lines in a row are discarded. Available commands:
 - Name: What the level should be called (within quotes)
 - MapFile: The name of the binary map file to load. First the Levels directory of the
   original game will be searched and then the Levels directory of CorsixTH.
-- LevelBriefing: A *one line* introduction text to the level, within quotes.
+- LevelBriefing: An introduction text to the level shown in the Single Scenario dialog, or
+- LevelBriefingTable.CODE: Language specific introduction texts, eg %LevelBriefingTable.en.
+- LevelDebriefing: The winning message of the level shown in a fax, or
+- LevelDebriefingTable.CODE: Language specific winning messages, eg %LevelBriefingTable.en.
 
-**Note: The LevelBriefing may be long, but must be on one line in the file!**
+LevelBriefingTable.CODE and LevelDebriefingTable.CODE can be repeated for as many languages as wished. The code is typically the two letter code for the country or language, eg EN for English, FR for French, sourced from the language files.
 
 Every line that starts with a # sign is a definition. After that comes that variable's name and if it is a table its position in it, e.g. ` [10]  ` Then each consecutive `  .VariableName  ` is a value name in that definition and the numbers following these are the actual values. Example:
 
