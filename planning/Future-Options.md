@@ -46,13 +46,11 @@ Some automatic random garden items and road and path edge placements, e.g. Hedge
 
 #### Custom Campaigns
 
-- Translatable level briefings for custom maps and campaigns.
 - Option to start a new campaign or resume existing campaign and then be taken to a second menu that shows which levels are completed, with the option to resume or restart the latest level.
 
 #### Operating system specific/Installer
 
 - Participate in windows error reporting.
-- Have signed executables, apps and packages.
 - Give every executable and dll files a version number. This is easier for testing. It is then possible to see which version of CorsixTH or a dll file is used and if that file needs an update to resolve an issue. 
 - Provide support for other operating systems where it makes sense to be in the same project. Forks to support considerably different platforms and interfaces, e.g. Android, are listed [in a forum thread.](http://web.archive.org/web/20190506172230/http://forums.corsixth.com/index.php/topic,1941.msg2557.html) 
 
