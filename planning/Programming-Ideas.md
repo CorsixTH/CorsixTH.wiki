@@ -80,7 +80,7 @@ Estimated Difficulty: 4/5
 
 Started by:  Stephen E. Baker , Date verified:  02/01/2013, Target release:  0.70?  
 
-The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files.  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways the player can lose, but how they actually matchup is still to be agreed. Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
+The coding for this is being tested. The newspaper headline at the end of each film is not implemented.  For these to be added there would need to be some sort of overlay.  The text is available in the language files (consider reverting [PR 1859](https://github.com/CorsixTH/CorsixTH/pull/1859).  There is a large selection to choose from and would appear to be grouped into themes which match the movies.  The movies may also be close to the ways the player can lose, but how they actually matchup is still to be agreed. Currently the lose movies are selected at random, do we change this so that they match the reason or do we leave them as random?
 
 Estimated Difficulty: 4/5
 
@@ -167,6 +167,14 @@ One suggestion is that when the player first open the hospital that one patient 
 #### Greater compatibility between saves made in full game or demo hospitals
 
 ~~Currently a savegame made with the full game files and a dialog from the full game open will not be playable on the demo game files. Instead it should close the dialog. In the reverse situation, the full game will not suggest to the user that they build the research department on the demo level.~~ Lewri: this one is currently shelved due to [#2096](https://github.com/CorsixTH/CorsixTH/pull/2096). 
+
+#### Pathfind test to a specific hospital
+
+The [hospital_finder::find_path_to_hospital](https://github.com/CorsixTH/CorsixTH/blob/master/CorsixTH/Src/th_pathfind.cpp#L179) function currently looks for any hospital tile, it should take a hospital or plot number for a specific search.
+
+#### Clang version
+
+The current clang tools (tidy and format) version is 11. This can be raised, eg to the version in the current LTS of Debian, and all new warnings and formatting changes fixed. See .github/Workflows/Linux.yml for the commands used. Consider using the --fix switch.
 
 #### TODOs in code comments
 
