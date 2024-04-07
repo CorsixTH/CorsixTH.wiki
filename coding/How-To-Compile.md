@@ -103,6 +103,13 @@ or use the alternative movie library FFmpeg:
 
 This includes the FFmpeg movie library.
 
+**For Fedora:**
+
+    sudo dnf install cmake freetype-devel git gcc gcc-c++ lua lua-filesystem lua-lpeg lua-socket lua-sec make SDL2 SDL2-devel SDL2_mixer SDL2_mixer-devel timidity++
+
+In addition, if you would like in game movies, you will need FFMPEG from RPMFusion:
+
+    sudo dnf install ffmpeg ffmpeg-devel
 
 ### Building the program (configuring)
 
