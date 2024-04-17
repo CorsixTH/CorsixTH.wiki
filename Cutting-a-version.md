@@ -71,6 +71,28 @@ The same version will be in the CMAKE_AR variable.
 * Add the resulting CorsixTHInstaller.exe to the release page
 * Create 'portable' zip file, by installing and then zipping the resulting folder. Remove Uninstall.exe from the archive.
 
+### Windows Defender SmartScreen
+Our installers often get flagged by Windows Defender and ask for confirmation to run.\
+<!--![Untitled](https://github.com/CorsixTH/CorsixTH/assets/20030128/c89fbd37-bf9f-4aa4-ab0d-7848bc88775e)-->
+To combat this the release exe should be submitted to Microsoft for Malware Analysis\
+Full guidance: https://learn.microsoft.com/en-gb/microsoft-365/security/defender/submission-guide?view=o365-worldwide \
+
+1. Go to the [Microsoft Defender Submission Portal](https://www.microsoft.com/wdsi/filesubmission)
+2. Choose the "Software Developer" submission option
+3. Login with a Microsoft account
+4. On the form complete the following:
+   - Select the Microsoft security product used to scan the file: `Microsoft Defender Smartscreen`
+   - Company Name: `CorsixTH`
+   - Do you have a Microsoft support case number: `No`
+   - Select the file: `Upload the CorsixTHInstaller.exe`
+   - Should this file be removed from our database at a certain date?: `No`
+   - What do you believe this file is?: `Incorrectly detected as malware/malicious`
+   - Detection name: `Windows protected your PC`
+   - Definition version (recommended): Go to Start > Windows Security > Virus and threat protection > Virus & threat protection updates > Check for updates > Enter the `Security intelligence version` shown
+   - Additional information: `Windows Defender SmartScreen prevented an unrecognized app from starting. Running this app might put your PC at risk. CorsixTHInstaller.exe Publisher: Unknown publisher The installer package exe is detected as a false positive.`
+5. Submit the form. The analysis will take ~24 hours and you will get confirmation once complete. The installer should no longer trigger Smartscreen warnings after 12 more hours.
+
+
 ### See Also:
 [[How To Create Windows Installer]]
 
