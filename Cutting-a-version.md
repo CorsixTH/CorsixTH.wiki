@@ -72,10 +72,11 @@ The same version will be in the CMAKE_AR variable.
 * Create 'portable' zip file, by installing and then zipping the resulting folder. Remove Uninstall.exe from the archive.
 
 ### Windows Defender SmartScreen
-Our installers often get flagged by Windows Defender and ask for confirmation to run.\
+Our installers often get flagged by Windows Defender and ask for confirmation to run.
 <!--![Untitled](https://github.com/CorsixTH/CorsixTH/assets/20030128/c89fbd37-bf9f-4aa4-ab0d-7848bc88775e)-->
-To combat this the release exe should be submitted to Microsoft for Malware Analysis\
-Full guidance: https://learn.microsoft.com/en-gb/microsoft-365/security/defender/submission-guide?view=o365-worldwide \
+To combat this the release exe should be submitted to Microsoft for Malware Analysis
+
+Full guidance: https://learn.microsoft.com/en-gb/microsoft-365/security/defender/submission-guide?view=o365-worldwide
 
 1. Go to the [Microsoft Defender Submission Portal](https://www.microsoft.com/wdsi/filesubmission)
 2. Choose the "Software Developer" submission option
