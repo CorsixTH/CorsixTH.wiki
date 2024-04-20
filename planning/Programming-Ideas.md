@@ -30,6 +30,13 @@ Buildup of litter should result in rat holes appearing in walls, and rats runnin
 
 Estimated Difficulty: 4/5
 
+#### Vomit waves
+
+Vomit waves are caused by litter, rats, and level config values.
+See code comments and https://gamefaqs.gamespot.com/pc/198993-theme-hospital/answers/535206-why-do-patients-vomit
+
+Estimated Difficulty: 2/5 (after rats)
+
 #### Mini Game
 
 There is also a random mini game that would appear sometimes between level changes in the campaign.  It is a challenge to clean up a messy hospital full of rats and litter. The menus are different, the handymen cannot be picked up and there is a timer. The aim was to kill as many rats as the player could before the timer ran out or before the litter had been cleaned up by the handymen. Players had four different types of gun to use that would change (based on what?). The count of the killed rats would be carried forward into the next level, this could be seen in the awards at the end of the first year for the rat killing trophy (or was this a bug?). One of the guns would produce a large explosion similar to a machine exploding.
