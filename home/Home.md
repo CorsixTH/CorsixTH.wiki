@@ -23,9 +23,12 @@ Please use the list of page links which can be found on the right hand side of t
 -----
 ##### Downloads
 
-**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)** 
+**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)**  
+**[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)**
 
-<!-- **[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)** NB: Android hasn't been maintained in years so hiding -->
+##### Fan made music
+[ZenithalRavage's remix of TH music](https://drive.google.com/file/d/1HuA-mCs87fl7tlfJ4btgeOZVfX5k5Du_/view)  
+[Steam discussion of remixes and covers](https://steamcommunity.com/app/535930/discussions/0/1678064284152046880/)
 
 ------
 The link below will take you to our most recent development build of CorsixTH.  As a development build there is a chance that it won't be as stable as the latest release (link above), but you are more than welcome to see what is coming in the next official release and give it a road test.
