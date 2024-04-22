@@ -296,7 +296,7 @@ cmake --build . --config RelWithDebInfo
 
 ### Installing Required Libraries
 
-For personal use most of the libraries can be installed using Homebrew and this is what we will be using to install them. Note: if you plan to redistribute the resulting `CorsixTH.app` you cannot use Homebrew to generate your dependencies; they should be built with the same compile flags and targets as CorsixTH.
+For personal use most of the libraries can be installed using Homebrew and this is what we will be using to install them. Note: if you plan to redistribute the resulting `CorsixTH.app` you cannot use Homebrew to generate your dependencies; they should be built with the same compile flags and targets as CorsixTH. **Users who opt not to use Homebrew (or are redistributing) should see [this page](https://github.com/CorsixTH/CorsixTH/wiki/Compiling-for-MacOS-for-distribution-purposes)**
 
 Install Homebrew now by opening Terminal and using the following command:
 ```sh
