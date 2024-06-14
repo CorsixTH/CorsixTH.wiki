@@ -19,7 +19,7 @@ Application | Status | Windows Example | Linux Example | macOS Example | Notes
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
  Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
-vcpkg | Optional | https://vcpkg.io/en/getting-started | Not Tested | Not Tested | Highly recommended for Windows and necessary for the CMake presets.
+vcpkg | Optional | https://vcpkg.io/en/getting-started | https://vcpkg.io/en/getting-started | https://vcpkg.io/en/getting-started | Highly recommended for Windows and necessary for the CMake presets.
 
 <a name="prerequisitelibraries"></a>
 ## Prerequisite libraries
