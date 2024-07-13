@@ -10,6 +10,7 @@
 - [[Animation Viewer]]
 - [[Custom Levels]]
 -   [[Map Editor]]
+- [[Custom-Campaigns]]
 - [[Theme Hospital Multiplayer]]
 
 **DEVELOPER TOPICS**
