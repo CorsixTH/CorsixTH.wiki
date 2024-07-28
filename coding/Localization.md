@@ -8,6 +8,23 @@ The first one is languages that are already in the original game. Most of the tr
 
 We also have languages that weren't in the original game - Russian and Dutch for example. These are 100% new to the game and at present stand at around 2,500 lines of text.
 
+### Original font character set
+The original game included its own bitmap font for all originally included languages. This is based on the Latin Alphabet and includes some accented letters but not all. The table below summarises all included letters (case sensitive):
+
+| A  | B  | C  | D  | E  | F  | G  | H  | I  | J  |
+|----|----|----|----|----|----|----|----|----|----|
+| K  | L  | M  | N  | O  | P  | Q  | R  | S  | T  |
+| U  | V  | W  | X  | Y  | Z  | a  | b  | c  | d  |
+| e  | f  | g  | h  | i  | j  | k  | l  | m  | n  |
+| o  | p  | q  | r  | s  | t  | u  | v  | w  | x  |
+| y  | z  | Ç  | ü  | é  | â  | ä  | à  | å  | ç  |
+| ê  | ë  | è  | ï  | î  | ì  | Ä  | Å  | É  | æ  |
+| ô  | ö  | ò  | û  | ù  | ÿ  | Ö  | Ü  | á  | í  |
+| ó  | ú  | ñ  | Ñ  | ß  |    |    |    |    |    |
+
+`¿` and `¡`are also supported.\
+If your language would fit in this character set then you do not need to declare the `Font("unicode")` mentioned further down in the `Header` section.
+
 #### Configuration for larger character sets
 
 To use the support for additional TrueType fonts through FreeType2 there are two steps to take:
@@ -116,8 +133,8 @@ To start creating your language, you should create a file called `language_name.
     Inherit("existing_language")
     Encoding(utf8)
 
-Where `"ownname"` is the name of your language in your language itself, `"name"` is the name of your language in English, and `"code1"` etc. are the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language. 
-Note that the `"ownname"` is used for display purposes, so make sure it is written in proper case. For the other entries, the case does not matter. The Font and Encoding directives are used to tell the game that this language needs additional glyphs. **Make sure that the file itself is utf8 encoded.**
+Where `"ownname"` is the name of your language in your language itself, `"name"` is the name of your language in English, and `"code1"` etc. are the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.\
+Note that the `"ownname"` is used for display purposes, so make sure it is written in proper case. For the other entries, the case does not matter. The Font and Encoding directives are used to tell the game that this language needs additional glyphs. See the `Original font character set` section above if you need to include the Font directive. **Make sure that the file itself is utf8 encoded.**\
 To make the process of adding a new language easier, you should include an `Inherit` line so that any strings which you haven't translated yet are still displayed (albeit in the inherited language). Note that until custom translatable sounds are implemented, the inherited language will also provide the receptionist announcements. For example, the last two lines of the header might look like:
 
     Language("Deutsch", "German", "de", "ger", "deu")
