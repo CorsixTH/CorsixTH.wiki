@@ -39,7 +39,7 @@ NB: This list is currently being reviewed and updated
 **Original languages (from original game)**
 
   English  
-  French (Francais)  
+  French (Français)  
   Spanish (Castellano)  
   German (Deutsch)  
   Swedish (Svenska)  
