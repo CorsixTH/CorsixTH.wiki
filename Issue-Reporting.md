@@ -22,7 +22,7 @@ Here be as informative as possible about what has gone wrong. If possible, try t
 Break down the actions you did to get the issue. It can help if you are able to reproduce the issue on reloading the game. If you don't know what steps produce the error, simply provide details about what to focus on in a savegame (see below).
 
 **Save game**\
-This is one of the most important parts of reporting an issue. Having a savegame just before the error occurs can help greatly. CosixTH automatically makes autosaves every month of your game. Usually the most recent autosave will be sufficient enough to capture what happens up to the error. Sometimes a save after the event (if it doesn't crash the game) can also be helpful.
+This is one of the most important parts of reporting an issue. Having a savegame just before the error occurs can help greatly. CorsixTH automatically makes autosaves every month of your game. Usually the most recent autosave will be sufficient enough to capture what happens up to the error. Sometimes a save after the event (if it doesn't crash the game) can also be helpful.
 
 Savegame files aren't supported directly as uploads on GitHub, so will need to put it in a ZIP file first. After that, you can paste the file into the textbox; or click on ``Attach files by dragging & dropping, selecting or pasting them.`` at the bottom.\
 Alternatively, you can upload the file on an external site and link back to it.
