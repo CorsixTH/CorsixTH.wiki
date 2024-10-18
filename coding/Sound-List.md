@@ -75,8 +75,8 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   BM_TV | 31,200 | Blooad machine - tv bit moving up and down | 
   BOMB | 19,792 | Bomb launch | Place litter bomb?
   BONESUP | 38,352 | Bones rising up in jelly machine | 
-  BONUS2 | 29,408 | Pay bonus to a person v.2 | Cash register SFX
-  BONUSAL2 | 46,112 | Pay bonus to all (up wage actually) v.2 | Triple cash register SFX, pay rise granted
+  BONUS2 | 29,408 | Pay bonus to a person v.2 | Cash register SFX, used when accepting staff demands or granting bonus
+  BONUSAL2 | 46,112 | Pay bonus to all (up wage actually) v.2 | Triple cash register SFX, used when manually granting pay rise
   BOO | 63,472 | boo for pharmacy cure failing | Patient killed
   BOOKBACK | 10,928 | Putting book back into bookcase | 
   BOOKPAGE | 21,328 | Book turn page | 
@@ -343,7 +343,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   REQD024 | 66,336 | reqd024.wav | Announcer: "Doctor required in Decontamination"
   RESEARCH | 200,736 | Research loop - bubbles and rat on wheel | Research screen background loop
   ROCKET | 32,464 | Rocket | Shooting at rat with bazooka (bonus level)
-  SACK | 15,488 | Someone getting the sack (a slap) | 
+  SACK | 15,488 | Someone getting the sack (a slap) | Staff member sacked, patient sent home
   SACK001 | 31,008 | sack001.wav | Announcer: "Doctor dismissed"
   SACK002 | 39,200 | sack002.wav | Announcer: "Doctor is leaving"
   SACK003 | 34,912 | sack003.wav | Announcer: "Doctor on the way out"
