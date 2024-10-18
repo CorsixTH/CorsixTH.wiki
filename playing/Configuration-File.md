@@ -12,7 +12,7 @@ Should you need to edit your configuration file by hand, you'll need to find it 
 |--------------------------|--------------------------------------------------|
 | Linux / macOS | `${XDG_CONFIG_HOME}/CorsixTH/config.txt` or `~/.config/CorsixTH/config.txt` |
 | Linux (Flatpak) | `~/.var/app/com.corsixth.corsixth/config/CorsixTH/config.txt` |
-| Windows | `%AppData%\Roaming\CorsixTH\config.txt` |
+| Windows | `%AppData%\CorsixTH\config.txt` |
 
 You can override the location of the configuration file by passing the `--config-file=filename` command-line option, or by creating a file called `config.path.txt` alongside `CorsixTH.lua` and writing a filename in that file.
 
