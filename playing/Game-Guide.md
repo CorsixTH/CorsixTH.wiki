@@ -633,7 +633,7 @@ The last seven icons on the Control Panel only appear if your pointer moves dire
 
 ![staff_list](https://f.cloud.github.com/assets/4965487/2054294/fc1d975e-8ab2-11e3-95e5-dabc0dde6bde.png)
 
-This is where you find a list of all your hired Staff. You can see information regarding their happiness, fatigue, and other concerns as well. You can also perform sackings and bonus payouts from this screen.
+This is where you find a list of all your hired Staff. You can see information regarding their happiness, fatigue, and other concerns as well. You can also perform sackings, bonus payouts, and pay rises from this screen.
 You can use the cursor keys to move from section to section of the Staff Information area, as well as left-clicking the mouse to select the relevant section. If you have a large number of Staff, the big arrow buttons on the left will move you up and down the list, enabling you to see them all.
 
 Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
