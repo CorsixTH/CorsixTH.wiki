@@ -142,7 +142,11 @@ local newx = self:ui.world
     :getHospital(self)
 ```
 
+
 #### Globals
+> camels walk globally, snakes slide locally
+>
+> -- <cite>Alberth289346</cite>
 
 Global variables and global functions should be used sparingly, and must be explicitly declared using `strict_declare_global`. There are several reasons for discouraging the use of globals:
 - Typos in variable names can (in most cases) be caught as accesses to non-existent globals
@@ -162,6 +166,7 @@ Similarly, packages should be saved to a local variable when they are loaded, fo
 local TH = require "TH"
 ```
 
+
 #### Class naming
 
 Class names should use CamelCase, starting with an upper-case character.
@@ -170,7 +175,7 @@ Class names should use CamelCase, starting with an upper-case character.
 
 Global variables should use CamelCase, starting with an upper-case character.
 
-Local variables and table fields should use lower case underscore-separated names (unless they are functions, in which case function-style naming can be used instead).
+Local variables and table fields should use lower case underscore-separated names (unless they are functions, in which case function-style naming can be used instead). Localising a class for later use (e.g. `SeekRoom`) should also use snake_case in lowercase.
 
 Local variables which need to exist in order to discard parts of a multiple-return-value function, but are never otherwise used, should be given a single underscore as a name.
 
@@ -179,6 +184,8 @@ Class fields which should not be referenced externally should have names beginni
 #### Function naming (Lua)
 
 Function names should use CamelCase. Global function names should begin with an upper-case character, whereas locals and method names should begin with a lower-case character.
+
+Function parameters should use snake_case, in lower case.
 
 Private method names should start with an underscore.
 
