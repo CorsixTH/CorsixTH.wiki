@@ -61,8 +61,8 @@ NB: This list is currently being reviewed and updated
   Polish (Polski)  
   Portuguese (Português)  
   Russian (Русский)  
-  Ukrainian (Українська)
-  Japanese (日本語)
+  Ukrainian (Українська)  
+  Japanese (日本語) (coming 2025)
 
 <!-- **Works in progress**
 
