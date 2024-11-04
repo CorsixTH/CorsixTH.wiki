@@ -61,11 +61,13 @@ NB: This list is currently being reviewed and updated
   Polish (Polski)  
   Portuguese (Português)  
   Russian (Русский)  
+  Ukrainian (Українська)
+  Japanese (日本語)
 
-**Works in progress**
+<!-- **Works in progress**
 
   Romanian (Română)  [Abandoned, help wanted]\
-  Latin American Spanish (Español Latinoamericano) [Abandoned, help wanted]
+  Latin American Spanish (Español Latinoamericano) [Abandoned, help wanted] -->
 
 <!-- ### Status
 
