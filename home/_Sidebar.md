@@ -17,7 +17,7 @@
 - **[[Debugger Tutorials]]**
 - **[[Coding Conventions]]**
 - **[[How to Compile]]**
-- [[[Debugger Tutorials]]
+- [[Debugger Tutorials]]
 - [[Coordinate Systems]]
 - [[Cursors]]
 - [[Diseases]]
