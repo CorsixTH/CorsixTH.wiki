@@ -18,7 +18,40 @@ This should also work from parent classes.
 
 This will reload the ProgressReport dialog every time you click the progress report button.
 
+### Using ZeroBrane Studio
+First install ZeroBrane Studio: instructions and downloads can be found on their homepage.
+
+At that point follow the instructions for Remote Debugging.
+Setting up CorsixTH for Debugging:
+
+Launch ZeroBrane Studio and set the Project directory (Project > Project Directory > Choose...) to your CorsixTH/CorsixTH path. Set the Lua Interpreter to Lua 5.4.
+
+Select Project > Start Debugger Server
+
+Open CorsixTH.lua from the project tree view. At the top of CorsixTH.lua add the following:
+
+Windows/MacOS:
+
+local zbs = 'D:/path/to/ZeroBraneStudio'
+package.path = zbs .. '/lualibs/?/?.lua;' .. zbs .. '/lualibs/?.lua;' .. package.path
+package.cpath = zbs .. '/bin/?.dll;' .. zbs ..'/bin/clibs54/?.dll;' .. package.cpath
+require('mobdebug').start()
+
+Linux:
+
+local zbs = '/path/to/ZeroBraneStudio'
+package.path = zbs .. '/lualibs/?/?.lua;' .. zbs .. '/lualibs/?.lua;' .. package.path
+package.cpath = zbs .. '/bin/linux/x64/?.dll;' .. zbs ..'/bin/linux/x64/clibs54/?.dll;' .. package.cpath
+require('mobdebug').start()
+
+Some adjustment may be necessary, e.g. if you are not using 64bit Lua 5.4
+
+Save the file and launch CorsixTH as normal. If everything worked properly the game will freeze and ZeroBrane Studio's output window will say "Debugging session started in ..."
+
+Consult the documentation for more information.
+
 ### Using The Eclipse LDT plugin's Lua Debugger
+**WARNING: Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers**
 
 Instructions for setting up Eclipse to debug CorsixTH's Lua scripts when they are executed by Lua 5.3 can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS)#setup_lua_debugging).
 
@@ -145,3 +178,6 @@ counter_one == 2
 This view will be available in the "Debug" perspective: its purpose is to allow you to define expressions to be re-evaluated as you step through code:
 
 !["Expressions" View Screenshot](https://www.mediafire.com/convkey/6f37/3p9anqxulxargam6g.jpg)
+
+### General Troubleshooting
+* Debuggers that depend on luasocket may not work if CorsixTH is compiled statically as is the case of the default linux-vcpkg and all macos CMake presets. If you see errors such as function set_top is not defined you may need to compile CorsixTH with dynamic libs.
