@@ -7,8 +7,7 @@ Please use the list of page links which can be found on the right hand side of t
 **[[Game Guide]]**  
 **[[Hotkeys]]**  
 **[[Frequently Asked Questions]]**  
-**[[How To Compile]]**  
-**[[Setting Up Eclipse (Any OS)]]**  
+**[[How To Compile]]**   
 **[[Debugger Tutorials]]**  
 
 **Links to other related websites for CorsixTH**   
