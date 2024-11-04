@@ -1,6 +1,7 @@
 <a name="top"></a>
 
 **Update: The _Preconfigured CorsixTH Eclipse Project_ has been removed from the repository. Please make your own project instead.**
+**Warning: Eclipse support for Lua development has not seen active development in a number of years. It is no longer recommended by the CorsixTH developers**
 
 ### Page Contents
 1. [Install A JRE](#install_jre)
