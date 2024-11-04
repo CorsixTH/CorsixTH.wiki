@@ -38,7 +38,6 @@
   - [[Rendering Engines]]
 - [[Research]]
 - [[RNC]]
-- [[Setting Up Eclipse (Any OS)]]
 - [[Test Procedure]]
 - [[Version Numbers]]
 
