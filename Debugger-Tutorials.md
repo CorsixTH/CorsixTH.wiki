@@ -66,7 +66,7 @@ debugger.lua>
 
 At this point you can use the commands documented in their [README.md](https://github.com/slembcke/debugger.lua?tab=readme-ov-file#-debugger-commands) or see the list by typing `h[enter]`
 
-Debugger.lua is supported even in statically built environments.
+Unlike debuggers that depend on luasocket or other C modules, debugger.lua is compatible with a statically compiled CorsixTH.
 
 ### Using The Eclipse LDT plugin's Lua Debugger
 **WARNING: Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers**
