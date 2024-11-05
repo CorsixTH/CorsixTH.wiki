@@ -1,23 +1,5 @@
 ## Lua Debuggers
 
-### Developer mode
-
-A developer mode which dynamically reloads Lua.
-
-See the [github patch](https://gist.github.com/4034387).
-
-Put this in the classes you need to reload data from.
-This should also work from parent classes.
-
-#### Example
-
-    function UIBottomPanel:dialogStatus()
-      self:reloadFile("dialogs/fullscreen/progress_report.lua")
-      self:addDialog(UIProgressReport(self.ui))
-    end
-
-This will reload the ProgressReport dialog every time you click the progress report button.
-
 ### Using ZeroBrane Studio
 First install ZeroBrane Studio: instructions and downloads can be found on their homepage.
 
@@ -196,6 +178,25 @@ counter_one == 2
 This view will be available in the "Debug" perspective: its purpose is to allow you to define expressions to be re-evaluated as you step through code:
 
 !["Expressions" View Screenshot](https://www.mediafire.com/convkey/6f37/3p9anqxulxargam6g.jpg)
+
+
+### Live Code Reloading
+
+A developer mode which dynamically reloads Lua.
+
+See the [github patch](https://gist.github.com/4034387).
+
+Put this in the classes you need to reload data from.
+This should also work from parent classes.
+
+#### Example
+
+    function UIBottomPanel:dialogStatus()
+      self:reloadFile("dialogs/fullscreen/progress_report.lua")
+      self:addDialog(UIProgressReport(self.ui))
+    end
+
+This will reload the ProgressReport dialog every time you click the progress report button.
 
 ### General Troubleshooting
 * Debuggers that depend on luasocket may not work if CorsixTH is compiled statically as is the case of the default linux-vcpkg and all macos CMake presets. If you see errors such as function set_top is not defined you may need to compile CorsixTH with dynamic libs.
