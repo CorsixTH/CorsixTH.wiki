@@ -1,5 +1,11 @@
 ## Lua Debuggers
 
+There are many debuggers for Lua code of which a few that are known to work with CorsixTH are included here.
+
+[ZeroBrane Studio](https://studio.zerobrane.com/) is a small Lua IDE providing a conventional integrated experience for developing and debugging. It uses [MobDebug](https://github.com/pkulchenko/MobDebug) which communicates over a TCP socket (using luasocket) back to the IDE. You might choose ZeroBrane for the ability to add/remove breakpoints on the fly, or for the conventional GUI experience with nice features like the ability to hover over a symbol and see the value. You might not choose ZeroBrane because of the additional effort to setup, because LuaSocket doesn't work in your environment, or because it slows down execution when enabled.
+
+[Debugger.lua](https://github.com/slembcke/debugger.lua) is a single standalone lua script that can be loaded into the application and interacts with the developer through stdin/out on the terminal. You might choose Debugger.lua because you like debugging from the terminal, because it is relatively easy to integrate, or because other debuggers don't work in your environment. You might not choose Debugger.lua because it doesn't support live updating of breakpoints, or because you prefer debuggers that integrate with a code view or editor.
+
 ### Using ZeroBrane Studio
 First install ZeroBrane Studio: instructions and downloads can be found on their homepage.
 
