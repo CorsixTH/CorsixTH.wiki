@@ -51,6 +51,23 @@ Save the file and launch CorsixTH as normal. If everything worked properly the g
 
 Consult the documentation for more information.
 
+### Using debugger.lua
+
+Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
+
+In the file you want to break in add `local dbg = require('debugger')` and at the points you want the breakpoint call `dbg()`
+
+Run CorsixTH from a terminal window, when the breakpoint is hit you will be prompted e.g.:
+```
+debugger.lua: Loaded for Lua 5.4
+break via dbg() => /home/stephen/projects/CorsixTH/CorsixTH/CorsixTH.lua:36 in chunk at /home/stephen/projects/CorsixTH/CorsixTH/CorsixTH.lua:0
+debugger.lua>
+```
+
+At this point you can use the commands documented in their [README.md](https://github.com/slembcke/debugger.lua?tab=readme-ov-file#-debugger-commands)
+
+Debugger.lua is supported even in statically built environments.
+
 ### Using The Eclipse LDT plugin's Lua Debugger
 **WARNING: Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers**
 
