@@ -144,9 +144,6 @@ local newx = self:ui.world
 
 
 #### Globals
-> camels walk globally, snakes slide locally
->
-> -- <cite>Alberth289346</cite>
 
 Global variables and global functions should be used sparingly, and must be explicitly declared using `strict_declare_global`. There are several reasons for discouraging the use of globals:
 - Typos in variable names can (in most cases) be caught as accesses to non-existent globals
@@ -172,6 +169,9 @@ local TH = require "TH"
 Class names should use CamelCase, starting with an upper-case character.
 
 #### Variable & field naming
+> camels walk globally, snakes slide locally
+>
+> -- <cite>Alberth289346</cite>
 
 Global variables should use CamelCase, starting with an upper-case character.
 
