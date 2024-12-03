@@ -206,26 +206,31 @@ Fields | Effect
 
 #### win_criteria and lose_criteria
 
-Here winning and losing conditions are defined each table element is defined to  specify the following possible crieria:
-
-1 = Total reputation
-
-2 = Total balance
-
-3 = Percentage of all patients your hospital has treated
-
-4 = Percentage people that have been cured
-
-5 = Percentage people that have been killed
-
-6 = Hospital value
-
+End game conditions are defined in this section. They are in groups, which may contain only one. The five numbers have the following purpose.
 
 Fields | Effect
 -------|-------
-  Criteria | The number of the criteria being defined
+  Criteria | The number of the criteria being defined, from the second table
+  MaxMin | Should the hospital be above (1) or below (0) the value
   Value | The value for this criteria to be met
+  Group | The group number, which must all be met at the same time
+  Bound | The minimum/maximum (depending on MaxMin) value required to show up in the progress report
 
+The first six criteria are original to Theme Hospital 1997. After that are CorsixTH specific additions.
+
+Number | Criteria
+---|---
+0 | (No criteria)
+1 | Total reputation
+2 | Total balance
+3 | Percentage of successfully treated patients
+4 | Total cure count
+5 | Percentage people that have been killed
+6 | Hospital value
+7 | Staff happiness percentage
+8 | Patient happiness percentage
+
+Staff and patient happiness are averages of the hospital's residents. As humans start off with 100% happiness, the average happiness of a small hospital will be positively impacted by each new addition, and less noticably so when it is busier. When there are no patients or staff, a value of 50% is returned.
 
 ##### New Variables
 
