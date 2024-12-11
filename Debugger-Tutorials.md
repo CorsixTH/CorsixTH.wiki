@@ -6,7 +6,7 @@ There are many debuggers for Lua code of which a few that are known to work with
 
 [Debugger.lua](https://github.com/slembcke/debugger.lua) is a single standalone lua script that can be loaded into the application and interacts with the developer through stdin/out on the terminal. You might choose Debugger.lua because you like debugging from the terminal, because it is relatively easy to integrate, or because other debuggers don't work in your environment. You might not choose Debugger.lua because it doesn't support live updating of breakpoints, or because you prefer debuggers that integrate with a code view or editor.
 
-You may prefer some other lua debugger library alternative than `Debugger.lua` listed here.
+You may prefer some other lua debugger library alternative than `Debugger.lua` listed [here](http://lua-users.org/wiki/DebuggingLuaCode).
 
 Instructions below based on 'ZeroBrane Studio v2.01 2023' 
 
