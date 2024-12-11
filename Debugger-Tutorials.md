@@ -6,19 +6,28 @@ There are many debuggers for Lua code of which a few that are known to work with
 
 [Debugger.lua](https://github.com/slembcke/debugger.lua) is a single standalone lua script that can be loaded into the application and interacts with the developer through stdin/out on the terminal. You might choose Debugger.lua because you like debugging from the terminal, because it is relatively easy to integrate, or because other debuggers don't work in your environment. You might not choose Debugger.lua because it doesn't support live updating of breakpoints, or because you prefer debuggers that integrate with a code view or editor.
 
+You may prefer some other lua debugger library alternative than `Debugger.lua` listed here.
+
+Instructions below based on 'ZeroBrane Studio v2.01 2023' 
+
 ### Using ZeroBrane Studio
-First install ZeroBrane Studio: instructions and downloads can be found on their homepage.
+
+1. Install ZeroBrane Studio: instructions and downloads can be found on their homepage.
 
 At that point follow the instructions for Remote Debugging.
 Setting up CorsixTH for Debugging:
 
-Launch ZeroBrane Studio and set the Project directory (Project > Project Directory > Choose...) to your CorsixTH/CorsixTH path. Set the Lua Interpreter to Lua 5.4.
+2. Launch ZeroBrane Studio and set the Project directory (`Project > Project Directory > Choose...`) to your `.../CorsixTH/CorsixTH` path (where `Lua` folder located). 
 
-Select Project > Start Debugger Server
+3. Set the Lua Interpreter to Lua 5.4 (`Project > Lua Interpreter > Lua 5.4`).
 
-Open CorsixTH.lua from the project tree view. At the top of CorsixTH.lua add the following:
+4. Start Debugger Server (`Project > Start Debugger Server`).
 
-Windows/MacOS:
+5. Open `CorsixTH.lua` from the project tree view (`View > Project/FileTree Windows`). 
+
+6. At the top of `CorsixTH.lua` add the following:
+
+Windows:
 ```lua
 local zbs = 'D:/path/to/ZeroBraneStudio'
 package.path = zbs .. '/lualibs/?/?.lua;' .. zbs .. '/lualibs/?.lua;' .. package.path
@@ -33,19 +42,44 @@ package.path = zbs .. '/lualibs/?/?.lua;' .. zbs .. '/lualibs/?.lua;' .. package
 package.cpath = zbs .. '/bin/linux/x64/?.dll;' .. zbs ..'/bin/linux/x64/clibs54/?.dll;' .. package.cpath
 require('mobdebug').start()
 ```
+
+macOS:
+```lua
+local zbs = '/path/to/ZeroBraneStudio.app/Contents/ZeroBraneStudio'
+package.path = zbs .. '/lualibs/?/?.lua;' .. zbs .. '/lualibs/?.lua;' .. package.path
+package.cpath = zbs .. '/bin/?.dylib;' .. zbs ..'/bin/clibs54/?.dylib;' .. package.cpath
+require('mobdebug').start()
+```
+
+Save the file.
 Some adjustment may be necessary, e.g. if you are not using 64bit Lua 5.4
 
-Save the file and launch CorsixTH as normal. If everything worked properly the game will freeze and ZeroBrane Studio's output window will say "Debugging session started in ..."
+7. Launch CorsixTH as normal. If everything worked properly the game will freeze and ZeroBrane Studio's output window will say "Debugging session started in ..."
+
+If on CorsixTH launch you get error:
+`core.dylib' not valid for use in process: mapping process and mapped file (non-platform) have different Team IDs.` try to run `codesign --remove-signature CorsixTH.app` where `CorsixTH.app` is app you launch.
+
+You can unfreeze game window by press `Project > Continue` and it will continue normal execution.
 
 Consult the documentation for more information.
 
-### Using debugger.lua
+### Using `debugger.lua` for debugging
 
-Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
+8. Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `../CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
 
-In the file you want to break in add `local dbg = require('debugger')` and at the points you want the breakpoint call `dbg()`
+9. In the `.lua` file you want to break in add `local dbg = require('debugger')` at the top and at the points you want the breakpoint call `dbg()`
 
-Run CorsixTH from a terminal window, when the breakpoint is hit you will be prompted e.g.:
+10. Now run CorsixTH from a terminal window in command-line mode:
+
+for macOS:
+
+* Open `Terminal.app`. In Terminal:
+* Execute command `cd path_to_your_CorsixTH.app`.
+* Execute command `cd Contents/MacOS/`.
+* Execute command `./CorsixTH`.
+
+11. When your breakpoint is hit you will be prompted in Terminal window e.g.:
+
 ```
 debugger.lua: Loaded for Lua 5.4
 break via dbg() => /home/stephen/projects/CorsixTH/CorsixTH/CorsixTH.lua:36 in chunk at /home/stephen/projects/CorsixTH/CorsixTH/CorsixTH.lua:0
@@ -54,7 +88,12 @@ debugger.lua>
 
 At this point you can use the commands documented in their [README.md](https://github.com/slembcke/debugger.lua?tab=readme-ov-file#-debugger-commands) or see the list by typing `h[enter]`
 
-Unlike debuggers that depend on luasocket or other C modules, debugger.lua is compatible with a statically compiled CorsixTH.
+If the game closed at this step this mean that something went wrong.
+
+Unlike debuggers that depend on `luasocket` or other C modules, `debugger.lua` is compatible with a statically compiled CorsixTH.
+
+
+
 
 ### Using The Eclipse LDT plugin's Lua Debugger
 **WARNING: Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers**
