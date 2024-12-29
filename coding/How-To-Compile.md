@@ -36,7 +36,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | N/A | N/A | SoundFont needed for MIDI playback on Windows if Audio is enabled (and custom SoundFont file not configured) ||  
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
-[Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | If not present on Linux, then background MIDIs may not be played.
+[FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | N/A | If not present then background MIDIs may not be played or may not be played correctly.
 [FFmpeg](http://ffmpeg.org/) | 4.x (version 7 is untested) | Optional | Optional | Optional | FFmpeg is required for movie support.
 [LibAV](https://www.libav.org/) | N/A | N/A | N/A | N/A | LibAV is **NOT SUPPORTED** as of CorsixTH 0.66 (previous versions supported 11.1+). Use FFmpeg instead.
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
@@ -87,7 +87,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
 **For Ubuntu/Debian-based distributions:**
 
-    sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev timidity libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
+    sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev fluidsynth libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
 
 In addition, if you would like in game movies you can either use LibAV (for versions before CorsixTH 0.66)
 
@@ -99,13 +99,13 @@ or use the alternative movie library FFmpeg:
 
 **For Arch Linux:**
 
-    sudo pacman -Sy base-devel cmake lua53 lua53-filesystem lua53-lpeg sdl2 sdl2_mixer timidity++ ffmpeg
+    sudo pacman -Sy base-devel cmake lua53 lua53-filesystem lua53-lpeg sdl2 sdl2_mixer fluidsynth ffmpeg
 
 This includes the FFmpeg movie library.
 
 **For Fedora:**
 
-    sudo dnf install cmake freetype-devel git gcc gcc-c++ lua lua-filesystem lua-lpeg lua-socket lua-sec make SDL2 SDL2-devel SDL2_mixer SDL2_mixer-devel timidity++
+    sudo dnf install cmake freetype-devel git gcc gcc-c++ lua lua-filesystem lua-lpeg lua-socket lua-sec make SDL2 SDL2-devel SDL2_mixer SDL2_mixer-devel fluidsynth
 
 In addition, if you would like in game movies, you will need FFMPEG from RPMFusion:
 
