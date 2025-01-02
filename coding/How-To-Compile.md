@@ -37,7 +37,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
 [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | N/A | If not present then background MIDIs may not be played or may not be played correctly.
-[FFmpeg](http://ffmpeg.org/) | 4.x (version 7 is untested) | Optional | Optional | Optional | FFmpeg is required for movie support.
+[FFmpeg](http://ffmpeg.org/) | 4.x | Optional | Optional | Optional | FFmpeg is required for movie support.
 [LibAV](https://www.libav.org/) | N/A | N/A | N/A | N/A | LibAV is **NOT SUPPORTED** as of CorsixTH 0.66 (previous versions supported 11.1+). Use FFmpeg instead.
 [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
 [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
