@@ -118,7 +118,7 @@ TODO
 
 #### Theme Hospital library
 
-A selection of Theme Hospital related classes and functions will always be available via {{{require "TH"}}}.
+A selection of Theme Hospital related classes and functions will always be available via `require "TH"`.
 
 **`TH.LoadStrings(string)`**
 
@@ -140,11 +140,11 @@ Wraps the C++ class **`THMap`**.
   **`setWallDrawFlags`** | **`THMap::setAllWallDrawFlags`** | **`l_map_setwallflags`**
   **`updateRoomBlueprint`** | **`THMap::getWidth`**, **`THMap::getHeight`**, **`THMap::getNodeUnchecked`** | **`l_map_updateblueprint`**
   **`updateShadows`** | **`THMap::updateShadows`** | **`l_map_updateshadows`**
-  **{{{markRoom}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}**, **{{{THMap::updatePathfinding}}}**, **{{{THMap::updateShadows}}}** | **{{{l_map_mark_room}}}**
-  **{{{unmarkRoom}}}** | **{{{THMap::getWidth}}}**, **{{{THMap::getHeight}}}**, **{{{THMap::getNodeUnchecked}}}**, **{{{THMap::getOriginalNodeUnchecked}}}**, **{{{THMap::updatePathfinding}}}**, **{{{THMap::updateShadows}}}** | **{{{l_map_unmark_room}}}**
-  **{{{setSheet}}}** | **{{{THMap::setBlockSheet}}}** | **{{{l_map_set_sheet}}}**
-  **{{{draw}}}** | **{{{THMap::draw}}}** | **{{{l_map_draw}}}**
-  **{{{hitTestObjects}}}** | **{{{THMap::hitTest}}}** | **{{{l_map_hittest}}}**
+  **`markRoom`** | **`THMap::getWidth`**, **`THMap::getHeight`**, **`THMap::getNodeUnchecked`**, **`THMap::updatePathfinding`**, **`THMap::updateShadows`** | **`l_map_mark_room`**
+  **`unmarkRoom`** | **`THMap::getWidth`**, **`THMap::getHeight`**, **`THMap::getNodeUnchecked`**, **`THMap::getOriginalNodeUnchecked`**, **`THMap::updatePathfinding`**, **`THMap::updateShadows`** | **`l_map_unmark_room`**
+  **`setSheet`** | **`THMap::setBlockSheet`** | **`l_map_set_sheet`**
+  **`draw`** | **`THMap::draw`** | **`l_map_draw`**
+  **`hitTestObjects`** | **`THMap::hitTest`** | **`l_map_hittest`**
 
 
 
@@ -177,11 +177,11 @@ Wraps the C++ class **`THSpriteSheet`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  metamethod **{{{__len}}}** | **{{{THSpriteSheet::getSpriteCount}}}** | **{{{l_spritesheet_count}}}**
-  **{{{load}}}** | **{{{THSpriteSheet::loadFromTHFile}}}** | **{{{l_spritesheet_load}}}**
-  **{{{setPalette}}}** | **{{{THSpriteSheet::setPalette}}}** | **{{{l_spritesheet_set_pal}}}**
-  **{{{size}}}** | **{{{THSpriteSheet::getSpriteCount}}}**, **{{{THSpriteSheet::getSpriteSizeUnchecked}}}** | **{{{l_spritesheet_size}}}**
-  **{{{draw}}}** | **{{{THSpriteSheet::drawSprite}}}** | **{{{l_spritesheet_draw}}}**
+  metamethod **`__len`** | **`THSpriteSheet::getSpriteCount`** | **`l_spritesheet_count`**
+  **`load`** | **`THSpriteSheet::loadFromTHFile`** | **`l_spritesheet_load`**
+  **`setPalette`** | **`THSpriteSheet::setPalette`** | **`l_spritesheet_set_pal`**
+  **`size`** | **`THSpriteSheet::getSpriteCount`**, **`THSpriteSheet::getSpriteSizeUnchecked`** | **`l_spritesheet_size`**
+  **`draw`** | **`THSpriteSheet::drawSprite`** | **`l_spritesheet_draw`**
 
 
 
@@ -192,11 +192,11 @@ Wraps the C++ class **`THFont`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{sizeOf}}}** | **{{{THFont::getTextSize}}}** | **{{{l_font_get_size}}}**
-  **{{{setSheet}}}** | **{{{THFont::setSpriteSheet}}}** | **{{{l_font_set_spritesheet}}}**
-  **{{{setSeparation}}}** | **{{{THFont::setSeparation}}}** | **{{{l_font_set_sep}}}**
-  **{{{draw}}}** | **{{{THFont::getTextSize}}}**, **{{{THFont::drawText}}}** | **{{{l_font_draw}}}**
-  **{{{drawWrapped}}}** | **{{{THFont::drawTextWrapped}}}** | **{{{l_font_draw_wrapped}}}**
+  **`sizeOf`** | **`THFont::getTextSize`** | **`l_font_get_size`**
+  **`setSheet`** | **`THFont::setSpriteSheet`** | **`l_font_set_spritesheet`**
+  **`setSeparation`** | **`THFont::setSeparation`** | **`l_font_set_sep`**
+  **`draw`** | **`THFont::getTextSize`**, **`THFont::drawText`** | **`l_font_draw`**
+  **`drawWrapped`** | **`THFont::drawTextWrapped`** | **`l_font_draw_wrapped`**
 
 
 
@@ -207,8 +207,8 @@ Wraps the C++ class **`THLayers_t`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  metamethod **{{{__index}}}** | **{{{THLayers_t::iLayerContents}}}** | **{{{l_layers_get}}}**
-  metamethod **{{{__newindex}}}** | **{{{THLayers_t::iLayerContents}}}** | **{{{l_layers_set}}}**
+  metamethod **`__index`** | **`THLayers_t::iLayerContents`** | **`l_layers_get`**
+  metamethod **`__newindex`** | **`THLayers_t::iLayerContents`** | **`l_layers_set`**
 
 
 
@@ -219,12 +219,12 @@ Wraps the C++ class **`THAnimationManager`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{load}}}** | **{{{THAnimationManager::loadFromTHFile}}}** | **{{{l_anims_load}}}**
-  **{{{setSheet}}}** | **{{{THAnimationManager::setSpriteSheet}}}** | **{{{l_anims_set_spritesheet}}}**
-  **{{{getFirstFrame}}}** | **{{{THAnimationManager::getFirstFrame}}}** | **{{{l_anims_getfirst}}}**
-  **{{{getNextFrame}}}** | **{{{THAnimationManager::getNextFrame}}}** | **{{{l_anims_getnext}}}**
-  **{{{setAnimationGhostPalette}}}** | **{{{THAnimationManager::setAnimationAltPaletteMap}}}** | **{{{l_anims_set_alt_pal}}}**
-  **{{{draw}}}** | **{{{THAnimationManager::drawFrame}}}** | **{{{l_anims_draw}}}**
+  **`load`** | **`THAnimationManager::loadFromTHFile`** | **`l_anims_load`**
+  **`setSheet`** | **`THAnimationManager::setSpriteSheet`** | **`l_anims_set_spritesheet`**
+  **`getFirstFrame`** | **`THAnimationManager::getFirstFrame`** | **`l_anims_getfirst`**
+  **`getNextFrame`** | **`THAnimationManager::getNextFrame`** | **`l_anims_getnext`**
+  **`setAnimationGhostPalette`** | **`THAnimationManager::setAnimationAltPaletteMap`** | **`l_anims_set_alt_pal`**
+  **`draw`** | **`THAnimationManager::drawFrame`** | **`l_anims_draw`**
 
 
 
@@ -235,26 +235,26 @@ Wraps the C++ class **`THAnimation`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{setAnimation}}}** | **{{{THAnimation::setFlags}}}**, **{{{THAnimation::setAnimation}}}** | **{{{l_anim_set_anim}}}**
-  **{{{setMorph}}}** | **{{{THAnimation::setMorphTarget}}}** | **{{{l_anim_set_morph}}}**
-  **{{{setFrame}}}** | **{{{THAnimation::setFrame}}}** | **{{{l_anim_set_frame}}}**
-  **{{{getAnimation}}}** | **{{{THAnimation::getAnimation}}}** | **{{{l_anim_get_anim}}}**
-  **{{{setTile}}}** | **{{{THAnimation::removeFromTile}}}**, **{{{THAnimation::attachToTile}}}** | **{{{l_anim_set_tile}}}**
-  **{{{getTile}}}** | **{{{THAnimation::getPrevious}}}** | **{{{l_anim_get_tile}}}**
-  **{{{setFlag}}}** | **{{{THAnimation::setFlags}}}** | **{{{l_anim_set_flag}}}**
-  **{{{setPartialFlag}}}** | **{{{THAnimation::setFlags}}}**, **{{{THAnimation::getFlags}}}** | **{{{l_anim_set_flag_partial}}}**
-  **{{{getFlag}}}** | **{{{THAnimation::getFlags}}}** | **{{{l_anim_get_flag}}}**
-  **{{{makeVisible}}}** | **{{{THAnimation::setFlags}}}**, **{{{THAnimation::getFlags}}}** | **{{{l_anim_make_visible}}}**
-  **{{{makeInvisible}}}** | **{{{THAnimation::setFlags}}}**, **{{{THAnimation::getFlags}}}** | **{{{l_anim_make_invisible}}}**
-  **{{{setTag}}}** |  | **{{{l_anim_set_tag}}}**
-  **{{{getTag}}}** |  | **{{{l_anim_get_tag}}}**
-  **{{{setPosition}}}** | **{{{THAnimation::setPosition}}}** | **{{{l_anim_set_position}}}**
-  **{{{getPosition}}}** | **{{{THAnimation::getX}}}**, **{{{THAnimation::getY}}}** | **{{{l_anim_get_position}}}**
-  **{{{setSpeed}}}** | **{{{THAnimation::setSpeed}}}** | **{{{l_anim_set_speed}}}**
-  **{{{setLayer}}}** | **{{{THAnimation::setLayer}}}** | **{{{l_anim_set_layer}}}**
-  **{{{setHitTestResult}}}** |  | **{{{l_anim_set_hitresult}}}**
-  **{{{tick}}}** | **{{{THAnimation::tick}}}** | **{{{l_anim_tick}}}**
-  **{{{draw}}}** | **{{{THAnimation::draw}}}** | **{{{l_anim_draw}}}**
+  **`setAnimation`** | **`THAnimation::setFlags`**, **`THAnimation::setAnimation`** | **`l_anim_set_anim`**
+  **`setMorph`** | **`THAnimation::setMorphTarget`** | **`l_anim_set_morph`**
+  **`setFrame`** | **`THAnimation::setFrame`** | **`l_anim_set_frame`**
+  **`getAnimation`** | **`THAnimation::getAnimation`** | **`l_anim_get_anim`**
+  **`setTile`** | **`THAnimation::removeFromTile`**, **`THAnimation::attachToTile`** | **`l_anim_set_tile`**
+  **`getTile`** | **`THAnimation::getPrevious`** | **`l_anim_get_tile`**
+  **`setFlag`** | **`THAnimation::setFlags`** | **`l_anim_set_flag`**
+  **`setPartialFlag`** | **`THAnimation::setFlags`**, **`THAnimation::getFlags`** | **`l_anim_set_flag_partial`**
+  **`getFlag`** | **`THAnimation::getFlags`** | **`l_anim_get_flag`**
+  **`makeVisible`** | **`THAnimation::setFlags`**, **`THAnimation::getFlags`** | **`l_anim_make_visible`**
+  **`makeInvisible`** | **`THAnimation::setFlags`**, **`THAnimation::getFlags`** | **`l_anim_make_invisible`**
+  **`setTag`** |  | **`l_anim_set_tag`**
+  **`getTag`** |  | **`l_anim_get_tag`**
+  **`setPosition`** | **`THAnimation::setPosition`** | **`l_anim_set_position`**
+  **`getPosition`** | **`THAnimation::getX`**, **`THAnimation::getY`** | **`l_anim_get_position`**
+  **`setSpeed`** | **`THAnimation::setSpeed`** | **`l_anim_set_speed`**
+  **`setLayer`** | **`THAnimation::setLayer`** | **`l_anim_set_layer`**
+  **`setHitTestResult`** |  | **`l_anim_set_hitresult`**
+  **`tick`** | **`THAnimation::tick`** | **`l_anim_tick`**
+  **`draw`** | **`THAnimation::draw`** | **`l_anim_draw`**
 
 
 
@@ -265,12 +265,12 @@ Wraps the C++ class **`THPathfinder`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{findDistance}}}** | **{{{THPathfinder::findPath}}}**, **{{{THPathfinder::getPathLength}}}** | **{{{l_path_distance}}}**
-  **{{{isReachableFromHospital}}}** | **{{{THPathfinder::findPathToHospital}}}**, **{{{THPathfinder::getPathEnd}}}** | **{{{l_path_is_reachable_from_hospital}}}**
-  **{{{findPath}}}** | **{{{THPathfinder::findPath}}}**, **{{{THPathfinder::pushResult}}}** | **{{{l_path_path}}}**
-  **{{{findIdleTile}}}** | **{{{THPathfinder::findIdleTile}}}**, **{{{THPathfinder::getPathEnd}}}** | **{{{l_path_idle}}}**
-  **{{{findObject}}}** | **{{{THPathfinder::visitObjects}}}** | **{{{l_path_visit}}}**
-  **{{{setMap}}}** | **{{{THPathfinder::setDefaultMap}}}** | **{{{l_path_set_map}}}**
+  **`findDistance`** | **`THPathfinder::findPath`**, **`THPathfinder::getPathLength`** | **`l_path_distance`**
+  **`isReachableFromHospital`** | **`THPathfinder::findPathToHospital`**, **`THPathfinder::getPathEnd`** | **`l_path_is_reachable_from_hospital`**
+  **`findPath`** | **`THPathfinder::findPath`**, **`THPathfinder::pushResult`** | **`l_path_path`**
+  **`findIdleTile`** | **`THPathfinder::findIdleTile`**, **`THPathfinder::getPathEnd`** | **`l_path_idle`**
+  **`findObject`** | **`THPathfinder::visitObjects`** | **`l_path_visit`**
+  **`setMap`** | **`THPathfinder::setDefaultMap`** | **`l_path_set_map`**
 
 
 
@@ -281,9 +281,9 @@ Wraps the C++ class **`THCursor`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{load}}}** | **{{{THCursor::createFromSprite}}}** | **{{{l_cursor_load}}}**
-  **{{{use}}}** | **{{{THCursor::use}}}** | **{{{l_cursor_use}}}**
-  **{{{setPosition}}}** |  | **{{{l_cursor_position}}}**
+  **`load`** | **`THCursor::createFromSprite`** | **`l_cursor_load`**
+  **`use`** | **`THCursor::use`** | **`l_cursor_use`**
+  **`setPosition`** |  | **`l_cursor_position`**
 
 
 
@@ -294,13 +294,13 @@ Wraps the C++ class **`THRenderTarget`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
 ---|---|---
-  **{{{fillBlack}}}** | **{{{THRenderTarget::fillBlack}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_fill_black}}}**
-  **{{{startFrame}}}** | **{{{THRenderTarget::startFrame}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_start_frame}}}**
-  **{{{endFrame}}}** | **{{{THRenderTarget::endFrame}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_end_frame}}}**
-  **{{{nonOverlapping}}}** | **{{{THRenderTarget::startNonOverlapping}}}**, **{{{THRenderTarget::finishNonOverlapping}}}** | **{{{l_surface_nonoverlapping}}}**
-  **{{{mapRGB}}}** | **{{{THRenderTarget::mapColour}}}** | **{{{l_surface_map}}}**
-  **{{{drawRect}}}** | **{{{THRenderTarget::fillRect}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_rect}}}**
-  **{{{takeScreenshot}}}** | **{{{THRenderTarget::takeScreenshot}}}**, **{{{THRenderTarget::getLastError}}}** | **{{{l_surface_screenshot}}}**
+  **`fillBlack`** | **`THRenderTarget::fillBlack`**, **`THRenderTarget::getLastError`** | **`l_surface_fill_black`**
+  **`startFrame`** | **`THRenderTarget::startFrame`**, **`THRenderTarget::getLastError`** | **`l_surface_start_frame`**
+  **`endFrame`** | **`THRenderTarget::endFrame`**, **`THRenderTarget::getLastError`** | **`l_surface_end_frame`**
+  **`nonOverlapping`** | **`THRenderTarget::startNonOverlapping`**, **`THRenderTarget::finishNonOverlapping`** | **`l_surface_nonoverlapping`**
+  **`mapRGB`** | **`THRenderTarget::mapColour`** | **`l_surface_map`**
+  **`drawRect`** | **`THRenderTarget::fillRect`**, **`THRenderTarget::getLastError`** | **`l_surface_rect`**
+  **`takeScreenshot`** | **`THRenderTarget::takeScreenshot`**, **`THRenderTarget::getLastError`** | **`l_surface_screenshot`**
 
 
 
@@ -310,11 +310,11 @@ Wraps the C++ class **`THSoundArchive`**.
 
   **Lua method** | **C++ function(s)** | **Glue function**
   ---|---|---
-  metamethod **`__len`** | **{{{THSoundArchive::getSoundCount}}}** | **{{{l_soundarc_count}}}**
-  **{{{load}}}** | **{{{THSoundArchive::loadFromTHFile}}}** | **{{{l_soundarc_load}}}**
-  **{{{getFilename}}}** | **{{{THSoundArchive::getSoundFilename}}}** | **{{{l_soundarc_filename}}}**
-  **{{{getDuration}}}** | **{{{THSoundArchive::getSoundDuration}}}** | **{{{l_soundarc_duration}}}**
-  **{{{getFileData}}}** | **{{{THSoundArchive::loadSound}}}** | **{{{l_soundarc_filedata}}}**
+  metamethod **`__len`** | **`THSoundArchive::getSoundCount`** | **`l_soundarc_count`**
+  **`load`** | **`THSoundArchive::loadFromTHFile`** | **`l_soundarc_load`**
+  **`getFilename`** | **`THSoundArchive::getSoundFilename`** | **`l_soundarc_filename`**
+  **`getDuration`** | **`THSoundArchive::getSoundDuration`** | **`l_soundarc_duration`**
+  **`getFileData`** | **`THSoundArchive::loadSound`** | **`l_soundarc_filedata`**
 
 
 
