@@ -24,7 +24,7 @@ In brief, these are the accepted fax numbers:
 * No Rest, full speed: `363749` <!-- energy -->
 
 ## Cheat window
-You can open a window in which you can activate several cheats. Just enter the fax number `24328`.
+You can open a window in which you can activate several cheats. On any fax screen just enter the number `24328` and press the big green button.
 
 With the cheat window you can:
 
