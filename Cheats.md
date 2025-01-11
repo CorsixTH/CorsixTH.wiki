@@ -26,6 +26,8 @@ In brief, these are the accepted fax numbers:
 ## Cheat window
 You can open a window in which you can activate several cheats. On any fax screen just enter the number `24328` and press the big green button.
 
+<img width="576" alt="Cheat-Menu" src="https://github.com/user-attachments/assets/d3a954c4-699b-4c86-b64e-63497f317cf0" />
+
 With the cheat window you can:
 
 * Get $10,000
