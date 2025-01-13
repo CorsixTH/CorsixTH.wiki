@@ -11,3 +11,4 @@ CorsixTH is distributed across multiple platforms and package managers. Some of 
 | Docker | 0.64 + Master | Maintainer needed | https://github.com/CorsixTH/CorsixTH/blob/master/Dockerfile.build |
 | Snapcraft | 0.67 | popey | https://snapcraft.io/corsixth |
 | Android | 0.67 | alanwoolley | https://github.com/alanwoolley/CorsixTH-Android |
+| Portmaster (handheld linux devices) | 0.67 | Jetup, romadu | https://portmaster.games/detail.html?name=corsixth |
