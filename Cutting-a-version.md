@@ -20,11 +20,19 @@
 
 ## Source signing file for Debian distros (asc file):
 ```sh
-wget https://github.com/CorsixTH/CorsixTH/archive/refs/tags/v<version>.tar.gz
-git -C <path_to_clone> archive --format=tar.gz --prefix=CorsixTH-<version>/ -o `pwd`/CorsixTH.tar.gz v<version>
+#!/bin/sh
+
+VERSION=$1
+CORSIXPATH=$HOME/projects/CorsixTH
+
+wget https://github.com/CorsixTH/CorsixTH/archive/refs/tags/v$VERSION.tar.gz
+git -C $CORSIXPATH -c tar.tar.gz.command='gzip -cn' archive --format=tar.gz --prefix=CorsixTH-$VERSION/ -o `pwd`/CorsixTH.tar.gz v$VERSION
 gpg --detach-sign --armor CorsixTH.tar.gz
-mv CorsixTH.tar.gz.asc CorsixTH-<version>.tar.gz.sig
-gpg --verify CorsixTH-<version>.tar.gz.sig CorsixTH-<version>.tar.gz
+mv CorsixTH.tar.gz.asc CorsixTH-$VERSION.tar.gz.sig
+gpg --verify CorsixTH-$VERSION.tar.gz.sig v$VERSION.tar.gz
+rm v$VERSION.tar.gz
+rm CorsixTH.tar.gz
+
 ```
 
 ## Windows
