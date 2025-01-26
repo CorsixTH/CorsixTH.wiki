@@ -22,7 +22,12 @@ The original game included its own bitmap font for all originally included langu
 | ô  | ö  | ò  | û  | ù  | ÿ  | Ö  | Ü  | á  | í  |
 | ó  | ú  | ñ  | Ñ  | ß  |    |    |    |    |    |
 
-`¿` and `¡`are also supported.\
+Numbers 0 - 9 work as intended.\
+The table below also includes supported symbols:
+| !  | $  | %  | &  | '  | (  | )  | *  | +  | ,  |
+|----|----|----|----|----|----|----|----|----|----|
+| -  | .  | :  | ;  | =  | ?  | ¿  | ¡  |    |    |
+
 If your language would fit in this character set then you do not need to declare the `Font("unicode")` mentioned further down in the `Header` section.
 
 #### Configuration for larger character sets
