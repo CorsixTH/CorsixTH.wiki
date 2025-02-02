@@ -2,16 +2,16 @@
 
 There are many debuggers for Lua code of which a few that are known to work with CorsixTH are included here.
 
-[ZeroBrane Studio](https://studio.zerobrane.com/) is a small Lua IDE providing a conventional integrated experience for developing and debugging. It uses [MobDebug](https://github.com/pkulchenko/MobDebug) which communicates over a TCP socket (using luasocket) back to the IDE. You might choose ZeroBrane for the ability to add/remove breakpoints on the fly, or for the conventional GUI experience with nice features like the ability to hover over a symbol and see the value. You might not choose ZeroBrane because of the additional effort to setup, because LuaSocket doesn't work in your environment, or because it slows down execution when enabled.
+<b>[ZeroBrane Studio](https://studio.zerobrane.com/)</b> is a small Lua IDE providing a conventional integrated experience for developing and debugging. It uses [MobDebug](https://github.com/pkulchenko/MobDebug) which communicates over a TCP socket (using luasocket) back to the IDE. You might choose ZeroBrane for the ability to add/remove breakpoints on the fly, or for the conventional GUI experience with nice features like the ability to hover over a symbol and see the value. You might not choose ZeroBrane because of the additional effort to setup, because LuaSocket doesn't work in your environment, or because it slows down execution when enabled.
 
-[Debugger.lua](https://github.com/slembcke/debugger.lua) is a single standalone lua script that can be loaded into the application and interacts with the developer through stdin/out on the terminal. You might choose Debugger.lua because you like debugging from the terminal, because it is relatively easy to integrate, or because other debuggers don't work in your environment. You might not choose Debugger.lua because it doesn't support live updating of breakpoints, or because you prefer debuggers that integrate with a code view or editor.
+<b>[Debugger.lua](https://github.com/slembcke/debugger.lua)</b> is a single standalone lua script that can be loaded into the application and interacts with the developer through stdin/out on the terminal. You might choose Debugger.lua because you like debugging from the terminal, because it is relatively easy to integrate, or because other debuggers don't work in your environment. You might not choose Debugger.lua because it doesn't support live updating of breakpoints, or because you prefer debuggers that integrate with a code view or editor.
 
 You may prefer some other lua debugger library alternative than `Debugger.lua` listed [here](http://lua-users.org/wiki/DebuggingLuaCode).
 
-Instructions below based on 'ZeroBrane Studio v2.01 2023' 
+<details>
+<summary><h2>Using ZeroBrane Studio</h2></summary>
 
-### Using ZeroBrane Studio
-
+Instructions below based on `ZeroBrane Studio v2.01 2023`
 1. Install ZeroBrane Studio: instructions and downloads can be found on their homepage.
 
 At that point follow the instructions for Remote Debugging.
@@ -63,7 +63,9 @@ You can unfreeze game window by press `Project > Continue` and it will continue 
 
 Consult the documentation for more information.
 
-### Using `debugger.lua` for debugging
+</details>
+<details>
+<summary><h2>Using <code>debugger.lua</code> for debugging</h2></summary>
 
 8. Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `../CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
 
@@ -91,12 +93,9 @@ At this point you can use the commands documented in their [README.md](https://g
 If the game closed at this step this mean that something went wrong.
 
 Unlike debuggers that depend on `luasocket` or other C modules, `debugger.lua` is compatible with a statically compiled CorsixTH.
-
-
-
-
-### Using The Eclipse LDT plugin's Lua Debugger
-**WARNING: Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers**
+</details>
+<details>
+<summary><h2>Using The Eclipse LDT plugin's Lua Debugger</h2></summary>
 
 Instructions for setting up Eclipse to debug CorsixTH's Lua scripts when they are executed by Lua 5.3 can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Eclipse-(Any-OS)#setup_lua_debugging).
 
@@ -243,5 +242,10 @@ This should also work from parent classes.
 
 This will reload the ProgressReport dialog every time you click the progress report button.
 
-### General Troubleshooting
-* Debuggers that depend on luasocket may not work if CorsixTH is compiled statically as is the case of the default linux-vcpkg and all macos CMake presets. If you see errors such as function set_top is not defined you may need to compile CorsixTH with dynamic libs.
+</details>
+
+> [!WARNING]
+> Eclipse LDT has not been updated in many years and is no longer recommended by the CorsixTH developers
+
+> [!IMPORTANT]
+> Debuggers that depend on luasocket may not work if CorsixTH is compiled statically as is the case of the default linux-vcpkg and all macos CMake presets. If you see errors such as function set_top is not defined you may need to compile CorsixTH with dynamic libs.
