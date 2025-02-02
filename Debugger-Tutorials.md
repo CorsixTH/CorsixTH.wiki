@@ -67,11 +67,11 @@ Consult the documentation for more information.
 <details>
 <summary><h2>Using <code>debugger.lua</code> for debugging</h2></summary>
 
-8. Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `../CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
+1. Download [debugger.lua](https://raw.githubusercontent.com/slembcke/debugger.lua/refs/heads/master/debugger.lua) from the [repo](https://github.com/slembcke/debugger.lua) and put it in the `../CorsixTH/CorsixTH/Lua` directory (or somewhere else in the lua path).
 
-9. In the `.lua` file you want to break in add `local dbg = require('debugger')` at the top and at the points you want the breakpoint call `dbg()`
+2. In the `.lua` file you want to break in add `local dbg = require('debugger')` at the top and at the points you want the breakpoint call `dbg()`
 
-10. Now run CorsixTH from a terminal window in command-line mode:
+3. Now run CorsixTH from a terminal window in command-line mode:
 
 for macOS:
 
@@ -80,7 +80,7 @@ for macOS:
 * Execute command `cd Contents/MacOS/`.
 * Execute command `./CorsixTH`.
 
-11. When your breakpoint is hit you will be prompted in Terminal window e.g.:
+4. When your breakpoint is hit you will be prompted in Terminal window e.g.:
 
 ```
 debugger.lua: Loaded for Lua 5.4
