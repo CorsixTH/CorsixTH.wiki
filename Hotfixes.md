@@ -1,3 +1,5 @@
+**lewri: Hotfix process needs updating now we pre-allocate savegame versions post-release.**
+
 Hotfixes should be highly avoided in CorsixTH. However, there may be times where a bug not caught before release has such a significant impact it requires addressing.
 
 ### Identifying bugs for a hotfix
