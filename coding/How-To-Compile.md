@@ -16,10 +16,10 @@ In order to compile CorsixTH, the following applications need to be installed:
 
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
- CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake OS X Universal](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake macOS](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
- Git client | Optional | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Whilst technically optional, a git client is highly recommended.
-vcpkg | Optional | https://vcpkg.io/en/getting-started | https://vcpkg.io/en/getting-started | https://vcpkg.io/en/getting-started | Highly recommended for Windows and necessary for the CMake presets.
+ Git client | Recommended | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Necessary for vcpkg
+ vcpkg | Recommended | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | Necessary for the CMake presets.
 
 <a name="prerequisitelibraries"></a>
 ## Prerequisite libraries
@@ -32,20 +32,18 @@ Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
  [Lua](http://www.lua.org/download.html) | 5.1-5.3, 5.4.3+ | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional<sup>A</sup> | If not present, then there will be no audio. ||
- [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | N/A | N/A | SoundFont needed for MIDI playback on Windows if Audio is enabled (and custom SoundFont file not configured) ||  
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional | If not present, then there will be no audio. ||
+ [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional<sup>A</sup> | If not present then background MIDIs may not be played or may not be played correctly.
+ [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) ||  
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
-[FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | N/A | If not present then background MIDIs may not be played or may not be played correctly.
-[FFmpeg](http://ffmpeg.org/) | 4.x | Optional | Optional | Optional | FFmpeg is required for movie support.
-[LibAV](https://www.libav.org/) | N/A | N/A | N/A | N/A | LibAV is **NOT SUPPORTED** as of CorsixTH 0.66 (previous versions supported 11.1+). Use FFmpeg instead.
-[Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
-[LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
-[LuaSocket](https://github.com/lunarmodules/luasocket) | 3 | Optional | Optional | Optional | Used for version check and debugging. Can be obtained through luarocks
-[LuaSec](https://github.com/brunoos/luasec/) | 1 | Optional | Optional | Optional | Used for version check and debugging. Can be obtained through luarocks
+ [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | If not present on Linux, then background MIDIs may not be played.
+ [FFmpeg](http://ffmpeg.org/) | 4-7+ | Optional | Optional | Optional | FFmpeg is required for movie support. LivAV is no longer supported.
+ [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
+ [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+ [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
 
-* Note A - Homebrew's current recipe for sdl2_mixer does not include the ability to play most music formats. For full ability, including MP3 and FLAC, install instead with `brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb` or manually.
+* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth.
 * Note B - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
 
 <a name="gettingthesourcecode"></a>
@@ -54,7 +52,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
 The latest source code can be cloned from the main Git repository. With a command line Git client, the required command is:
 
     git clone https://github.com/CorsixTH/CorsixTH
-If using a graphical Git client (for example, GitHub for Windows), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
+If using a graphical Git client (for example, GitHub Desktop), then instruct it to fork https://github.com/CorsixTH/CorsixTH.
 
 If you do not have a [Git](https://git-scm.com/) client, then the source code of the most recent release is available as a tarball from the [releases page](https://github.com/CorsixTH/CorsixTH/releases), or a [zip of the git repository](https://github.com/CorsixTH/CorsixTH/archive/master.zip) is also available.
 
@@ -72,7 +70,7 @@ If you do not have a [Git](https://git-scm.com/) client, then the source code of
   BUILD_ANIMVIEW | OFF | Build the animation viewer as part of the build process.
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
   WITH_LUAJIT | OFF | Use LuaJIT instead of Lua
-  WITH_LUAROCKS | OFF | Include luarocks - Lpeg, LFS and optionally Luasocket and luasec - only on macOS
+  WITH_LUAROCKS | OFF | Include luarocks - Lpeg and luafilesystem - only on macOS
 
 Compiling on the common operating systems is explained in more detail below:
 - [Compiling on Linux](#compilingonlinux)
@@ -89,11 +87,7 @@ The following commands may be suitable for installing the prerequisites; consult
 
     sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev fluidsynth libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
 
-In addition, if you would like in game movies you can either use LibAV (for versions before CorsixTH 0.66)
-
-    sudo apt-get install libavcodec-dev libavformat-dev libavresample-dev libavutil-dev libavdevice-dev libswscale-dev libpostproc-dev libswresample-dev libavfilter-dev
-
-or use the alternative movie library FFmpeg:
+In addition, if you would like in game movies you can install FFmpeg:
 
     sudo apt-get install ffmpeg libavcodec-dev libavformat-dev libavresample-dev libavdevice-dev libavutil-dev libavfilter-dev libswscale-dev libpostproc-dev libswresample-dev
 
@@ -294,30 +288,103 @@ cmake --build . --config RelWithDebInfo
 <a name="compilingonosx"></a>
 ## Compiling on macOS
 
+### Using CMake presets
+
+It is recommended to use the CMake presets with CMake cli in Terminal. This uses vcpkg to build the libraries required by the build settings (eg -DWITH_AUDIO=off). The instructions below the following section are for a manual install of these libraries, or building CorsixTH in GUI programs. It is not currently possible to use CMake presets with Xcode.
+
+The two macOS presets are macos-arm64-rel for Apple Silicon, and macos-x64-rel for Intel. Swap arm64 for x86 in these instructions if the build is for the Intel platform.
+
+Download vcpkg to a path we will use next.
+```bash
+git clone https://github.com/microsoft/vcpkg.git $HOME/vcpkg
+```
+Configure CMake in the CorsixTH folder. This will build dependencies if they do not exist, so this step can take several minutes.
+```bash
+VCPKG_ROOT=$HOME/vcpkg cmake --preset macos-arm64-rel -DCMAKE_INSTALL_PREFIX=/Applications
+```
+Then build these makefiles through CMake (or navigate to the folder and use `make`).
+```bash
+cmake --build --preset macos-arm64-rel
+```
+A successful build can be installed to the Applications folder.
+```bash
+cmake --build --preset macos-arm64-rel -- install
+```
+
 ### Installing Required Libraries
 
-For personal use most of the libraries can be installed using Homebrew and this is what we will be using to install them. Note: if you plan to redistribute the resulting `CorsixTH.app` you cannot use Homebrew to generate your dependencies; they should be built with the same compile flags and targets as CorsixTH. **Users who opt not to use Homebrew (or are redistributing) should see [this page](https://github.com/CorsixTH/CorsixTH/wiki/Compiling-for-MacOS-for-distribution-purposes)**
-
-Install Homebrew now by opening Terminal and using the following command:
-```sh
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-```
-If you receive any GUI popups, such as one to install xcode-select, proceed with these. Homebrew depends on Xcode Command Line Tools which includes git and many more useful programs.
+If you plan to share the resulting `CorsixTH.app` you should not use Homebrew to generate your dependencies, or use other prebuilt binaries; they should be built with attention paid to the compile flags and targets (eg the same as for CorsixTH).  
+For personal use, the libraries can be installed more simply using a package manager such as Homebrew. Note that this will build SDL2_mixer with fluidsynth, therefore a soundfont is needed.  
 A list of the required libraries and the minimum versions required can be found [at the top of this page](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
 
-Since we're using Homebrew it's a simple matter of running the following commands to install these libraries:
+#### Build for distribution
+Download the source code of the dependencies you are using to a folder. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
+
+- **[SDL2](https://github.com/libsdl-org/SDL/releases)**
+- **[MikMod](https://mikmod.sourceforge.net/#files)** - must be installed before SDL2 mixer
+- **[ogg](https://github.com/xiph/ogg/releases)** - must be installed before Vorbis
+- **[vorbis](https://github.com/xiph/vorbis/releases)** - must be installed before SDL2 mixer
+- **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL2 mixer
+- **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
+- **[SDL2 mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
+- **[OpenSSL](https://www.openssl.org/source/)**
+- **[Lua](http://www.lua.org/download.html)**
+- **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
+- **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
+- **[FreeType2](https://sourceforge.net/projects/freetype/files/freetype2/)**
+- **[yasm](https://yasm.tortall.net/Download.html)** - Intel only, must be installed before ffmpeg
+- **[nasm](https://www.nasm.us/)** - Apple Silicon only, must be installed before ffmpeg
+- **[ffmpeg](https://ffmpeg.org/download.html)**
+
+Alternatively, a safe use of homebrew is to unpack the source.
 ```sh
-    brew install lua sdl2 freetype ffmpeg
-    brew install --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb
+  mkdir -p build_files
+  cd build_files
+  brew unpack lua luarocks sdl2 libxmp libgme wavpack sdl2_mixer freetype ffmpeg libressl
+```
+If you wish to compile all dependencies with certain settings, some can be set in advance, eg `CFLAGS=-O2 -pipe -mmacos-version-min=11.3`. If you wish to not install globally, follow the configure line with a prefix setting, eg `--prefix=$PWD/../`. This will then need to be fed into CMake later with the build flag "-DCMAKE_PREFIX_PATH=$PWD/build_files". If you have not installed globally before, you may need to take ownership of the /usr/local/ folder with `sudo mkdir -p /usr/local/; sudo chown -R "$(id -u):$(id -g)" /usr/local/`.
+For each dependency we will cd into its directory, configure the build, make the build, and install it globally.
+```sh
+cd directory
+./configure
+make -j
+make install
+cd ..
+```
+In order for certain dependencies to configure, compile and install correctly, the following amendments to the above steps need to be made:
+
+**ogg & vorbis**
+Replace configure with `cmake .`
+
+**OpenSSL**
+Append to the configure line, for Intel: `darwin64-x86_64-cc no-shared -mmacosx-version-min=10.13`, for Apple Silicon: `enable-rc5 zlib darwin64-arm64-cc no-asm -mmacosx-version-min=11.3`
+
+**Lua**
+Skip configure, and use the make command: `MACOSX_DEPLOYMENT_TARGET=10.13 make -j macosx test` 
+
+**wxWidgets (for AnimView)**
+Use the following command instead of configure:
+```
+CXXFLAGS="-stdlib=libc++ -std=c++11" OBJCXXFLAGS="-stdlib=libc++ -std=c++11" LDFLAGS="-stdlib=libc++" ./configure
 ```
 
-For Lua version 5.1 rather than 5.4 use `lua@5.1`. Now to install the luarocks libraries. If there are multiple versions of Lua specified use the installation location in the following, i.e. for Lua 5.1 installed by homebrew,
+**FFmpeg**
+Use the following commands instead of configure and make:
+```
+./configure --disable-everything --enable-asm --enable-x86asm --disable-doc --enable-debug --disable-ffmpeg --enable-decoder=smacker --enable-decoder=smackaud --enable-demuxer=smacker --enable-protocol=file --enable-protocol=cache --enable-protocol=pipe --enable-runtime-cpudetect --enable-shared
+make -j CFLAGS="$CFLAGS -DHAVE_UNISTD_H=0" LDFLAGS="-Wl,-ld_classic,-headerpad_max_install_names"
+```
 
+#### Luarocks
+ Now to install the luarocks libraries. To make universal binary builds in luarocks, enter the following.
 ```sh
-    luarocks --lua-version=5.1 install lpeg
-    luarocks --lua-version=5.1 install luafilesystem
-    luarocks --lua-version=5.1 install luasocket
-    luarocks --lua-version=5.1 install luasec OPENSSL_DIR=/usr/local/opt/openssl
+luarocks config variables.CC "MACOSX_DEPLOYMENT_TARGET=11.0 SDKROOT=$(xcrun --show-sdk-path) clang -arch x86_64 -arch arm64"
+luarocks config variables.LD "MACOSX_DEPLOYMENT_TARGET=11.0 clang -arch x86_64 -arch arm64"
+```
+Install the two required libraries, alternatively, use `scripts/macos_luarocks`.
+```sh
+luarocks install lpeg
+luarocks install luafilesystem
 ```
 
 ### Compiling CorsixTH (GUI)
@@ -365,7 +432,6 @@ This stage is relatively straight forward. Navigate to the folder you selected i
 
 ### Compiling CorsixTH (Terminal)
 
-If you are comfortable with the command line this method may be quicker and preferable.
 #### CMake
 
 1. Open Terminal in the folder created by cloning the repository and create a makefile project. Run the following command, adjusting the CMake.app folder if necessary. CMake can be installed with `brew install cmake`.
@@ -373,7 +439,7 @@ If you are comfortable with the command line this method may be quicker and pref
 ```sh
 /Applications/CMake.app/Contents/bin/cmake . -G"Unix Makefiles" -Bbuild -DCMAKE_INSTALL_PREFIX=/Applications -DWITH_LUAROCKS=on
 ```
-Note: If there are multiple versions of lua then specify which should be used by adding the following (for lua 5.4 installed by homebrew) `-DLUA_LIBRARY=/usr/local/lib/liblua.5.4.dylib`.
+Note: If there are multiple versions of lua then specify which should be used by adding the following (adjust for lua install path) `-DLUA_LIBRARY=/usr/local/lib/liblua.5.4.dylib`.
 
 #### make
 
@@ -385,13 +451,7 @@ Note: If there are multiple versions of lua then specify which should be used by
 
 4. Finally run the install target, with `make install`, to create a full app, or run the app with the run-corsix-th.sh file in the same folder.
 
+
 ### Help!
 
 If you're having difficulty please come to the [Matrix room](https://matrix.to/#/#corsixth-general:matrix.org) or [Discord server](https://discord.gg/Mxeztvh). If you suspect there is an issue please create an issue on GitHub.
-
-1. If Xcode reports a missing `<freetype/config/ftheader.h>` file, your include path contains an older, conflicting version of the library. This is expected to be necessary if you have the Mono framework.
-
-2. If CorsixTH cannot play mp3 files even when compiled with Audio and SDL mixer you may not have the individual audio libraries (eg flac) or you have an old version of the mixer before the switch from smpeg to mpg123. This is fixed with a manual install without homebrew, or the following:
-```sh
-brew reinstall --with-mpg123 --with-flac --with-libmikmod --with-fluid-synth https://raw.githubusercontent.com/Homebrew/homebrew-core/a9114e/Formula/sdl2_mixer.rb
-```
