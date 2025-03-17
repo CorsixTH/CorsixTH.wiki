@@ -37,7 +37,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) ||  
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
- [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | If not present on Linux, then background MIDIs may not be played.
+ [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | **Note: Timdity is now DEPRECATED for CorsixTH, use FluidSynth instead.** If not present on Linux, then background MIDIs may not be played.
  [FFmpeg](http://ffmpeg.org/) | 4-7+ | Optional | Optional | Optional | FFmpeg is required for movie support. LivAV is no longer supported.
  [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
  [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
