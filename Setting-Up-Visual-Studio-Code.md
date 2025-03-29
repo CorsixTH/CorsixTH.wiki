@@ -19,7 +19,7 @@ You should clone and configure the build of CorsixTH as per the [Linux compilati
         package.path = '/home/user/.vscode-server/extensions/alexeymelnichuk.lua-mobdebug-0.0.5/lua/?.lua' .. ';' .. package.path
         require('mobdebug').start()
 
-- Open `CorsixTH/Lua/app.lua` and find `App:run()` function, insert the following to the corutine function's body as the first line:
+- Open `CorsixTH/Lua/app.lua` and find `App:run()` function, insert the following to the coroutine function's body as the first line:
 
         require('mobdebug').on()
 
