@@ -249,3 +249,8 @@ This will reload the ProgressReport dialog every time you click the progress rep
 
 > [!IMPORTANT]
 > Debuggers that depend on luasocket may not work if CorsixTH is compiled statically as is the case of the default linux-vcpkg and all macos CMake presets. If you see errors such as function set_top is not defined you may need to compile CorsixTH with dynamic libs.
+
+<details>
+<summary><h2>Using VSCode for Lua Debugging</h2></summary>
+Instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-VSCode)
+</details>
