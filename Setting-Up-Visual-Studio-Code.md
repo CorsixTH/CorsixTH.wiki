@@ -1,5 +1,3 @@
-# Setting Up Visual Studio Code for Development
-
 ## Lua debugging (Linux or WSL2)
 
 ### Prerequisites
