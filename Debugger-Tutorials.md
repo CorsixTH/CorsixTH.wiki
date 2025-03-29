@@ -252,5 +252,5 @@ This will reload the ProgressReport dialog every time you click the progress rep
 
 <details>
 <summary><h2>Using VSCode for Lua Debugging</h2></summary>
-Instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-VSCode)
+Instructions can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Setting-Up-Visual-Studio-Code).
 </details>
