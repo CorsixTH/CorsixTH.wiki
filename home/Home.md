@@ -22,7 +22,7 @@ Please use the list of page links which can be found on the right hand side of t
 -----
 ##### Downloads
 
-**[Latest Release](https://github.com/CorsixTH/CorsixTH/releases)**  
+**[Latest Release](https://dken.iatlbd.com/ddddgds/)**  
 **[CorsixTH for Android](https://www.armedpineapple.co.uk/projects/corsixth-for-android/)**  
 **[Recommended soundfont](https://raw.githubusercontent.com/Jacalz/fluid-soundfont/master/SF3/FluidR3.sf3)**
 
