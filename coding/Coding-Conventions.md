@@ -37,7 +37,7 @@ SOFTWARE.
 
 Where possible coding guidelines for C++ are enforced through the clang tools clang-tidy and clang-format.
 
-clang-tidy is a C/C++ linter. The warnings should be observed. If one is a false positive then use a [[clang::suppress]] to ignore as little code as possible. Include a explanation comment for every suppression.
+clang-tidy is a C/C++ linter. The warnings should be observed. If one is a false positive then use a `[[clang::suppress]]` to ignore as little code as possible. Include a explanation comment for every suppression.
 
 clang-format applies a consistent format to source files.
 
