@@ -33,6 +33,18 @@ SOFTWARE.
 */
 ```
 
+#### clang-tidy and clang-format
+
+Where possible coding guidelines for C++ are enforced through the clang tools clang-tidy and clang-format.
+
+clang-tidy is a C/C++ linter. The warnings should be observed. If one is a false positive then use a [[clang::suppress]] to ignore as little code as possible. Include a explanation comment for every suppression.
+
+clang-format applies a consistent format to source files.
+
+CorsixTH uses a recent version of these tools, to find the exact version in use right now look in the [Linux github action](https://github.com/CorsixTH/CorsixTH/blob/master/.github/workflows/Linux.yml).
+
+If you are running a Debian or Ubuntu based system it is easy to obtain specific versions of clang-tidy and clang-format. If the one we are using is not available in your distributions packages you can use packages provided by [LLVM](https://apt.llvm.org/). For other operating systems and distributions there are third party statically compiled binaries [available](https://github.com/muttleyxd/clang-tools-static-binaries/releases). 
+
 #### Formatting/Style
 
 Formatting should follow the [Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html). This is enforced through the use of the included `.clang-format` file.
@@ -89,10 +101,6 @@ class SomeClass {
 Method names should use CamelCase, starting with a lower-case character. Private and protected method names should be prefixed by a single underscore.
 
 Functions intended to be called from Lua should have the `l_` prefix, and then be lower-case and underscore-separated. Functions which are Lua helpers should have the `luaT_` prefix, and then be lower-case. Other functions should either use CamelCase, starting with an upper-case character, or be lower-case and underscore-separated.
-
-#### Clang-tidy
-
-Clang-tidy is a C/C++ linter. The warnings should be observed. If one is a false positive then use a NOLINTNEXTLINE to ignore as little code as possible. Include a explanation comment.
 
 ### Lua code
 
