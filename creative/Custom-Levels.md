@@ -244,3 +244,11 @@ Interest rates are defined as per 10,000, ie InterestRate of 100 and OverdraftDi
   InterestRate | The bank's interest rate for loans on this level (100)
   StartRep | The starting reputation (500)
   OverdraftDiff | The difference between the regular interest rate and the overdraft interest rate (200)
+
+#### overlay
+With the overlay feature, it is possible to base a custom level on an original CorsixTH campaign level. This imports all of the above level configuration from the original level files. If this is set before other variables, any following settings will override the config from the overlay level.
+
+Fields | Range
+---|---
+difficulty | easy, full or hard
+level | 1-12
