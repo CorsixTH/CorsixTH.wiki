@@ -17,7 +17,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
  CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake macOS](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
- C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 11.
+ C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 17.
  Git client | Recommended | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Necessary for vcpkg
  vcpkg | Recommended | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | Necessary for the CMake presets.
 
@@ -39,6 +39,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
  [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | **Note: Timdity is now DEPRECATED for CorsixTH, use FluidSynth instead.** If not present on Linux, then background MIDIs may not be played.
  [FFmpeg](http://ffmpeg.org/) | 4-7+ | Optional | Optional | Optional | FFmpeg is required for movie support. LivAV is no longer supported.
+ [libcurl](https://curl.se/) | ? | Optional | Optional | Optional | Curl is used for upgrade checks.
  [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
  [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
  [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
