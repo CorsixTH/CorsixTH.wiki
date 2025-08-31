@@ -12,7 +12,7 @@
 * Announce to the packagers that the tag and draft page are available and they can upload their assets.
 * Create and attach the release artifacts
   - Debian asc file
-  - Windows Installer
+  - Windows Installer _(if using the 'Windows Installer' Github Action you must match the 'Use workflow from' option to the release tag, or the Windows installer may be incorrectly configured)_
   - Windows Portable Zip
   - MacOS DMG
   - Flatpak (not attached)
