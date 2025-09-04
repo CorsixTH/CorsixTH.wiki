@@ -31,20 +31,20 @@ Before compiling, the following development libraries need to be installed. Each
 Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
  [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
- [Lua](http://www.lua.org/download.html) | 5.1-5.3, 5.4.3+ | Required | Required | Required | LuaJIT is no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Optional | Optional | Optional | If not present, then there will be no audio. ||
+ [Lua](http://www.lua.org/download.html) | 5.2-5.3, 5.4.3+ | Required | Required | Required | Lua 5.1 and LuaJIT are no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Required | Required | Required | ||
  [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional<sup>A</sup> | If not present then background MIDIs may not be played or may not be played correctly.
  [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) ||  
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
- [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Optional | Optional | Optional | Required for font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
+ [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Required | Required | Required | Provides font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
  [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | **Note: Timdity is now DEPRECATED for CorsixTH, use FluidSynth instead.** If not present on Linux, then background MIDIs may not be played.
  [FFmpeg](http://ffmpeg.org/) | 4-7+ | Optional | Optional | Optional | FFmpeg is required for movie support. LivAV is no longer supported.
  [libcurl](https://curl.se/) | ? | Optional | Optional | Optional | Curl is used for upgrade checks.
  [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
- [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
- [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through luarocks
+ [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
+ [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
 
-* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth.
+* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth, and internal "dr_" support for other media types instead of other external libraries. Neither native midi or fluidsynth are available in fluidsynth built by vcpkg.
 * Note B - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
 
 <a name="gettingthesourcecode"></a>
@@ -65,9 +65,7 @@ If you do not have a [Git](https://git-scm.com/) client, then the source code of
   Option | Default | Description
   -------|---------|------------
   BUILD_CORSIXTH | ON | Build the game itself
-  WITH_AUDIO | ON | Activate sound
   WITH_MOVIES | ON | Activate in game movies
-  WITH_FREETYPE2 | ON | Enhanced font support
   BUILD_ANIMVIEW | OFF | Build the animation viewer as part of the build process.
   USE_SOURCE_DATADIRS | OFF | Build the game to use Lua and other resources from the source directory instead of the install directory. This is highly recommended for developers, but should be off for packagers.
   WITH_LUAJIT | OFF | Use LuaJIT instead of Lua
@@ -128,9 +126,9 @@ If you have multiple versions of lua installed, sometimes cmake gets confused ab
     cmake -DUSE_SOURCE_DATADIRS=ON -DLUA_INCLUDE_DIR=/usr/include/lua5.3 -DLUA_LIBRARY=/usr/lib/x86_64-linux-gnu/liblua5.3.so ..
 ```
 
-If you do not have ``SDL_Mixer`` or no ``FFMpeg`` installed, you can disable building by adding options to CMake like
+If you do not have ``FFMpeg`` installed, you can disable building this feature by adding options to CMake like
 ```sh
-    cmake -D WITH_AUDIO:BOOL=OFF -D WITH_MOVIES:BOOL=OFF ..  # <-- Note the dot at the end!
+    cmake -D -D WITH_MOVIES=OFF ..  # <-- Note the dot at the end!
 ```
 
 
@@ -291,7 +289,7 @@ cmake --build . --config RelWithDebInfo
 
 ### Using CMake presets
 
-It is recommended to use the CMake presets with CMake cli in Terminal. This uses vcpkg to build the libraries required by the build settings (eg -DWITH_AUDIO=off). The instructions below the following section are for a manual install of these libraries, or building CorsixTH in GUI programs. It is not currently possible to use CMake presets with Xcode.
+It is recommended to use the CMake presets with CMake cli in Terminal. This uses vcpkg to build the libraries required by the build settings (eg -DWITH_MOVIES=off). The instructions below the following section are for a manual install of these libraries, or building CorsixTH in GUI programs. It is not currently possible to use CMake presets with Xcode.
 
 The two macOS presets are macos-arm64-rel for Apple Silicon, and macos-x64-rel for Intel. Swap arm64 for x86 in these instructions if the build is for the Intel platform.
 
@@ -315,7 +313,7 @@ cmake --build --preset macos-arm64-rel -- install
 ### Installing Required Libraries
 
 If you plan to share the resulting `CorsixTH.app` you should not use Homebrew to generate your dependencies, or use other prebuilt binaries; they should be built with attention paid to the compile flags and targets (eg the same as for CorsixTH).  
-For personal use, the libraries can be installed more simply using a package manager such as Homebrew. Note that this will build SDL2_mixer with fluidsynth, therefore a soundfont is needed.  
+For personal use, the libraries can be installed more simply using a package manager such as Homebrew. Note that this will build SDL2_mixer with fluidsynth, therefore a soundfont is needed to listen to MIDI files.  
 A list of the required libraries and the minimum versions required can be found [at the top of this page](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
 
 #### Build for distribution
@@ -328,7 +326,6 @@ Download the source code of the dependencies you are using to a folder. Extracti
 - **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL2 mixer
 - **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
 - **[SDL2 mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
-- **[OpenSSL](https://www.openssl.org/source/)**
 - **[Lua](http://www.lua.org/download.html)**
 - **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
 - **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
@@ -341,7 +338,7 @@ Alternatively, a safe use of homebrew is to unpack the source.
 ```sh
   mkdir -p build_files
   cd build_files
-  brew unpack lua luarocks sdl2 libxmp libgme wavpack sdl2_mixer freetype ffmpeg libressl
+  brew unpack lua luarocks sdl2 libxmp libgme wavpack fluidsynth sdl2_mixer freetype ffmpeg curl
 ```
 If you wish to compile all dependencies with certain settings, some can be set in advance, eg `CFLAGS=-O2 -pipe -mmacos-version-min=11.3`. If you wish to not install globally, follow the configure line with a prefix setting, eg `--prefix=$PWD/../`. This will then need to be fed into CMake later with the build flag "-DCMAKE_PREFIX_PATH=$PWD/build_files". If you have not installed globally before, you may need to take ownership of the /usr/local/ folder with `sudo mkdir -p /usr/local/; sudo chown -R "$(id -u):$(id -g)" /usr/local/`.
 For each dependency we will cd into its directory, configure the build, make the build, and install it globally.
@@ -356,9 +353,6 @@ In order for certain dependencies to configure, compile and install correctly, t
 
 **ogg & vorbis**
 Replace configure with `cmake .`
-
-**OpenSSL**
-Append to the configure line, for Intel: `darwin64-x86_64-cc no-shared -mmacosx-version-min=10.13`, for Apple Silicon: `enable-rc5 zlib darwin64-arm64-cc no-asm -mmacosx-version-min=11.3`
 
 **Lua**
 Skip configure, and use the make command: `MACOSX_DEPLOYMENT_TARGET=10.13 make -j macosx test` 
