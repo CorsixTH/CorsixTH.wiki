@@ -147,7 +147,7 @@ Patients receive their initial consultation and results in the GP's Office.
 
 This is the fundamental diagnosis room in your hospital. All incoming patients are sent here to find out what is wrong with them. They will then either be referred for further diagnosis or sent to a room where they can be cured. You might want to build another GP's Office if this room gets too busy. The bigger the room, and the more extra objects you place in it, the higher the prestige for the Doctor. This is also true of all the occupied rooms. 
 
-_The GP's Office requires any Doctor._
+_The GP's Office requires any Doctor and has a minimum size of 4x4 squares._
 
 ## General Diagnosis
 
@@ -157,7 +157,7 @@ A Doctor uses the General Diagnosis Room for basic diagnosis of patients. Cheap 
 
 Patients who require further diagnosis are sent to be examined here. If a GP's Office doesn't find out what is wrong with them, General Diagnosis often will. Afterwards, they will be sent back to the GP's office for an analysis of their results. 
 
-_The General Diagnosis Room requires any Doctor._
+_The General Diagnosis Room requires any Doctor and has a minimum size of 5x5 squares._
 
 ## Psychiatric
 
@@ -167,7 +167,7 @@ The Psychiatry Room cures mad patients and helps in the diagnosis of other patie
 
 Patients diagnosed with psychiatric illnesses must visit the Psychiatry Room to receive counselling. Psychiatrists can also diagnose patients, finding out what type of illnesses they have, and if mental in origin, later treating them using the trusty couch. 
 
-_The Psychiatry Room requires a Doctor with the Psychiatrist qualification._
+_The Psychiatry Room requires a Doctor with the Psychiatrist qualification and has a minimum size of 5x5 squares._
 
 ## Ward
 
@@ -177,7 +177,7 @@ Wards are useful for both diagnosis and pre-operative assessment. Patients are k
 
 Note that patients who undergo surgery won't need to rest in the Ward afterwards. They'll head home as soon as the procedure has finished.
 
-_The Ward requires at least one Nurse._
+_The Ward requires at least one Nurse and has a minimum size of 6x6 squares._
 
 ## Operating Theatre
 
@@ -185,7 +185,7 @@ _The Ward requires at least one Nurse._
 
 This important installation is where a variety of conditions are treated. The Theatre has to be a good size, and must be filled with the correct equipment. It is a vital part of your hospital.
 
-_The Operating Theatre requires two Doctors with Surgeon qualifications. It also requires maintenance._
+_The Operating Theatre requires two Doctors with Surgeon qualifications and has a minimum size of 6x6 squares. It also requires maintenance._
 
 ## Pharmacy
 
@@ -195,7 +195,7 @@ The Nurse dispenses drugs to cure patients in a Pharmacy.
 
 Patients who have been diagnosed with an illness that can be treated with a drug must visit the Pharmacy to take their medicine. As more and more drug cures are researched and become available, this room gets busier. You might want to build another Pharmacy later.
 
-_This room needs a nurse._
+_This room needs a nurse and has a minimum size of 4x4 squares._
 
 ## Cardiogram
 
@@ -205,7 +205,7 @@ A Doctor uses the Cardio Room to diagnose Patients.
 
 Patients are diagnosed by running on the cardio, before heading back to a GP's Office to discuss their results.
 
-_The Cardio requires any Doctor. It also requires maintenance._ 
+_The Cardio requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._ 
 
 ## Scanner
 
@@ -215,7 +215,7 @@ A Doctor uses the Scanner Room to diagnose Patients.
 
 Patients are accurately diagnosed using the sophisticated Scanner. They then return to the GP's Office for an analysis of their scan.
 
-_The Scanner requires any Doctor. It also requires maintenance._
+_The Scanner requires any Doctor and has a minimum size of 5x5 squares. It also requires maintenance._
 
 ## Ultrascan
 
@@ -225,7 +225,7 @@ A Doctor uses the Ultrascan Room to diagnose Patients.
 
 The Ultrascan is the ultimate in diagnostic equipment. It costs a fortunate but is worthwhile if you want superb diagnosis in your hospital. 
 
-_The Ultrascan requires any Doctor. It also requires maintenance._
+_The Ultrascan requires any Doctor and has a minimum size of 5x5 squares. It also requires maintenance._
 
 ## Blood Machine Room
 
@@ -235,7 +235,7 @@ A Doctor uses the Blood Machine Room to diagnose Patients.
 
 The Blood Machine is an advanced piece of diagnosis equipment which checks the cells in a patient's blood to find out what is wrong with them. 
 
-_The Blood Machine Room requires any Doctor. It also requires maintenance._
+_The Blood Machine Room requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._
 
 ## X-ray
 
@@ -245,7 +245,7 @@ A Doctor uses the X-ray Room to diagnose Patients.
 
 The X-ray machine photographs people's insides using special radiation to provide staff with a good idea of what is wrong with them. 
 
-_The x-ray requires any Doctor. It also requires maintenance._
+_The x-ray requires any Doctor and has a minimum size of 6x6 squares. It also requires maintenance._
 
 ## Inflation
 
@@ -255,7 +255,7 @@ A Doctor uses the Inflator Room to cure Patients with Bloaty Heads.
 
 Patients with the painful-yet-humorous condition of Bloaty Head must come to the Inflation Clinic, where the overlarge cranium will be popped and re-inflated to the correct pressure. 
 
-_The Inflation Clinic requires any Doctor. It also requires maintenance._ 
+_The Inflation Clinic requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._ 
 
 ## Slack Tongue Clinic
 
@@ -265,7 +265,7 @@ A Doctor uses the Tongue-Slicing Room to cure Slack Tongues.
 
 Patients diagnosed in the GP's Office with Slack Tongue will be sent to this clinic for treatment. The Doctor will use a piece of high-tech machinery to extend the tongue and snip it off, thus returning the patient to normal good health. 
 
-_The Slack Tongue Clinic requires any Doctor. It also requires maintenance._
+_The Slack Tongue Clinic requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._
 
 ## Fracture Clinic
 
@@ -275,7 +275,7 @@ A Nurse uses the Fracture Clinic to repair Broken Bones.
 
 Patients unlucky enough to have Broken Bones will be sent here. The Cast Removal Machine will use powerful industrial lasers to slice off any hardened cast, causing only a little agony to the patient.
 
-_The Fracture Clinic requires a Nurse. It also requires maintenance._
+_The Fracture Clinic requires a Nurse and has a minimum size of 4x4 squares. It also requires maintenance._
 
 ## Hair Restoration
 
@@ -285,7 +285,7 @@ A Doctor uses the Hair-Restorer Room to cure Baldness.
 
 Patients suffering from the extreme condition of Baldness will be directed towards the Hair Restorer Machine in this Clinic. A Doctor will operate the machine, and it will rapidly seed the patient's head with fresh hair.
 
-_The Hair Restoration Clinic requires any Doctor. It also requires maintenance._
+_The Hair Restoration Clinic requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._
 
 ## Electrolysis Clinic
 
@@ -295,7 +295,7 @@ A Doctor uses the Electrolysis room to cure Hairyitis.
 
 Patients with Hairyitis are directed to this room, where a special machine called the Electrolyser yanks out the hairs and seals the pores electrically using a compound not unlike grout.  
 
-_The Electrolysis Room requires any Doctor. It also requires maintenance._
+_The Electrolysis Room requires any Doctor and has a minimum size of 5x5 squares. It also requires maintenance._
 
 ## Jelly Vat
 
@@ -305,7 +305,7 @@ A Doctor uses the Jelly-vat to cure Jellyitis.
 
 Patients with Jellyitis must wobble their way to the Jelly Clinic, be placed in the Jelly Vat, and have their flesh poured over a new skeleton. This cures them in a way still not fully understood by the medical profession. 
 
-_The Jelly Vat Clinic requires any Doctor. It also requires maintenance._
+_The Jelly Vat Clinic requires any Doctor and has a minimum size of 4x4 squares. It also requires maintenance._
 
 ## Decontamination
 
@@ -315,7 +315,7 @@ A Doctor uses the Decontamination Shower to cure Radioactivity.
 
 Patients who have been exposed to Radiation are quickly shown to the Decontamination Clinic. This room contains a shower which cleanses them of all the horrid radioactivity and muck. 
 
-_The Decontamination Shower requires any Doctor. It also requires maintenance._
+_The Decontamination Shower requires any Doctor and has a minimum size of 5x5 squares. It also requires maintenance._
 
 ## DNA Clinic
 
@@ -325,11 +325,11 @@ A Doctor uses the DNA-Fixer Room to cure patients with Alien DNA.
 
 Patients who have been meddled with by visitors from another world must have their DNA replaced in this room using a very complex piece of equipment. 
 
-_It requires a Doctor with the Research qualification to work it. Unusually, it does NOT require maintenance and will never break down._
+_It requires a Doctor with the Research qualification to work it and has a minimum size of 5x5 squares. Unusually, it does NOT require maintenance and will never break down._
 
 ## Staff Room
 
-Doctors, handymen and Nurses relax in the staff room and become less tired.
+Doctors, handymen and Nurses relax in the staff room and become less tired. It has a minimum size of 4x4 squares.
 
 Your staff will become tired as they carry out their jobs. They require this room to relax and refresh themselves. Tired staff move slower, make more mistakes, and become unhappy, causing them to demand pay rises and eventually quit. Building a staff room with plenty to do is very worthwhile. Make sure there is room for several staff members at one time. 
 
@@ -351,7 +351,7 @@ The next item that unlocks once you have researched it is the Computer. This is 
 
 The last machine that can be researched for this room is the Atom Analyser, also known as the Chemical Mixer. These machines speed up the research process.
 
-_The Research Room requires at least one Doctor with the Research qualification._
+_The Research Room requires at least one Doctor with the Research qualification and has a minimum size of 5x5 squares._
 
 ## Toilets
 
@@ -359,7 +359,7 @@ _The Research Room requires at least one Doctor with the Research qualification.
 
 Build Toilets to stop Patients making a mess in your hospital!
 
-Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities. You can build extra stalls and sinks if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital.
+Patients feeling a call of nature will need to unburden themselves in the comfort of your toilet facilities. You can build extra stalls and sinks if you expect a lot of visitors. In some cases, you might consider building further facilities elsewhere in the hospital. It has a minimum size of 4x4 squares.
 
 ## Training
 
@@ -371,7 +371,7 @@ Your Juniors and Doctors can gain valuable extra qualifications by studying in t
 
 How long it takes to train a Doctor depends on how many Doctors you send for training at any one time. The more Doctors attending a training session, the longer the session takes. Furnishing the Training Room with Skeletons and Bookcases helps to reduce this length of time. While a Doctor is in training, you can see how far his training has progressed by calling up the [Staff Screen](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-staff-management) and selecting the Doctor being trained. The Doctor’s skills are displayed at the bottom of the screen on a bar below the scale in which he’s being trained. This indicates how far the Doctor’s training has progressed.
 
-_The Training Room requires a Consultant._
+_The Training Room requires a Consultant and has a minimum size of 4x4 squares._
 
 # Corridor Objects 
 
