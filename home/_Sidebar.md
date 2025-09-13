@@ -22,6 +22,7 @@
 - [[Cursors]]
 - [[Diseases]]
 - [[Future Options]]
+- [[Implementing Custom Graphics]]
 - [[Humanoid Actions]]
 - **Lists**
   - [[Room List]]
