@@ -6,7 +6,7 @@ Epidemic are introduced in Level 6 and begin whenever a contagious patient spawn
 
 You cannot tell who is contagious until any one contagious patient becomes 100% diagnosed. When this happens, the epidemic is revealed to the player. You will receive a fax (pictured below) telling you which disease is contagious in your hospital and how much you will be fined if you declare your epidemic. The fine is relative to the number of contagious patients currently in your hospital.
 
-<img width="1366" height="768" alt="Initial Fax" src="https://github.com/user-attachments/assets/adec7b22-9579-41b5-818b-b35bb04f9a3e" />
+<img alt="Initial Fax" src="https://github.com/user-attachments/assets/adec7b22-9579-41b5-818b-b35bb04f9a3e" />
 
 You now have two choices:
 
@@ -16,21 +16,21 @@ You now have two choices:
 ## Attempting a cover up
 Choosing the second option will start a cover up. Once the fax message closes, a timer will appear near the bottom-left corner of the screen. This timer is a countdown until the Health Inspector arrives at your hospital, and you will need to cure all contagious patients before he does. All contagious patients are marked with a green blob icon. These are the patients who must be cured for a successful cover up. Both the timer and contagious patients can be seen in the screenshot below. 
 
-<img width="1366" height="768" alt="Begin cover up" src="https://github.com/user-attachments/assets/a1fbfea9-e530-4c19-b66b-b54c5bca0fdb" />
+<img alt="Begin cover up" src="https://github.com/user-attachments/assets/a1fbfea9-e530-4c19-b66b-b54c5bca0fdb" />
 
 ### Vaccination
 Contagious patients can still infect other patients, which can make it even harder to cover up the epidemic. To stop the epidemic from spreading any further, you will need to vaccinate contagious patients. To do this, you must left-click on them. When this happens, their green blob icon will change to be a green blob with a spray can. This means they are "marked" for vaccination. In the screenshot below, you can see a contagious patient in the GP office has been marked for vaccination, whereas the female patient sitting on the benches has not. 
 
-<img width="1366" height="768" alt="Marked for vaccination" src="https://github.com/user-attachments/assets/8f056b9f-1555-46f5-904b-5e2a3267ae0e" />
+<img alt="Marked for vaccination" src="https://github.com/user-attachments/assets/8f056b9f-1555-46f5-904b-5e2a3267ae0e" />
 
 Once a patient has been marked for vaccination, you will need a Nurse to perform a vaccination itself. Once a nurse is near enough to the patient, they will be targeted for vaccination and the icon above their head will change from a blob with a spray can to a blob with a red arrow. Once this happens, the Nurse will walk to the patient and vaccinate them. You can speed this process up by picking up a Nurse and placing them near the contagious patient who is marked for vaccination. After a patient has been vaccinated, their icon will change to a blob with a flashing cross through it. A vaccinated patient cannot infect any other patients. In the below screenshot, the left shows a patient who is about to be vaccinated by a Nurse and the right shows after they have been vaccinated.
 
-<img width="1366" height="768" alt="Vaccination" src="https://github.com/user-attachments/assets/be455f71-608c-442c-a8ee-95567dad1e84" />
+<img alt="Vaccination" src="https://github.com/user-attachments/assets/be455f71-608c-442c-a8ee-95567dad1e84" />
 
 **Vaccination mode**
 If you have a lot of infected patients to mark for vaccination, you can enter Vaccination mode by clicking the spray icon above the epidemic timer. Your cursor will change to a orange spray can. When Vaccination mode is active, you can click wherever you like in the hospital without anything happening. When you left-click on a contagious patient, you will mark them for vaccination. This is useful for quickly marking lots of contagious patients without any other dialogs or distractions happening. Below you can see what the cursor looks like in Vaccination mode.
 
-<img width="1366" height="768" alt="Vaccination Mode" src="https://github.com/user-attachments/assets/ed227c28-419e-4592-8424-24dda56bdb3c" />
+<img alt="Vaccination Mode" src="https://github.com/user-attachments/assets/ed227c28-419e-4592-8424-24dda56bdb3c" />
 
 Right-clicking or clicking the icon on the timer again will disable Vaccination mode and clicking behaviour will go back to normal. 
 
@@ -42,7 +42,7 @@ As long as this doesn't happen, you can continue vaccinating your patients while
 
 When the timer expires, the Health Inspector will start making his way to your hospital. Before he reaches the reception desk, you can still try and cure the infected patients, but you can no longer vaccinate them. Once at the reception desk, the Health Inspector will make a decision based on how many patients are still infected but not cured (this includes patients that have been vaccinated). Below you can see what the Health Inspector looks like - he uses the same model as a VIP, but if you hover your cursor over him, the Dynamic Info Bar will indicate that he is the Health Inspector.
 
-<img width="1366" height="768" alt="Inspector" src="https://github.com/user-attachments/assets/2a037c66-3b8c-4230-a4ef-418a8738f407" />
+<img alt="Inspector" src="https://github.com/user-attachments/assets/2a037c66-3b8c-4230-a4ef-418a8738f407" />
 
 The Health Inspector's decision depends on how many patients are still infected in your hospital. There are four possible outcomes, which will be revealed in a fax message:
 
@@ -51,7 +51,7 @@ The Health Inspector's decision depends on how many patients are still infected 
 3. **A moderate number of patients are still infected** - You will receive a large fine and suffer some reputation loss.
 4. **A large number of patients are still infected** - You will lose one-third of your total reputation, receive a fine, and your hospital will be evacuated. This means that _all_ patients will immediately leave without being cured. A picture of an evacuation can be seen below.
 
-<img width="1366" height="768" alt="Evacuation" src="https://github.com/user-attachments/assets/ee3b136e-aede-4177-a4f7-a7609580540c" />
+<img alt="Evacuation" src="https://github.com/user-attachments/assets/ee3b136e-aede-4177-a4f7-a7609580540c" />
 
 
 
