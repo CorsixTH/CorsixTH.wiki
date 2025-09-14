@@ -1,7 +1,7 @@
 ## Level 1 - Toxicity
 Welcome to your first hospital!
 
-Get the place up and running by placing a Reception Desk, building a [GP's Office](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#gps-office) and hiring a Receptionist and Doctor. Then wait for some business to come along. It's a good idea to build a [Psychiatry Dept](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#psychiatric) and hire a Doctor with Psychiatric qualifications. A [Pharmacy](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#pharmacy) and Nurse are also essential for curing your patients. Watch out for rogue cases of Bloaty head - an [Inflation Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#inflation) will soon sort those out. You'll be looking to cure 10 people and make sure your reputation doesn't drop below 200.
+Get the place up and running by placing a Reception Desk, building a [GP's Office](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#gps-office) and hiring a Receptionist and Doctor. Then wait for some business to come along. It's a good idea to build a [Psychiatry Dept](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#psychiatric) and hire a Doctor with Psychiatric qualifications. A [Pharmacy](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#pharmacy) and Nurse are also essential for curing your patients. Watch out for rogue cases of Bloaty Head - an [Inflation Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#inflation) will soon sort those out. You'll be looking to cure 10 people and make sure your reputation doesn't drop below 200.
 
 ### Win Criteria
 * Have a reputation of at least 300.
