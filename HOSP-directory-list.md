@@ -5,9 +5,9 @@ Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
 AWEMAN32.DLL | |
 DOS4GW.EXE | |  No
-HOSPITAL.CFG | |
+HOSPITAL.CFG | | No
 HOSPITAL.EXE | Starts Theme Hospital | No
-MODEM.INI | |
+MODEM.INI | | No
 MSS32.DLL | |
 SMACKW32.DLL | |
 WINMAIN.EXE | | No
