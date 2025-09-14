@@ -89,7 +89,7 @@ WATCH01V.TAB | | Yes
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
 MBLK-0.DAT | Low resolution tile and wall sprites |
-MBLK-0.TAB | | Probably no, has to be checked
+MBLK-0.TAB | |
 MELE-1.ANI | | 
 MFRA-1.ANI | | 
 MLIST-1.ANI | | 
@@ -107,7 +107,7 @@ PANEL02M.TAB | |
 PULLDM.DAT | | 
 PULLDM.TAB | | 
 WATCH01M.DAT | Low resolution timer sprites | 
-WATCH01M.TAB | Low resolution timer sprites | 
+WATCH01M.TAB | | 
 
 
 ### HOSP/INTRO
