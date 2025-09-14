@@ -50,7 +50,7 @@ The difficulty level can have a wide range of gameplay effects, including:
 * The severity of [Earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake)
 * How contagious [Epidemics](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) will be, how much you will be fined per infected patient, and how much compensation you'll receive if you successfully cover it up
 * The interest rate for loans
-* The criteria for end-of-year awards
+* The amount of money/reputation earned (or lost) from end-of-year awards
 * Each level's lose criteria
 
 ## Custom Campaign
