@@ -115,8 +115,8 @@ Use all your knowledge to set up a smooth, well-run hospital that makes a health
 Here you'll be under close scrutiny from the Ministry of Health, so make sure that your accounts show that you're making a lot of cash, and that your reputation is riding high. We can't afford unnecessary deaths - they're bad for business. Make sure your staff are in tip-top form, and you've got all the equipment you need. Get a reputation of 600, plus $200,000 in the bank.
 
 ### Win Criteria
-* Keep your reputation above 600.
-* Keep your bank balance above $200,000.
+* Have a reputation of at least 600.
+* Have a bank balance of at least $200,000.
 * Cure at least 350 patients.
 * Have a hospital value of at least $160,000.
 
@@ -134,7 +134,7 @@ Here you'll be under close scrutiny from the Ministry of Health, so make sure th
 It's up to you to set up the most efficient and cost-effective hospital possible. The people around here are pretty well-off, so fleece them for as much dosh as you can. Remember, curing people is all very nice, but you really NEED the money it brings. Take these sick people to the cleaners. Amass a whopping $300,000 to complete this level.
 
 ### Win Criteria
-* Keep your bank balance above $300,000.
+* Have a bank balance of at least $300,000.
 * Cure at least 55% of visitors to your hospital.
 * Cure at least 500 patients.
 * Have a hospital value of at least $180,000.
@@ -153,7 +153,7 @@ It's up to you to set up the most efficient and cost-effective hospital possible
 Having filled the Ministry's bank account and paid for a new limousine for the Minister himself, you can now get back to creating a caring, well-run hospital for the benefit of the unwell and needy. You can expect a lot of different problems to crop up here. If you have enough well-trained staff and rooms, you should have all the angles covered. Your hospital will need to be worth $200,000, and you'll need $400,000 in the bank. Any less and you won't be able to finish the level.
 
 ### Win Criteria
-* Keep your bank balance above $400,000.
+* Have a bank balance of at least $400,000.
 * Cure at least 60% of visitors to your hospital.
 * Cure at least 500 patients.
 * Have a hospital value of at least $200,000.
@@ -172,8 +172,8 @@ Having filled the Ministry's bank account and paid for a new limousine for the M
 As well as covering all the illnesses which crop up in this neck of the woods, the Ministry request that you spend some time concentrating on the efficiency of your drugs. There have been some complaints from Ofsick, the Health Watchdog, so in order to look good you must make sure all your drugs are extremely efficient. Also, make sure your hospital is above reproach as well. keep those deaths down. As a hint, you might like to keep space free for a [Jelly Vat](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#jelly-vat). Develop all your drugs to at least 80 per cent efficiency, get a reputation of 650 and stash $500,000 in the bank to win.
 
 ### Win Criteria
-* Keep your reputation above 650.
-* Keep your bank balance above $500,000.
+* Have a reputation of at least 650.
+* Have a bank balance of at least $500,000.
 * Cure at least 65% of visitors to your hospital.
 * Cure at least 500 patients.
 * Have a hospital value of at least $220,000.
@@ -192,8 +192,8 @@ As well as covering all the illnesses which crop up in this neck of the woods, t
 You've been given the chance to build the ultimate in hospitals. This is an exceedingly prestigious area, and the Ministry would like to see the best possible hospital. We'll be expecting you to make big money, have a superbly high reputation and cover every possible eventuality. It's an important job, this. You'll have to be something special to pull it off. Note, too, that there have been sightings of UFOs in the area. Make sure your staff are prepared for some [unexpected visitors](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease)). Your hospital will need to be worth $240,000, you'll need $500,000 in the bank, and your reputation will need to be 700.
 
 ### Win Criteria
-* Keep your reputation above 700.
-* Keep your bank balance above $500,000.
+* Have a reputation of at least 700.
+* Have a bank balance of at least $500,000.
 * Cure at least 70% of visitors to your hospital.
 * Cure at least 600 patients.
 * Have a hospital value of at least $240,000.
@@ -212,8 +212,8 @@ You've been given the chance to build the ultimate in hospitals. This is an exce
 You've got the mother of all challenges now. Impressed with your success, the Ministry has got the top job for you; they want someone to build another ultimate hospital, make a vast amount of dosh and have an incredible reputation. You'll also be expected to buy all the land you can, cure everything (and we mean everything) and win all the awards. Think you're up to it? Earn $750,000, cure 750 people, and get a reputation of 800 to win this one.
 
 ### Win Criteria
-* Keep your reputation above 800.
-* Keep your bank balance above $750,000.
+* Have a reputation of at least 800.
+* Have a bank balance of at least $750,000.
 * Cure at least 70% of visitors to your hospital.
 * Cure at least 750 patients.
 * Have a hospital value of at least $250,000.
