@@ -36,6 +36,23 @@ The Tutorial is set to Off by default. If set to On, you will be taken to the fi
 
 There are three difficulty settings for the campaign: Junior (Easy), Doctor (Medium), and Consultant (Hard). Select a difficulty level and click Start to begin.
 
+The difficulty level can have a wide range of gameplay effects, including:
+* How much money you'll start each level with
+* The number of [staff available for hire](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#hire-staff-panel) during specific periods, and how likely available doctors will have higher Seniority and/or Skills
+* The minimum salary levels for staff
+* How quickly staff will become tired and recover in the [Staff Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-room)
+* How quickly staff will become unhappy and [resign](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-resignation)
+* How quickly staff will learn Skills and be promoted to Doctor/Consultant in the [Training room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training)
+* Patient behaviour, such as how quickly they become unhappy and leave your hospital, and how frequently they will drop litter, throw up, and need the toilet
+* The initial effectiveness of newly discovered drugs
+* The speed of your [Research Department](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#research) (including the effectiveness of the Auto-Autospy machine and how much reputation you'll lose if it gets discovered)
+* The maximum number of patients in [Emergencies](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#emergencies)
+* The severity of [Earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake)
+* How contagious [Epidemics](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) will be, how much you will be fined per infected patient, and how much compensation you'll receive if you successfully cover it up
+* The interest rate for loans
+* The criteria for end-of-year awards
+* Each level's lose criteria
+
 ## Custom Campaign
 
 ![custom campaign menu](https://cloud.githubusercontent.com/assets/4965487/15629358/fa287092-250e-11e6-885a-e4ec89346459.png)
@@ -870,7 +887,7 @@ The stethoscope, bag, and car on a slider bar indicate the Doctor’s seniority.
 the item the arrow points to whether the Doctor is a Junior (stethoscope), Doctor (bag), or
 Consultant (car) - or, to put it another way - whether a Doctor is poor, average, or excellent. The
 Doctor’s seniority influences the speed at which he cures Patients, the accuracy of his diagnoses
-and the size of his salary. Most importantly, only the most senior Doctors-the Consultants-can train other Doctors in your Hospital (see Training Rooms).
+and the size of his salary. Most importantly, only the most senior Doctors - the Consultants - can train other Doctors in your Hospital (see Training Rooms).
 
 ![ability](https://f.cloud.github.com/assets/4965487/2068619/152c1fca-8d0d-11e3-9697-f21c094dc8cd.png)
 
