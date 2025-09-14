@@ -114,8 +114,8 @@ WATCH01M.TAB | |
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
 ATTRACT.SMK | Demo video, plays on title screen | Yes
-INTRO.SM2 | Intro cutscene |
-INTRO.SM4 | Intro cutscene | Yes
+INTRO.SM2 | Intro cutscene, low resolution |
+INTRO.SM4 | Intro cutscene, higher resolution | Yes
 
 ### HOSP/LEVELS
 Filename | Description | Used by CorsixTH
