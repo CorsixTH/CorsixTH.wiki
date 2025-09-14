@@ -44,13 +44,13 @@ The difficulty level can have a wide range of gameplay effects, including:
 * How quickly staff will become unhappy and [resign](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-resignation)
 * How quickly staff will learn Skills and be promoted to Doctor/Consultant in the [Training room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training)
 * Patient behaviour, such as how quickly they become unhappy and leave your hospital, and how frequently they will drop litter, throw up, and need the toilet
-* The initial effectiveness of newly discovered drugs
+* The [initial effectiveness](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#drug-casebook) of newly discovered drugs
 * The speed of your [Research Department](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#research) (including the effectiveness of the Auto-Autospy machine and how much reputation you'll lose if it gets discovered)
 * The maximum number of patients in [Emergencies](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#emergencies)
 * The severity of [Earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake)
 * How contagious [Epidemics](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) will be, how much you will be fined per infected patient, and how much compensation you'll receive if you successfully cover it up
-* The interest rate for loans
-* The amount of money/reputation earned (or lost) from end-of-year awards
+* The interest rate for [loans](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#at-the-bank)
+* The amount of money/reputation earned (or lost) from [end-of-year awards](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#yearly-appraisal-trophy-room)
 * Each level's lose criteria
 
 ## Custom Campaign
