@@ -60,36 +60,36 @@ LANG-2.DAT | German language | Yes
 LANG-3.DAT | Italian language | Yes
 LANG-4.DAT | Spanish language | Yes
 LANG-5.DAT | Swedish language | Yes
-MONEY01V.DAT | | 
-MONEY01V.TAB | | 
+MONEY01V.DAT | Banknote sprites | Yes
+MONEY01V.TAB | | Yes
 MPALETTE.DAT | | 
-MPOINTER.DAT | | 
-MPOINTER.TAB | | 
-PANEL02V.DAT | | 
-PANEL02V.TAB | | 
-PANEL04V.DAT | | 
+MPOINTER.DAT | Cursor sprites | Yes
+MPOINTER.TAB | | Yes
+PANEL02V.DAT | Bottom panel sprites | Yes
+PANEL02V.TAB | | Yes
+PANEL04V.DAT | Rat level bottom panel sprites | 
 PANEL04V.TAB | | 
 P_COMP.LEX | | 
 PULLDV.DAT | | 
 PULLDV.TAB | | 
 S_COMP.LEX | | 
-VBLK-0.DAT | | 
-VBLK-0.TAB | | 
+VBLK-0.DAT | Tile and wall sprites | Yes
+VBLK-0.TAB | | Yes
 VELE-1.ANI | | 
 VFRA-1.ANI | | 
 VLIST-1.ANI | | 
-VSPR-0.DAT | | 
-VSPR-0.TAB | | 
+VSPR-0.DAT | Entity and object sprites | Yes
+VSPR-0.TAB | | Yes
 VSTA-0.ANI | | 
 VSTART-1.ANI | | 
-WATCH01V.DAT | | 
-WATCH01V.TAB | | 
+WATCH01V.DAT | Timer sprites | Yes
+WATCH01V.TAB | | Yes
 
 ### HOSP/DATAM
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-MBLK-0.DAT | | 
-MBLK-0.TAB | | 
+MBLK-0.DAT | Low resolution tile and wall sprites |
+MBLK-0.TAB | | Probably no, has to be checked
 MELE-1.ANI | | 
 MFRA-1.ANI | | 
 MLIST-1.ANI | | 
@@ -97,17 +97,17 @@ MONEY01M.DAT | |
 MONEY01M.TAB | | 
 MPOINTER.DAT | | 
 MPOINTER.TAB | | 
-MSPR-0.DAT | | 
-MSPR-0.TAB | | 
-MSTART-1.ANI | | 
+MSPR-0.DAT | Low resolution entity sprites |
+MSPR-0.TAB | |
+MSTART-1.ANI | |
 MUTTON01.DAT | | 
 MUTTON01.TAB | | 
 PANEL02M.DAT | | 
 PANEL02M.TAB | | 
 PULLDM.DAT | | 
 PULLDM.TAB | | 
-WATCH01M.DAT | | 
-WATCH01M.TAB | | 
+WATCH01M.DAT | Low resolution timer sprites | 
+WATCH01M.TAB | Low resolution timer sprites | 
 
 
 ### HOSP/INTRO
@@ -162,36 +162,36 @@ HARD09.SAM | Level 9 parameters for Consultant difficulty | Yes
 HARD10.SAM | Level 10 parameters for Consultant difficulty | Yes  
 HARD11.SAM | Level 11 parameters for Consultant difficulty | Yes 
 HARD12.SAM | Level 12 parameters for Consultant difficulty | Yes  
-LEVEL.L1 | | 
-LEVEL.L2 | | 
-LEVEL.L3 | | 
-LEVEL.L4 | | 
-LEVEL.L5 | | 
-LEVEL.L6 | | 
-LEVEL.L7 | | 
-LEVEL.L8 | | 
-LEVEL.L9 | | 
-LEVEL.L10 | | 
-LEVEL.L11 | | 
-LEVEL.L12 | | 
-LEVEL.L13 | | 
-LEVEL.L14 | | 
-LEVEL.L20 | | 
-LEVEL.L21 | | 
-LEVEL.L22 | | 
-LEVEL.L23 | | 
-LEVEL.L24 | | 
-LEVEL.L30 | | 
-LEVEL.L31 | | 
-LEVEL.L32 | | 
-LEVEL.L33 | | 
-LEVEL.L34 | | 
-LEVEL.L40 | | 
-LEVEL.L41 | | 
-LEVEL.L42 | | 
-LEVEL.L43 | | 
-LEVEL.L44 | | 
-NET00.SAM | | 
+LEVEL.L1 | Level 1 map | Yes
+LEVEL.L2 | Level 2 map | Yes
+LEVEL.L3 | Level 3 map | Yes
+LEVEL.L4 | Level 4 map | Yes
+LEVEL.L5 | Level 5 map | Yes
+LEVEL.L6 | Level 6 map | Yes
+LEVEL.L7 | Level 7 map | Yes
+LEVEL.L8 | Level 8 map | Yes
+LEVEL.L9 | Level 9 map | Yes
+LEVEL.L10 | Level 10 map | Yes
+LEVEL.L11 | Level 11 map | Yes
+LEVEL.L12 | Level 12 map | Yes
+LEVEL.L13 | Rat level map | No
+LEVEL.L14 | Rat level map | No
+LEVEL.L20 | 2P multiplayer map | No
+LEVEL.L21 | 2P multiplayer map | No
+LEVEL.L22 | 2P multiplayer map | No
+LEVEL.L23 | 2P multiplayer map | No
+LEVEL.L24 | 2P multiplayer map | No
+LEVEL.L30 | 3P multiplayer map | No
+LEVEL.L31 | 3P multiplayer map | No
+LEVEL.L32 | 3P multiplayer map | No
+LEVEL.L33 | 3P multiplayer map | No
+LEVEL.L34 | 3P multiplayer map | No
+LEVEL.L40 | 4P multiplayer map | No
+LEVEL.L41 | 4P multiplayer map | No
+LEVEL.L42 | 4P multiplayer map | No
+LEVEL.L43 | 4P multiplayer map | No
+LEVEL.L44 | 4P multiplayer map | No
+NET00.SAM | |
 NET2.DAT | | 
 NET3.DAT | | 
 NET4.DAT | | 
@@ -379,7 +379,7 @@ POL02V.DAT | |
 POL02V.TAB | | 
 PREF01V.DAT | | 
 PREF01V.PAL | | 
-PREF02V.DAT | | 
+PREF02V.DAT | |
 PREF02V.TAB | | 
 REP01V.DAT | | 
 REP01V.PAL | | 
