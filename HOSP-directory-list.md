@@ -1,4 +1,4 @@
-This page documents all the files that are present in Theme Hospital's HOSP directory (when extracted from a physical CD), what each file is used for, and whether or not it is used by CorsixTH. Once complete, this information will be useful for identifying the exact files and folders required to play CorsixTH.
+This page documents all the files that are present in Theme Hospital's HOSP directory (when extracted from a physical CD), what each file is used for, and whether it is used, might someday be used, or will never used by CorsixTH. Once complete, this information will be useful for identifying the exact files and folders required to play CorsixTH.
 
 ### HOSP
 Filename | Description | Used by CorsixTH
@@ -35,8 +35,8 @@ AREA09V.SMK | Level 9 transition cutscene | Yes
 AREA10V.SMK | Level 10 transition cutscene | Yes
 AREA11V.SMK | Level 11 transition cutscene | Yes 
 AREA12V.SMK | Level 12 transition cutscene | Yes
-AREA13V.SMK | Bonus level transition cutscene | No
-AREA14V.SMK | Bonus level transition cutscene | No
+AREA13V.SMK | Bonus level transition cutscene | Not currently
+AREA14V.SMK | Bonus level transition cutscene | Not currently
 ATTRACT.SMK | Demo video, no sound | No
 LOPAPER.SMK | Spinning newspaper used by Game Over cutscenes | No
 LOSE1.SMK | Game Over cutscene - Experiment | Yes
@@ -48,31 +48,31 @@ LOSE6.SMK | Game Over cutscene - Bathroom | Yes
 MMENU1-0.SMK | Opening cutscene for Main Menu | No
 MMENU2-0.SMK | Closing cutscene for Main Menu | No
 WINGAME.SMK | Game complete cutscene | Yes
-WINLEVEL.SMK | Level complete cutscene | No 
+WINLEVEL.SMK | Level complete cutscene | Not currently
 
 ### HOSP/DATA
 
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-LANG-0.DAT | English language | Yes
-LANG-1.DAT | French language | Yes
-LANG-2.DAT | German language | Yes
-LANG-3.DAT | Italian language | Yes
-LANG-4.DAT | Spanish language | Yes
-LANG-5.DAT | Swedish language | Yes
+LANG-0.DAT | English strings | Yes
+LANG-1.DAT | French strings | Yes
+LANG-2.DAT | German strings | Yes
+LANG-3.DAT | Italian strings | Yes
+LANG-4.DAT | Spanish strings | Yes
+LANG-5.DAT | Swedish strings | Yes
 MONEY01V.DAT | Banknote sprites | Yes
 MONEY01V.TAB | | Yes
-MPALETTE.DAT | | 
+MPALETTE.DAT | Main palette used by mouse cursors and in-game sprites | Yes
 MPOINTER.DAT | Cursor sprites | Yes
 MPOINTER.TAB | | Yes
 PANEL02V.DAT | Bottom panel sprites | Yes
 PANEL02V.TAB | | Yes
-PANEL04V.DAT | Rat level bottom panel sprites | 
+PANEL04V.DAT | Rat level bottom panel sprites | Not currently
 PANEL04V.TAB | | 
-P_COMP.LEX | | 
+P_COMP.LEX | Relates to patient movement | Yes
 PULLDV.DAT | | 
 PULLDV.TAB | | 
-S_COMP.LEX | | 
+S_COMP.LEX | Relates staff movement | Yes
 VBLK-0.DAT | Tile and wall sprites | Yes
 VBLK-0.TAB | | Yes
 VELE-1.ANI | | 
@@ -93,16 +93,16 @@ MBLK-0.TAB | |
 MELE-1.ANI | | 
 MFRA-1.ANI | | 
 MLIST-1.ANI | | 
-MONEY01M.DAT | | 
+MONEY01M.DAT | Banknote sprite | 
 MONEY01M.TAB | | 
-MPOINTER.DAT | | 
+MPOINTER.DAT | Low resolution cursor sprite | 
 MPOINTER.TAB | | 
 MSPR-0.DAT | Low resolution entity sprites |
 MSPR-0.TAB | |
 MSTART-1.ANI | |
-MUTTON01.DAT | | 
+MUTTON01.DAT | Low resolution button sprites | 
 MUTTON01.TAB | | 
-PANEL02M.DAT | | 
+PANEL02M.DAT | Low resolution panel sprites | 
 PANEL02M.TAB | | 
 PULLDM.DAT | | 
 PULLDM.TAB | | 
@@ -229,207 +229,205 @@ NET44.SAM | |
 ### HOSP/QDATA
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-AREA01V.DAT | | 
+AREA01V.DAT | Boardgame used in level transactions | 
 AREA01V.PAL | | 
-AWARD01V.DAT | | 
+AWARD01V.DAT | Background for first Awards screen | Yes
 AWARD01V.PAL | | 
-AWARD02V.DAT | | 
+AWARD02V.DAT | Background for second Awards screen | Yes
 AWARD02V.PAL | | 
-AWARD03V.DAT | | 
+AWARD03V.DAT | Widget graphics for Awards screen | Yes
 AWARD03V.TAB | | 
-BANK01V.DAT | | 
+BANK01V.DAT | Bank screen background | Yes
 BANK01V.PAL | | 
-BANK02V.DAT | | 
+BANK02V.DAT | Bank screen graphics | Yes
 BANK02V.TAB | | 
-BID01V.DAT | | 
+BID01V.DAT | Auction screen, possibly unused | 
 BID01V.PAL | | 
 BID02V.DAT | | 
 BID02V.TAB | | 
-BRIEF01V.DAT | | 
+BRIEF01V.DAT | Briefing background | 
 BRIEF01V.PAL | | 
-CRED01V.DAT | | 
+CRED01V.DAT | Credits/Start screen background | 
 CRED01V.PAL | | 
-DRUGN01V.DAT | | 
+DRUGN01V.DAT | Drug casebook screen background | Yes
 DRUGN01V.PAL | | 
-DRUGN02V.DAT | | 
+DRUGN02V.DAT | Drug caseboo screen widgets | Yes
 DRUGN02V.TAB | | 
-FACE01V.DAT | | 
+FACE01V.DAT | Staff portraits | Yes
 FAME01V.DAT | | 
-FAME01V.PAL | | 
+FAME01V.PAL | Highscore background | 
 FAME02V.DAT | | 
-FAME02V.TAB | | 
-FAX01V.DAT | | 
+FAME02V.TAB | Highscore widgets | 
+FAX01V.DAT | Fax machine background | Yes
 FAX01V.PAL | | 
-FAX02V.DAT | | 
+FAX02V.DAT | Fax machine widgets | Yes
 FAX02V.TAB | | 
-FONT00V.DAT | | 
-FONT00V.TAB | | 
-FONT01V.DAT | | 
-FONT01V.TAB | | 
-FONT02V.DAT | | 
-FONT02V.TAB | | 
-FONT04V.DAT | | 
-FONT04V.TAB | | 
-FONT05V.DAT | | 
-FONT05V.TAB | | 
-FONT09V.DAT | | 
-FONT09V.TAB | | 
-FONT16V.DAT | | 
-FONT16V.TAB | | 
-FONT18V.DAT | | 
-FONT18V.TAB | | 
-FONT19V.DAT | | 
-FONT19V.TAB | | 
-FONT24V.DAT | | 
-FONT24V.TAB | | 
-FONT25V.DAT | | 
-FONT25V.TAB | | 
-FONT26V.DAT | | 
-FONT26V.TAB | | 
-FONT31V.DAT | | 
-FONT31V.TAB | | 
-FONT34V.DAT | | 
-FONT34V.TAB | | 
-FONT35V.DAT | | 
-FONT35V.TAB | | 
-FONT36V.DAT | | 
-FONT36V.TAB | | 
-FONT37V.DAT | | 
-FONT37V.TAB | | 
-FONT38V.DAT | | 
-FONT38V.TAB | | 
-FONT39V.DAT | | 
-FONT39V.TAB | | 
-FONT40V.DAT | | 
-FONT40V.TAB | | 
-FONT43V.DAT | | 
-FONT43V.TAB | | 
-FONT44V.DAT | | 
-FONT44V.TAB | | 
-FONT45V.DAT | | 
-FONT45V.TAB | | 
-FONT46V.DAT | | 
-FONT46V.TAB | | 
-FONT47V.DAT | | 
-FONT47V.TAB | | 
-FONT50V.DAT | | 
-FONT50V.TAB | | 
-FONT51V.DAT | | 
-FONT51V.TAB | | 
-FONT60V.DAT | | 
-FONT60V.TAB | | 
-FONT74V.DAT | | 
-FONT74V.TAB | | 
-FONT100V.DAT | | 
-FONT100V.TAB | | 
-FONT101V.DAT | | 
-FONT101V.TAB | | 
-FONT102V.DAT | | 
-FONT102V.TAB | | 
-FONT105V.DAT | | 
-FONT105V.TAB | | 
-FONT106V.DAT | | 
-FONT106V.TAB | | 
-FONT110V.DAT | | 
-FONT110V.TAB | | 
-FONT111V.DAT | | 
-FONT111V.TAB | | 
-FONT112V.DAT | | 
-FONT112V.TAB | | 
-FONT113V.DAT | | 
-FONT113V.TAB | | 
-FONT115V.DAT | | 
-FONT115V.TAB | | 
-FONT120V.DAT | | 
-FONT120V.TAB | | 
-FONT121V.DAT | | 
-FONT121V.TAB | | 
-FONT122V.DAT | | 
-FONT122V.TAB | | 
-FONT124V.DAT | | 
-FONT124V.TAB | | 
-FONT250V.DAT | | 
-FONT250V.TAB | | 
-FONT500V.DAT | | 
-FONT500V.TAB | | 
-FONT501V.DAT | | 
-FONT501V.TAB | | 
-FONT502V.DAT | | 
-FONT502V.TAB | | 
+FONT01V.DAT | Font graphics | Yes
+FONT01V.TAB | Font sprite table | Yes
+FONT02V.DAT | Font graphics | Yes
+FONT02V.TAB | Font sprite table | Yes
+FONT04V.DAT | Font graphics | Yes
+FONT04V.TAB | Font sprite table | Yes
+FONT05V.DAT | Font graphics | Yes
+FONT05V.TAB | Font sprite table | Yes
+FONT09V.DAT | Font graphics | Yes
+FONT09V.TAB | Font sprite table | Yes
+FONT16V.DAT | Font graphics | Yes
+FONT16V.TAB | Font sprite table | Yes
+FONT18V.DAT | Font graphics | Yes
+FONT18V.TAB | Font sprite table | Yes
+FONT19V.DAT | Font graphics | Yes
+FONT19V.TAB | Font sprite table | Yes
+FONT24V.DAT | Font graphics | Yes
+FONT24V.TAB | Font sprite table | Yes
+FONT25V.DAT | Font graphics | Yes
+FONT25V.TAB | Font sprite table | Yes
+FONT26V.DAT | Font graphics | Yes
+FONT26V.TAB | Font sprite table | Yes
+FONT31V.DAT | Font graphics | Yes
+FONT31V.TAB | Font sprite table | Yes
+FONT34V.DAT | Font graphics | Yes
+FONT34V.TAB | Font sprite table | Yes
+FONT35V.DAT | Font graphics | Yes
+FONT35V.TAB | Font sprite table | Yes
+FONT36V.DAT | Font graphics | Yes
+FONT36V.TAB | Font sprite table | Yes
+FONT37V.DAT | Font graphics | Yes
+FONT37V.TAB | Font sprite table | Yes
+FONT38V.DAT | Font graphics | Yes
+FONT38V.TAB | Font sprite table | Yes
+FONT39V.DAT | Font graphics | Yes
+FONT39V.TAB | Font sprite table | Yes
+FONT40V.DAT | Font graphics | Yes
+FONT40V.TAB | Font sprite table | Yes
+FONT43V.DAT | Font graphics | Yes
+FONT43V.TAB | Font sprite table | Yes
+FONT44V.DAT | Font graphics | Yes
+FONT44V.TAB | Font sprite table | Yes
+FONT45V.DAT | Font graphics | Yes
+FONT45V.TAB | Font sprite table | Yes
+FONT46V.DAT | Font graphics | Yes
+FONT46V.TAB | Font sprite table | Yes
+FONT47V.DAT | Font graphics | Yes
+FONT47V.TAB | Font sprite table | Yes
+FONT50V.DAT | Font graphics | Yes
+FONT50V.TAB | Font sprite table | Yes
+FONT51V.DAT | Font graphics | Yes
+FONT51V.TAB | Font sprite table | Yes
+FONT60V.DAT | Font graphics | Yes
+FONT60V.TAB | Font sprite table | Yes
+FONT74V.DAT | Font graphics | Yes
+FONT74V.TAB | Font sprite table | Yes
+FONT100V.DAT | Font graphics | Yes
+FONT100V.TAB | Font sprite table | Yes
+FONT101V.DAT | Font graphics | Yes
+FONT101V.TAB | Font sprite table | Yes
+FONT102V.DAT | Font graphics | Yes
+FONT102V.TAB | Font sprite table | Yes
+FONT105V.DAT | Font graphics | Yes
+FONT105V.TAB | Font sprite table | Yes
+FONT106V.DAT | Font graphics | Yes
+FONT106V.TAB | Font sprite table | Yes
+FONT110V.DAT | Font graphics | Yes
+FONT110V.TAB | Font sprite table | Yes
+FONT111V.DAT | Font graphics | Yes
+FONT111V.TAB | Font sprite table | Yes
+FONT112V.DAT | Font graphics | Yes
+FONT112V.TAB | Font sprite table | Yes
+FONT113V.DAT | Font graphics | Yes
+FONT113V.TAB | Font sprite table | Yes
+FONT115V.DAT | Font graphics | Yes
+FONT115V.TAB | Font sprite table | Yes
+FONT120V.DAT | Font graphics | Yes
+FONT120V.TAB | Font sprite table | Yes
+FONT121V.DAT | Font graphics | Yes
+FONT121V.TAB | Font sprite table | Yes
+FONT122V.DAT | Font graphics | Yes
+FONT122V.TAB | Font sprite table | Yes
+FONT124V.DAT | Font graphics | Yes
+FONT124V.TAB | Font sprite table | Yes
+FONT250V.DAT | Font graphics | Yes
+FONT250V.TAB | Font sprite table | Yes
+FONT500V.DAT | Font graphics | Yes
+FONT500V.TAB | Font sprite table | Yes
+FONT501V.DAT | Font graphics | Yes
+FONT501V.TAB | Font sprite table | Yes
+FONT502V.DAT | Font graphics | Yes
+FONT502V.TAB | Font sprite table | Yes
 GHOST1.DAT | | 
 GHOST2.DAT | | 
-GHOST66.DAT | | 
-GRAPH01V.DAT | | 
+GHOST66.DAT | In-game shadow-casting | Yes
+GRAPH01V.DAT | Chart screen background | Yes
 GRAPH01V.PAL | | 
-GRAPH02V.DAT | | 
+GRAPH02V.DAT | Chart screen widgets | Yes
 GRAPH02V.TAB | | 
-LETTR02V.DAT | | 
+LETTR02V.DAT | Fax/letter widgets | Yes
 LETTR02V.TAB | | 
-LOAD01V.DAT | | 
+LOAD01V.DAT | Loading CD image | Yes
 LOAD01V.PAL | | 
-LOAD02V.DAT | | 
+LOAD02V.DAT | Ok/Cancel dialog widget graphics| 
 LOAD02V.TAB | | 
-MAIN01M.DAT | | 
+MAIN01M.DAT | Main menu chalkboard background | No
 MAIN01M.PAL | | 
 MAIN02M.DAT | | 
 MAIN02M.TAB | | 
-POL01V.DAT | | 
+POL01V.DAT | Policy screen background | Yes
 POL01V.PAL | | 
-POL02V.DAT | | 
+POL02V.DAT | Policy screen widgets | Yes 
 POL02V.TAB | | 
-PREF01V.DAT | | 
+PREF01V.DAT | Preferences background | 
 PREF01V.PAL | | 
-PREF02V.DAT | |
+PREF02V.DAT | Preferences widget |
 PREF02V.TAB | | 
-REP01V.DAT | | 
+REP01V.DAT | Statistics background | 
 REP01V.PAL | | 
-REP02V.DAT | | 
+REP02V.DAT | Statistics widgets | 
 REP02V.TAB | | 
-REQ00V.DAT | | 
+REQ00V.DAT | Various widget/panel elements | Yes
 REQ00V.TAB | | 
-REQ01V.DAT | | 
+REQ01V.DAT | Various widget/panel elements | Yes
 REQ01V.TAB | | 
-REQ02V.DAT | | 
+REQ02V.DAT | Various widget/panel elements | Yes
 REQ02V.TAB | | 
-REQ03V.DAT | | 
+REQ03V.DAT | Various widget/panel elements | Yes
 REQ03V.TAB | | 
-REQ04V.DAT | | 
+REQ04V.DAT | Various widget/panel elements | Yes
 REQ04V.TAB | | 
-REQ05V.DAT | | 
+REQ05V.DAT | Various widget/panel elements | Yes
 REQ05V.TAB | | 
-REQ06V.DAT | | 
+REQ06V.DAT | Various widget/panel elements | Yes 
 REQ06V.TAB | | 
-REQ09V.DAT | | 
+REQ09V.DAT | Various widget/panel elements | Yes
 REQ09V.TAB | | 
-REQ10V.DAT | | 
+REQ10V.DAT | Various widget/panel elements | Yes 
 REQ10V.TAB | | 
-REQ11V.DAT | | 
+REQ11V.DAT | Various widget/panel elements | Yes
 REQ11V.TAB | | 
-REQ12V.DAT | | 
+REQ12V.DAT | Various widget/panel elements | Yes
 REQ12V.TAB | | 
-REQ13V.DAT | | 
+REQ13V.DAT | Various widget/panel elements | Yes
 REQ13V.TAB | | 
-RES01V.DAT | | 
+RES01V.DAT | Research screen background | Yes
 RES01V.PAL | | 
 RES02V.DAT | | 
 RES02V.TAB | | 
-SCORE01V.DAT | | 
+SCORE01V.DAT | Highscore table graphic, probably unused | 
 SCORE01V.PAL | | 
-SPOINTER.DAT | | 
-SPOINTER.TAB | | 
-STAFF01V.DAT | | 
+SPOINTER.DAT | Various cursor sprites | Yes
+SPOINTER.TAB | Various cursor palettes | Yes
+STAFF01V.DAT | Staff screen background | Yes
 STAFF01V.PAL | | 
-STAFF02V.DAT | | 
+STAFF02V.DAT | Staff screen widgets | Yes
 STAFF02V.TAB | | 
-STAT01V.DAT | | 
+STAT01V.DAT | Statements background | 
 STAT01V.PAL | | 
-STAT02V.DAT | | 
+STAT02V.DAT | Statements widgets | 
 STAT02V.TAB | | 
-TITLE01V.DAT | | 
+TITLE01V.DAT | Title screen background | No
 TITLE01V.PAL | | 
-TOWN01V.DAT | | 
+TOWN01V.DAT | Town map screen background | Yes
 TOWN01V.PAL | | 
-TOWN02V.DAT | | 
+TOWN02V.DAT | Town map screen widgets | Yes
 TOWN02V.TAB | | 
 TOWN.DAT | | 
 VER00V.DAT | | 
@@ -439,7 +437,7 @@ VER00V.TAB | |
 ### HOSP/QDATAM
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-FACE01M.DAT | | 
+FACE01M.DAT | Low resolution staff portraits | No
 FONT100M.DAT | | 
 FONT100M.TAB | | 
 FONT101M.DAT | | 
@@ -463,7 +461,7 @@ Filename | Description | Used by CorsixTH
 ADLIBG.MDI | | No
 ADLIB.MDI | | No
 AUDIODRV.DIG | | No
-DATA/MINHEAP.DAT | | 
+DATA/MINHEAP.DAT | One null-sample | 
 DATA/SOUND-0.DAT | English sound files | Yes
 DATA/SOUND-1.DAT | French sound files | Yes
 DATA/SOUND-2.DAT | German sound files | Yes
