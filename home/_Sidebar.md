@@ -25,6 +25,7 @@
 - [[Implementing Custom Graphics]]
 - [[Humanoid Actions]]
 - **Lists**
+  - [[HOSP directory list]]
   - [[Room List]]
   - [[Sound List]]
   - [[Video list]]
