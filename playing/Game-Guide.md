@@ -81,7 +81,7 @@ Load Game allows you to select a game which you want to play - see [Load](https:
 
 ## Settings
 
-<img alt="settings" src="https://github.com/user-attachments/assets/ebbe23e1-2cea-4a01-9041-ab9dbb838a1b" />
+<img alt="settings" src="https://github.com/user-attachments/assets/1271ee8c-70f9-427d-a33e-ced479771919" />
 
 Settings lets you switch between Fullscreen and Windowed mode, change the resolution, change the in-game language, adjust the scroll speed, and more. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
