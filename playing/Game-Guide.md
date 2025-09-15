@@ -649,12 +649,25 @@ The last seven icons on the Control Panel only appear if your pointer moves dire
 ### Staff management 
 ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or**  ![staff](https://f.cloud.github.com/assets/4965487/2238594/d1db9842-9bf6-11e3-869c-d1d716a3b12b.png)
 
-![staff_list](https://f.cloud.github.com/assets/4965487/2054294/fc1d975e-8ab2-11e3-95e5-dabc0dde6bde.png)
+<img alt="staff_list" src="https://github.com/user-attachments/assets/4b1b7d7b-abd8-4c97-a752-7e8dbde0d11d" />
 
 This is where you find a list of all your hired Staff. You can see information regarding their happiness, fatigue, and other concerns as well. You can also perform sackings, bonus payouts, and pay rises from this screen.
+
 You can use the cursor keys to move from section to section of the Staff Information area, as well as left-clicking the mouse to select the relevant section. If you have a large number of Staff, the big arrow buttons on the left will move you up and down the list, enabling you to see them all.
 
-Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down. The magnifying glass indicates the Staff member’s Attention-to-Detail level. 
+Morale, Tiredness, and Skill are also shown here as bars. You can spot trends by watching these bars move up or down.
+
+The magnifying glass indicates the Staff member’s Attention-to-Detail level. This governs how quickly the Staff member will respond to being paged to go to another room in the Hospital. 
+
+The Moneybags icon lets you give a ten per cent bonus to the selected Staff member. It also tells you how much that will cost. 
+
+The Check icon, when left-clicked, awards the Staff member a ten percent pay rise. This naturally makes them happier for longer. The Icon also tells you how much the pay rise costs. 
+
+The Hand icon sacks the Staff member you have selected.
+
+The Spy Window enables you to see the Staff member at work, wherever that may be in the Hospital. If you left-click on the Spy Window, you exit the screen and enter the Staff Information Panel for that Staff member. 
+
+Extra information is available towards the bottom of the screen whenever you select a Doctor. The Doctor’s Seniority (Junior, Doctor, or Consultant), and Skills, such as Psychiatric or Surgeon are displayed. If a Doctor is receiving [training](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide/_edit#facilities) in a particular Skill, a bar is displayed beneath that Skill, to indicate how far the Doctor’s training has progressed.
 
 ### Town map
 ![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
