@@ -665,7 +665,7 @@ The Check icon, when left-clicked, awards the Staff member a ten percent pay ris
 
 The Hand icon sacks the Staff member you have selected.
 
-The Spy Window enables you to see the Staff member at work, wherever that may be in the Hospital. If you left-click on the Spy Window, you exit the screen and enter the Staff Information Panel for that Staff member. 
+The Spy Window enables you to see the Staff member at work, wherever that may be in the Hospital. If you left-click on the Spy Window, you exit the screen and enter the [Staff Information Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-information-panels) for that Staff member. 
 
 Extra information is available towards the bottom of the screen whenever you select a Doctor. The Doctor’s Seniority (Junior, Doctor, or Consultant), and Skills, such as Psychiatric or Surgeon are displayed. If a Doctor is receiving [training](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#facilities) in a particular Skill, a bar is displayed beneath that Skill, to indicate how far the Doctor’s training has progressed.
 
