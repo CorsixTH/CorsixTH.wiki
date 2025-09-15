@@ -1099,7 +1099,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patientâ€
 
 ![strength](https://f.cloud.github.com/assets/4965487/2120869/04198d0c-91c8-11e3-9f08-74977d644607.png)
 
-The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter.
+The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter (unless you have "Remove destroyed rooms" enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
 
 You can find out the Strength of a machine by passing the mouse over it and looking at what the Dynamic Info Bar says. Most machines have a Strength of 10 when they are built. This can be increased through research carried out on machine improvements (see [Research](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) in Using Business Screens).
 
@@ -1196,7 +1196,7 @@ If you have a lot of radiators and not many Handymen, thereâ€™s a risk that all 
 
 ## Earthquake!
 
-The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker. After a machine in a room is exploded, you can't edit or remove the room anymore (unless you have remove destroyed rooms enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
+The incidence of a small tremor will prepare you for the larger quakes which will occur shortly afterwards. These damage your machines, adding to their Used Counts. If a machine already has a large Used Count, it might even explode, so if you notice the tremor and you value life, get your Handymen onto the machines in time for the imminent Continent Shaker.
 
 ## Rats 
 (not implemented)
