@@ -85,7 +85,7 @@ Load Game allows you to select a game which you want to play - see [Load](https:
 
 Settings lets you switch between Fullscreen and Windowed mode, change the resolution, change the in-game language, adjust the scroll speed, and more. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
-Note: Unless Theme Hospital was originally released in your language, changing the language will only change the menus and Adviser's messages. The receptionist's announcements will not change.
+Setting the language to French, German, Italian, Spanish, or Swedish will change the receptionist's announcements, menus, and Adviser's messages. For all other languages, only the menus and Adviser's messages will change, and the receptionist's announcements will remain in English.
 
 There are also three further menus that can be accessed from the Settings Menu: Customise, Folders, and Hotkeys.
 
