@@ -759,9 +759,17 @@ Send Staff To Rest governs the threshold of tiredness at which Staff will make t
 
 If you set the Send Staff To Rest threshold too high, Staff become more tired at their posts and make mistakes, as well as becoming increasingly unhappy. They end up asking for more money and even resigning if they feel they have been taken advantage of.
 
-The Staff Leave Rooms Button toggles whether you want your Staff to attend rooms requiring someone of their Skills when they aren’t actively working in their own room. If this is set to No, Staff are at their most efficient and will stay in their own rooms, unless they are using the Staff Room, or going to or from it. The downside is that you need to employ Staff for every room that requires it, if you wish to adopt this policy. This can be costly if some rooms aren’t used regularly.
+The Staff Leave Rooms Button toggles whether you want your Staff to attend rooms requiring someone of their Skills when they aren’t actively working in their own room. If this is set to No, Staff are at their most efficient and will stay in their own rooms, unless they are using the Staff Room, or going to or from it. The down
+side is that you need to employ Staff for every room that requires it, if you wish to adopt this policy. This can be costly if some rooms aren’t used regularly.
 
 This option is best for later levels, when you can afford at least one Doctor for each room. If Staff Leave Rooms is set to Yes, the Staff will leave their rooms if required elsewhere. This setting means that you may employ fewer Staff in your Hospital but it can lead to long queues and inefficiency, if Staff are forever rotating between rooms.
+
+### Machines Menu
+![f10_key](https://f.cloud.github.com/assets/4965487/2164067/ff6ea644-94e6-11e3-8019-7a0a78e28606.png)
+
+<img alt="machines_menu" src="https://github.com/user-attachments/assets/359a71b3-edb6-487f-8cf4-d43f6e6c38e6" />
+
+CorsixTH provides a new panel that lists all the [machines](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#machine-maintenance-panel) in your hospital. You can see each machine's remaining strength, their total strength, and the ratio between the two values as a percentage. Machines which are in danger of exploding from overuse will be marked with an exclamation mark in the red square. Clicking this square will allow you to buy a replacement, resetting its remaining strength and potentially increasing its total strength if any improvements have been researched for this machine. If a Handyman has been assigned to repair the corresponding machine, the green square will light up and be marked with an X. Clicking this square will open the [Staff Information Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-information-panels) for the assigned Handyman.
 
 ##  At The Bank 
 ![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)  **or** ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png)
@@ -1077,7 +1085,7 @@ If a Patient is close to death, a warning Skull icon appears above the Patient�
 
 ![strength](https://f.cloud.github.com/assets/4965487/2120869/04198d0c-91c8-11e3-9f08-74977d644607.png)
 
-The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. (not implemented) Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter.
+The Strength of a machine determines how much wear and tear it can take before it begins to malfunction. You will be able to tell a malfunctioning, worn out machine by the plumes of smoke billowing out of it. Machines allowed to wear out will explode eventually. The presence of nearby fire extinguishers helps decrease the risk of explosion. A machine that explodes kills everyone in the room and renders the room permanently unusable thereafter.
 
 You can find out the Strength of a machine by passing the mouse over it and looking at what the Dynamic Info Bar says. Most machines have a Strength of 10 when they are built. This can be increased through research carried out on machine improvements (see [Research](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-research) in Using Business Screens).
 
@@ -1089,7 +1097,7 @@ You can find out the Strength of a machine by passing the mouse over it and look
 
 Continual use leads to deterioration. This bar shows you that process, falling from right to left.
 
-As the objects begin to malfunction, they begin to smoke. (not implemented) The longer this continues, the more likely it is that the machine will explode. When a machine explodes, it kills all occupants of the room and renders the room useless. You will not be able to edit or delete the room once it has been destroyed (unless you have remove destroyed rooms enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
+As the objects begin to malfunction, they begin to smoke. The longer this continues, the more likely it is that the machine will explode. When a machine explodes, it kills all occupants of the room and renders the room useless. You will not be able to edit or delete the room once it has been destroyed (unless you have remove destroyed rooms enabled - see [Customise](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#customise)).
 
 ![repair](https://f.cloud.github.com/assets/4965487/2120871/06a219e0-91c8-11e3-9610-a81372ad8bc5.png)
 
