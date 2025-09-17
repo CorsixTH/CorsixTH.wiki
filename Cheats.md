@@ -30,20 +30,26 @@ You can open a window in which you can activate several cheats. On any fax scree
 
 With the cheat window you can:
 
-* Get $10,000
-* Finish your research (get all available buildings and treatments)
-* Start an emergency
-* Create an infected patient who might cause an epidemic
-* Toggle infection symbols (meaning is unclear; it does not seem to have an effect)
-* Create a VIP (actually this creates only a VIP fax)
-* Create an earthquake
-* Create a patient
-* Jump to the end of the month
-* Jump to the end of the year
-* Win the level
-* Lose the level
+* Add $10,000 to your bank account
+* Finish all research (unlock all rooms and treatments available for the current level)
+* Create a random Emergency
+* Show infection icons for contagious patients before the Epidemic has been discovered
+* Create a contagious patient who might cause an Epidemic
+* Disable Epidemics
+* Create an Earthquake
+* Disable Earthquakes
+* Create a VIP request
+* Create a random patient at the map border
+* Skip to the end of the current month
+* Skip to the end of the year (31 December)
+* Lose the current level
+* Win the current level
+* Increase all prices by 50% (maximum price: 200%)
+* Decrease all prices by 50% (minimum price: 50%)
+* Reset the hospital death count to zero
+* Set your hospital reputation to the maximum of 1000
 
-If you used any cheat from the cheat window, you won't get any money bonus for the current level after winning. You also lose any bragging rights as well, obviously. ;-)
+If you used any cheat from the cheat window, you won't get any money bonus for the current level after winning. You also lose any bragging rights, obviously.
 
 If you started the game in debug mode, you can also access the cheat menu more easily from the debug menu or by pressing `F11`.
 
