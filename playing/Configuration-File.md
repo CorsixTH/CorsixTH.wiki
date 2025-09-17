@@ -23,33 +23,57 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | *Option* | *Description* | *Location in the game* |
 |----------------|-----------------------------------------------------------|----------------|
 | fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| width, height | The size (in pixels) of the CorsixTH window. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| language | The name or code of the language to use for in-game text and speech. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| theme_hospital_install | A directory which contains the original Theme Hospital data files. Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| unicode_font | If using freetype this is the font file to use. | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
-| free_build_mode | You can choose that you cannot win or lose custom made maps and also don't have to worry about money. |[Custom Games menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-custom-game)|
-|play_sounds & sound_volume|Turn sound off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-|play_announcements & announcement_volume |Turn announcements off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-|play_music & music_volume |Turn music off or on and set the volume |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-|prevent_edge_scrolling | Prevent edge scrolling |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-|adviser_disabled|Turn off or on the adviser|[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) or Shift+A in-game|
-| twentyfour_hour_clock | Set the time clock at the menu bar to display the time in AM/PM or twentyfour hours. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| warmth_colors_display_default | This specifies which display method is set for warmth colours by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| audio | Global on/off setting for in-game speech and sound effects. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| audio_channels | The number of audio channels (1 for mono, or 2 for stereo) |N/A|
-| audio_frequency, audio_buffer_size | The number of audio samples per channel per second to play, and the number of samples per channel to store in a buffer. Higher frequency and lower buffer size may result in better audio, but only if your computer is fast enough. |N/A|
-| audio_music | A directory containing music files to play instead of the default MIDI background tunes. The filenames must be valid on your operating system. |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
-| savegames | A directory to store saved games in. |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)| screenshots | A directory to store in-game screenshots in. |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)| movies | Disable or enable the in-game movies. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
-| play_intro | Disable or enable the intro movie.|[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|| allow_user_actions_while_paused | Allow or not allow user actions when the game is paused. |Customise menu|
-| scrolling_momentum | Determines the amount of momentum when scrolling the map with the middle mouse button. |N/A|
-| volume_opens_casebook | Use Shift + C to resolve the issue where both C and the keyboard volume down could open the Drug Casebook. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)| enable_avg_contents | The game will remember the extra objects you add to rooms |Customise menu|
-| alien_dna_only_by_emergency| Allows you to decide if you want alien patients other than by an emergency|[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
-| alien_dna_must_stand | Allows you to decide if you want to allow aliens to sit | N/A |
-| alien_dna_can_knock_on_doors | Allows you to decide if you want aliens to knock on doors| N/A |
-| disable_fractured_bones_females|Allows you to allow female patients with Fractured Bones |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
-| check_for_updates | Allow the game to tell you when there is an updated version of CorsixTH available | N/A |
-| zoom_speed | So you can control how fast you zoom in/out (not available with SDL) |N/A |
-| scroll_speed | So you can control how fast you scroll in the game |N/A |
-| debug | Controls the presence of various debugging / development options. |N/A|
-| track_fps | Controls the visibility of frames-per-second and other useful values in the dynamic information bar. If enabled, then the FPS limiter will be disabled, resulting in higher CPU utilisation. |N/A|
-| player_name | The name you wish to be referred to as in the game  |[Campaign menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-campaign)|
+| width, height | Sets the size of the CorsixTH window (in pixels). Must be at least 640x480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| language | The name or code of the language to use for in-game text and speech (if applicable). |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| audio | Global on/off setting for in-game speech and sound effects. Enabled by default. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| free_build_mode | Removes win/lose conditions and money restrictions when playing custom maps. Disabled by default. |[Custom Games menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-custom-game)|
+| play_sounds | Toggles all sounds. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| sound_volume | Sets the volume level for sounds. Default value is 0.5. | N/A
+| play_announcements |Toggles the receptionist's announcements. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| announcement_volume | Sets the volume level for announcements. Default value is 0.5. | N/A
+| play_music | Toggles the background music. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| music_volume | Sets the volume for the background music. Default value is 0.5. | N/A
+| prevent_edge_scrolling | Prevents the view from scrolling when the cursor is at the edge of the screen. Disabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| capture_mouse | Prevents the user from moving the cursor outside the game window while in-game. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| right_mouse_scrolling | When enabled, the user can move the view by holding down the right mouse button. When disabled, the view can be moved by holding down the middle mouse button. Disabled by default. | N/A |
+| adviser_disabled| Turns the adviser off. Disabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) or Shift+A in-game|
+| scrolling_momentum | Determines the amount of momentum when scrolling the map with the mouse. Should be a value between 0 (no momentum) and 1. Default value is 0.8. |N/A|
+| twentyfour_hour_clock | Sets the menu bar clock to use a twentyfour hours display instead of AM/PM. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| check_for_updates | Checks for and alerts you to newer version of CorsixTH on startup. Enabled by default. | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)| |
+| warmth_colors_display_default | Specifies which display method is used for warmth colours on the Map screen. Possible values: 1 (Red, default), 2 (Blue Green Red) and 3 (Yellow Orange Red). |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| grant_wage_request | When enabled, wage increase requests are automatically granted when they expire. Otherwise, the staff member quits. Disabled by default. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| movies | Global control for all in-game videos. Enabled by default. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| play_intro | Determines whether to play Theme Hospital's intro movie on startup. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| play_demo | Determines whether to play Theme Hospital's demo movie after remaining idle on the main menu. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| allow_user_actions_while_paused | Allows the player to build rooms, move objects, access menus, and otherwise interact with their hospital while paused. Disabled by default. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
+| volume_opens_casebook | Sets the Drug Casebook's shortcut to Shift + C (resolves an issue where both C and the keyboard volume down could open the Drug Casebook. Disabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)| 
+| alien_dna_only_by_emergency| Prevents patients with [Alien DNA](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease)) from visiting your hospital outside of Emergencies. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
+| alien_dna_must_stand | Prevents patients with Alien DNA from using benches. Enabled by default (due to missing animation). | N/A |
+| alien_dna_can_knock_on_doors | Allows patients with Alien DNA to knock on doors. Disabled by default (due to missing animation). | N/A |
+| disable_fractured_bones_females| Prevents female patients with Fractured Bones from visiting your hospital. Disabled by default (due to poor animation) |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
+enable_avg_contents | The game will remember extra objects added for each room and automatically select them in the future. Disabled by default. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
+remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. Disabled by default | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
+| theme_hospital_install | A directory which contains the original data files for Theme Hospital (or the demo version). Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
+| unicode_font | Specifies a [font](https://github.com/CorsixTH/CorsixTH/wiki/Fonts) file. Change this to play the game in a non-European language (such as Russian, Chinese, or Polish)  | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
+| savegames | Specifies a directory in which to store saved games. | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations) |
+| levels | Specifies a directory containing custom levels. | N/A
+| campaigns | Specifies a directory containing custom campaigns. | N/A
+| use_new_graphics | Uses new graphics created by the CorsixTh project instead of Theme Hospital's original graphics. (For developer use only, disabled by default - the game will very likely crash!) | N/A
+| new_graphics_folder | Specifies a directory containing custom graphics. | N/A
+| levels | A directory containing custom levels. | N/A
+| screenshots | A directory to store in-game screenshots in. |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
+| audio_music | A directory containing music files to play instead of Theme Hospital's MIDI soundtrack. The filenames must be valid on your operating system. | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
+| soundfont | Windows uses and other OS version compiled with the FluidSynth software synthesiser can specify a SoundFront file to use for playing MIDI files. CorsixTH uses FluidR3 SoundFont by default. |N/A|
+| audio_frequency | The number of audio samples per channel per second to play. Higher frequency may result in better audio, but only if your computer is fast enough. Default value is 22050. |N/A|
+| audio_channels | The number of audio channels (1 for mono, or 2 for stereo). Default value is 2. |N/A|
+| audio_buffer_size | The number of samples per channel to store in a buffer. Lower buffer size may result in better audio, but only if your computer is fast enough. Default value is 2048. |N/A|
+| debug | Toggles more detailed information in the terminal and the debug menu. Disabled by default. |N/A|
+| track_fps | Displays the frames-per-second, Lua memory usage, and entity count in the Dynamic Information Bar. If enabled, the FPS limiter will also be disabled, resulting in higher CPU utilisation. Disabled by default. |N/A|
+| zoom_speed | Controls how fast the player zooms in and out (not available with SDL). Accepts any number value between 10 (very slow) and 1000 (very fast). Default value is 80. |N/A |
+| scroll_speed | Controls how fast the player scrolls in-game. Accepts any number value between 1 (very slow) and 10 (very fast). Default value is 2. | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| shift_scroll_speed | Controls how fast the player scrolls in-game while holding Shift. Accepts any number value between 1 (very slow) and 10 (very fast). Default value is 4. | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings) |
+| room_information_dialogs | Displays information about new rooms after building for the first time during the campaign. Enabled by default. | N/A |
+| allow_blocking_off_areas | Allows players to make parts of their hospital inaccessible by blocking the path with rooms/objects. Disabled by default. | N/A
+| direct_zoom | Avoid rendering to an intermedia texture wheen zooming. Improves performance and reliability on some hardware. Default value is nil. | N/A
+| new_machine_extra_info | When replacing a machine, displays the new machine's initial strength in the confirmation window. Enabled by default. | N/A
+| player_name | The name you wish to be referred to as in-game  |[Campaign menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-campaign)|
