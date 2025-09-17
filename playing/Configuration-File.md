@@ -23,7 +23,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | *Option* | *Description* | *Location in the game* |
 |----------------|-----------------------------------------------------------|----------------|
 | fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| width, height | Sets the size of the CorsixTH window (in pixels). Must be at least 640x480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| width, height | Sets the size of the game window (in pixels). Must be at least 640x480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | language | The name or code of the language to use for in-game text and speech (if applicable). |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | audio | Global on/off setting for in-game speech and sound effects. Enabled by default. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | free_build_mode | Removes win/lose conditions and money restrictions when playing custom maps. Disabled by default. | [Custom Game menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#single-scenario)|
@@ -58,7 +58,7 @@ remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. Disa
 | savegames | Specifies a directory in which to store saved games. | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations) |
 | levels | Specifies a directory containing custom levels. | N/A
 | campaigns | Specifies a directory containing custom campaigns. | N/A
-| use_new_graphics | Uses new graphics created by the CorsixTh project instead of Theme Hospital's original graphics. (For developer use only, disabled by default - the game will very likely crash!) | N/A
+| use_new_graphics | Uses new graphics created by the CorsixTH project instead of Theme Hospital's original graphics. (For developer use only, disabled by default - the game will very likely crash!) | N/A
 | new_graphics_folder | Specifies a directory containing custom graphics. | N/A
 | levels | A directory containing custom levels. | N/A
 | screenshots | A directory to store in-game screenshots in. |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
