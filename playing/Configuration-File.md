@@ -26,25 +26,25 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | width, height | Sets the size of the CorsixTH window (in pixels). Must be at least 640x480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | language | The name or code of the language to use for in-game text and speech (if applicable). |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | audio | Global on/off setting for in-game speech and sound effects. Enabled by default. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| free_build_mode | Removes win/lose conditions and money restrictions when playing custom maps. Disabled by default. |[Custom Games menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-custom-game)|
-| play_sounds | Toggles all sounds. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| sound_volume | Sets the volume level for sounds. Default value is 0.5. | N/A
+| free_build_mode | Removes win/lose conditions and money restrictions when playing custom maps. Disabled by default. | [Custom Game menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#single-scenario)|
+| play_sounds | Toggles all sounds. Enabled by default. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| sound_volume | Sets the volume level for sounds. Default value is 0.5. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) |
 | play_announcements |Toggles the receptionist's announcements. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| announcement_volume | Sets the volume level for announcements. Default value is 0.5. | N/A
+| announcement_volume | Sets the volume level for announcements. Default value is 0.5. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) |
 | play_music | Toggles the background music. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| music_volume | Sets the volume for the background music. Default value is 0.5. | N/A
+| music_volume | Sets the volume for the background music. Default value is 0.5. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) |
 | prevent_edge_scrolling | Prevents the view from scrolling when the cursor is at the edge of the screen. Disabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | capture_mouse | Prevents the user from moving the cursor outside the game window while in-game. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | right_mouse_scrolling | When enabled, the user can move the view by holding down the right mouse button. When disabled, the view can be moved by holding down the middle mouse button. Disabled by default. | N/A |
-| adviser_disabled| Turns the adviser off. Disabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) or Shift+A in-game|
+| adviser_disabled| Turns the adviser off. Disabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar) |
 | scrolling_momentum | Determines the amount of momentum when scrolling the map with the mouse. Should be a value between 0 (no momentum) and 1. Default value is 0.8. |N/A|
-| twentyfour_hour_clock | Sets the menu bar clock to use a twentyfour hours display instead of AM/PM. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
+| twentyfour_hour_clock | Sets the menu bar clock to use a twenty-four hour display instead of AM/PM. Enabled by default. |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | check_for_updates | Checks for and alerts you to newer version of CorsixTH on startup. Enabled by default. | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)| |
 | warmth_colors_display_default | Specifies which display method is used for warmth colours on the Map screen. Possible values: 1 (Red, default), 2 (Blue Green Red) and 3 (Yellow Orange Red). |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | grant_wage_request | When enabled, wage increase requests are automatically granted when they expire. Otherwise, the staff member quits. Disabled by default. | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | movies | Global control for all in-game videos. Enabled by default. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
 | play_intro | Determines whether to play Theme Hospital's intro movie on startup. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
-| play_demo | Determines whether to play Theme Hospital's demo movie after remaining idle on the main menu. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| play_demo | Determines whether to play Theme Hospital's demo movie after remaining idle on the main menu. Enabled by default. | N/A |
 | allow_user_actions_while_paused | Allows the player to build rooms, move objects, access menus, and otherwise interact with their hospital while paused. Disabled by default. | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 | volume_opens_casebook | Sets the Drug Casebook's shortcut to Shift + C (resolves an issue where both C and the keyboard volume down could open the Drug Casebook. Disabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)| 
 | alien_dna_only_by_emergency| Prevents patients with [Alien DNA](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease)) from visiting your hospital outside of Emergencies. Enabled by default. |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
