@@ -4,7 +4,7 @@ When you first run CorsixTH (or use the Windows installer), a configuration file
 
 #### Location of Configuration File 
 
-Should you need to locate and manually edit your configuration file, the CorsixTH configuration file is stored in the following default location:
+Should you need to locate and manually edit your configuration file, it will be stored in the following default locations:
 
 | *Operating System* | *Location (typical)* |
 |--------------------------|--------------------------------------------------|
@@ -14,7 +14,7 @@ Should you need to locate and manually edit your configuration file, the CorsixT
 
 You can override the location of the configuration file by passing the `--config-file=filename` command-line option, or by creating a file called `config.path.txt` alongside `CorsixTH.lua` and writing a filename in that file.
 
-**NOTE:**  If after making changes (either directly in the configuration file or from one of the menus) you find that CorsixTH no longer starts, you can delete the config.txt file and then try running the game again. The game will now ask you where the Theme Hospital data is located, just as it did on the first install (unless the installer did it for you the first time) and it will create a new configuration file with default settings.
+**NOTE:**  If after making changes (either directly in the configuration file or from one of the menus) you find that CorsixTH no longer starts, you can delete the config.txt file and try running the game again. The game will now ask you where the Theme Hospital data is located, just as it did on the first install (unless the installer did it for you the first time) and it will create a new configuration file with default settings.
 
 ### Configuration Options 
 
