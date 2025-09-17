@@ -50,7 +50,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | volume_opens_casebook | Sets the Drug Casebook's shortcut to Shift + C (resolves an issue where both C and the keyboard volume down could open the Drug Casebook. | false |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)| 
 | alien_dna_only_by_emergency| Prevents patients with [Alien DNA](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease)) from visiting your hospital outside of Emergencies. | true |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
 | alien_dna_must_stand | Prevents patients with Alien DNA from using benches (due to missing animation). | true | N/A |
-| alien_dna_can_knock_on_doors | Allows patients with Alien DNA to knock on doors (note: missing animation). | false | N/A |
+| alien_dna_can_knock_on_doors | Allows patients with Alien DNA to knock on doors (note: this has a missing animation). | false | N/A |
 | disable_fractured_bones_females| Prevents female patients with Fractured Bones from visiting your hospital (due to poor animation). | false |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 enable_avg_contents | The game will remember extra objects added for each room and automatically select them in the future. | false | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. | false | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
@@ -75,6 +75,6 @@ remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. | fa
 | shift_scroll_speed | Controls how fast the player scrolls in-game while holding Shift. Accepts any number value between 1 (very slow) and 10 (very fast). | 4 | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings) |
 | room_information_dialogs | Displays information about new rooms after building for the first time during the campaign. | true | N/A |
 | allow_blocking_off_areas | Allows players to make parts of their hospital inaccessible by blocking the path with rooms/objects. | false | N/A
-| direct_zoom | Avoid rendering to an intermedia texture wheen zooming. Improves performance and reliability on some hardware. | nil | N/A
+| direct_zoom | Avoid rendering to an intermedia texture when zooming. Improves performance and reliability on some hardware. | nil | N/A
 | new_machine_extra_info | When replacing a machine, displays the new machine's initial strength in the confirmation window. | true | N/A
 | player_name | The name you wish to be referred to as in-game |  |[Campaign menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-campaign)|
