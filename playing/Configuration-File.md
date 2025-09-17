@@ -23,7 +23,8 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | *Option* | *Description* | *Location in the game* |
 |----------------|-----------------------------------------------------------|----------------|
 | fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| width, height | Sets the size of the game window (in pixels). Must be at least 640x480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| width | Sets the width of the game window (in pixels). Must be at least 640. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| height | Sets the height of the game window (in pixels). Must be at least 480. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | language | The name or code of the language to use for in-game text and speech (if applicable). |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | audio | Global on/off setting for in-game speech and sound effects. Enabled by default. |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | free_build_mode | Removes win/lose conditions and money restrictions when playing custom maps. Disabled by default. | [Custom Game menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#single-scenario)|
