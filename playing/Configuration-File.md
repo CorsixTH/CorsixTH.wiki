@@ -43,7 +43,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | check_for_updates | Checks for and alerts you to newer version of CorsixTH on startup. | true | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)| |
 | warmth_colors_display_default | Specifies which display method is used for warmth colours on the Map screen. Possible values: 1 (Red), 2 (Blue Green Red) and 3 (Yellow Orange Red). | 1 |[Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
 | grant_wage_request | When enabled, wage increase requests are automatically granted when they expire. Otherwise, the staff member quits. | false | [Options menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar)|
-| movies | Global control for all in-game videos. | true | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
+| movies | Global on/off setting for all in-game videos. | true | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
 | play_intro | Determines whether to play Theme Hospital's intro movie on startup. | true | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)|
 | play_demo | Determines whether to play Theme Hospital's demo movie after remaining idle on the main menu. | true | N/A |
 | allow_user_actions_while_paused | Allows the player to build rooms, move objects, access menus, and otherwise interact with their hospital while paused. | false | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
@@ -51,7 +51,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | alien_dna_only_by_emergency| Prevents patients with [Alien DNA](https://github.com/CorsixTH/CorsixTH/wiki/Alien-DNA-(Disease)) from visiting your hospital outside of Emergencies. | true |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise)
 | alien_dna_must_stand | Prevents patients with Alien DNA from using benches (due to missing animation). | true | N/A |
 | alien_dna_can_knock_on_doors | Allows patients with Alien DNA to knock on doors (note: this has a missing animation). | false | N/A |
-| disable_fractured_bones_females| Prevents female patients with Fractured Bones from visiting your hospital (due to poor animation). | false |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
+| disable_fractured_bones_females| Prevents female patients with Fractured Bones from visiting your hospital (due to poor animation). | true |[Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 enable_avg_contents | The game will remember extra objects added for each room and automatically select them in the future. | false | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. | false | [Customise menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-customise) |
 | theme_hospital_install | A directory which contains the original data files for Theme Hospital (or the demo version). Should contain subdirectories called `DATA`, `QDATA`, `LEVELS`, etc. | | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations)|
