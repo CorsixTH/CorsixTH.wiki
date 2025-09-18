@@ -107,6 +107,7 @@ F6 | Research.
 F7 | Status.
 F8 | Charts.
 F9 | Policy.
+F10 | Machines Menu.
 F | Build room.
 G | Furnish corridor.
 V | Edit room.
