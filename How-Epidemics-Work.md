@@ -1,4 +1,4 @@
-# How Epidemics work
+## The Basics
 
 Epidemics were a part of Theme Hospital a lot of players found very difficult and often quite annoying. Epidemics were added to CorsixTH in [version 0.40](https://github.com/CorsixTH/CorsixTH/releases/tag/v0.40). This document serves as a record of how epidemics are implemented and how players can deal with them.
 
