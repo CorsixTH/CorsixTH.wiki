@@ -1,9 +1,9 @@
 ### General
 
 #### What is Theme Hospital?
-Theme Hospital is a business simulation game that was developed by [Bullfrog Productions](https://en.wikipedia.org/wiki/Bullfrog_Productions) and published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts). It was originally released for MS-DOS and Windows on March 28th 1997, and later ported to the PlayStation in 1998. It became a huge critical and commercial success, selling more than 4 million copies globally, and has since been re-released on [GOG](https://www.gog.com/en/game/theme_hospital) and [EA app](https://www.ea.com/en/games/theme/theme-hospital).
+[Theme Hospital](https://en.wikipedia.org/wiki/Theme_Hospital) is a business simulation game that was developed by [Bullfrog Productions](https://en.wikipedia.org/wiki/Bullfrog_Productions) and published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts). It was originally released for MS-DOS and Windows on March 28th 1997, and later ported to the PlayStation in 1998. It became a huge critical and commercial success, selling more than 4 million copies globally, and has since been re-released on [GOG](https://www.gog.com/en/game/theme_hospital) and [EA app](https://www.ea.com/en/games/theme/theme-hospital).
 
-In Theme Hospital, the player must design and successfully manage a series of twelve hospitals, making sure that they keep their reputation high, turn a profit, and maintain a high cure rate. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and will need to be diagnosed and cured. The game is much remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this very day!
+In Theme Hospital, the player must design and successfully manage a series of twelve hospitals, making sure that they keep their reputation high, make a profit, and avoid killing too many patients. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and will need to be diagnosed and cured. The game is much remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this very day!
 
 #### What is CorsixTH?
 CorsixTH is an open source reimplementation of Theme Hospital that anyone can contribute towards. As well as faithfully recreating the original game, CorsixTH adds native support for modern operating systems (including Windows, macOS, Linux and BSD), higher resolutions, several bugfixes and quality-of-life improvements, new features, and much more.
@@ -54,15 +54,16 @@ Since there was a multiplayer mode in the original game, CorsixTH eventually wil
 
 #### When will [insert feature here] be implemented?
 
-The short answer is that it will be implemented when somebody decides to code it. If you are a programmer, then you can assist in implementing a specific feature by contributing code. Alternatively, you can contact the team via social media or Discord to show that there is a desire for a given feature, which _might_ encourage existing developers to consider it.
+The short answer is that it will be implemented when somebody decides to code it. If you are a programmer, then you can assist in implementing a specific feature by contributing code. Alternatively, you can contact the team via social media or [Discord](https://discord.gg/Mxeztvh) to show that there is a desire for a given feature, which _might_ encourage existing developers to consider it.
 
 #### How can I help if I'm not a coder?
 
 * Teach yourself the basics of [Lua](https://www.lua.org), an programming language that's easy to learn and suitable as a first experience in programming.
-* Spread the word on social media whenever a new release is announced
+* Spread the word on social media whenever a new release is announced.
+* Upload a Let's Play or stream yourself playing CorsixTH.
 * Create art - see [Issues](https://github.com/CorsixTH/CorsixTH/issues) and [CorsixTH-Graphics](https://github.com/CorsixTH/CorsixTH-Graphics) project, or get in contact to see what's needed.
 * Write documentation, such as by contributing towards this very wiki!
-* [Join our Discord](https://discord.gg/Mxeztvh) and ask how you can help, or simply say hello.
+* [Join our Discord](https://discord.gg/Mxeztvh) and ask how you can help (or simply say hello and chat!)
 
 ### Configuration
 
