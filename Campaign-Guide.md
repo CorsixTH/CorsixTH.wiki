@@ -73,7 +73,7 @@ Keep all your patients happy, deal with them as efficiently as you can and keep 
   * Kill at least 35% of visitors to your hospital.
 
 ## Level 5 - Simpleton
-This will be a busy hospital, dealing with a variety of cases. Your Doctors are all fresh from med school,so it's going to be vital to build a [training room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) and train them to acceptable levels. You only have three Consultants to help teach your inexperienced staff, so keep them happy. Note, too, that the hospital's foundations straddle the San Android geological fault. There's the ever-present risk of [earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake). They will cause significant damage to your machines, and disrupt the smooth running of your hospital. Get your reputation up to the 400 mark, and bank a cool $50,000 to succeed. Also, cure 200 patients.
+This will be a busy hospital, dealing with a variety of cases. Your Doctors are all fresh from med school, so it's going to be vital to build a [training room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training) and train them to acceptable levels. You only have three Consultants to help teach your inexperienced staff, so keep them happy. Note, too, that the hospital's foundations straddle the San Android geological fault. There's the ever-present risk of [earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake). They will cause significant damage to your machines, and disrupt the smooth running of your hospital. Get your reputation up to the 400 mark, and bank a cool $50,000 to succeed. Also, cure 200 patients.
 
 ### Win Criteria
 * Have a reputation of at least 400.
