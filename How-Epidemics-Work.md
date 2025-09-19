@@ -2,7 +2,7 @@
 
 Epidemics were a part of Theme Hospital a lot of players found very difficult and often quite annoying. Epidemics were added to CorsixTH in [version 0.40](https://github.com/CorsixTH/CorsixTH/releases/tag/v0.40). This document serves as a record of how epidemics are implemented and how players can deal with them.
 
-Epidemic are introduced in Level 6 and begin whenever a contagious patient spawns. A contagious patient acts just like a regular patient, but will silently infect other patients with their disease, making them contagious too! Currently, contagious patients are limited to non-visual diseases and may infect other patients with non-visual diseases as long as they are not fully diagnosed. When this happens, the disease of the newly infected patient *changes* its disease to be the same as the patient who infected them. 
+Epidemics are introduced in Level 6 and begin whenever a contagious patient spawns. A contagious patient acts just like a regular patient, but will silently infect other patients with their disease, making them contagious too! Currently, contagious patients are limited to non-visual diseases and may infect other patients with non-visual diseases as long as they are not fully diagnosed. When this happens, the disease of the newly infected patient *changes* its disease to be the same as the patient who infected them. 
 
 You cannot tell who is contagious until any one contagious patient becomes 100% diagnosed. When this happens, the epidemic is revealed to the player. You will receive a fax (pictured below) telling you which disease is contagious in your hospital and how much you will be fined if you declare your epidemic. The fine is relative to the number of contagious patients currently in your hospital.
 
