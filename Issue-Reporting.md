@@ -4,7 +4,7 @@ Reporting bugs in CorsixTH helps us be better informed of things going wrong tha
 
 1. Are you playing on the latest stable release of the game? You can find the latest release [here](https://github.com/CorsixTH/CorsixTH/releases)
 2. Is the are you playing with a recent savegame? (e.g. you started a new campaign in the current or recent release of the game)
-3. Are you using a supported (paid for or demo) version of the original game from CD/ISO, GOG, or Origin?
+3. Are you using a supported (paid for or demo) version of the original game from CD/ISO, GOG, or EA App (formerly Origin)?
 4. Have you searched the issues page to see if it is already reported?
 
 If you believe you have done these then proceed to report an issue. If you are unsure, report it as advice can always be given.
