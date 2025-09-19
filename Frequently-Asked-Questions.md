@@ -3,10 +3,10 @@
 #### What is Theme Hospital?
 [Theme Hospital](https://en.wikipedia.org/wiki/Theme_Hospital) is a business simulation game that was developed by [Bullfrog Productions](https://en.wikipedia.org/wiki/Bullfrog_Productions) and published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts). It was originally released for MS-DOS and Windows on March 28th 1997, and later ported to the PlayStation in 1998. It became a huge critical and commercial success, selling more than 4 million copies globally, and has since been re-released on [GOG](https://www.gog.com/en/game/theme_hospital) and [EA app](https://www.ea.com/en/games/theme/theme-hospital).
 
-In Theme Hospital, the player must design and successfully manage a series of twelve hospitals, making sure that they keep their reputation high, make a profit, and avoid killing too many patients. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and will need to be diagnosed and cured. The game is much remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this very day!
+In Theme Hospital, the player must design and successfully manage a series of twelve privately-owned hospitals, making sure that they keep their reputation high, make a profit, and avoid killing too many patients. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and they will need to be diagnosed and cured. The game is much-remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this very day!
 
 #### What is CorsixTH?
-CorsixTH is an open source reimplementation of Theme Hospital that anyone can contribute towards. As well as faithfully recreating the original game, CorsixTH adds native support for modern operating systems (including Windows, macOS, Linux and BSD), higher resolutions, several bugfixes and quality-of-life improvements, new features, and much more.
+CorsixTH is an open source reimplementation of Theme Hospital that anyone can contribute towards. As well as faithfully recreating the original game, CorsixTH adds native support for modern operating systems (including Windows, macOS, Linux and BSD), higher screen resolutions, several bugfixes and quality-of-life improvements, new features, and much more.
 
 #### Why is the project called CorsixTH? 
 
@@ -46,7 +46,7 @@ Firstly, moving from 2D to 3D would lose some of the charm of the original game.
 
 Secondly, re-doing everything in 3D would require 3D assets. Until there is a full recreation of the original game's assets, we can only use the original game graphics, which are all in 2D.
 
-If you would like to play a 3D management simulation that's similar to Theme Hospital, we recommend checking out Theme Hospital's spiritual successor, [Two Point Hospital](https://www.twopointstudios.com/en/games/two-point-hospital).
+If you would like to play a 3D management simulation that's similar to Theme Hospital, we recommend checking out the spiritual successor, [Two Point Hospital](https://www.twopointstudios.com/en/games/two-point-hospital).
 
 #### Is multiplayer support planned? 
 
