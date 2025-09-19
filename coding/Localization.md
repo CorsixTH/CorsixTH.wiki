@@ -1,15 +1,15 @@
-Description of how to implement and use different text for different languages
+This article describes how to implement and use a different font for different languages in CorsixTH.
 
 ## Localisation in CorsixTH
 
-We have two types of languages in the game:
+There are two kinds of languages in CorsixTH.
 
-The first one is languages that are already in the original game. Most of the translation work has already been done, but over the course of development we have added new text or changed existing text (due to technical reasons or features). For example the French language is in the original game, but we have around 750 new lines on top of the original.
+The first kind are languages which were included in the original release of Theme Hospital. These languages are English, French, German, Italian, Spanish, and Swedish. Most of the translation work for these languages has already been done, but over the course of development, we will add new text or change existing text (due to technical reasons or new features). For example, the French language is in the original game, but we have added more than 750 new lines on top of the original.
 
-We also have languages that weren't in the original game - Russian and Dutch for example. These are 100% new to the game and at present stand at around 2,500 lines of text.
+The second kind are languages that weren't in the original game - Russian and Dutch, for example. These are 100% new to the game and at present stand at around 2,500 lines of text.
 
 ### Original font character set
-The original game included its own bitmap font for all originally included languages. This is based on the Latin Alphabet and includes some accented letters but not all. The table below summarises all included letters (case sensitive):
+The original game included its own bitmap font for all originally included languages. This is based on the Latin Alphabet and includes some (but not all) accented letters. The table below summarises all included letters (case-sensitive):
 
 | A  | B  | C  | D  | E  | F  | G  | H  | I  | J  |
 |----|----|----|----|----|----|----|----|----|----|
@@ -28,18 +28,17 @@ The table below also includes supported symbols:
 |----|----|----|----|----|----|----|----|----|----|
 | -  | .  | :  | ;  | =  | ?  | ¿  | ¡  |    |    |
 
-If your language would fit in this character set then you do not need to declare the `Font("unicode")` mentioned further down in the `Header` section.
+If your language would fit in this character set, then you do not need to declare the `Font("unicode")` ([see below](https://github.com/CorsixTH/CorsixTH/wiki/Localization/_edit#header))
 
 #### Configuration for larger character sets
 
-To use the support for additional TrueType fonts through FreeType2 there are two steps to take:
+To use the support for additional TrueType fonts through FreeType2, there are two steps to take:
 
-1. Download a suitable font file, such as uming.ttc bundled in the following [package](http://archive.ubuntu.com/ubuntu/pool/main/t/ttf-arphic-uming/ttf-arphic-uming_0.2.20080216.1.orig.tar.gz) from [freedesktop.org](http://freedesktop.org/wiki/Software/CJKUnifonts/Download) or choose a local font file.
+1. Download a suitable font file, such as `uming.ttc` bundled in the following [package](http://archive.ubuntu.com/ubuntu/pool/main/t/ttf-arphic-uming/ttf-arphic-uming_0.2.20080216.1.orig.tar.gz) from [freedesktop.org](http://freedesktop.org/wiki/Software/CJKUnifonts/Download), or choose a local font file.
 
-2. Specify the location of the desired font file in the configuration file in the variable ` unicode_font `. This can also do this through the Font option in the game at the Options menu. For information how to find the configuration file check [[here|Configuration File]].
+2. Specify the location of the desired font file in the configuration file, using the variable ` unicode_font `. This can also be done through the Font option of the Options menu in-game. For information how to find the configuration file, please [[read here|Configuration File]].
 
 ### List of languages
-NB: This list is currently being reviewed and updated
 
 **Original languages (from original game)**
 
@@ -51,6 +50,7 @@ NB: This list is currently being reviewed and updated
   Italian (Italiano)  
 
 **New languages**
+Note: This list will be updated over time as new languages are added.
 
   Brazilian Portuguese (Português do Brasil)  
   Chinese (simplified)  
@@ -92,11 +92,9 @@ If there is work to do, we will announce it via e-mail and in the forum (So you 
 
 Depending on how technical you are, there are then two ways to get started:
 
-**A**
-The first way is to simply get stuck in, and start editing files. (More information can be found below or in our translation guide in the forum [Once you are comfortable, we can provide access to the google code site and let you submit your files/updates directly to the trunk.
+**A)** The first way is to simply get stuck in and start editing files. (More information can be found below or by asking for help in [our Discord](https://discord.gg/Mxeztvh).)
 
-**B**
-The second is where we provide you a little assistance. Providing the text in a generic format via e-mail, which you can easily work on. When you´re done, just send the edited file back to us and we will add it to the game ourselves. 
+**B)** The second way is where we provide you with a little assistance. We can providing text in a generic format via e-mail, which you can easily work on. When you´re done, just send the edited file back to us and we will add it to the game ourselves. 
 
 ### Finding Translatable Strings
 
@@ -177,13 +175,15 @@ Note that new strings should always be provided in at least English, as all othe
 
 The files CorsixTH/Lua/config_finder.lua and WindowsInstaller/config_template.txt generate a config.txt file if it does not exist. New languages should be added to these files, ideally at the same time that the language is first complete.
 
-### FAQ
+## FAQ
 
 <!--  Q: I want to help but I'm quite new to the game
   A: No problem, head over to this forum post which has lots of useful information - [http://forums.corsixth.com/index.php/topic,3446.0.html](60]`) -->
 
-  Q: Do I need any special tools to help translate?
-  A: You can use any text editor that supports UTF-8. But we recommend Notepad++.
+### Do I need any special tools to help translate?
 
-  Q: I want to create a new language that you don’t already have 
-  A: Wonderful! Firstly it's a huge undertaking as we have thousands and thousands of lines of text, so ideally we would like a few people to work on a new language, but don’t let the amount of text worry you - contact us and let's talk!
+You can use any text editor that supports UTF-8. But we recommend Notepad++.
+
+### I want to create a new language that you don’t already have.
+
+Wonderful! Firstly it's a huge undertaking as we have thousands and thousands of lines of text, so ideally we would like a few people to work on a new language. But don’t let the amount of text worry you - contact us and let's talk!
