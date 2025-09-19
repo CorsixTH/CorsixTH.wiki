@@ -71,7 +71,7 @@ In-depth information about the Configuration File can be found [[here|Configurat
 At this point, you should be ready to try CorsixTH.
 Run the CorsixTH executable.
 
-On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GoG, Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder, or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
+On the first run, you may be prompted for the original Theme Hospital install location. Find where the original installation of Theme Hospital is stored on your PC. Depending on which version of the game that you have (e.g. CD, GOG, EA App/Origin), the specific folder may be slightly different. CorsixTH will highlight the correct folder in green when you mouse-over the folder. It may be the main 'Theme Hospital' folder, or it might be a folder such as /Data/Game/. Select this folder and click OK. The game should now launch.
 
 Other settings such as resolution can be changed in-game or edited directly in the config.txt file located as specified in step 4.
 
