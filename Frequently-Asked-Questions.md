@@ -3,10 +3,10 @@
 #### What is Theme Hospital?
 Theme Hospital is a business simulation game that was developed by [Bullfrog Productions](https://en.wikipedia.org/wiki/Bullfrog_Productions) and published by [Electronic Arts](https://en.wikipedia.org/wiki/Electronic_Arts). It was originally released for MS-DOS and Windows on March 28th 1997, and later ported to the PlayStation in 1998. It became a huge critical and commercial success, selling more than 4 million copies globally, and has since been re-released on [GOG](https://www.gog.com/en/game/theme_hospital) and [EA app](https://www.ea.com/en/games/theme/theme-hospital).
 
-In Theme Hospital, the player must design and successfully manage a series of twelve hospitals, making sure that they keep their reputation high, turn a profit, and maintain a high cure rate. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and will need to be diagnosed and cured. The game is much remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this day!
+In Theme Hospital, the player must design and successfully manage a series of twelve hospitals, making sure that they keep their reputation high, turn a profit, and maintain a high cure rate. Patients will arrive with a variety of fictional and comical diseases, such as Bloaty Head (the patient's head inflates up like a balloon), Slack Tongue (the patient's tongue swells in length), and King Complex (the patient believes that they're [Elvis Presley](https://en.wikipedia.org/wiki/Elvis_Presley)), and will need to be diagnosed and cured. The game is much remembered for its sense of humour, challenging gameplay, and MIDI soundtrack, and people still play it to this very day!
 
 #### What is CorsixTH?
-CorsixTH is an open source reimplementation of Theme Hospital that anyone can contribute towards. As well as faithfully recreating the original game, CorsixTH adds native support for modern operating systems (including Windows, macOS, Linux and BSD), higher resolutions, several bugfixes, quality-of-life improvements, new features, and much more.
+CorsixTH is an open source reimplementation of Theme Hospital that anyone can contribute towards. As well as faithfully recreating the original game, CorsixTH adds native support for modern operating systems (including Windows, macOS, Linux and BSD), higher resolutions, several bugfixes and quality-of-life improvements, new features, and much more.
 
 #### Why is the project called CorsixTH? 
 
@@ -26,7 +26,7 @@ Like [OpenTTD](http://en.wikipedia.org/wiki/OpenTTD) (up until 2010), we have ta
 
 #### How do I play the game in my own language?
 
-If you want to play the game in a language not present in the original game, please ready our [Localization](https://github.com/CorsixTH/CorsixTH/wiki/Localization) page.
+If you want to play the game in a language not present in the original game, please read our [Localization](https://github.com/CorsixTH/CorsixTH/wiki/Localization) page.
 
 #### Isn't it a waste of time to recreate something which works fine in DOSBox? 
 
