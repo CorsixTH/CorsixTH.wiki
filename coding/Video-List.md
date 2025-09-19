@@ -63,4 +63,6 @@ The ATTRACT files are the same, but the one in 'Intro' has music on it, the othe
 
   Filename | Description | Length (sec)
   ---------|-------------|-------------
-  ATTRACT | Same as the other ATTRACT, but with music | 49
+  ATTRACT | Same as the other ATTRACT, but with music | 88
+  INTRO.SM2 | Same as INTRO.SM4, but with lower resolutions | 49
+  INTRO.SM4 | Intro movie that plays on startup | 88
