@@ -1,67 +1,71 @@
 ## For users
 
-Reporting bugs in CorsixTH helps us be better informed of things going wrong that may have otherwise been missed. Before reporting an issue, make sure to check the following:
+Reporting bugs helps us to identify and understand problems in CorsixTH that may have otherwise been missed. Before reporting an issue, please make sure to check the following:
 
-1. Are you playing on the latest stable release of the game? You can find the latest release [here](https://github.com/CorsixTH/CorsixTH/releases)
-2. Is the are you playing with a recent savegame? (e.g. you started a new campaign in the current or recent release of the game)
+1. Are you playing on the latest stable release of the game? (You can download the latest release from [here](https://github.com/CorsixTH/CorsixTH/releases).)
+2. Are you playing with a recent save game? (e.g. You started a new level in the current or most recent release of CorsixTH.)
 3. Are you using a supported (paid for or demo) version of the original game from CD/ISO, GOG, or EA App (formerly Origin)?
-4. Have you searched the issues page to see if it is already reported?
+4. Have you searched the issues page to check if it has already been reported?
 
-If you believe you have done these then proceed to report an issue. If you are unsure, report it as advice can always be given.
+If the answer to all these questions is yes, then please go ahead and report an issue! If you are unsure, you can ask us about it on our [Discord](https://discord.gg/Mxeztvh) or simply report it anyway and we'll look into it.
 
 ### Filling out a bug report
-The issue template is set out to collect all the data needed to assist in investigation. Fill it out as much as possible.
+The issue template is designed to collect all the data needed to begin an investigation. Please fill it out as much as possible.
 
 **Title**\
-Give a very short summary of the problem (try to keep it below 10 words)
+Give a very short summary of the problem (try to keep it below ten words)
 
 **Describe the issue**\
-Here be as informative as possible about what has gone wrong. If possible, try to detail what you were doing at the time of the error and/or shortly before it.
+Be as detailed and informative as possible about what went wrong. If you can, tell us what you were doing at the time of the error and/or shortly before it.
 
 **Steps to reproduce**\
-Break down the actions you did to get the issue. It can help if you are able to reproduce the issue on reloading the game. If you don't know what steps produce the error, simply provide details about what to focus on in a savegame (see below).
+Break down the individual actions that you took that produced the issue. It will help considerably if you can consistently reproduce the issue after reloading the game. If you don't know which steps caused the error, simply provide details about what to focus on in a save game (see below).
 
 **Save game**\
-This is one of the most important parts of reporting an issue. Having a savegame just before the error occurs can help greatly. CorsixTH automatically makes autosaves every month of your game. Usually the most recent autosave will be sufficient enough to capture what happens up to the error. Sometimes a save after the event (if it doesn't crash the game) can also be helpful.
+This is one of the most important parts of reporting an issue. Having a save game just before the error occurs can help us greatly. CorsixTH automatically creates an autosave at the start of every month in-game. The most recent autosave will usually be sufficient to capture what happens up to the error. A save created after the error occurred (assuming that it doesn't crash the game) can also be helpful.
 
-Savegame files aren't supported directly as uploads on GitHub, so will need to put it in a ZIP file first. After that, you can paste the file into the textbox; or click on ``Attach files by dragging & dropping, selecting or pasting them.`` at the bottom.\
-Alternatively, you can upload the file on an external site and link back to it.
-Recommended options are:
+Save game files aren't directly supported as uploads on GitHub, so you will need to compress it into a ZIP file first. After that, you can paste the file into the textbox, or click on "Attach files by dragging & dropping, selecting or pasting them." at the bottom of the text field. Alternatively, you can upload the file on an external site and link back to it.
+
+Some recommended options include:
 - [Dropbox](https://dropbox.com)
 - [Google Drive](https://google.com/drive)
 - [OneDrive](https://onedrive.live.com)
 
-It is important to keep the file available for as long as possible to help the developers.
+It is important to keep the file available for as long as possible so that future contributors can look into the issue.
 
 **Expected Behaviour**\
-This section is what should happen in the game, i.e. if the bug/issue wasn't present.
+This section is what should happen in the game (i.e. if the bug/issue wasn't present).
 
 **System Information**\
-In this section we want to check to see if your operating system, CorsixTH version, or Theme Hospital file source is having an impact.
+In this section, we want to check if your version of CorsixTH, operating system, or Theme Hospital file source is having an impact.
+
+* **CorsixTH Version** - This can be a release version (e.g. 0.69.1) or a commit id (e.g. 7d886f35ca) [if built from master](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile).
+* **Operating System** - This can be found under your computer's System Info (e.g. Windows 10/Mac OS Monteray/Ubuntu 20.04 LTS/Linux Mint Cinnamon 22.2)
+* **Theme Hospital Version** - CorsixTH requires a copy of Theme Hospital to run as we use its game assets. This can be set to CD, GOG, Origin (now known as EA App), or demo.
 
 **gamelog.txt**\
-The gamelog is a text file located within the CorsixTH directory of your Appdata folder. It also outputs to the console window in the result of a crash. You should include this if an error happens that results in a pop-up on the game screen, or the console window. More information on finding this file is below.
+The gamelog is a text file located within the CorsixTH directory of your Appdata folder. It also outputs to the console window in the event of a crash. You should always include this if an error happens that results in a pop-up on the game screen, or appears in the console window. More information on finding this file is below.
 
 **Additional info**\
-Here it can be helpful to include screenshots of any visual errors that happen on the game. They can assist where the problem may not be easily reproducible. 
+It can be helpful to include screenshots of any visual errors that happen in the game, video footage of the bug in action, or links to gameplay footage demonstrating what the correct behaviour should be. They can assist where the problem may not be easily reproducible. 
 
 ### Additional guidance
-*Where do I find my savegames/gamelog.txt?*\
-These files and folders are located in the paths below. Savegames will be in their own Saves directory.
+**Where do I find my savegames/gamelog.txt?**\
+These files and folders are located in the paths below. Save games will be in their own Saves directory.
 | *Operating System* | *Location (typical)* |
 |--------------------------|--------------------------------------------------|
 | Linux / OS X | `${XDG_CONFIG_HOME}/CorsixTH/Saves` or `~/.config/CorsixTH/` |
 | Windows (7, 8, 10) | `C:\Users\<username>\Appdata\Roaming\CorsixTH\` |
 | Windows (2000 / XP) | `C:\Documents and Settings\$(User)\Application Data\CorsixTH\` |
 
-*How can I take a screenshot?*\
-CorsixTH supports native screenshots through the `Ctrl+S` key combination. They save as BMP images to the directory mentioned above. You can also do the following options:\
-<ins>Windows:</ins> `PrtSc` (whole screen) or `Alt+PrtSc` (current window), which save to your clipboard. You can also use the snipping tool to take screenshots (click and drag capture box).\
-<ins>Mac:</ins> `Shift + Command + 3` (whole screen) or `Shift + Command + 4` (click and drag capture box). These save to your desktop.\
-<ins>Linux (based on Ubuntu):</ins> `PrtSc` (whole screen) or `Alt+PrtSc` (current window). These should then prompt where to save the screenshot.
+**How can I take a screenshot?**\
+CorsixTH supports native screenshots through the `Ctrl+S` key combination. They will be saved as BMP images in the directory mentioned above. You can also create screenshots by performing the following actions:
+* **Windows** - `PrtSc` (whole screen) or `Alt+PrtSc` (current window), which are saved to your clipboard. You can also use the snipping tool to take screenshots (click and drag capture box).
+* **Mac** - `Shift + Command + 3` (whole screen) or `Shift + Command + 4` (click and drag capture box). These are saved to your desktop.
+* **Linux (based on Ubuntu)** - `PrtSc` (whole screen) or `Alt+PrtSc` (current window). These should bring up a prompt that asks where to save the screenshot.
 
-*I can develop/code and want to try and help solve this issue*\
-If you are able to spare any free time to helping the CorsixTH project it is greatly appreciated. Even providing ideas or sleuthing can help out.
+**I'm a developer who wants to help solve this issue**\
+If you are able to spare any free time to helping the CorsixTH project, your assistance will be greatly appreciated! Even providing ideas or some initial sleuthing can help out.
 
 ## For maintainers
 Issues are broken down into various components to better signify the affected area, severity of the issue, the kind of issue, and its status. The tables below aim to mark general definitions of each part. The priority label of an issue is often important to signify what needs working on sooner than later. If you plan to fix a reported issue it is important to signify you are doing so; as suggested in the [Contributing Guidelines](https://github.com/CorsixTH/CorsixTH/blob/master/CONTRIBUTING.txt)
