@@ -52,6 +52,10 @@ If you would like to play a 3D management simulation that's similar to Theme Hos
 
 Since there was a multiplayer mode in the original game, CorsixTH eventually will feature a multiplayer mode. However, there are **lots** of other things which need to be implemented first.
 
+#### I've found a bug/CorsixTH just crashed! How do I report it?
+
+Please read through our [Issue Reporting](https://github.com/CorsixTH/CorsixTH/wiki/Issue-Reporting) guide before creating a bug report.
+
 #### When will [insert feature here] be implemented?
 
 The short answer is that it will be implemented when somebody decides to code it. If you are a programmer, then you can assist in implementing a specific feature by contributing code. Alternatively, you can contact the team via social media or [Discord](https://discord.gg/Mxeztvh) to show that there is a desire for a given feature, which _might_ encourage existing developers to consider it.
