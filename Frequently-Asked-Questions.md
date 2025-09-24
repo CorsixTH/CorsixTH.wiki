@@ -63,6 +63,7 @@ The short answer is that it will be implemented when somebody decides to code it
 #### How can I help if I'm not a coder?
 
 * Teach yourself the basics of [Lua](https://www.lua.org), an programming language that's easy to learn and suitable as a first experience in programming.
+* [Report any bugs or crashes](https://github.com/CorsixTH/CorsixTH/wiki/Issue-Reporting) that you've encountered.
 * Spread the word on social media whenever a new release is announced.
 * Upload a Let's Play or stream yourself playing CorsixTH.
 * Create art - see [Issues](https://github.com/CorsixTH/CorsixTH/issues) and [CorsixTH-Graphics](https://github.com/CorsixTH/CorsixTH-Graphics) project, or get in contact to see what's needed.
