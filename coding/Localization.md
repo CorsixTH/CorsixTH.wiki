@@ -1,6 +1,6 @@
 This article describes how to implement and use a different font for different languages in CorsixTH.
 
-## Localisation in CorsixTH
+## Localization in CorsixTH
 
 There are two kinds of languages in CorsixTH.
 
@@ -85,7 +85,7 @@ Official translators will also receive an e-mail if there are translation reques
 
 ## Working on an existing language
 <!-- 
-If you´d like to help out with our current translations, please get in touch with our Localisation Management team. The easiest way to do this is through our forum [via PM (Bluebaerry and/or SimplyRyan). Please send us a message with your language as subject and your e-mail address. Once you have done this, you will become one of our official translators.
+If you´d like to help out with our current translations, please get in touch with our Localization Management team. The easiest way to do this is through our forum [via PM (Bluebaerry and/or SimplyRyan). Please send us a message with your language as subject and your e-mail address. Once you have done this, you will become one of our official translators.
 
 *But First, one Important thing:*
 If there is work to do, we will announce it via e-mail and in the forum (So you might want to keep an eye on the post of your language here: [http://forums.corsixth.com/index.php/board,11.0.html](http://forums.corsixth.com/index.php/board,11.0.html])). Please let us know what you do, when you do, so we can keep track of the translations process and the status of all languages.  -->
