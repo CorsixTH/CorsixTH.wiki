@@ -174,23 +174,23 @@ LEVEL.L9 | Level 9 map | Yes
 LEVEL.L10 | Level 10 map | Yes
 LEVEL.L11 | Level 11 map | Yes
 LEVEL.L12 | Level 12 map | Yes
-LEVEL.L13 | Rat level map | No
-LEVEL.L14 | Rat level map | No
-LEVEL.L20 | 2P multiplayer map | No
-LEVEL.L21 | 2P multiplayer map | No
-LEVEL.L22 | 2P multiplayer map | No
-LEVEL.L23 | 2P multiplayer map | No
-LEVEL.L24 | 2P multiplayer map | No
-LEVEL.L30 | 3P multiplayer map | No
-LEVEL.L31 | 3P multiplayer map | No
-LEVEL.L32 | 3P multiplayer map | No
-LEVEL.L33 | 3P multiplayer map | No
-LEVEL.L34 | 3P multiplayer map | No
-LEVEL.L40 | 4P multiplayer map | No
-LEVEL.L41 | 4P multiplayer map | No
-LEVEL.L42 | 4P multiplayer map | No
-LEVEL.L43 | 4P multiplayer map | No
-LEVEL.L44 | 4P multiplayer map | No
+LEVEL.L13 | Rat level map | Not currently
+LEVEL.L14 | Rat level map | Not currently
+LEVEL.L20 | 2P multiplayer map | Not currently
+LEVEL.L21 | 2P multiplayer map | Not currently
+LEVEL.L22 | 2P multiplayer map | Not currently
+LEVEL.L23 | 2P multiplayer map | Not currently
+LEVEL.L24 | 2P multiplayer map | Not currently
+LEVEL.L30 | 3P multiplayer map | Not currently
+LEVEL.L31 | 3P multiplayer map | Not currently
+LEVEL.L32 | 3P multiplayer map | Not currently
+LEVEL.L33 | 3P multiplayer map | Not currently
+LEVEL.L34 | 3P multiplayer map | Not currently
+LEVEL.L40 | 4P multiplayer map | Not currently
+LEVEL.L41 | 4P multiplayer map | Not currently
+LEVEL.L42 | 4P multiplayer map | Not currently
+LEVEL.L43 | 4P multiplayer map | Not currently
+LEVEL.L44 | 4P multiplayer map | Not currently
 NET00.SAM | |
 NET2.DAT | | 
 NET3.DAT | | 
