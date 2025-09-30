@@ -302,7 +302,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   RAND026 | 59,808 | rand026.wav | Announcer: "Patients, have your credit cards ready"
   RAND027 | 58,528 | rand027.wav | Announcer: "Terminal patients to the front of the queue"
   RAND028 | 55,456 | rand028.wav | Announcer: "Please form orderly queues"
-  RAND029 | 62,304 | rand029.wav | Announcer: "Lookout for other Bullfrog products"
+  RAND029 | 62,304 | rand029.wav | Announcer: "Look out for other Bullfrog products"
   RAND030 | 33,888 | rand030.wav | Announcer: "No loitering"
   RAND031 | 23,328 | rand031.wav | Announcer: "No littering"
   RAND032 | 29,024 | rand032.wav | Announcer: "No vomiting"
