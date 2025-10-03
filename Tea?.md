@@ -21,10 +21,10 @@ You will need:
 - Cold milk and sugar as required
 
 ## Words of ~~warning~~ wisdom
-- Milk last, never first
-- Always ask if someone wants milk and/or sugar (and how much)
+- Milk last, never first.
+- Always ask if someone wants milk and/or sugar (and how much).
 - Some people like to use loose tea leaves, make sure you have <a href="https://senchateabar.com/blogs/blog/tea-infuser" target="_blank">a suitable infuser</a> if so!
-- Never let a British person catch you using a microwave to boil water
+- **Never** let a British person catch you using a microwave to boil water.
 
 ## Make the tea
 Remember to follow these instructions very carefully, we don't want you messing up!
@@ -35,13 +35,13 @@ NB: A stovetop kettle usually whistles when done; water in the ~~evil~~ microwav
 
 3. Once boiled and the water has calmed down, pour this in the mug/cup or teapot. Allow it to steep (infuse) to the desired strength.\
 **Q:** But how will I know when it's strong enough?!\
-**A:** On first attempt you probably won't. But you should steep your teabag for no less than 2 minutes; and generally no more than 5.
+**A:** On the first attempt, you probably won't. But you should steep your teabag for no less than 2 minutes; and generally no more than 5.
 4. Remove the teabags by gently squeezing them against the side of the vessel then remove them. Don't be too rough, or the tea can become very bitter.
 5. Add your milk and sugar as needed.
 6. Serve and enjoy!
 
 *Did you know?* Tea has been taken so seriously that there is even an international standard for making it? [ISO 3103!](https://en.wikipedia.org/wiki/ISO_3103) \
-Note the method above differs from this standard <sub>because I don't want science, I want tea damnit!</sub>
+Note the method above differs from this standard <sub>because I don't want science, I want tea dammit!</sub>
 
 # ☕ Reflecting Thoughts ☕
 How did you find your tea? Maybe it was too strong? Too weak? You can play around with timings to make a brew perfect for you! Maybe it just wasn't your *cup of tea*? But fret not. There's an entire world of tea out there to discover!
