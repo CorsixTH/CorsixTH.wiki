@@ -2,7 +2,7 @@
 
 1. Download the appropriate installer or package from the [Releases page](https://github.com/CorsixTH/CorsixTH/releases).
 
-2. Run it and follow the instructions, or move it to your preferred location.
+2. Run the installer/package and follow the instructions, or move it to your preferred location.
 
 3. Run the CorsixTH executable. The first time you start the game, it may ask for the location of your Theme Hospital data files (i.e. the HOSP directory). If it does not, you are done! :-)
 
@@ -12,11 +12,11 @@
 
 ### The long version
 
-If the above is too short, or it does not work, this is the somewhat longer version.
+If the above is too short or it does not work, this is the somewhat longer version.
 
 #### 1. Operating Systems
 
-Before you begin, it is worth ensuring that your operating system is supported:
+Before you begin, it is worth checking that your operating system is supported:
   * **Windows** - Supported. Please note that for Windows 8 and later, you can only run CorsixTH in Desktop mode. There is currently no Modern-UI version. A [more detailed, Windows-specific version of this page](https://web.archive.org/web/20150210142241/http://edwardh.se/2010/03/26/installing-corsixth-and-theme-hospital/) (with lots of pictures) might be of interest, but bear in mind that this was written several years ago.
   * **Linux** - Supported.
   * **macOS** - Supported.
