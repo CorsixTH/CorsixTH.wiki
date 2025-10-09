@@ -20,7 +20,7 @@ You can override the location of the configuration file by passing the `--config
 
 Some of these can also be changed from within the game. Any marked N/A can presently only be changed in the config.txt file.
 
-| *Option* | *Description* | *Default value* | *Location in the game* |
+| *Option* | *Description* | *Default value* | *In-game location* |
 |----------------|---------------------------|-------------------------------|----------------|
 | fullscreen | Controls whether CorsixTH runs in full-screen mode or in a window. | |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | width | Sets the width of the game window (in pixels). Must be at least 640. | |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
