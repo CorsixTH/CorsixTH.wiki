@@ -73,3 +73,42 @@
 | **TV Personalities**     | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
 | **Uncommon Cold**        | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
 | **Unexpected Swelling**  | Yes         | Yes               | Yes        | Yes     | Yes       | Yes           | Yes   | Yes         | Yes  |
+
+### Diagnosis Room effects from the original game
+Bear in mind, these are generally observed values only (GP Office has no effect).
+Disease|Scanner|Blood Machine|Cardiogram|X-ray|Ultrascan|General Diagnosis|Ward|Psychiatrist
+---:|---|---|---|---|---|---|---|---
+BLOATY_HEAD|400|0|0|0|0|0|200|0
+HAIRYITUS|200|0|0|0|0|0|400|0
+ELVIS|0|0|0|0|0|0|200|400
+INVIS|0|400|0|-200|0|0|0|0
+RADIATION|-200|400|0|-400|0|0|0|0
+SLACK_TONGUE|400|0|200|0|0|0|0|-200
+ALIEN|200|400|0|200|200|0|0|-400
+BROKEN_BONES|0|0|200|400|0|0|0|0
+BALDNESS|0|400|0|0|0|0|200|-200
+DISCRETE_ITCHING|0|400|0|0|0|0|0|0
+JELLYITUS|0|0|0|0|0|400|0|0
+SLEEPING_ILLNESS|400|0|0|0|0|0|200|0
+PREGNANT|0|0|0|0|0|0|0|0
+TRANSPARENCY|0|0|0|0|0|0|400|0
+UNCOMMON_COLD|0|0|0|0|0|400|0|0
+BROKEN_WIND|0|0|0|0|400|0|0|0
+SAPRE_RIBS|0|0|0|400|0|0|0|0
+KIDNEY_BEANS|0|0|0|200|400|0|0|0
+BROKEN_HEART|0|0|400|0|200|0|0|0
+RUPTURED_NODULES|400|0|0|0|200|0|0|0
+MULTIPLE_TV_PERSONALITIES|0|0|0|0|0|0|0|400
+INFECTIOUS_LAUGHTER|0|200|0|0|0|0|0|400
+CORRUGATED_ANKLES|0|0|400|0|0|0|0|0
+CHRONIC_NOSEHAIR|400|0|0|0|0|0|200|0
+3RD_DEGREE_SIDEBURNS|0|0|0|0|0|0|0|400
+FAKE_BLOOD|0|400|0|0|0|0|0|0
+GASTRIC_EJECTIONS|0|0|0|0|0|0|400|0
+THE_SQUITS|0|0|0|0|0|400|200|0
+IRON_LUNGS|200|0|0|400|0|0|0|0
+SWEATY_PALMS|0|0|-400|0|0|0|0|400
+HEAPED_PILES|0|0|0|0|0|0|400|0
+GUT_ROT|0|0|0|0|400|0|0|0
+GOLF_STONES|0|0|0|200|400|0|0|0
+UNEXPECTED_SWELLING|400|0|0|0|0|0|0|0
