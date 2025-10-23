@@ -13,11 +13,11 @@ Get the place up and running by placing a Reception Desk, building a [GP's Offic
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 60% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 50% of visitors to your hospital.
 
 ## Level 2 - Sleepy Hollow
@@ -33,11 +33,11 @@ There is a greater variety of ailments in this area. Set up your hospital to dea
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-10,000.
+  * Have a bank balance of less than -$10,000.
   * Kill at least 50% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-10,000.
+  * Have a bank balance of less than -$10,000.
   * Kill at least 40% of visitors to your hospital.
 
 ## Level 3 - Largechester
@@ -50,10 +50,10 @@ You'll be setting up your hospital in an affluent area this time. The Ministry o
 
 ### Lose Criteria
 * **Junior difficulty**
-  * Have a bank balance of less than $-8,000.
+  * Have a bank balance of less than -$8,000.
   * Kill at least 45% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
-  * Have a bank balance of less than $-5,000.
+  * Have a bank balance of less than -$5,000.
   * Kill at least 35% of visitors to your hospital.
 
 ## Level 4 - Frimpton-on-Sea
@@ -85,11 +85,11 @@ This will be a busy hospital, dealing with a variety of cases. Your Doctors are 
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 250.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 40% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 250.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 30% of visitors to your hospital.
 
 ## Level 6 - Festering-on-the-Wold
@@ -104,11 +104,11 @@ Use all your knowledge to set up a smooth, well-run hospital that makes a health
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 40% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-20,000.
+  * Have a bank balance of less than -$20,000.
   * Kill at least 30% of visitors to your hospital.
 
 ## Level 7 - Greenpool
@@ -123,11 +123,11 @@ Here you'll be under close scrutiny from the Ministry of Health, so make sure th
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 350.
-  * Have a bank balance of less than $-2,000.
+  * Have a bank balance of less than -$2,000.
   * Kill at least 35% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 350.
-  * Have a bank balance of less than $-1,000.
+  * Have a bank balance of less than -$1,000.
   * Kill at least 25% of visitors to your hospital.
 
 ## Level 8 - Manquay
@@ -142,11 +142,11 @@ It's up to you to set up the most efficient and cost-effective hospital possible
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-3,000.
+  * Have a bank balance of less than -$3,000.
   * Kill at least 35% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-1,000.
+  * Have a bank balance of less than -$1,000.
   * Kill at least 25% of visitors to your hospital.
 
 ## Level 9 - Eastville
@@ -161,11 +161,11 @@ Having filled the Ministry's bank account and paid for a new limousine for the M
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-2,000.
+  * Have a bank balance of less than -$2,000.
   * Kill at least 30% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 200.
-  * Have a bank balance of less than $-500.
+  * Have a bank balance of less than -$500.
   * Kill at least 20% of visitors to your hospital.
 
 ## Level 10 - Eggsenham
@@ -181,11 +181,11 @@ As well as covering all the illnesses which crop up in this neck of the woods, t
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 400.
-  * Have a bank balance of less than $-4,000.
+  * Have a bank balance of less than -$4,000.
   * Kill at least 30% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 400.
-  * Have a bank balance of less than $-2,000.
+  * Have a bank balance of less than -$2,000.
   * Kill at least 20% of visitors to your hospital.
 
 ## Level 11 - Croaking
@@ -201,11 +201,11 @@ You've been given the chance to build the ultimate in hospitals. This is an exce
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 400.
-  * Have a bank balance of less than $-4,000.
+  * Have a bank balance of less than -$4,000.
   * Kill at least 25% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 400.
-  * Have a bank balance of less than $-2,000.
+  * Have a bank balance of less than -$2,000.
   * Kill at least 15% of visitors to your hospital.
 
 ## Level 12 - Battenberg
@@ -221,9 +221,9 @@ You've got the mother of all challenges now. Impressed with your success, the Mi
 ### Lose Criteria
 * **Junior difficulty**
   * Have a reputation of less than 400.
-  * Have a bank balance of less than $-4,000.
+  * Have a bank balance of less than -$4,000.
   * Kill at least 25% of visitors to your hospital.
 * **Doctor/Consultant difficulty**
   * Have a reputation of less than 450.
-  * Have a bank balance of less than $-2,000.
+  * Have a bank balance of less than -$2,000.
   * Kill at least 15% of visitors to your hospital.
