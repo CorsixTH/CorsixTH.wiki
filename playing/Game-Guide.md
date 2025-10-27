@@ -39,19 +39,19 @@ There are three difficulty settings for the campaign: Junior (Easy), Doctor (Med
 The difficulty level can have a wide range of gameplay effects, including:
 * How much money you'll start each level with
 * The number of [staff available for hire](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#hire-staff-panel) during specific periods, and how likely available doctors will have higher Seniority and/or Skills
-* The minimum salary levels for staff
+* Minimum salary levels for staff
 * How quickly staff will become tired and recover in the [Staff Room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-room)
-* How quickly staff will become unhappy and [resign](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-resignation)
+* How quickly staff will become unhappy and threaten to [resign](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-resignation)
 * How quickly staff will learn Skills and be promoted to Doctor/Consultant in the [Training room](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#training)
 * Patient behaviour, such as how quickly they become unhappy and leave your hospital, and how frequently they will drop litter, throw up, and need the toilet
 * The [initial effectiveness](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#drug-casebook) of newly discovered drugs
-* The speed of your [Research Department](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#research) (including the effectiveness of the Auto-Autospy machine and how much reputation you'll lose if it gets discovered)
+* The speed of your [Research Department](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#research) (including the Auto-Autospy machine's effectiveness and how much reputation you'll lose if it gets randomly discovered)
 * The maximum number of patients in [Emergencies](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#emergencies)
 * The severity of [Earthquakes](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#earthquake)
 * How contagious [Epidemics](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#epidemics) will be, how much you will be fined per infected patient, and how much compensation you'll receive if you successfully cover it up
 * The interest rate for [loans](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#at-the-bank)
-* The amount of money/reputation earned (or lost) from [end-of-year awards](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#yearly-appraisal-trophy-room)
-* Each level's lose criteria
+* The amount of money and reputation earned (or lost) from [end-of-year awards](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#yearly-appraisal-trophy-room)
+* The lose criteria for each level
 
 ## Custom Campaign
 
