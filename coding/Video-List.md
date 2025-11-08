@@ -17,7 +17,7 @@ If you want to play a video or convert it to another format, use the following t
 ### Sounds
 
 The LOSE and 320X240 files seem to be the same (same video), but file size and length varies a little bit.
-The ATTRACT files are the same, but the one in 'Intro' has music on it, the other is silent.
+The ATTRACT files are visually the same, but the one in the 'Intro' directory plays music (specifically [Fly Away by Roger John Webb](http://www.universalproductionmusic.com/en-us/discover/albums/1452/archive-kitsch-pop)). The other is silent.
 
 #### Anims
 
