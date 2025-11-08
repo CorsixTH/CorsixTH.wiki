@@ -113,7 +113,7 @@ WATCH01M.TAB | |
 ### HOSP/INTRO
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-ATTRACT.SMK | Demo video, plays on title screen | Yes
+ATTRACT.SMK | Demo video with music ([Fly Away by Roger John Webb](http://www.universalproductionmusic.com/en-us/discover/albums/1452/archive-kitsch-pop)), plays on title screen | Yes
 INTRO.SM2 | Intro cutscene, low resolution |
 INTRO.SM4 | Intro cutscene, higher resolution | Yes
 
