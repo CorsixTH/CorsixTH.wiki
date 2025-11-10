@@ -44,7 +44,7 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
  [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
 
-* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth, and internal "dr_" support for other media types instead of other external libraries. Neither native midi or fluidsynth are available in fluidsynth built by vcpkg.
+* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth, and internal "dr_" support for other media types instead of other external libraries. Native midi is not available in sdl2_mixer built by vcpkg, and fluidsynth should be used instead.
 * Note B - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
 
 <a name="gettingthesourcecode"></a>
@@ -403,7 +403,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
         FFmpeg found
         FreeType2 found
 
-5. (Optional) Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications).   
+5. (Optional) Now scroll to the **CMAKE_INSTALL_PREFIX** option. Set this to the directory where you want the compiled applications to be installed (e.g. /Applications). To avoid Xcode asking for a signing identity, either disable it in Xcode or add the field **CMAKE_XCODE_ATTRIBUTE_CODE_SIGNING_ALLOWED** with value "NO".   
 
 6. Now click **Configure** again to apply the changes.
 
@@ -417,7 +417,7 @@ Now you need to open CMake which you installed earlier. Once you have done this 
 
 This stage is relatively straight forward. Navigate to the folder you selected in Step 2 above and open the **CorsixTX_Top_Level.xcodeproj** file. Now follow the steps below:
 
-1. In Xcode you will likely find you have an alert showing in the top bar. Click this, it will expand the drop down menu to the left. Click on **Validate Project Settings**. In the pop up window simply click **Perform Changes**. (If you are prompted to enable project snapshots, select **Enable**.) If you get a popup to install additional components allow these to install by selecting **Install**.
+1. In Xcode you will likely find you have an alert showing in the top bar. Click this, it will expand the drop down menu to the left. Click on **Validate Project Settings**. In the pop up window simply click **Perform Changes**. (If you are prompted to enable project snapshots, select **Enable**.) If you get a popup to install additional components allow these to install by selecting **Install**. Disable project signing if necessary.
 
 2. In the menu bar select **Product** and then **Build**. The applications will now compile. During this process you will likely see many yellow alerts appear, these are nothing to worry about and the applications will still compile.
 
