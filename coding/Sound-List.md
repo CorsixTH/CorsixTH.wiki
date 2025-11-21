@@ -132,7 +132,7 @@ The total filesize of the English extracted sounds will be 16.2 MB.
   EMERG018 | 86,832 | emerg018.wav | Announcer: "Staff announcement, incoming patients with Unexpected Swelling"
   EMERG019 | 76,064 | emerg019.wav | Announcer: "Staff announcement, patients with Gut Rot arriving"
   EMERG020 | 86,592 | emerg020.wav | Announcer: "Staff announcement, incoming patients with Alien DNA"
-  EMERG021 | 73,936 | emerg021.wav | Announcer: "Staff announcement, patients arriving with Pregnancy"
+  EMERG021 | 73,936 | emerg021.wav | Announcer: "Staff announcement, patients arriving with Pregnancy" (unused)
   EMERG022 | 89,760 | emerg022.wav | Announcer: "Staff announcement, incoming patients with Transparency"
   EMERG023 | 85,920 | emerg023.wav | Announcer: "Staff announcement, patients with Spare Ribs incoming"
   EMERG024 | 89,360 | emerg024.wav | Announcer: "Staff announcement, incoming patients with Kidney Beans"
