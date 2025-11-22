@@ -23,12 +23,12 @@ The LOSE and 320X240 files have the same resolution and palette, but the file si
 
   Filename | Description | Length (sec)
   ---------|-------------|-------------
-  320X2401 | Newspaper: Doctor pulls electrolyser handle | 05
-  320X2402 | Newspaper: Doctor is drunk/hung over | 05
-  320X2403 | Newspaper: Doctor caught kissing a nurse | 09
-  320X2404 | Newspaper: Doctor caught driving with a young nurse outside med. school | 07
-  320X2405 | Newspaper: Doctor caught digging a grave | 12
-  320X2406 | Newspaper: Doctor caught reading "nurse playboy" magazine in the toilet | 09
+  320X2401 | Newspaper: Doctor caught pulling electrolyser handle | 05
+  320X2402 | Newspaper: Doctor found hungover at his desk | 05
+  320X2403 | Newspaper: Doctor caught kissing young nurse in storeroom | 09
+  320X2404 | Newspaper: Doctor caught driving red convertible with young nurse | 07
+  320X2405 | Newspaper: Doctor caught digging up a grave | 12
+  320X2406 | Newspaper: Doctor caught reading "Nurse" magazine in the toilet | 09
   AREA01V | On the level map: Moving the player to level 1 | 03
   AREA02V | On the level map: Moving the player to level 2 | 03
   AREA03V | On the level map: Moving the player to level 3 | 03
