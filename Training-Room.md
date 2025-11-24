@@ -17,7 +17,6 @@ TODO: Tidy this up properly to be standalone.
 
     The goal is to gain skill to become a consultant (ConsultantTreshold (usually
     0.750)); or to be qualified in a specialism (always a value of 1.000)
-    PR NOTE: If merge, move to Wiki
 
 
 ## Scalers and floors
