@@ -2,14 +2,15 @@
 
 Inside the **HOSP\SOUND\DATA** directory, you should find **MINHEAP.DAT** as well as six **SOUND-X.DAT** files. Each file corresponds to an in-game language and can be extracted to find many .wav audio files, limited to a filename of just eight characters each due to a MS-DOS FAT file system limitation.
 
-  Filename | Language | Files
-  ---------|----------|------
-  SOUND-0.DAT | English | 375
-  SOUND-1.DAT | French | 388
-  SOUND-2.DAT | German | 388
-  SOUND-3.DAT | Italian | 388
-  SOUND-4.DAT | Spanish | 388
-  SOUND-5.DAT | Swedish | 388
+  Filename | Language | Files | Notes 
+  ---------|----------|-------|------
+  SOUND-0.DAT | English | 375 |
+  SOUND-1.DAT | French | 388 |
+  SOUND-2.DAT | German | 388 |
+  SOUND-3.DAT | Italian | 388 |
+  SOUND-4.DAT | Spanish | 388 |
+  SOUND-5.DAT | Swedish | 388 |
+  SOUND-6.DAT | Japanese | 378 | Japanese version only
 
 
 ### Extract sounds using CorsixTH
