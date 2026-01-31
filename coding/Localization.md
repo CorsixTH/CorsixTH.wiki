@@ -1,4 +1,4 @@
-This article describes how to implement and use a different font for different languages in CorsixTH.
+This article describes how to implement and use different languages in CorsixTH.
 
 ## Localization in CorsixTH
 
@@ -6,10 +6,10 @@ There are two kinds of languages in CorsixTH.
 
 The first kind are languages which were included in the original release of Theme Hospital. These languages are English, French, German, Italian, Spanish, and Swedish. Most of the translation work for these languages has already been done, but over the course of development, we will add new text or change existing text (due to technical reasons or new features). For example, the French language is in the original game, but we have added more than 750 new lines on top of the original.
 
-The second kind are languages that weren't in the original game - Russian and Dutch, for example. These are 100% new to the game and at present stand at around 2,500 lines of text.
+The second kind are languages that weren't available in the original game - Russian and Dutch, for example. These are 100% new to CorsixTH and feature more than 2,500 lines of text.
 
 ### Original font character set
-The original game included its own bitmap font for all originally included languages. This is based on the Latin Alphabet and includes some (but not all) accented letters. The table below summarises all included letters (case-sensitive):
+The original game included its own bitmap font for all originally-included languages. This font is based on the Latin Alphabet and includes some (but not all) accented letters. The table below summarises all included letters (case-sensitive):
 
 | A  | B  | C  | D  | E  | F  | G  | H  | I  | J  |
 |----|----|----|----|----|----|----|----|----|----|
@@ -28,7 +28,7 @@ The table below also includes supported symbols:
 |----|----|----|----|----|----|----|----|----|----|
 | -  | .  | :  | ;  | =  | ?  | ¿  | ¡  |    |    |
 
-If your language would fit in this character set, then you do not need to declare the `Font("unicode")` ([see below](https://github.com/CorsixTH/CorsixTH/wiki/Localization/_edit#header))
+If your language fits in this character set, then you do not need to declare the `Font("unicode")` ([see below](https://github.com/CorsixTH/CorsixTH/wiki/Localization/_edit#header)).
 
 #### Configuration for larger character sets
 
@@ -36,7 +36,7 @@ To use the support for additional TrueType fonts through FreeType2, there are tw
 
 1. Download a suitable font file, such as `uming.ttc` bundled in the following [package](http://archive.ubuntu.com/ubuntu/pool/main/t/ttf-arphic-uming/ttf-arphic-uming_0.2.20080216.1.orig.tar.gz) from [freedesktop.org](http://freedesktop.org/wiki/Software/CJKUnifonts/Download), or choose a local font file.
 
-2. Specify the location of the desired font file in the configuration file, using the variable ` unicode_font `. This can also be done through the Font option of the Options menu in-game. For information how to find the configuration file, please [[read here|Configuration File]].
+2. Specify the location of the desired font file in the configuration file, using the variable ` unicode_font `. This can also be done through the Font option of the Options menu in-game. For information on finding the configuration file, please [[read here|Configuration File]].
 
 ### List of languages
 
@@ -50,7 +50,6 @@ To use the support for additional TrueType fonts through FreeType2, there are tw
   Italian (Italiano)  
 
 **New languages**
-Note: This list will be updated over time as new languages are added.
 
   Brazilian Portuguese (Português do Brasil)  
   Chinese (simplified)  
@@ -69,6 +68,8 @@ Note: This list will be updated over time as new languages are added.
   Ukrainian (Українська)  
   Japanese (日本語) (coming 2025)
 
+
+Note: This list will be updated over time as new languages are added.
 <!-- **Works in progress**
 
   Romanian (Română)  [Abandoned, help wanted]\
@@ -94,7 +95,7 @@ Depending on how technical you are, there are then two ways to get started:
 
 **A)** The first way is to simply get stuck in and start editing files. (More information can be found below or by asking for help in [our Discord](https://discord.gg/Mxeztvh).)
 
-**B)** The second way is where we provide you with a little assistance. We can providing text in a generic format via e-mail, which you can easily work on. When you´re done, just send the edited file back to us and we will add it to the game ourselves. 
+**B)** The second way is where we provide you with a little assistance. We can provide text in a generic format via e-mail, which you can easily work on. Once you've finished, send the edited file back to us and we'll add it to the game ourselves. 
 
 ### Finding Translatable Strings
 
@@ -107,13 +108,13 @@ This should create several text files in the directory your config file and your
 
 ## Implementing a new language
 
-If you'd like to see CorsixTH presented in a language not currently implemented, then you are able to implement a new language. The only restriction is that if you need to use characters / symbols / glyphs which are not present in the original Theme Hospital fonts, glyphs that are used in English, French, German, Italian, Spanish, and/or Swedish, you will also need a font file when playing the game.
+If you'd like to see CorsixTH presented in a language which is currently not available, then you can help us implement it! The only restriction is that if your language uses characters / symbols / glyphs which were not present in the original Theme Hospital languages (English, French, German, Italian, Spanish, and Swedish), you will also need a font file when playing the game.
 
 ### Header
 
-To start creating your language, you should create a file called `language_name.lua` in the `CorsixTH\Lua\languages` directory. Then open said file in a text editor, and add the following standard header:
+To prepare your language, create a file called `language_name.lua` in the `CorsixTH\Lua\languages` directory, replacing "`language_name`" with the English name of your language. Open this file in a text editor, and add the following standard header:
 
-    --[[ Copyright (c) 2016 <your name>
+    --[[ Copyright (c) <current year> <your name>
     
     Permission is hereby granted, free of charge, to any person obtaining a copy of
     this software and associated documentation files (the "Software"), to deal in
@@ -138,22 +139,29 @@ To start creating your language, you should create a file called `language_name.
     Inherit("existing_language")
     Encoding(utf8)
 
-Where `"ownname"` is the name of your language in your language itself, `"name"` is the name of your language in English, and `"code1"` etc. are the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.\
-Note that the `"ownname"` is used for display purposes, so make sure it is written in proper case. For the other entries, the case does not matter. The Font and Encoding directives are used to tell the game that this language needs additional glyphs. See the `Original font character set` section above if you need to include the Font directive. **Make sure that the file itself is utf8 encoded.**\
-To make the process of adding a new language easier, you should include an `Inherit` line so that any strings which you haven't translated yet are still displayed (albeit in the inherited language). Note that until custom translatable sounds are implemented, the inherited language will also provide the receptionist announcements. For example, the last two lines of the header might look like:
+Replace `ownname` with the native name of your language (making sure to capitalize the first letter of every word), `name` with the English name of your language, and `code1` etc. with the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.  For example, the Japanese language file is called `japanese.lua` and it contains the following line: `Language("日本語", "Japanese", "ja", "jp")`
 
-    Language("Deutsch", "German", "de", "ger", "deu")
+The Font and Encoding directives are used to tell the game that this language needs additional glyphs. See the `Original font character set` section above if you need to include the Font directive. **Make sure that the file itself is UTF-8 encoded.**
+
+To make the process of adding a new language easier, you should include an `Inherit` line so that any strings which you haven't translated yet are still displayed (albeit in the inherited language). Note that until custom translatable sounds are implemented, the inherited language will also provide the receptionist announcements.
+
+For example, the Japanese language file is called `japanese.lua` and the last four lines of the header are as follows:
+
+    Font("unicode")
+    Language("日本語", "Japanese", "ja", "jp")
     Inherit("English")
+    Encoding(utf8)
 
 ### Translations
 
-The remainder of the file lists all of the translations for the language, in the format `a.b.c.d = "translation";`. To avoid repetition, translations can be grouped together inside curly braces, making the following two code blocks equivalent:
+The remainder of the file lists all of the translations for the language in the format `a.b.c.d = "translation";`. To avoid repetition, translations can be grouped together inside curly braces, making the following two code blocks equivalent:
 
     menu.file     = "Ye Olde File Menu";
     menu.options  = "Ye Olde Configuration";
     menu.display  = "Tweak ye olde eyes";
     menu.charts   = "Avast - Charts!";
     menu.debug    = "Arr! Debugging!";
+
     menu = {
       file     = "Ye Olde File Menu";
       options  = "Ye Olde Configuration";
@@ -162,28 +170,37 @@ The remainder of the file lists all of the translations for the language, in the
       debug    = "Arr! Debugging!";
     }
 
-*Technical note: The normal rules of Lua assignment do not apply, so the above two blocks really are equivalent, and the second block does not erase any other keys present in `menu`.*
+*Technical note: The normal rules of Lua assignment do not apply here - these two blocks really are equivalent, and the second block does not erase any other keys present in `menu`.*
 
 ## Adding new strings
 
-As features are added which were not in the original game, or things are implemented slightly differently, it can become necessary to display text to the player which was not present in the original game.
+As new features are added or implemented slightly differently to CorsixTH, it can become necessary to display text to the player which was not present in the original game. In this case, new translatable strings will need to be added. Rather than just writing `"New text"` in the Lua code, `_S.section.whatever.new_text` should be written, and then `section.whatever.new_text = "New text"` should be added to the English language file, along with any other language files which the author is familiar with.
 
-In this case, new translatable strings should be added. Rather than just writing `"New text"` in the Lua code, `_S.section.whatever.new_text` should be written, and then `section.whatever.new_text = "New text"` should be added to the English language file, along with any other language files which the author is familiar with.
-Note that new strings should always be provided in at least English, as all other languages (directly or indirectly) inherit from it for strings which are not yet translated into that other language.
+New strings must always be provided in English at the very least, since all other languages (directly or indirectly) will inherit the English translation for strings which have not yet been translated.
 
 ## Update other areas of the game
 
-The files CorsixTH/Lua/config_finder.lua and WindowsInstaller/config_template.txt generate a config.txt file if it does not exist. New languages should be added to these files, ideally at the same time that the language is first complete.
+The files `CorsixTH/Lua/config_finder.lua` and `WindowsInstaller/config_template.txt` generate a `config.txt` file if it does not exist. New languages should be added to these files, ideally when the language is first completed.
 
 ## FAQ
 
 <!--  Q: I want to help but I'm quite new to the game
   A: No problem, head over to this forum post which has lots of useful information - [http://forums.corsixth.com/index.php/topic,3446.0.html](60]`) -->
 
+### I want to help but I'm quite new to CorsixTH.
+No problem, head over to [our Discord](https://discord.gg/Mxeztvh) and let us know that you're interested in translating CorsixTH!
+
 ### Do I need any special tools to help translate?
+You can use any text editor that supports UTF-8. Our recommendation is [Notepad++](https://notepad-plus-plus.org/).
 
-You can use any text editor that supports UTF-8. But we recommend Notepad++.
+### I saw some English text while playing in a different language.
+It's very likely that you've discovered a new line of text which was recently added to CorsixTH, but has yet to receive a translation for your selected language. By default, we use the English translation as a fallback for missing translations. Please let us know (either by [creating an issue](https://github.com/CorsixTH/CorsixTH/issues) or contacting us on [Discord](https://discord.gg/Mxeztvh)) what language you were playing in, what the untranslated text said, and what the missing translation should be - we'll add it during the next update!
 
-### I want to create a new language that you don’t already have.
+### I found a mistake while playing in a different language.
+Please let us know (either by [creating an issue](https://github.com/CorsixTH/CorsixTH/issues) or contacting us on [Discord](https://discord.gg/Mxeztvh)) what language you were playing in, what the incorrect text said, and what the correct translation should be - we'll fix it in a future update.
 
-Wonderful! Firstly it's a huge undertaking as we have thousands and thousands of lines of text, so ideally we would like a few people to work on a new language. But don’t let the amount of text worry you - contact us and let's talk!
+### I want to add a language that you don’t already support.
+Wonderful! There's thousands of lines of text that need translating, and ideally we would have a few people collaborating on a new language. If you want to help, contact us and let's talk!
+
+### Couldn't you just use machine translation for everything?
+In theory, yes, we could use automated translation tools to translate all the text into every known language for us. The problem is that machine translation can make mistakes, doesn't take context into account, and fail to replicate the original game's comedic tone. Worse still, if there's nobody involved in the translation process _who actually speaks the language in question_, we could end up releasing a poor-quality translation which would be disrespectful towards the player and require us to update the language again. For this reason, we would like our contributors to be fluent in the language which they want to translate.
