@@ -1,12 +1,12 @@
-This article describes how to implement and use different languages in CorsixTH.
+This article describes how to translate CorsixTH into different languages, so that it can be played by people who don't speak English.
 
 ## Localization in CorsixTH
 
-There are two kinds of languages in CorsixTH.
+There are two types of languages in CorsixTH.
 
-The first kind are languages which were included in the original release of Theme Hospital. These languages are English, French, German, Italian, Spanish, and Swedish. Most of the translation work for these languages has already been done, but over the course of development, we will add new text or change existing text (due to technical reasons or new features). For example, the French language is in the original game, but we have added more than 750 new lines on top of the original.
+The first type are languages which were included in the original release of Theme Hospital. These languages are English, French, German, Italian, Spanish, and Swedish. Most of the translation work for these languages has already been done, but over the course of development, we will add new text or change existing text (due to technical reasons or new features). For example, the French language is in the original game, but we have added more than 750 new lines on top of the original.
 
-The second kind are languages that weren't available in the original game - Russian and Dutch, for example. These are 100% new to CorsixTH and feature more than 2,500 lines of text.
+The second type are languages that weren't available in the original game - Russian and Dutch, for example. These are 100% new to CorsixTH and feature more than 2,500 lines of text.
 
 ### Original font character set
 The original game included its own bitmap font for all originally-included languages. This font is based on the Latin Alphabet and includes some (but not all) accented letters. The table below summarises all included letters (case-sensitive):
@@ -27,8 +27,6 @@ The table below also includes supported symbols:
 | !  | $  | %  | &  | '  | (  | )  | *  | +  | ,  |
 |----|----|----|----|----|----|----|----|----|----|
 | -  | .  | :  | ;  | =  | ?  | ¿  | ¡  |    |    |
-
-If your language fits in this character set, then you do not need to declare the `Font("unicode")` ([see below](https://github.com/CorsixTH/CorsixTH/wiki/Localization/_edit#header)).
 
 #### Configuration for larger character sets
 
@@ -141,7 +139,7 @@ To prepare your language, create a file called `language_name.lua` in the `Corsi
 
 Replace `ownname` with the native name of your language (making sure to capitalize the first letter of every word), `name` with the English name of your language, and `code1` etc. with the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.  For example, the Japanese language file is called `japanese.lua` and it contains the following line: `Language("日本語", "Japanese", "ja", "jp")`
 
-The Font and Encoding directives are used to tell the game that this language needs additional glyphs. See the `Original font character set` section above if you need to include the Font directive. **Make sure that the file itself is UTF-8 encoded.**
+The Font and Encoding directives are used to tell the game that this language needs additional glyphs. If your language fits within the [original font character set](https://github.com/CorsixTH/CorsixTH/wiki/Localization#original-font-character-set), then you do not need to declare the `Font("unicode")`. **Make sure that the file itself is UTF-8 encoded.**
 
 To make the process of adding a new language easier, you should include an `Inherit` line so that any strings which you haven't translated yet are still displayed (albeit in the inherited language). Note that until custom translatable sounds are implemented, the inherited language will also provide the receptionist announcements.
 
@@ -203,4 +201,4 @@ Please let us know (either by [creating an issue](https://github.com/CorsixTH/Co
 Wonderful! There's thousands of lines of text that need translating, and ideally we would have a few people collaborating on a new language. If you want to help, contact us and let's talk!
 
 ### Couldn't you just use machine translation for everything?
-In theory, yes, we could use automated translation tools to translate all the text into every known language for us. The problem is that machine translation can make mistakes, doesn't take context into account, and fail to replicate the original game's comedic tone. Worse still, if there's nobody involved in the translation process _who actually speaks the language in question_, we could end up releasing a poor-quality translation which would be disrespectful towards the player and require us to update the language again. For this reason, we would like our contributors to be fluent in the language which they want to translate.
+In theory, yes, we could use automated translation tools to translate all the text into every known language for us. The problem is that machine translation can make mistakes, doesn't take context into account, and fail to replicate the original game's comedic tone. Worse still, if there's nobody involved in the translation process _who actually speaks the language in question_, we could end up releasing a poor-quality translation which would be disrespectful towards the player and require us to update the language again. For this reason, we would like our contributors to be fluent in the language which they want to translate CorsixTH into.
