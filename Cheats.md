@@ -50,7 +50,7 @@ If you used any cheat from the cheat window, you won't get any money bonus for t
 
 If you launched the game in debug mode, you can also access the cheat menu more easily from the Debug menu or by pressing `F11`.
 
-To enable debug mode, edit the [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/) and add the line `debug = true` (unless it already existed). Remove this line to disable debug mode.
+To enable debug mode, edit the [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/), find `debug = false`, and change it to `debug = true`. To disable debug mode, remove this line or set it to `debug = false`.
 
 ## Funny announcement
 Enter `112` on the fax machine. You will hear a random receptionist's announcement (if announcements are enabled) and the telephone will ring.
