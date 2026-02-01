@@ -12,12 +12,14 @@ Please use the list of page links which can be found on the right hand side of t
 
 **Links to other related websites for CorsixTH**   
 **[Home Page](http://www.corsixth.com/)**  
-**[Development & Discussion](https://groups.google.com/forum/#!forum/corsix-th-dev)**  
+ 
 **[CorsixTH Source Documentation](https://corsixth.github.io/CorsixTH/)**   
 **[Facebook](https://www.facebook.com/CorsixTH)**  
 **[Twitter](https://twitter.com/CorsixTH)**  
-**[Reddit](https://reddit.com/r/corsixTH)**   
-**[Discord](https://discord.gg/Mxeztvh)**
+**[Reddit](https://reddit.com/r/corsixTH)**
+
+**For Development & Discussion see our [Discord](https://discord.gg/Mxeztvh) or the [#corsixth-technical:matrix.org](https://matrix.to/#/#corsixth-technical:matrix.org) room on Matrix (Discord bridged)**.\
+Other Matrix rooms/space are listed on our README.md
 
 -----
 ##### Downloads
