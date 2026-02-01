@@ -34,7 +34,7 @@ To use the support for additional TrueType fonts through FreeType2, there are tw
 
 1. Download a suitable font file, such as `uming.ttc` bundled in the following [package](http://archive.ubuntu.com/ubuntu/pool/main/t/ttf-arphic-uming/ttf-arphic-uming_0.2.20080216.1.orig.tar.gz) from [freedesktop.org](http://freedesktop.org/wiki/Software/CJKUnifonts/Download), or choose a local font file.
 
-2. Specify the location of the desired font file in the configuration file, using the variable ` unicode_font `. This can also be done through the Font option of the Options menu in-game. For information on finding the configuration file, please [[read here|Configuration File]].
+2. Specify the location of the desired font file in the configuration file, using the variable ` unicode_font `. This can also be done in-game through the Font option of the Options menu. For information on finding the configuration file, please [[read here|Configuration File]].
 
 ### List of languages
 
@@ -95,14 +95,19 @@ Depending on how technical you are, there are then two ways to get started:
 
 **B)** The second way is where we provide you with a little assistance. We can provide text in a generic format via e-mail, which you can easily work on. Once you've finished, send the edited file back to us and we'll add it to the game ourselves. 
 
-### Finding Translatable Strings
+### Finding Missing Translations
+There are two ways of finding text which needs translating:
+1. Consult [the existing language files in Github](https://github.com/CorsixTH/CorsixTH/tree/master/CorsixTH/Lua/languages).
+2. Perform a *string dump* while playing Theme Hospital in your preferred language. First, enable debug mode by editing your [Configuration file](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File/), and changing `debug = false` to `debug = true`. Then launch CorsixTH and select the language you want to work on from the Options menu. Finally, start or load any game, and then either select Dump Strings from the Debug menu or press CTRL + T.
+<img width="238" height="239" alt="Screenshot from 2026-02-01 12-32-34" src="https://github.com/user-attachments/assets/f06dc01e-d87d-42bb-9a3c-e3805dab5504" />
 
-To see what strings can be translated, consult the existing language files [here](https://github.com/CorsixTH/CorsixTH/tree/master/CorsixTH/Lua/languages) and/or do a *string dump* (Press Ctrl + Shift + D or turn on the `debug` option in `config.txt` (see [[Configuration File]]), then *menu bar* -> *debug* -> *dump strings*). 
-This should create several text files in the directory your config file and your savegames are also located in.
-  - debug-strings-orig.txt: Contains strings of the legacy system
-  - debug-strings-new-lines.txt: Contains strings of the new string system line-by-line
-  - debug-strings-new-grouped.txt: Contains strings of the new string system in a grouped manner **(Can be used as a template for new languages)**
-  - debug-strings-diff.txt: Contains strings that are missing and strings that are superfluous in the currently selected language. **(The strings we need translated)**
+This should create several text files in the same directory as your configuration file and save games.
+  - `debug-strings-orig.txt` - This contains strings from the legacy string system.
+  - `debug-strings-new-lines.txt` - This contains strings from the new string system in your currently selected language, presented line-by-line.
+  - `debug-strings-new-grouped.txt` - This contains strings from the new string system in your currently selected language, presented in an easy-to-read grouped manner. **This file can be used as a template for adding new languages.**
+  - `debug-strings-diff-[language].txt` - This contains strings that are missing and strings that are superfluous in your currently selected language. **These are the strings which need to be translated.**
+
+<img width="647" height="375" alt="image" src="https://github.com/user-attachments/assets/0941dc2d-7688-44e5-b468-4c9c5aa3adf6" />
 
 ## Implementing a new language
 
