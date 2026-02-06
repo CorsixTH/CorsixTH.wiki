@@ -76,6 +76,10 @@ The short answer is that it will be implemented when somebody decides to code it
 
 The save game folder is located in the same directory as the configuration file by default. Information about that file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
+#### Can I import my saves from Theme Hospital?
+
+Unfortunately, CorsixTH is not compatible with Theme Hospital's save files. However, you can skip to any level from [[the original campaign|Campaign Guide]] by using [[cheats]] or enabling the debug menu in the [[configuration file]].
+
 #### Where do I find the configuration or the gamelog file?
 
 Information about the configuration file can be found [here](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File). You can find gamelog.txt at the same location as the config file.
