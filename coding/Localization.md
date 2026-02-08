@@ -142,7 +142,7 @@ To prepare your language, create a file called `language_name.lua` in the `Corsi
     Inherit("existing_language")
     Encoding(utf8)
 
-Replace `ownname` with the native name of your language (making sure to capitalize the first letter of every word), `name` with the English name of your language, and `code1` etc. with the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.  For example, the Japanese language file is called `japanese.lua` and it contains the following line: `Language("日本語", "Japanese", "ja", "jp")`
+Replace `ownname` with the native name of your language (making sure to capitalize the first letter of every word), `name` with the English name of your language, and `code1` etc. with the [ISO 639](http://www.loc.gov/standards/iso639-2/php/code_list.php) codes for your language.
 
 The Font and Encoding directives are used to tell the game that this language needs additional glyphs. If your language fits within the [original font character set](https://github.com/CorsixTH/CorsixTH/wiki/Localization#original-font-character-set), then you do not need to declare the `Font("unicode")`. **Make sure that the file itself is UTF-8 encoded.**
 
