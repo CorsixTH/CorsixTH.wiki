@@ -62,7 +62,7 @@ After implementing these properties, the Lua file should be looking something li
 
 The simple animations for an object are the build preview animation and the idle animations.
 
-The build preview animation (a numeric property called `build_preview_animation`) is the graphic used in the furnish corridor and/or purchase items dialog. This animation is aligned differently to normal animations. For example, for the GP's cabinet, animation #80 shows the cabinet aligned to a tile, whereas the build preview animation for the GP's cabinet is #5054, in which the cabinet is not aligned to a tile. The [THObjects](https://github.com/CorsixTH/CorsixTH/wiki/Object-List]) page contains build preview animation numbers for most objects. If it doesn't list a value, then you'll have to look through every animation to find one of the object with the correct off-tile alignment.
+The build preview animation (a numeric property called `build_preview_animation`) is the graphic used in the furnish corridor and/or purchase items dialog. This animation is aligned differently to normal animations. For example, for the GP's cabinet, animation #80 shows the cabinet aligned to a tile, whereas the build preview animation for the GP's cabinet is #5054, in which the cabinet is not aligned to a tile. The [THObjects](https://github.com/CorsixTH/CorsixTH/wiki/Object-List) page contains build preview animation numbers for most objects. If it doesn't list a value, then you'll have to look through every animation to find one of the object with the correct off-tile alignment.
 
 Idle animations are slightly more complex, as there can be up to four idle animations (one for each compass direction). As stated on the CoordinateSystems page, compass directions translate into the isometric viewpoint as in the following image:
 
@@ -95,13 +95,13 @@ Like idle animations, there can be between one and four orientations for each ob
   `west` | `west` | `north`, mirrored
 
 
-A common pattern for objects with only one idle animation is to specify that animation as both the north and south animation, and then provide north and east orientations. This will cause the north orientation to use the animation normally, and the east orientation to use the animation mirrored.
+A common pattern for objects with only one idle animation is to specify that animation as both the north and south animation, and then provide west and east orientations. This will cause the north orientation to use the animation normally, and the east orientation to use the animation mirrored.
 
 The only compulsory property on an orientation is `footprint`. This is a list of tiles which the object occupies. In a footprint, tile `{0,0}` is the origin tile of the animation, which in the AnimationViewer is the tile with a blue outline. The following image gives some examples of footprint tile co-ordinates:
 
 ![footprint_coords](https://f.cloud.github.com/assets/4965487/2258837/1d08e05c-9e2e-11e3-90af-bfd31e25c408.gif)
 
-There are two different kinds of footprint tile:
+There are different kinds of footprint tile:
 
  **Name** | **Code** | **Flags required to place object** | **Flags set when object placed** 
 ---|---|---|---
@@ -115,6 +115,7 @@ Additionally, two more flags are available:
 ---|---|---
  invisible | `{x, y, only_passable = true, invisible = true}` | The tile is still a part of the footprint, but the tile it is on is not highlighted to the player when placing the object. 
  optional | `{x, y, optional = true}` | When many tiles in the same footprint has this flag set only one of said tiles' criteria for placement need to be met to be able to place the object. 
+ complete | `{x, y, complete_cell = true}` | Tile is fully occupied so side objects can not be placed on that tile.
 
 
 A footprint is then a list of footprint tiles, for example:
@@ -128,19 +129,19 @@ A footprint is then a list of footprint tiles, for example:
 After `footprint`, there are a number of optional properties on an orientation table:
 
 
-  **Property** | **Data type** | **Default value** | **Description**
----|---|---|---
-`use_position` | table or string | `{0, 0}` | The footprint tile which a humanoid must be standing on to begin using the object. The string `"passable"` can be specified instead of a position, which causes the first passable footprint tile to be used. The specified tile should be a passable footprint tile adjacent to a normal footprint tile.
-`use_position_secondary` | table | `nil` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid must be standing on to begin using the object.
-`use_animate_from_use_position` | boolean | `false` | Should be set to `false` (the default) if the origin of the usage animations is the same as the origin of the idle animations (i.e. see animations 82 and 90), and set to `true` if the origin of the usage animations corresponds to `use_position` on the idle animations (i.e. see animations 80 and 88).
-`finish_use_position` | table | `use_position` | The footprint tile which a humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
-  `finish_use_position_secondary` | table | `use_position_secondary` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
-`finish_use_orientation_secondary` | string | `nil` | If the object can be used by two humanoids simultaneously, then the orientation the secondary user should be looking at the end of object usage. Can be "north", "east", "south" or "west". This only needs to be specified if the secondary user needs to be visible again before end of animation and the desired orientation is different from his starting orientation.
-`animation_offset` | table | `{0, 0}` | The number of pixels (not tiles) to offset the object by.
-`added_animation_offset_while_in_use` | table | `{0, 0}` | The additional number of pixels to offset the object by when it is in use.
-`render_attach_position` | table | `{0, 0}` | The footprint tile which the object should be attached to for rendering purposes. Failure to set this value correctly will result in graphical glitches. To split the rendering of the object over several tiles (which is less efficient than doing it all on one tile, but often useful), specify a list of tiles (e.g. `{{0, 0}, {0, 1}}`) for this setting. See the [[Rendering]] wiki page for full details.
-`early_list` | boolean | `false` | Should be set to `true` if the rectangle formed by the render attach tile and the normal footprint tiles to the north and west of the render attach tile is wider than it is long (for example, animation 2124 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
-`early_list_while_in_use` | boolean | `early_list` | Should be set to `true` if the rectangle formed by the in-use render attach tile and the normal footprint tiles and in-use passable tiles to the north and west of the in-use render attach tile is wider than it is long (for example, animation 3700 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
+  **Property** | **Data type** | **Example code** | **Default value** | **Description**
+---|---|---|---|---
+`use_position` | table or string | `{0, 0}` or `"passable"` | `{0, 0}` | The footprint tile which a humanoid must be standing on to begin using the object. The string `"passable"` can be specified instead of a position, which causes the first passable footprint tile to be used. The specified tile should be a passable footprint tile adjacent to a normal footprint tile.
+`use_position_secondary` | table | `{0, 1}` | `nil` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid must be standing on to begin using the object.
+`use_animate_from_use_position` | boolean | `true` | `false` | Should be set to `false` (the default) if the origin of the usage animations is the same as the origin of the idle animations (i.e. see animations 82 and 90), and set to `true` if the origin of the usage animations corresponds to `use_position` on the idle animations (i.e. see animations 80 and 88).
+`finish_use_position` | table | `{1, -1}` | uses value from `use_position` | The footprint tile which a humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
+  `finish_use_position_secondary` | table | `{2, -2}` | uses value from `use_position_secondary` | If the object can be used by two humanoids simultaneously, then the footprint tile which the second humanoid finishes on after using the object. If this is the same tile which they started on, then this property need not be specified.
+`finish_use_orientation_secondary` | string | `"south"` | `nil` | If the object can be used by two humanoids simultaneously, then the orientation the secondary user should be looking at the end of object usage. Can be "north", "east", "south" or "west". This only needs to be specified if the secondary user needs to be visible again before end of animation and the desired orientation is different from his starting orientation.
+`animation_offset` | table | `{-1, -1}` | `{0, 0}` | The number of pixels (not tiles) to offset the object by.
+`added_animation_offset_while_in_use` | table | `{-1, -1}` | `{0, 0}` | The additional number of pixels to offset the object by when it is in use.
+`render_attach_position` | table | `{-1, 0}` or `{{-2,0},{-1,0},{0,0},{0,-1,}}` | `{0, 0}` | The footprint tile which the object should be attached to for rendering purposes. Failure to set this value correctly will result in graphical glitches. To split the rendering of the object over several tiles (which is less efficient than doing it all on one tile, but often useful), specify a list of tiles (e.g. `{{0, 0}, {0, 1}}`) for this setting. See the [[Rendering]] wiki page for full details.
+`early_list` | boolean | `true` | `false` | Should be set to `true` if the rectangle formed by the render attach tile and the normal footprint tiles to the north and west of the render attach tile is wider than it is long (for example, animation 2124 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
+`early_list_while_in_use` | boolean | `true` | uses value from `early_list` | Should be set to `true` if the rectangle formed by the in-use render attach tile and the normal footprint tiles and in-use passable tiles to the north and west of the in-use render attach tile is wider than it is long (for example, animation 3700 when mirrored). Failure to set this value correctly will result in graphical glitches. See the [[Rendering]] wiki page for full details.
 
 
 The completed orientations part of the object should look at least slightly similar to this:
