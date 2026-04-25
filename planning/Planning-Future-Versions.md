@@ -15,9 +15,9 @@ These deadlines show when things need to be done in order to follow the planned 
   **Date** | **Summary**
   ---------|------------
   TBD -37 days | Language freeze, no more new strings so that translators have time to get languages ready for release.
-  TBD -30 days | Feature freeze, features not yet ready will not be added after this date, testing starts. Prepare final change log, and if possible new media
-  TBD -15 days | All bugs need to have been fixed
-  TBD -10 days | Release Candidate ready for package testing
+  TBD -30 days | Feature freeze, features not yet ready will not be added after this date, testing starts. Prepare final change log, and if possible new media.
+  TBD -15 days | Fix any identified critical bugs
+  TBD -7 days | Release Candidate ready for package testing
   TBD | Make the release, announce in social media
 
 
