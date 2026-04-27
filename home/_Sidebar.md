@@ -51,7 +51,7 @@
 - [[Compiling for MacOS for distribution purposes]]
 
 **PLANNED RELEASES**
-- [[Planning Future Versions]]
+- [[New Releases]]
 
 **RELEASES**
 - [[CorsixTH Changes Pre 0.30]]
