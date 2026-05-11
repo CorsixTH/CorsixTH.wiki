@@ -66,3 +66,15 @@ This cheat (available from version 0.66) prevents your staff from needing to res
 
 Enter the fax number `363749` to enable this cheat.
 Enter the same code again to disable it.
+
+## Queuejumping nearly dead patients
+This cheat (available from version 0.70) allows patients who are nearly dead (with a skull over their head) to jump ahead of regular patients in queues. They will join behind emergency patients.
+
+Enter the fax number `367141 ` to enable this cheat.
+Enter the same code again to disable it.
+
+## Super talented doctors
+This cheat (available from version 0.70) makes all doctors available for hire into super-talented doctors. They are all consultants with specialities in Psychiatry, Surgery and Research.
+
+Enter the fax number `386164 ` to enable this cheat.
+Enter the same code again to disable it.
