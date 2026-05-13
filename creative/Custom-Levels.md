@@ -218,17 +218,17 @@ Fields | Effect
 
 The first six criteria are original to Theme Hospital 1997. After that are CorsixTH specific additions.
 
-Number | Criteria
----|---
+Number | Criteria | Example and meaning
+---|---|---
 0 | (No criteria)
-1 | Total reputation
-2 | Total balance
-3 | Percentage of successfully treated patients
-4 | Total cure count
-5 | Percentage people that have been killed
-6 | Hospital value
-7 | Staff happiness percentage
-8 | Patient happiness percentage
+1 | Total reputation | 800
+2 | Total balance | 100000 (100k)
+3 | Percentage of patients successfully treated | 70
+4 | Total cure count | 100
+5 | Percentage people that have been killed | 10
+6 | Hospital value | 100000 (100k)
+7 | Staff happiness percentage | 700 (70%)
+8 | Patient happiness percentage | 700 (70%)
 
 Staff and patient happiness are averages of the hospital's residents. As humans start off with 100% happiness, the average happiness of a small hospital will be positively impacted by each new addition, and less noticably so when it is busier. When there are no patients or staff, a value of 50% is returned.
 
