@@ -13,7 +13,7 @@
 * Create and attach the release artifacts
   - Debian asc file
   - Windows Installer _(if using the 'Windows Installer' Github Action you must match the 'Use workflow from' option to the release tag, or the Windows installer may be incorrectly configured)_
-  - Windows Portable Zip
+  - Windows Portable Zip _(again built from Github action)_
   - MacOS DMG
   - Flatpak (not attached)
 * Publish the release
