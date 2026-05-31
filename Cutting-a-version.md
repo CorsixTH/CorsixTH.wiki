@@ -6,6 +6,7 @@
 * Add a new version line to App:getVersion in CorsixTH/Lua/app.ua
 * Add the release block to CorsixTH/com.corsixth.corsixth.metainfo.xml - validate (appstreamcli validate <file>.xml)
 * Bump the release link in CorsixTH/corsix-th.6
+* Edit Win32Script.nsi and set PRODUCT_VERSION to the version being released
 * `git commit` and push all of the above changes to CorsixTH organization
 * `git tag --sign --annotate -m "<version> release" v<version>` and push the tag
 * Draft a new release in GitHub from the tag, and copy the changelog to the description
