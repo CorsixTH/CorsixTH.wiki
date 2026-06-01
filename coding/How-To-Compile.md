@@ -30,11 +30,12 @@ Before compiling, the following development libraries need to be installed. Each
 
 Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
- [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required |  
- [Lua](http://www.lua.org/download.html) | 5.2-5.3, 5.4.3+, 5.5 | Required | Required | Required | Lua 5.1 and LuaJIT are no longer recommended. Lua 5.4.0 and 5.4.1 are not supported. Lua 5.5 support in master and CorsixTH release >= 0.70.0
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Required | Required | Required | ||
+ [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required | SDL 3 is expected after v0.70.0 |
+ [Lua](http://www.lua.org/download.html) | 5.4.3+ - 5.5 | Required | Required | Required | Lua 5.1, Lua 5.2, Lua 5.3, and LuaJIT are no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Required | Required | Required | SDL 3 is expected after v0.70.0 |
  [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional<sup>A</sup> | If not present then background MIDIs may not be played or may not be played correctly.
- [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) ||  
+ [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) |
+ [RtMidi](https://github.com/thestk/rtmidi) | 6.0.0 | Optional | Optional | Optional | Providers support for midi synthesisers/hardware |
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Required | Required | Required | Provides font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
  [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | **Note: Timdity is now DEPRECATED for CorsixTH, use FluidSynth instead.** If not present on Linux, then background MIDIs may not be played.
@@ -79,6 +80,8 @@ Compiling on the common operating systems is explained in more detail below:
 
 <a name="compilingonlinux"></a>
 ## Compiling on Linux
+
+### Linux Compilation needs to be updated due to changes in required/supported dependencies
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
