@@ -1,7 +1,7 @@
 # Cheats and Easter Eggs
 CorsixTH has some built-in cheats and Easter Eggs which are revealed here.
 
-**Note**: The information on this page holds true for CorsixTH version 0.69.1.
+**Note**: The information on this page holds true for CorsixTH version 0.70.0.
 
 ## Entering fax numbers
 For most cheats, you first must wait for a fax message and then enter a fax number. You'll get these faxes from time to time, but sometimes it can be tedious to wait.
@@ -23,12 +23,13 @@ In short, these are the accepted fax numbers:
 ## Cheat window
 You can open a window that allows you to activate several cheats. Just enter the number `24328` while on any fax screen and press the big green button.
 
-<img width="576" alt="Cheat-Menu" src="https://github.com/user-attachments/assets/d3a954c4-699b-4c86-b64e-63497f317cf0" />
+<img width="576" height="406" alt="Cheat menu" src="https://github.com/user-attachments/assets/b2a751a8-55db-4217-bbfb-27a45ab7efae" />
+
 
 With the cheat window, you can:
 
 * Add $10,000 to your bank account
-* Finish all research (unlock all rooms and treatments available for the current level)
+* Finish all research (unlocking all rooms and treatments available for the current level)
 * Create a random Emergency
 * Show infection icons for contagious patients before the Epidemic has been discovered
 * Create a contagious patient who might cause an Epidemic
@@ -45,6 +46,8 @@ With the cheat window, you can:
 * Decrease all prices by 50% (minimum price: 50%)
 * Reset the hospital death count to zero
 * Set your hospital reputation to the maximum of 1000
+* Instantly repair all machines in the hospital (version 0.70 onwards)
+* Prevent machines from wearing out and eventually exploding (version 0.70 onwards)
 
 If you used any cheat from the cheat window, you won't get any money bonus for the current level after winning. You also lose any bragging rights, obviously.
 
@@ -70,11 +73,11 @@ Enter the same code again to disable it.
 ## Queuejumping nearly dead patients
 This cheat (available from version 0.70) allows patients who are nearly dead (with a skull over their head) to jump ahead of regular patients in queues. They will join behind emergency patients.
 
-Enter the fax number `367141 ` to enable this cheat.
+Enter the fax number `367141` to enable this cheat.
 Enter the same code again to disable it.
 
 ## Super talented doctors
 This cheat (available from version 0.70) makes all doctors available for hire into super-talented doctors. They are all consultants with specialities in Psychiatry, Surgery and Research.
 
-Enter the fax number `386164 ` to enable this cheat.
+Enter the fax number `386164` to enable this cheat.
 Enter the same code again to disable it.
