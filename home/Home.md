@@ -38,7 +38,7 @@ The link below will take you to our most recent development build of CorsixTH.  
 **[Latest builds](https://github.com/CorsixTH/CorsixTH/wiki/Testing-Builds)**
 
 -----
-###### Creator video for 0.70.0 (provided by [Master Hellish](https://www.youtube.com/@MasterHellish)
+###### Creator video for 0.70.0 (provided by [Master Hellish](https://www.youtube.com/@MasterHellish))
 
 [![Watch a video at youtube](https://github.com/user-attachments/assets/2b9c68a9-5c92-4f3e-b477-f383641fba79)](https://www.youtube.com/watch?v=Ew9oEFV8Yd0)
 
