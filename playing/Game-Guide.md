@@ -22,21 +22,17 @@ Welcome to CorsixTH! If you haven't played in a while or never played Theme Hosp
 We'll start with the opening screen and the main menu. The Tip of the Day appears in the bottom right corner. You can read through more tips by clicking on the Next Tip and Previous Tip buttons.
 
 ## Campaign
-![campaign menu](https://f.cloud.github.com/assets/4965487/2129821/d52e35a0-928b-11e3-8a71-b6a511da7c79.png)
+<img alt="Campaign menu" src="https://github.com/user-attachments/assets/33e4b7be-1d23-4207-a9b9-682f0b1b9fc4" />
 
 The Campaign consists of the twelve original levels from Theme Hospital.
 
 The Player Name is what you will be referred to as in-game. Usually this will show your login name when you open this menu for the first time, but you can change it to whatever you prefer. This will be remembered the next time you open this menu.
 
-![turn on tutorial](https://f.cloud.github.com/assets/4965487/2129823/d8c10a94-928b-11e3-977f-3b3ca95f5829.png)
-
-The Tutorial is set to Off by default. If set to On, you will be taken to the first level of the campaign and receive some guidance to get you started.
-
-![difficulty](https://f.cloud.github.com/assets/4965487/2129841/fe7842f2-928b-11e3-820e-a360395bed07.png)
+<img alt="Difficulty" src="https://github.com/user-attachments/assets/367f95a0-e499-46fb-8fee-cde69093cb97" />
 
 There are three difficulty settings for the campaign: Junior (Easy), Doctor (Medium), and Consultant (Hard). Select a difficulty level and click Start to begin.
 
-The difficulty level can have a wide range of gameplay effects, including:
+The default difficulty is Doctor (Medium). Changing the difficulty level can have a wide range of gameplay effects, including:
 * How much money you'll start each level with
 * The number of [staff available for hire](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#hire-staff-panel) during specific periods, and how likely available doctors will have higher Seniority and/or Skills
 * Minimum salary levels for staff
@@ -52,6 +48,8 @@ The difficulty level can have a wide range of gameplay effects, including:
 * The interest rate for [loans](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#at-the-bank)
 * The amount of money and reputation earned (or lost) from [end-of-year awards](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#yearly-appraisal-trophy-room)
 * [The lose criteria for each level](https://github.com/CorsixTH/CorsixTH/wiki/Campaign-Guide)
+
+The Tutorial is set to Off by default. If set to On, you will receive some guidance while playing through the first level of the campaign.
 
 ## Custom Campaign
 
@@ -80,8 +78,7 @@ Continue Game will load your most recent save file. This will usually be an auto
 Load Game allows you to select a game which you want to play - see [Load](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-menu-bar).  
 
 ## Settings
-
-<img alt="settings" src="https://github.com/user-attachments/assets/1271ee8c-70f9-427d-a33e-ced479771919" />
+<img alt="Settings" src="https://github.com/user-attachments/assets/251ba5d8-6703-46da-9905-857655939de2" />
 
 Settings lets you switch between Fullscreen and Windowed mode, change the resolution, change the in-game language, adjust the scroll speed, and more. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
@@ -89,9 +86,8 @@ Setting the language to French, German, Italian, Spanish, or Swedish will change
 
 There are also three further menus that can be accessed from the Settings Menu: Customise, Folders, and Hotkeys.
 
-## Customise
-
-![customise](https://github.com/CorsixTH/CorsixTH/assets/142453312/f85ab9c3-6fc7-4aba-a2d0-c2a2454016e3)
+## Custom Settings
+<img alt="Custom settings" src="https://github.com/user-attachments/assets/dd7218d3-046f-4a05-ac0b-d013a4bcba82" />
 
 Custom Settings allow you to further adjust the gameplay, such as disabling the introduction movie, enabling building while paused, and enabling the ability to delete rooms containing destroyed machinery for a fee. Hover over the button or label to display an explanation for each setting. You can also edit these and other settings directly in the [Configuration File](https://github.com/CorsixTH/CorsixTH/wiki/Configuration-File).
 
@@ -106,8 +102,12 @@ Folder Locations can be changed from the default directory to wherever you want,
 
 Hotkeys allow you to reassign shortcuts to your keyboard. The Accept button will save your changes, the Reset to Defaults button will restore the default hotkeys, and the Cancel button will discard your unsaved changes.
 
-## Map Editor
+## Sound settings
+<img alt="Sound settings" src="https://github.com/user-attachments/assets/1db963ae-5be5-4aa7-b44f-22408bad3914" />
 
+Sound settings allow you to disable the audio, adjust the individual volume levels for sound effects, announcements, and music, and change the MIDI settings for the in-game music. This is also where you can access the [Jukebox](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#jukebox-panel).
+
+## Map Editor
 The [Map Editor](https://github.com/CorsixTH/CorsixTH/wiki/Map-Editor) is where you can create your own maps for custom levels and campaigns.
 
 ## Exit
@@ -642,12 +642,13 @@ Employ your Hospital’s Staff by left-clicking this control to bring up the Hir
 
 ## The Business Screen Buttons
 
-![fullscreenmenus](https://f.cloud.github.com/assets/4965487/2238591/c1383f54-9bf6-11e3-936d-a65b4b6343b2.png)
+<img alt="business screen buttons" src="https://github.com/user-attachments/assets/0a513793-a45f-4384-a02e-08af5474ba58" />
 
 The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
 
 ### Staff management 
-![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or**  ![staff](https://f.cloud.github.com/assets/4965487/2238594/d1db9842-9bf6-11e3-869c-d1d716a3b12b.png)
+![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or** <img alt="staff" src="https://github.com/user-attachments/assets/17f9fdb8-f98c-4128-86a8-a53c0987af88" />
+
 
 <img alt="staff_list" src="https://github.com/user-attachments/assets/4b1b7d7b-abd8-4c97-a752-7e8dbde0d11d" />
 
@@ -670,7 +671,7 @@ The Spy Window enables you to see the Staff member at work, wherever that may be
 Extra information is available towards the bottom of the screen whenever you select a Doctor. The Doctor’s Seniority (Junior, Doctor, or Consultant), and Skills, such as Psychiatric or Surgeon are displayed. If a Doctor is receiving [training](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#facilities) in a particular Skill, a bar is displayed beneath that Skill, to indicate how far the Doctor’s training has progressed.
 
 ### Town map
-![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or**  ![map](https://f.cloud.github.com/assets/4965487/2238596/d8883902-9bf6-11e3-9b8a-aa78656d7576.png)
+![f4_key](https://f.cloud.github.com/assets/4965487/2054158/4ebd332c-8ab1-11e3-87ef-8df400c08280.png)  **or** <img alt="map" src="https://github.com/user-attachments/assets/64dd6695-c60e-4f5e-b510-e2b875b1d88e" />
 
 ![town_map](https://f.cloud.github.com/assets/4965487/2054297/0669ce80-8ab3-11e3-94f9-d1e6accf9580.png)
 
@@ -689,7 +690,7 @@ In the bottom left of the screen, you are able to see your current bank balance,
 You can also see patients, plants and equipment as little dots on the Town Map. You can put one or more dots off by clicking on one of the pencil-buttons at the Town Map. Left-clicking on a part of the hospital at the Town Map will bring you to that location of the hospital and closes the Town Map.
 
 ### Drug Casebook
-![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or**  ![casebook](https://f.cloud.github.com/assets/4965487/2238601/0140763e-9bf7-11e3-8523-0e430ec8b817.png)
+![f5_key](https://f.cloud.github.com/assets/4965487/2054161/53279b32-8ab1-11e3-94b2-73e18fd3aee8.png)  **or** <img alt="casebook" src="https://github.com/user-attachments/assets/80b8de8c-a2ab-45f5-bdbe-41915e2aba76" />
 
 ![drug_casebook](https://f.cloud.github.com/assets/4965487/2054289/ed2e7e02-8ab2-11e3-8608-7f2f85d904a2.png)
 
@@ -704,7 +705,7 @@ Keep a regular track of the percentages in the Drug Casebook, as they will chang
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure. 
 
 ### Research
-![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** ![research](https://f.cloud.github.com/assets/4965487/2238598/dfd9e214-9bf6-11e3-80b0-20cb0010149a.png)
+![f6_key](https://f.cloud.github.com/assets/4965487/2054162/5707a670-8ab1-11e3-8079-f2edb8f314bb.png)  **or** <img alt="research" src="https://github.com/user-attachments/assets/aace0b86-c853-4975-bf66-52e29f8194f9" />
 
 ![research](https://f.cloud.github.com/assets/4965487/2054293/f7605a3a-8ab2-11e3-8fca-d8173b930c1c.png)
 
@@ -725,10 +726,11 @@ The five areas of Research are as follows:
 * **Specialization**: This concentrates a percentage of your research on a specific cure that you are able to select in the Casebook screen.
 
 ### Status
-![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** ![status](https://f.cloud.github.com/assets/4965487/2238605/0e36d23e-9bf7-11e3-846b-b66b625239f8.png) 
-(the pie chart and other players are not implemented)
+![f7_key](https://f.cloud.github.com/assets/4965487/2054163/5a604ca0-8ab1-11e3-97fd-84803c22cecb.png)  **or** <img alt="status" src="https://github.com/user-attachments/assets/a8d1e0f1-229b-48b2-8e58-122b5a89a70e" />
 
 ![status](https://f.cloud.github.com/assets/4965487/2054296/02193de8-8ab3-11e3-9e67-6d96b0d56f8b.png)
+
+(Please note: the pie chart and other players are not yet implemented.)
 
 This screen provides you with information regarding the progress of you and the other players in the game. In the top right, a pie chart indicates how the population is split between the four Hospitals. To the left of this are graphs showing your win criteria. You must gain 100 per cent in all of these criteria by the end of each quarterly cycle to win that level.
 
@@ -741,7 +743,7 @@ In the top right corner are the names of the Administrators of the four competin
 The Progress Report also displays information regarding the Overall Happiness, Thirst, and Warmth of the Patients in your Hospital.
 
 ### Charts
-![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** ![graphs](https://f.cloud.github.com/assets/4965487/2238604/0942d502-9bf7-11e3-9c3a-36c36966df42.png)
+![f8_key](https://f.cloud.github.com/assets/4965487/2054165/600fecd2-8ab1-11e3-8dbb-05d56f5a3e28.png)  **or** <img alt="graphs" src="https://github.com/user-attachments/assets/13bc484f-bfcc-4f8f-95dd-1c32dc2b6d7e" />
 
 ![graphs](https://f.cloud.github.com/assets/4965487/2054290/f12ab1ce-8ab2-11e3-95e1-6a4f7c061b37.png)
 
@@ -759,7 +761,7 @@ This screen displays your statistics in chart form:
 You can toggle each statistic on or off by left-clicking on the  relevant pencil on the right. Right clicking on a pencil turns off all the other statistics except that one. You can also cycle through the graph’s time scale by left-clicking the green button below and to the right of the graph display. The default setting shows figures over one year. The second shows twelve years and the third displays 48 years in four-year jumps.
 
 ### Policy
-![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** ![policy](https://f.cloud.github.com/assets/4965487/2238606/0fb4ddc2-9bf7-11e3-9304-f3a4c53a86c2.png)
+![f9_key](https://f.cloud.github.com/assets/4965487/2054168/62ff12ec-8ab1-11e3-8016-0197661c443b.png)  **or** <img alt="policy" src="https://github.com/user-attachments/assets/bcdf7b8c-d048-4df8-86db-17c25c477db0" />
 
 ![policy](https://f.cloud.github.com/assets/4965487/2054291/f4884caa-8ab2-11e3-8f27-49a31e976d14.png)
 
@@ -779,11 +781,11 @@ side is that you need to employ Staff for every room that requires it, if you wi
 This option is best for later levels, when you can afford at least one Doctor for each room. If Staff Leave Rooms is set to Yes, the Staff will leave their rooms if required elsewhere. This setting means that you may employ fewer Staff in your Hospital but it can lead to long queues and inefficiency, if Staff are forever rotating between rooms.
 
 ### Machines Menu
-![f10_key](https://f.cloud.github.com/assets/4965487/2164067/ff6ea644-94e6-11e3-8019-7a0a78e28606.png)
+![f10_key](https://f.cloud.github.com/assets/4965487/2164067/ff6ea644-94e6-11e3-8019-7a0a78e28606.png) **or** <img alt="machines" src="https://github.com/user-attachments/assets/272fde72-264b-467b-9074-00d083926a42" />
 
-<img alt="machines_menu" src="https://github.com/user-attachments/assets/359a71b3-edb6-487f-8cf4-d43f6e6c38e6" />
+<img alt="Machines menu" src="https://github.com/user-attachments/assets/55283f27-2130-4867-a13a-12eaf76063d3" />
 
-CorsixTH provides a new panel that lists all the [machines](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#machine-maintenance-panel) in your hospital. You can see each machine's remaining strength, their total strength, and the ratio between the two values as a percentage. Machines which are in danger of exploding from overuse will be marked with an exclamation mark in the red square. Clicking this square will allow you to buy a replacement, resetting its remaining strength and potentially increasing its total strength if any improvements have been researched for this machine. If a Handyman has been assigned to repair the corresponding machine, the green square will light up and be marked with an X. Clicking this square will open the [Staff Information Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-information-panels) for the assigned Handyman.
+CorsixTH provides a new panel that lists all the [machines](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#machine-maintenance-panel) in your hospital. You can see each machine's remaining strength, their total strength, and these two values represented in a progress bar. Machines which are in danger of exploding from overuse will be marked with an exclamation mark in a red square. Clicking this square will allow you to buy a replacement, resetting its remaining strength and potentially increasing its total strength if any improvements have been researched for this machine. If a Handyman has been assigned to repair the corresponding machine, the green square will light up and be marked with an X. Clicking this square will open the [Staff Information Panel](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#staff-information-panels) for the assigned Handyman.
 
 ##  At The Bank 
 ![f1_key](https://f.cloud.github.com/assets/4965487/2054151/3e82abfe-8ab1-11e3-821a-24a3ba277756.png)  **or** ![bank](https://f.cloud.github.com/assets/4965487/2238615/f524fa4a-9bf7-11e3-997d-2e5244af236d.png)
