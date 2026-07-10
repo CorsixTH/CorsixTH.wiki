@@ -29,7 +29,7 @@ Some of these can also be changed from within the game. Any marked N/A can prese
 | height | Sets the height of the game window (in pixels). Must be at least 480. | |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | ui_scale | Scales the user interface for higher resolution displays. Can be set to 1, 2, or 3. | 1 | [Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
 | language | The name or code of the language to use for in-game text and speech (if applicable). | |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
-| audio | Global on/off setting for in-game speech and sound effects. | true |[Settings menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings)|
+| audio | Global on/off setting for in-game speech and sound effects. | true | [Sound settings](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#sound-settings) |
 
 #### Custom Game Menu
 | *Option* | *Description* | *Default value* | *In-game location* |
@@ -86,9 +86,9 @@ remove_destroyed_rooms | Allows player to delete destroyed rooms for a fee. | fa
 | new_graphics_folder | Specifies a directory containing custom graphics. | nil | N/A |
 | screenshots | A directory to store in-game screenshots in. | nil |[Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations) |
 | audio_music | A directory containing music files to play instead of Theme Hospital's MIDI soundtrack. The filenames must be valid on your operating system. | nil | [Folders menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-folder-locations) |
-| soundfont | Windows uses and other OS version compiled with the FluidSynth software synthesiser can specify a SoundFront file to use for playing MIDI files. CorsixTH uses FluidR3 SoundFont by default. | nil | N/A |
-| midi_api | Changes the API used by the MIDI synthesizer. Can be set to nil, Native, ALSA, JACK, CoreMIDI, or WindowsMM | nil | [Settings Menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings) |
-| midi_port | Changes the port used by the MIDI synthesizer. Possible values depend on the selected midi_api and can be left nil to use the system default port. | nil | [Settings Menu](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-settings) |
+| soundfont | Windows uses and other OS version compiled with the FluidSynth software synthesiser can specify a SoundFront file to use for playing MIDI files. CorsixTH uses FluidR3 SoundFont by default. | nil | [Sound settings](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#sound-settings) |
+| midi_api | Changes the API used by the MIDI synthesizer. Can be set to nil, Native, ALSA, JACK, CoreMIDI, or WindowsMM | nil | [Sound settings](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#sound-settings) |
+| midi_port | Changes the port used by the MIDI synthesizer. Possible values depend on the selected midi_api and can be left nil to use the system default port. | nil | [Sound settings](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#sound-settings) |
 
 #### Special Settings
 | *Option* | *Description* | *Default value* | *In-game location* |
