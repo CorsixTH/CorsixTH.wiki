@@ -34,6 +34,7 @@ The original game does work in DOSBox, but it retains all of the problems which 
   * Resolution limited to 640x480
   * Sound is always temperamental
   * Lack of useful features such as [Handyman zoning](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#zones)
+  * Lack of accessibility options such as subtitles
   * Limited set of levels
   * The beta 5 crash in the [French Version](http://fr.wikipedia.org/wiki/Theme_Hospital#Bug_de_la_version_fran.C3.A7aise)
   * Miscellaneous bugs and glitches
