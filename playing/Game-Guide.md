@@ -561,6 +561,10 @@ The Build Timer is one of the first things you notice when you start playing. It
 
 The little chap who lurks in the bottom-right corner of the screen, just above the Control Panel, happens to be very well informed about all aspects of Hospital Management. He’s agreed to keep an eye on you every time you play and give you his good advice for free. Isn’t that nice?
 
+You can view a recent history of the Adviser's messages by selecting Adviser History from the Charts menu or by pressing Ctrl + H. New messages will appear first in the list and clicking the red cross next to each message will dismiss it.
+
+<img alt="Adviser Panel" src="https://github.com/user-attachments/assets/52c732e9-66ba-45e6-86a2-a2e6a30d46ac" />
+
 ## Menu Bar
 ![main_menu](https://f.cloud.github.com/assets/4965487/2058477/fcccf53a-8b72-11e3-99bd-069372779259.png)
 
@@ -568,21 +572,27 @@ Hidden, until you move the pointer to the top edge of the screen, is the Menu Ba
 
 File | Options | Charts
 -----|---------|--------
-![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | <img alt="options" src="https://github.com/user-attachments/assets/bf99096d-60c2-48a5-b525-07e31013e245" /> | <img alt="charts" src="https://github.com/user-attachments/assets/23d43e63-85e5-47c6-853a-807f48d6e2a6" />
+![file](https://f.cloud.github.com/assets/4965487/2058478/ff52c6ea-8b72-11e3-9619-cc13c56098fd.png) | <img alt="options" src="https://github.com/user-attachments/assets/bf99096d-60c2-48a5-b525-07e31013e245" /> | <img alt="Charts" src="https://github.com/user-attachments/assets/692d95db-1ae9-4fe3-a23f-afc4145f4e63" />
 
-From the File Menu, you can load, save, restart or quit | From the Options Menu, you can change sound settings and volume, toggle the Announcements, adjust the speed of the game, choose the music from the Jukebox, change the clock format, change heating colour scheme, and opt to always pay wage requests. | From the Charts Menu, you can access the Business Screens and re-read the Briefing for the current level.
+From the File Menu, you can load, save, restart or quit.
 
-You can also save a game with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu where you can either select an existing save (double left-click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png). Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
+From the Options Menu, you can change sound settings and volume, toggle the Announcements, adjust the speed of the game, choose the music from the Jukebox, change the clock format, change heating colour scheme, and opt to always pay wage requests.
+
+From the Charts Menu, you can access the Business Screens, recent messages from the [Adviser](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki-the-adviser), and re-read the Briefing for the current level.
+
+### Saving
+
+You can save your game using the File Menu or by pressing ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png).  This will open up the save menu where you can either select an existing save (double left-click) or create a new one by typing the name in the space provided and pressing ![enter_key](https://f.cloud.github.com/assets/4965487/2061333/834b45ec-8c4c-11e3-94e9-c4f764f23f14.png). Don't worry if you select the wrong name from the list, because you will be asked to confirm the overwrite before it is saved.
 
 ![save](https://f.cloud.github.com/assets/4965487/2061218/83027e2a-8c47-11e3-97e8-bb0186a87892.png)
 
-You can also load an existing save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png)
+You can load an existing save using the File Menu or by pressing ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png)
   
 This opens the load game menu. Simply double left-click on the game you want to load or click Back if you have changed your mind.
 
 ![load](https://f.cloud.github.com/assets/4965487/2061220/852420d2-8c47-11e3-8620-85ec961be608.png)
 
-There is also an Autosave function which will automatically save your game at the start of every month to the Autosave folder.
+There is also an Autosave function which will automatically save your game at the start of every month (by default) to the Autosave folder.
 You can also create a quick save with ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) +  ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_s](https://f.cloud.github.com/assets/4965487/2061209/1818e982-8c47-11e3-9ad7-618aa5d9a679.png)
 
 To load your quick save, press ![shift_key](https://f.cloud.github.com/assets/4965487/2061332/7e52bb74-8c4c-11e3-94a1-cab28ba842dc.png) + ![alt_key](https://f.cloud.github.com/assets/4965487/2061336/87e91872-8c4c-11e3-809e-08a0758854b2.png) + ![small_letter_l](https://f.cloud.github.com/assets/4965487/2061243/ac409a32-8c48-11e3-8e0d-f4fdcc866a11.png) during a game. 
