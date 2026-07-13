@@ -117,6 +117,8 @@ Add the above export commands to your shell profile script, e.g. .bashrc or .zsh
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
+#### Step 1: Obtain dependencies
+
 **For Ubuntu/Debian-based distributions:**
 
     sudo apt-get install build-essential cmake git libsdl2-dev libsdl2-mixer-dev fluidsynth libfreetype6-dev lua-filesystem lua-lpeg doxygen liblua5.3-0 liblua5.3-0-dbg liblua5.3-dev
@@ -139,7 +141,7 @@ In addition, if you would like in game movies, you will need FFMPEG from RPMFusi
 
     sudo dnf install ffmpeg ffmpeg-devel
 
-### Building the program (configuring)
+#### Step 2: Configuring CMake
 
 Assuming that you have the prerequisites, and `<checkout-path>` is the top-level directory of CorsixTH source code (which should contain a file called `CMakeLists.txt`, and subdirectories called `AnimView`, `CorsixTH`, `LFS`, etc.), then the following commands should compile and run corsix-th:
 ```sh
@@ -172,7 +174,7 @@ If you do not have ``FFMpeg`` installed, you can disable building this feature b
 cmake -DUSE_SOURCE_DATADIRS=ON -DCMAKE_BUILD_TYPE=Release -DCMAKE_CXX_FLAGS="-Ofast -DNDEBUG -mcpu=cortex-a72" ..
 ```
 
-### Building the program (compiling)
+#### Step 3: Building the program (compiling)
 
 If running CMake did not give any error, and USE_SOURCE_DATADIRS was set then the program can be built with a simple:
 ```sh
