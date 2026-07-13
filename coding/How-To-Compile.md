@@ -81,7 +81,39 @@ Compiling on the common operating systems is explained in more detail below:
 <a name="compilingonlinux"></a>
 ## Compiling on Linux
 
-### Linux Compilation needs to be updated due to changes in required/supported dependencies
+### Option 1: VCPKG
+The preferred option where supported is to build using vcpkg. This way the configuration options and dependencies are managed by the CorsixTH developers.
+
+#### Step 1: Install VCPKG
+First follow Steps 1 & 2 of the [VCPKG with CMake Guide](https://learn.microsoft.com/en-us/vcpkg/get_started/get-started?pivots=shell-bash)
+
+In brief:
+```bash
+# git clone https://github.com/microsoft/vcpkg.git
+# cd vcpkg && ./bootstrap-vcpkg.sh
+# export VCPKG_ROOT=/path/to/vcpkg
+# export PATH=$VCPKG_ROOT:$PATH
+# cd ..
+```
+Add the above export commands to your shell profile script, e.g. .bashrc or .zshrc
+
+#### Step 2: Pull and configure CorsixTH
+```bash
+# git clone https://github.com/CorsixTH/CorsixTH.git
+# cd CorsixTH
+# cmake --preset linux-dev-vcpkg
+```
+
+#### Step 3: Build and Run CorsixTH
+```bash
+# cd build/dev-vcpkg
+# ninja
+# ./CorsixTH/corsix-th
+```
+
+### Option 2: Using distribution packages
+
+*These instructions are specific to particular versions of particular distributions. They are maintained by the community on a best effort bases.*
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
