@@ -553,7 +553,7 @@ Dynamic Info Bar. How the panel works is described in [Using the Control Panel](
 
 ![build_watch](https://f.cloud.github.com/assets/4965487/2065953/c5d032b4-8ce8-11e3-820b-d6ef661053e6.png)
 
-The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals.(Computer players are not implemented)
+The Build Timer is one of the first things you notice when you start playing. It indicates how much time you have before your Hospital opens to the public. You have the option of a few minutes grace in which to begin building and hiring, or you can left-click on GO to open your Hospital immediately. Computer players run three competing Hospitals. Computer players do not always wait until the end of Build Time before opening their Hospitals. (Computer players are not implemented)
 
 ## The Adviser
 
@@ -654,7 +654,7 @@ Employ your Hospital’s Staff by left-clicking this control to bring up the Hir
 
 <img alt="business screen buttons" src="https://github.com/user-attachments/assets/0a513793-a45f-4384-a02e-08af5474ba58" />
 
-The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (other Hospitals are not implemented)
+The last seven icons on the Control Panel only appear if your pointer moves directly over them. When your pointer isn’t over the area, the Dynamic Info Bar occupies this space. The Business Screen buttons, which appear when your mouse pointer moves to this area, help you manage the behind-the-scenes aspects of Theme Hospital. You can also find out the information you need to compete with other Hospitals. (Other Hospitals are not yet implemented.)
 
 ### Staff management 
 ![f3_key](https://f.cloud.github.com/assets/4965487/2054155/4a8295ea-8ab1-11e3-98bc-b8f717170d98.png)  **or** <img alt="staff" src="https://github.com/user-attachments/assets/17f9fdb8-f98c-4128-86a8-a53c0987af88" />
@@ -710,7 +710,7 @@ The Casebook lists the diseases and Diagnosis Rooms you have discovered, diagnos
 
 Note that on the drug cure (a glass beaker), there is a number. This is the effectiveness percentage of that drug. Researching drugs raises their effectiveness.
 
-Keep a regular track of the percentages in the Drug Casebook, as they will change frequently over time and will require readjustment. Overcharging makes money in the short term, but dissuades new Patients from entering the Hospital. Undercharging increases the number of admissions to the Hospital and potentially raises your Reputation, but each treatment earns you less. (This has not been fully implemented and has no effect at the moment.)
+Keep a regular track of the percentages in the Drug Casebook, as they will change frequently over time and will require readjustment. Overcharging makes money in the short term, but dissuades new Patients from entering the Hospital. Undercharging increases the number of admissions to the Hospital and potentially raises your Reputation, but each treatment earns you less.
 
 The concentrate research button at the bottom of the screen assigns the Research specialization percentage to the currently selected Cure. 
 
@@ -889,7 +889,7 @@ See [Corridor Objects](https://github.com/CorsixTH/CorsixTH/wiki/Game-Guide#wiki
 
 ![editing_room](https://f.cloud.github.com/assets/4965487/2068254/9e979fb0-8d07-11e3-97cb-6d95db8394b8.png)
 
-When you left-click the Edit Rooms/Items icon and pass the pointer over an object or room to edit it, the room or item beneath the pointer starts flashing. (using this tool to edit objects is not implemented, right click an object to move or remove it) Left-click again to rebuild it, erase it for extra cash or move it somewhere else. Note that at any time, you can right-click on a Corridor Furnishing to edit it.
+When you left-click the Edit Rooms/Items icon and pass the pointer over an object or room to edit it, the room or item beneath the pointer starts flashing. (Not implemented, right-click an object to move or remove it) Left-click again to rebuild it, erase it for extra cash or move it somewhere else. Note that at any time, you can right-click on a Corridor Furnishing to edit it.
 The Edit Rooms/Items Panel also appears when you have selected a specific room type from the Build Rooms Panel. When the pointer is shaped like a trowel, you can layout the blueprint of the room. The blueprint shows the size and location of a room. Select a point where you want one corner of the room to be. Then left-click and drag the mouse until you’re happy with the size of the room. Pressing the green cross button on the Edit Rooms/Items Panel cancels the blueprint and allows you to start again.
 
 Note: Some rooms need more space than others. If the blueprint is red, then you need to increase the size of the room, or move it elsewhere. Valid blueprints appear blue. Once you’ve pressed the green tick to confirm that you are happy with the blueprint you’ve placed, the panel prompts you to place the door. You do this by left-clicking on one of the blueprint’s walls (you’ll see the blueprint’s outline of the door in the wall, as you move your mouse along it). Again, you can cancel a door placement you’re unhappy with by left-clicking on the Cancel button.
@@ -1067,7 +1067,7 @@ You can see any Patient’s Information Panel by left-clicking on a Patient. Fro
 ![patient_graph](https://f.cloud.github.com/assets/4965487/2141278/6ffabee8-9357-11e3-8479-f67d2f46fe52.png)
 
 **Health Chart** This is a graphic representation of a Patient’s health since entering Hospital.
-If health continues to deteriorate, the Patient will die. (graph not implemented) Left-click the graph to bring up a Patient History which lists the rooms this Patient has visited.
+If health continues to deteriorate, the Patient will die. Left-click the graph to bring up a Patient History which lists the rooms this Patient has visited.
 
 ![skull](https://f.cloud.github.com/assets/4965487/2141336/0feba066-9358-11e3-955f-ece3fee71f20.png)
 
