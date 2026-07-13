@@ -58,13 +58,12 @@ To use the support for additional TrueType fonts through FreeType2, there are tw
   Finnish (Suomi)  
   Greek (Ελληνικά)  
   Hungarian (Magyar)  
-  Japanese (日本語)
+  Japanese (日本語)  
   Korean (한국어)  
   Norwegian (Norsk)  
   Polish (Polski)  
   Portuguese (Português)  
   Russian (Русский)  
-  Swedish (Svenska)
   Ukrainian (Українська)  
 
 
