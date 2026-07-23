@@ -17,8 +17,8 @@ To activate a cheat, you must enter a fax number by clicking on the numbers on t
 In short, these are the accepted fax numbers:
 * Open cheat window: `24328` <!-- cheat -->
 * Funny announcement: `112` <!-- 112 -->
-* Roujin's challenge: `768546` <!-- roujin -->
-* No Rest, full speed: `363749` <!-- energy -->
+* Roujin's challenge: `768546` <!-- roujin --> (toggles on/off when entering code)
+* No Rest, full speed: `363749` <!-- energy --> (toggles on/off when entering code)
 
 ## Cheat window
 You can open a window that allows you to activate several cheats. Just enter the number `24328` while on any fax screen and press the big green button.
