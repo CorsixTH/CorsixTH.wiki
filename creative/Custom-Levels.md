@@ -2,17 +2,15 @@
 
 #### Level Configuration
 
-The original game had a system where one file contained the layout of the map (*.lX) another was a base configuration for all levels in one difficulty setting (e.g. easy00.sam) and finally one file for each level (easyXX.sam). Previously only the map file was used, but starting with beta 3 parts of these configuration files are also loaded. For example starting balance, available diseases and rooms and competitor names. Though not all values from these files are desirable a few more will be checked in the future.
+The original Theme Hospital game had a system where one file contained the layout of the map (*.lX), another was a base configuration for all levels in one difficulty setting (e.g. easy00.sam), and finally one file for each level (easyXX.sam). CorsixTH loads all these files and reads most configuration values (with more coming in future updates) in the following order. 
 
-As of beta 5 CorsixTH uses the following system:
+For all levels a base configuration is loaded from base_config.lua. This is done so that there is always *some* value for a given variable.
 
-For all maps a base configuration is loaded from base_config.lua. This is done so that there is always *some* value for a given variable.
+* The campaign levels then load e.g. the FULL00.sam file, followed by FULLxx.sam. Finally, if present, an additional originalxx.level file is loaded from the levels folder. 
 
-The campaign maps then load e.g. the FULL00.sam file, followed by FULLxx.sam. Finally, if present, an additional originalxx.level file is loaded from the levels folder. 
+*  Since the demo files lack any level configuration at all CorsixTH provides some configuration with demo.level.
 
-Since the demo files lack any level configuration at all CorsixTH provides some configuration with demo.level.
-
-Custom maps just load their .level file after the base_config file.
+*  Custom maps just load their .level file after the base_config file. With the overlay setting, a campaign level may be loaded after this.
 
 Since we don't want to create things more than once the same syntax is used in the new custom level system as was used in the original.
 
@@ -229,8 +227,10 @@ Number | Criteria | Example and meaning
 6 | Hospital value | 100000 (100k)
 7 | Staff happiness percentage | 700 (70%)
 8 | Patient happiness percentage | 700 (70%)
+9 | Months played | 120 (10 years)
 
-Staff and patient happiness are averages of the hospital's residents. As humans start off with 100% happiness, the average happiness of a small hospital will be positively impacted by each new addition, and less noticably so when it is busier. When there are no patients or staff, a value of 50% is returned.
+Staff and patient happiness are averages of the hospital's residents. As humans start off with 100% happiness, the average happiness of a small hospital will be positively impacted by each new addition, and less noticeably so when it is busier. When there are no patients or staff, a value of 50% is returned. Values are 0-1000, representing 0-100%.  
+Months played can take any whole number, but the game only checks for a win at the end of each quarter and for a loss at the end of the year. Multiples of 12 are recommended.
 
 ##### New Variables
 
@@ -246,7 +246,7 @@ Interest rates are defined as per 10,000, ie InterestRate of 100 and OverdraftDi
   OverdraftDiff | The difference between the regular interest rate and the overdraft interest rate (200)
 
 #### overlay
-With the overlay feature, it is possible to base a custom level on an original CorsixTH campaign level. This imports all of the above level configuration from the original level files. If this is set before other variables, any following settings will override the config from the overlay level.
+With the overlay feature, it is possible to base a custom level on an original CorsixTH campaign level, with minor changes such as a different map. This imports all of the above level configuration from the original level files. If you wish to avoid the overlaying level wiping out certain settings starting with # in the custom level, use higher numbers, eg `#win_criteria[10]`, as 10 is higher than any of the campaign levels use.
 
 Fields | Range
 ---|---
