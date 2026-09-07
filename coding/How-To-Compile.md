@@ -113,7 +113,8 @@ Add the above export commands to your shell profile script, e.g. .bashrc or .zsh
 
 ### Option 2: Using distribution packages
 
-*These instructions are specific to particular versions of particular distributions. They are maintained by the community on a best effort bases.*
+*These instructions are specific to particular versions of particular distributions. They are maintained by the community on a best effort bases.*\
+***Some dependencies references may be outdated and you should adjust as necessary according to the prerequisites tables at the top.***
 
 The following commands may be suitable for installing the prerequisites; consult your distribution's package manager for full details, or alternatively, build the prerequisites from source.
 
