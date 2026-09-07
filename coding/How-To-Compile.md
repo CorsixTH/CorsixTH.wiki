@@ -30,9 +30,9 @@ Before compiling, the following development libraries need to be installed. Each
 
 Library | Minimum version | Windows | Linux | macOS | Notes
 --------|-----------------|---------|-------|-------|------
- [SDL](http://www.libsdl.org/index.php) | 2.0 | Required | Required | Required | SDL 3 is expected after v0.70.0 |
+ [SDL](http://www.libsdl.org/index.php) | 3.0 | Required | Required | Required | SDL 2 for versions prior to 0.71.0 |
  [Lua](http://www.lua.org/download.html) | 5.4.3+ - 5.5 | Required | Required | Required | Lua 5.1, Lua 5.2, Lua 5.3, and LuaJIT are no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
- [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 2.0 | Required | Required | Required | SDL 3 is expected after v0.70.0 |
+ [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 3.0 | Required | Required | Required | SDL 2 for versions prior to 0.71.0 |
  [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional<sup>A</sup> | If not present then background MIDIs may not be played or may not be played correctly.
  [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) |
  [RtMidi](https://github.com/thestk/rtmidi) | 6.0.0 | Optional | Optional | Optional | Providers support for midi synthesisers/hardware |
