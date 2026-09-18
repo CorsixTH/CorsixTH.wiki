@@ -1,4 +1,4 @@
-This page documents all the files that are present in Theme Hospital's HOSP directory (when extracted from a physical CD), what each file is used for, and whether it is used, might someday be used, or will never used by CorsixTH. Once complete, this information will be useful for identifying the exact files and folders required to play CorsixTH.
+This page documents all the files that are present in Theme Hospital's HOSP directory (when extracted from a physical CD), what each file is used for, and whether it is used, might someday be used, or will never used by CorsixTH. Note that the root folder may not be named HOSP but can be identified by its key subfolders such as Anims, Data, and Levels. Once complete, this information will be useful for identifying the exact files and folders required to play CorsixTH.
 
 ### HOSP
 Filename | Description | Used by CorsixTH
