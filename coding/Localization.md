@@ -181,6 +181,10 @@ As new features are added or implemented slightly differently to CorsixTH, it ca
 
 New strings must always be provided in English at the very least, since all other languages (directly or indirectly) will inherit the English translation for strings which have not yet been translated.
 
+## VIP names
+
+Translators are encouraged to add Very Important Person names that are relevant to the language. They should be male, humourous and inoffensive. As the original English includes roles like "A premiership footballer", similar descriptions may be included.
+
 ## Update other areas of the game
 
 The files `CorsixTH/Lua/config_finder.lua` and `WindowsInstaller/config_template.txt` generate a `config.txt` file if it does not exist. New languages should be added to these files, ideally when the language is first completed.
