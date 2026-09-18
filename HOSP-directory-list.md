@@ -3,15 +3,15 @@ This page documents all the files that are present in Theme Hospital's HOSP dire
 ### HOSP
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-AWEMAN32.DLL | |
+AWEMAN32.DLL | |  No
 DOS4GW.EXE | |  No
 HOSPITAL.CFG | | No
 HOSPITAL.EXE | Starts Theme Hospital | No
 MODEM.INI | | No
-MSS32.DLL | |
-SMACKW32.DLL | |
+MSS32.DLL | |  No
+SMACKW32.DLL | |  No
 WINMAIN.EXE | | No
-WSND7R.DLL | |
+WSND7R.DLL | |  No
 
 ### HOSP/ANIMS
 
@@ -120,7 +120,7 @@ INTRO.SM4 | Intro cutscene, higher resolution | Yes
 ### HOSP/LEVELS
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-EASY00.BAK |  |
+EASY00.BAK |  |  No
 EASY00.SAM | Global parameters for Junior difficulty | Yes
 EASY01.SAM | Level 1 parameters for Junior difficulty | Yes
 EASY02.SAM | Level 2 parameters for Junior difficulty | Yes
@@ -134,7 +134,7 @@ EASY09.SAM | Level 9 parameters for Junior difficulty | Yes
 EASY10.SAM | Level 10 parameters for Junior difficulty | Yes
 EASY11.SAM | Level 11 parameters for Junior difficulty | Yes
 EASY12.SAM | Level 12 parameters for Junior difficulty | Yes
-FULL00.BAK | | 
+FULL00.BAK | |   No
 FULL00.SAM | Global parameters for Doctor difficulty | Yes
 FULL01.SAM | Level 1 parameters for Doctor difficulty | Yes 
 FULL02.SAM | Level 2 parameters for Doctor difficulty | Yes 
@@ -148,7 +148,7 @@ FULL09.SAM | Level 9 parameters for Doctor difficulty | Yes
 FULL10.SAM | Level 10 parameters for Doctor difficulty | Yes 
 FULL11.SAM | Level 11 parameters for Doctor difficulty | Yes 
 FULL12.SAM | Level 12 parameters for Doctor difficulty | Yes 
-HARD00.BAK | | 
+HARD00.BAK | |   No
 HARD00.SAM | Global parameters for Consultant difficulty | Yes
 HARD01.SAM | Level 1 parameters for Consultant difficulty | Yes 
 HARD02.SAM | Level 2 parameters for Consultant difficulty | Yes 
@@ -195,71 +195,71 @@ NET00.SAM | |
 NET2.DAT | | 
 NET3.DAT | | 
 NET4.DAT | | 
-NET20.BAK | | 
+NET20.BAK | |   No
 NET20.SAM | | 
-NET21.BAK | | 
+NET21.BAK | |   No
 NET21.SAM | | 
-NET22.BAK | | 
+NET22.BAK | |   No
 NET22.SAM | | 
-NET23.BAK | | 
+NET23.BAK | |   No
 NET23.SAM | | 
-NET24.BAK | | 
+NET24.BAK | |   No
 NET24.SAM | | 
-NET30.BAK | | 
+NET30.BAK | |   No
 NET30.SAM | | 
-NET31.BAK | | 
+NET31.BAK | |   No
 NET31.SAM | | 
-NET32.BAK | | 
+NET32.BAK | |   No
 NET32.SAM | | 
-NET33.BAK | | 
+NET33.BAK | |   No
 NET33.SAM | | 
-NET34.BAK | | 
+NET34.BAK | |   No
 NET34.SAM | | 
-NET40.BAK | | 
+NET40.BAK | |   No
 NET40.SAM | | 
-NET41.BAK | | 
+NET41.BAK | |   No
 NET41.SAM | | 
-NET42.BAK | | 
+NET42.BAK | |   No
 NET42.SAM | | 
-NET43.BAK | | 
+NET43.BAK | |   No
 NET43.SAM | | 
-NET44.BAK | | 
+NET44.BAK | |   No
 NET44.SAM | | 
 
 ### HOSP/QDATA
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-AREA01V.DAT | Boardgame used in level transactions | 
-AREA01V.PAL | | 
+AREA01V.DAT | Boardgame used in level transactions |  Yes
+AREA01V.PAL | |  Yes
 AWARD01V.DAT | Background for first Awards screen | Yes
-AWARD01V.PAL | | 
+AWARD01V.PAL | |  Yes
 AWARD02V.DAT | Background for second Awards screen | Yes
-AWARD02V.PAL | | 
+AWARD02V.PAL | |  Yes
 AWARD03V.DAT | Widget graphics for Awards screen | Yes
-AWARD03V.TAB | | 
+AWARD03V.TAB | |  Yes
 BANK01V.DAT | Bank screen background | Yes
-BANK01V.PAL | | 
+BANK01V.PAL | |  Yes
 BANK02V.DAT | Bank screen graphics | Yes
-BANK02V.TAB | | 
+BANK02V.TAB | |  Yes
 BID01V.DAT | Auction screen, possibly unused | 
-BID01V.PAL | | 
+BID01V.PAL | |  Yes
 BID02V.DAT | | 
 BID02V.TAB | | 
-BRIEF01V.DAT | Briefing background | 
-BRIEF01V.PAL | | 
-CRED01V.DAT | Credits/Start screen background | 
-CRED01V.PAL | | 
+BRIEF01V.DAT | Briefing background |  Yes
+BRIEF01V.PAL | |  Yes
+CRED01V.DAT | Credits/Start screen background |  Yes
+CRED01V.PAL | |  Yes
 DRUGN01V.DAT | Drug casebook screen background | Yes
 DRUGN01V.PAL | | 
 DRUGN02V.DAT | Drug caseboo screen widgets | Yes
 DRUGN02V.TAB | | 
 FACE01V.DAT | Staff portraits | Yes
 FAME01V.DAT | | 
-FAME01V.PAL | Highscore background | 
-FAME02V.DAT | | 
-FAME02V.TAB | Highscore widgets | 
+FAME01V.PAL | Highscore background |  Yes
+FAME02V.DAT | |  Yes
+FAME02V.TAB | Highscore widgets |  Yes
 FAX01V.DAT | Fax machine background | Yes
-FAX01V.PAL | | 
+FAX01V.PAL | |  Yes
 FAX02V.DAT | Fax machine widgets | Yes
 FAX02V.TAB | | 
 FONT01V.DAT | Font graphics | Yes
@@ -358,25 +358,25 @@ GHOST1.DAT | |
 GHOST2.DAT | | 
 GHOST66.DAT | In-game shadow-casting | Yes
 GRAPH01V.DAT | Chart screen background | Yes
-GRAPH01V.PAL | | 
+GRAPH01V.PAL | |  Yes
 GRAPH02V.DAT | Chart screen widgets | Yes
-GRAPH02V.TAB | | 
+GRAPH02V.TAB | |  Yes
 LETTR02V.DAT | Fax/letter widgets | Yes
-LETTR02V.TAB | | 
+LETTR02V.TAB | |  Yes
 LOAD01V.DAT | Loading CD image | Yes
-LOAD01V.PAL | | 
+LOAD01V.PAL | |  Yes
 LOAD02V.DAT | Ok/Cancel dialog widget graphics| 
-LOAD02V.TAB | | 
+LOAD02V.TAB | |  Yes
 MAIN01M.DAT | Main menu chalkboard background | No
-MAIN01M.PAL | | 
+MAIN01M.PAL | | No
 MAIN02M.DAT | | 
 MAIN02M.TAB | | 
 POL01V.DAT | Policy screen background | Yes
-POL01V.PAL | | 
+POL01V.PAL | |  Yes
 POL02V.DAT | Policy screen widgets | Yes 
-POL02V.TAB | | 
+POL02V.TAB | |  Yes
 PREF01V.DAT | Preferences background | 
-PREF01V.PAL | | 
+PREF01V.PAL | |
 PREF02V.DAT | Preferences widget |
 PREF02V.TAB | | 
 REP01V.DAT | Statistics background | 
@@ -416,9 +416,9 @@ SCORE01V.PAL | |
 SPOINTER.DAT | Various cursor sprites | Yes
 SPOINTER.TAB | Various cursor palettes | Yes
 STAFF01V.DAT | Staff screen background | Yes
-STAFF01V.PAL | | 
+STAFF01V.PAL | |  Yes
 STAFF02V.DAT | Staff screen widgets | Yes
-STAFF02V.TAB | | 
+STAFF02V.TAB | |  Yes
 STAT01V.DAT | Statements background | 
 STAT01V.PAL | | 
 STAT02V.DAT | Statements widgets | 
@@ -426,9 +426,9 @@ STAT02V.TAB | |
 TITLE01V.DAT | Title screen background | No
 TITLE01V.PAL | | 
 TOWN01V.DAT | Town map screen background | Yes
-TOWN01V.PAL | | 
+TOWN01V.PAL | |  Yes
 TOWN02V.DAT | Town map screen widgets | Yes
-TOWN02V.TAB | | 
+TOWN02V.TAB | |  Yes
 TOWN.DAT | | 
 VER00V.DAT | | 
 VER00V.TAB | | 
@@ -452,7 +452,7 @@ FONT132M.TAB | |
 ### HOSP/SAVE
 Filename | Description | Used by CorsixTH
 ---------|--------------|---------------------
-HISCORE.DAT | | 
+HISCORE.DAT | |  No
 
 
 ### HOSP/SOUND
@@ -468,13 +468,13 @@ DATA/SOUND-2.DAT | German sound files | Yes
 DATA/SOUND-3.DAT | Italian sound files | Yes
 DATA/SOUND-4.DAT | Spanish sound files | Yes
 DATA/SOUND-5.DAT | Swedish sound files | Yes
-DIG.INI | | 
+DIG.INI | |  No
 DOS4GW.EXE | | No
 ESFM.MDI | | No
 IWAV.DIG | | No
 IWAV.MDI | | No
 JAMMER.DIG | | No
-MDI.INI | | 
+MDI.INI | |  No
 MIDI/ATLANTIS.XMI | "Atlantis" MIDI file | Yes
 MIDI/CANDY.XMI | "Candyfloss" MIDI file | Yes
 MIDI/DOCTOR.XMI | "Doctor Frog" MIDI file| Yes
@@ -488,7 +488,7 @@ MIDI/README.TXT | Instructions for adding custom MIDI files | No
 MIDI/SIXSEVEN.XMI | "6's and 7's" MIDI file | Yes
 MIDI/STEADY.XMI | "Steady Pulse" MIDI file | Yes
 MPU401.MDI | | No
-MSSDRVR.LST
+MSSDRVR.LST | | No
 MSSW95.EXE | | No
 NVDIG.DIG | | No
 NVMPU.MDI | | No
@@ -497,8 +497,8 @@ PAS.MDI | | No
 PASPLUS.MDI | | No
 PROAUDIO.DIG | | No
 RAP10.DIG | | No
-SAMPLE.AD | | 
-SAMPLE.OPL | | 
+SAMPLE.AD | |  No
+SAMPLE.OPL | |  No
 SB16.DIG | | No
 SBAWE32.MDI | | No
 SBLASTER.DIG | | No
