@@ -16,7 +16,7 @@ In order to compile CorsixTH, the following applications need to be installed:
 
 Application | Status | Windows Example | Linux Example | macOS Example | Notes 
 ------------|--------|-----------------|---------------|-------------|------
- CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake macOS](http://www.cmake.org/cmake/resources/software.html) | Version 3.10 or later is required.
+ CMake | Required |[CMake Win32 installer](http://www.cmake.org/cmake/resources/software.html) |[CMake Unix/Linux source](http://www.cmake.org/cmake/resources/software.html) | [CMake macOS](http://www.cmake.org/cmake/resources/software.html) | Version 3.16 or later is required.
  C++ compiler | Required | [Visual Studio](http://www.visualstudio.com/products/visual-studio-community-vs) or [MinGW](https://sourceforge.net/projects/mingw/) | [g++](https://gcc.gnu.org/) | [Xcode](http://developer.apple.com/technology/xcode.html) | The compiler must support C++ 17.
  Git client | Recommended | [GitHub Desktop](http://desktop.github.com/) | [git](http://www.git-scm.com/) | [GitHub Desktop](https://desktop.github.com) | Necessary for vcpkg
  vcpkg | Recommended | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | [vcpkg](https://vcpkg.io/en/getting-started) | Necessary for the CMake presets.
@@ -33,20 +33,18 @@ Library | Minimum version | Windows | Linux | macOS | Notes
  [SDL](http://www.libsdl.org/index.php) | 3.0 | Required | Required | Required | SDL 2 for versions prior to 0.71.0 |
  [Lua](http://www.lua.org/download.html) | 5.4.3+ - 5.5 | Required | Required | Required | Lua 5.1, Lua 5.2, Lua 5.3, and LuaJIT are no longer recommended. Lua 5.4.0 and 5.4.1 are not supported.
  [SDL_mixer](http://www.libsdl.org/projects/SDL_mixer/) | 3.0 | Required | Required | Required | SDL 2 for versions prior to 0.71.0 |
- [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional<sup>A</sup> | If not present then background MIDIs may not be played or may not be played correctly.
- [FluidR3](https://github.com/Jacalz/fluid-soundfont/raw/master/SF3/FluidR3.sf3) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) |
+ [FluidSynth](https://www.fluidsynth.org/) | 2.0.0 | Optional | Optional | Optional| If not present then background MIDIs may not be played or may not be played correctly.
+ [GeneralUser-GS.sf2](https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/684543d5e5efaef08d02be50dcda8d552478fa60/GeneralUser-GS.sf2) | N/A | Optional | Optional | Optional | The recommended soundFont for MIDI playback if fluidsynth is used (and custom SoundFont file not configured) |
  [RtMidi](https://github.com/thestk/rtmidi) | 6.0.0 | Optional | Optional | Optional | Providers support for midi synthesisers/hardware |
  [wxWidgets](http://www.wxwidgets.org/downloads/) | 2.8 | Optional | Optional | Optional | Required to build the AnimView tool, but not the game itself.
  [FreeType2](http://freetype.sourceforge.net/download.html) | 2.5.3 | Required | Required | Required | Provides font support beyond the original game's bitmap Latin fonts. Hence required for translations like Russian and Chinese.
- [Timidity](http://timidity.sourceforge.net/) | Any | N/A | Optional | N/A | **Note: Timdity is now DEPRECATED for CorsixTH, use FluidSynth instead.** If not present on Linux, then background MIDIs may not be played.
  [FFmpeg](http://ffmpeg.org/) | 4-7+ | Optional | Optional | Optional | FFmpeg is required for movie support. LivAV is no longer supported.
  [libcurl](https://curl.se/) | ? | Optional | Optional | Optional | Curl is used for upgrade checks.
- [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>B</sup>
+ [Doxygen](http://www.stack.nl/~dimitri/doxygen/) | 1.8 | Optional | Optional | Optional | Only required for building documentation<sup>note</sup>
  [LuaFileSystem](http://keplerproject.github.io/luafilesystem/) | 1.5 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
  [LPeg](http://www.inf.puc-rio.br/~roberto/lpeg/) | 0.9 | Required | Required | Required | Required at runtime. Can be obtained through vcpkg or luarocks
 
-* Note A - On macOS, SDL_mixer may be compiled with native MIDI instead of fluidsynth, and internal "dr_" support for other media types instead of other external libraries. Native midi is not available in sdl2_mixer built by vcpkg, and fluidsynth should be used instead.
-* Note B - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
+* Note - Even if you do not intend to build the documentation you may have CMake warnings about the missing doxygen executable, which can be safely ignored.
 
 <a name="gettingthesourcecode"></a>
 ## Getting the source code
@@ -351,19 +349,19 @@ cmake --build --preset macos-arm64-rel -- install
 ### Installing Required Libraries
 
 If you plan to share the resulting `CorsixTH.app` you should not use Homebrew to generate your dependencies, or use other prebuilt binaries; they should be built with attention paid to the compile flags and targets (eg the same as for CorsixTH).  
-For personal use, the libraries can be installed more simply using a package manager such as Homebrew. Note that this will build SDL2_mixer with fluidsynth, therefore a soundfont is needed to listen to MIDI files.  
+For personal use, the libraries can be installed more simply using a package manager such as Homebrew.
 A list of the required libraries and the minimum versions required can be found [at the top of this page](https://github.com/CorsixTH/CorsixTH/wiki/How-To-Compile#prerequisite-libraries).
 
 #### Build for distribution
 Download the source code of the dependencies you are using to a folder. Extraction can be performed using `tar zxf <name of archive>` or via the GUI. Please note that certain types of archives may require an extractor such as The Unarchiver to be downloaded from the App Store.
 
-- **[SDL2](https://github.com/libsdl-org/SDL/releases)**
-- **[MikMod](https://mikmod.sourceforge.net/#files)** - must be installed before SDL2 mixer
+- **[SDL3](https://github.com/libsdl-org/SDL/releases)**
 - **[ogg](https://github.com/xiph/ogg/releases)** - must be installed before Vorbis
-- **[vorbis](https://github.com/xiph/vorbis/releases)** - must be installed before SDL2 mixer
-- **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL2 mixer
+- **[vorbis](https://github.com/xiph/vorbis/releases)** - must be installed before SDL3 mixer
+- **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL3 mixer
 - **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
-- **[SDL2 mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
+- **[fluidsynth](https://github.com/FluidSynth/fluidsynth/releases)** - must be installed before SDL3 mixer
+- **[SDL23mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
 - **[Lua](http://www.lua.org/download.html)**
 - **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
 - **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
