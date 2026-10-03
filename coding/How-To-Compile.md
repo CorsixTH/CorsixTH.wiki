@@ -361,7 +361,7 @@ Download the source code of the dependencies you are using to a folder. Extracti
 - **[flac](https://ftp.osuosl.org/pub/xiph/releases/flac/)** - must be installed before SDL3 mixer
 - **[mpg123](https://sourceforge.net/projects/mpg123/files/mpg123/)** - must be installed before SDL2 mixer
 - **[fluidsynth](https://github.com/FluidSynth/fluidsynth/releases)** - must be installed before SDL3 mixer
-- **[SDL23mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
+- **[SDL3_mixer](https://github.com/libsdl-org/SDL_mixer/releases)**
 - **[Lua](http://www.lua.org/download.html)**
 - **[LuaRocks](https://luarocks.github.io/luarocks/releases/)**
 - **[wxWidgets](http://www.wxwidgets.org/downloads/)** - only for Animview
