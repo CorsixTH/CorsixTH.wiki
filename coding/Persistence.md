@@ -6,7 +6,7 @@ To understand some of the design decisions in the persistence logic, it is usefu
 
 1. Allow the game to be saved to a file, and then later reloaded from said file
 
-2. Work with as many major implementations of Lua as possible (5.1, 5.2 and 5.3 from lua.org).
+2. Work with as many major implementations of Lua as possible (5.1+ from lua.org), and LuaJIT.
 
 3. Have a platform independent file format (endianness, size of data types, Lua implementation, etc.)
 
