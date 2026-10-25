@@ -429,6 +429,8 @@ The "Description/Use case" column consists of our best efforts to identify the s
 
 ## DKSound (Dungeon Keeper Sound v1.0) Extraction guide
 
+**You can download DKTools (which contains the needed DKSound.exe software) [here](https://archive.org/details/DKTools)**
+
 Dungeon Keeper Sound v1.0 was designed for Dungeon Keeper, which uses the same file format as Theme Hospital. When opening a file, you can choose the option for Theme Hospital format files. The program is in French, but it's pretty easy to figure out. The "Extract Selected" feature is a button on the toolbar and does not appear on the menus.
 
 ![dksound_open](https://f.cloud.github.com/assets/4965487/2302258/c6456da0-a173-11e3-8e4b-716d0253cbd1.png)
