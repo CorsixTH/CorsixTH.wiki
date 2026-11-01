@@ -93,7 +93,7 @@ In brief:
 # export PATH=$VCPKG_ROOT:$PATH
 # cd ..
 ```
-Add the above export commands to your shell profile script, e.g. .bashrc or .zshrc
+Add the above export commands to your shell profile script, e.g. .bashrc or .zshrc. _Make sure to replace_ `/path/to/vcpkg` _with the actual path to your vcpkg folder!_
 
 #### Step 2: Pull and configure CorsixTH
 ```bash
