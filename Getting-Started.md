@@ -4,7 +4,7 @@
 
 2. Run the installer/package and follow the instructions, or move it to your preferred location.
 
-3. Either insert your Theme Hospital CD, or download Theme Hospital from [GOG](https://www.gog.com/en/game/theme_hospital).
+3. Either insert your Theme Hospital CD, or download Theme Hospital from [GOG](https://www.gog.com/en/game/theme_hospital) or [Steam](https://store.steampowered.com/app/2229820/Theme_Hospital/).
 
 4. If you're using a CD, you may optionally copy the HOSP directory to a safe place on your hard drive so that you don't have to put the CD in your computer to play CorsixTH.
 
@@ -29,7 +29,7 @@ Before you begin, it is worth checking that your operating system is supported:
 
 Currently, game assets (such as graphics, sounds, levels, and movies) are loaded from the original game files. Therefore, **you will require either an original CD or digital copy of Theme Hospital** in order to play CorsixTH. If you've got a physical copy of Theme Hospital lying around, then great! Copy the `HOSP` folder (which should contain subdirectories called `Data`, `QData`, `Levels`, etc.) from the root of the CD and save it somewhere on your hard drive. Otherwise, point CorsixTH to either a Theme Hospital installation or the CD itself (the HOSP folder).
 
-If you don't have Theme Hospital on CD, you can either buy a second-hand physical copy (such as from [eBay](https://www.ebay.co.uk/sch/i.html?_nkw=theme%20hospital) - or check your local charity shop), buy it digitally from [GOG](https://www.gog.com/en/game/theme_hospital), or download [the demo](https://th.corsix.org/Demo.zip). If you buy the original game from GOG and install it on Windows using default settings, you will want to point CorsixTH to `C:\Program Files\GOG.com\Theme Hospital` on first startup.
+If you don't have Theme Hospital on CD, you can either buy a second-hand physical copy (such as from [eBay](https://www.ebay.com/sch/i.html?_nkw=theme%20hospital%20pc), [CeX](https://uk.webuy.com/product-detail/?id=5030930010591), or your local charity shop), buy it digitally from either [GOG](https://www.gog.com/en/game/theme_hospital) or [Steam](https://store.steampowered.com/app/2229820/Theme_Hospital/), or download [the demo](https://th.corsix.org/Demo.zip). If you buy the original game from GOG and install it on Windows using default settings, you will want to point CorsixTH to `C:\Program Files\GOG.com\Theme Hospital` on first startup.
 
 If you are unable to acquire the full game data files, you can download and use [the demo version](https://th.corsix.org/Demo.zip) instead. Please note that the demo only has one level and lacks most management screens.
 
